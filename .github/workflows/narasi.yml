@@ -1,0 +1,36 @@
+name: Narasi ElevenLabs
+
+on:
+  push:
+    branches: [main]
+    paths: ["naskah/**.txt"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: narasi
+  cancel-in-progress: false
+
+jobs:
+  narasi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Buat MP3 untuk naskah baru
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python scripts/tts.py
+      - name: Simpan MP3 ke repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add audio/*.mp3 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Tidak ada MP3 baru"; exit 0; fi
+          git commit -m "Narasi baru dari ElevenLabs"
+          git pull --rebase origin main
+          git push
