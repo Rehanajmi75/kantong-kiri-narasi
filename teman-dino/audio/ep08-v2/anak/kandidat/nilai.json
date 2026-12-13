@@ -1,0 +1,42 @@
+[
+ {
+  "file": "calon2.mp3",
+  "benar": true,
+  "masalah": [],
+  "terdengar": "Halo teman-teman! Aku senang sekali hari ini. Ayo kita belajar bareng, seru sekali!",
+  "skor": 0.85,
+  "periodik": 0.908,
+  "hf": 0.079,
+  "rata": 0.0135
+ },
+ {
+  "file": "calon1.mp3",
+  "benar": true,
+  "masalah": [],
+  "terdengar": "Halo teman-teman! Aku senang sekali hari ini. Ayo kita belajar bareng, seru sekali!",
+  "skor": 0.847,
+  "periodik": 0.886,
+  "hf": 0.075,
+  "rata": 0.0081
+ },
+ {
+  "file": "calon4.mp3",
+  "benar": true,
+  "masalah": [],
+  "terdengar": "Halo teman-teman! Aku senang sekali hari ini. Ayo kita belajar bareng, seru sekali!",
+  "skor": 0.807,
+  "periodik": 0.88,
+  "hf": 0.1,
+  "rata": 0.0132
+ },
+ {
+  "file": "calon3.mp3",
+  "benar": true,
+  "masalah": [],
+  "terdengar": "Halo teman-teman! Aku senang sekali hari ini. Ayo kita belajar bareng, seru sekali!",
+  "skor": 0.773,
+  "periodik": 0.865,
+  "hf": 0.132,
+  "rata": 0.0135
+ }
+]
