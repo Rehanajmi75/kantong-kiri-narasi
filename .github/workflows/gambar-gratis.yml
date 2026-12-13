@@ -47,8 +47,11 @@ jobs:
           f=$(ls gambar/${{ inputs.set }}/*.png)
           cp $f /tmp/
           for i in 1 2 3 4 5; do
-            git fetch origin gambar-sementara 2>/dev/null && git checkout -B gambar-sementara FETCH_HEAD || git checkout --orphan gambar-sementara
-            git rm -rq --cached . 2>/dev/null || true
+            if git fetch -q origin gambar-sementara 2>/dev/null; then
+              git checkout -qf -B gambar-sementara FETCH_HEAD
+            else
+              git checkout -q --orphan gambar-sementara && git rm -rqf --cached . && git clean -qfd -e /tmp
+            fi
             mkdir -p gambar/${{ inputs.set }} && cp /tmp/*.png gambar/${{ inputs.set }}/
             git add gambar/${{ inputs.set }}/*.png
             git commit -qm "Gambar ${{ inputs.set }} ${{ matrix.idx }}" && git push origin gambar-sementara && break
