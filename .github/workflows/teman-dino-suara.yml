@@ -1,0 +1,47 @@
+name: Suara gratis Teman Dino (VoxCPM2)
+
+# Terpisah dari narasi Kantong Kiri: hanya berjalan untuk file di teman-dino/naskah/.
+on:
+  push:
+    branches: [main]
+    paths: ["teman-dino/naskah/**.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: teman-dino-suara
+  cancel-in-progress: false
+
+jobs:
+  suara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pasang VoxCPM (CPU), Whisper dan ffmpeg
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install --index-url https://download.pytorch.org/whl/cpu torch torchaudio
+          pip install voxcpm soundfile faster-whisper
+      - name: Buat suara untuk episode yang belum punya audio
+        working-directory: teman-dino
+        run: |
+          for f in naskah/*.json; do
+            ep=$(basename "$f" .json)
+            if [ -d "audio/$ep" ]; then echo "$ep sudah ada, dilewati"; continue; fi
+            python suara_gratis.py "$f" --ref-dir ref --out "audio/$ep"
+          done
+      - name: Simpan audio ke repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add teman-dino/audio/ 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Tidak ada audio baru"; exit 0; fi
+          git commit -m "Suara gratis Teman Dino (VoxCPM2)"
+          git pull --rebase origin main
+          git push
