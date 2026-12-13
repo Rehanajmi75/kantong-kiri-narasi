@@ -6,6 +6,9 @@ on:
       files:
         description: "MP3 yang dicek, dipisah spasi (kosong = semua)"
         default: ""
+      model:
+        description: "Model Whisper (medium atau large-v3)"
+        default: "medium"
 
 permissions:
   contents: write
@@ -26,8 +29,10 @@ jobs:
       - name: Pasang Whisper
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install faster-whisper num2words
+          pip install faster-whisper
       - name: Cek
+        env:
+          WHISPER_MODEL: ${{ inputs.model }}
         run: python scripts/cek_narasi.py ${{ inputs.files }}
       - name: Simpan hasil
         run: |
