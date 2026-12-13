@@ -1,0 +1,33 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "anime screencap, 1990s anime film style, hand-drawn cel animation, painted background, warm soft lighting, cozy atmosphere, masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 61,
+ "adegan": [
+  {
+   "nama": "b1-bakso-meja",
+   "prompt": "no humans, scenery, indoors, small food stall, wooden counter, tray of raw meatballs, large pot, steam, stacked bowls, ladle, window, morning light"
+  },
+  {
+   "nama": "b2-bakso-mangkok",
+   "prompt": "no humans, food focus, still life, bowl of meatball soup, meatballs, yellow noodles, bean sprouts, celery, fried shallots, clear broth, steam, wooden table, chili sauce, spoon"
+  },
+  {
+   "nama": "b3-lele",
+   "prompt": "no humans, scenery, outdoors, backyard, blue tarpaulin fish pond on wooden frame, many catfish, fish, water surface, splashing, house wall, banana tree, morning"
+  },
+  {
+   "nama": "b4-warung",
+   "prompt": "no humans, scenery, indoors, small corner shop at night, shelves full of snacks and bottles, hanging snack packets, glass counter, hanging lamp, warm light"
+  },
+  {
+   "nama": "b5-pasar-lama",
+   "prompt": "scenery, outdoors, old tropical market street, 1920s, colonial shophouses, crowd, from behind, bamboo baskets of vegetables, wooden carts, dusty road, golden afternoon light"
+  }
+ ]
+}
