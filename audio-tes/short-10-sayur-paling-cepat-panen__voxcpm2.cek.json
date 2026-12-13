@@ -1,0 +1,20 @@
+{
+ "audio": "audio-tes/short-10-sayur-paling-cepat-panen__voxcpm2.mp3",
+ "naskah": "naskah/short-10-sayur-paling-cepat-panen.txt",
+ "terdengar": "Tanam sayur di rumah, mana yang paling cepat bisa dimakan? Kangkung, sekitar 30-40 hari Bayam, sekitar 1-1.5 bulan Selada lebih sabar, sekitar 2-3 bulan dihitung dari semai Jadi kalau mau cepat lihat hasil, mulai dari kangkung Follow kantong kiri buat ide bikin sendiri di rumah",
+ "masalah": [
+  {
+   "naskah": "sampai",
+   "terdengar": ""
+  },
+  {
+   "naskah": "sampai satu setengah",
+   "terdengar": "lima belas"
+  },
+  {
+   "naskah": "sampai",
+   "terdengar": ""
+  }
+ ],
+ "lolos": false
+}

@@ -1,0 +1,32 @@
+{
+ "audio": "audio/short-09-kebun-sayur-satu-paralon.mp3",
+ "naskah": "naskah/short-09-kebun-sayur-satu-paralon.txt",
+ "terdengar": "Enggak punya halaman, tanam sayur di satu batang paralon, potong paralon 120 cm, 20 cm ditanam ke tanah, 100 cm buat tanaman, tutup bagian bawahnya, buat 10 lubang tanam jaraknya 30 cm, isi media nya, setengah tanah, sedikit pasir halus atau sekam bakar, sisanya pupuk kandang atau kompos, pindahkan bibit setelah punya 4-5 lay daun, 1 paralon, 10 tanaman. Mau versi rak bertingkat? Komen rak!",
+ "masalah": [
+  {
+   "naskah": "senti",
+   "terdengar": "cm"
+  },
+  {
+   "naskah": "senti",
+   "terdengar": "cm"
+  },
+  {
+   "naskah": "senti",
+   "terdengar": "cm"
+  },
+  {
+   "naskah": "senti",
+   "terdengar": "cm"
+  },
+  {
+   "naskah": "sampai",
+   "terdengar": ""
+  },
+  {
+   "naskah": "helai",
+   "terdengar": "lay"
+  }
+ ],
+ "lolos": false
+}

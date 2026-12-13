@@ -1,0 +1,12 @@
+{
+ "audio": "audio/short-06-gaji-penjaga-warung-madura.mp3",
+ "naskah": "naskah/short-06-gaji-penjaga-warung-madura.txt",
+ "terdengar": "Penjaga warung madura dapat berapa sebulan? Ini contoh nyata dari satu warung di Jogja. Omsetnya sekitar 5 juta sehari. Tiap hari 10% disisihkan, jadi sekitar 15 juta sebulan. Dipotong sewa 1 juta, sisanya dibagi 2 dengan pemilik. Hasilnya pasangan penjaga bawa pulang sekitar 7 juta sebulan. Belum dihitung tempat tinggal dan makan yang sudah ditanggung. Tapi harganya jaga 12 jam bergantian, hampir tanpa libur. Ini cerita satu warung, bagi hasil di warung lain bisa beda. Follow kantong kiri buat bedah bisnis receh lainnya.",
+ "masalah": [
+  {
+   "naskah": "persen",
+   "terdengar": ""
+  }
+ ],
+ "lolos": false
+}

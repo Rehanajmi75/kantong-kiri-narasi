@@ -1,0 +1,28 @@
+{
+ "audio": "audio/short-01-kenapa-rupiah-banyak-nol.mp3",
+ "naskah": "naskah/short-01-kenapa-rupiah-banyak-nol.txt",
+ "terdengar": "Kenapa uang rupiah 0-nya banyak banget? Jawabannya ada di tahun 60-an. Tahun 1965, harga barang naik 592% dalam setahun. Tahun 1966, naik lagi 635%. Uang jadi cepat sekali kehilangan nilai. Pemerintah sempat mencoba memotong 0. 13 Desember 1965, uang 1000 rupiah lama diganti 1 rupiah baru. Tapi krisisnya belum selesai, dan 0-nya pelan-pelan balik lagi. Makanya, sekarang kita bayar parkir pakai uang ribuan. Akhir 2025, rencana 1000 rupiah jadi 1 rupiah muncul lagi. Apa bedanya dengan dulu? Follow kantong kiri.",
+ "masalah": [
+  {
+   "naskah": "belas",
+   "terdengar": "ratus"
+  },
+  {
+   "naskah": "persen",
+   "terdengar": ""
+  },
+  {
+   "naskah": "belas",
+   "terdengar": "ratus"
+  },
+  {
+   "naskah": "persen",
+   "terdengar": ""
+  },
+  {
+   "naskah": "belas",
+   "terdengar": "ratus"
+  }
+ ],
+ "lolos": false
+}

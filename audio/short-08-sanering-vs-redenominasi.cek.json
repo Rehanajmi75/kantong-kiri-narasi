@@ -1,0 +1,32 @@
+{
+ "audio": "audio/short-08-sanering-vs-redenominasi.mp3",
+ "naskah": "naskah/short-08-sanering-vs-redenominasi.txt",
+ "terdengar": "Dua kata ini mirip, tapi yang satu bisa bikin tabunganmu tinggal 10%. Sunnering artinya nilai uang dipotong. 25 Agustus 1959 uang Rp1.000 jadi Rp100. Giro dan Deposito di atas Rp25.000 dibekukan 90%. Redenominasi beda, cuma angkanya yang disingkat. Harga dan gaji disingkat bareng, jadi nilainya tetap. Jadi ingat ini, sunnering itu dipotong, redenominasi itu disingkat. Follow kantong kiri buat sejarah uang lainnya.",
+ "masalah": [
+  {
+   "naskah": "persen sanering",
+   "terdengar": "sunnering"
+  },
+  {
+   "naskah": "rupiah",
+   "terdengar": ""
+  },
+  {
+   "naskah": "rupiah",
+   "terdengar": ""
+  },
+  {
+   "naskah": "rupiah",
+   "terdengar": ""
+  },
+  {
+   "naskah": "persen",
+   "terdengar": ""
+  },
+  {
+   "naskah": "sanering",
+   "terdengar": "sunnering"
+  }
+ ],
+ "lolos": false
+}
