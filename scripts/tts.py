@@ -11,14 +11,18 @@ import urllib.parse
 import urllib.request
 
 API = "https://api.elevenlabs.io"
-VOICE_NAME = os.environ.get("VOICE_NAME", "Maliq - Indonesian Social Media Narrator")
-MODEL_ID = os.environ.get("MODEL_ID", "eleven_multilingual_v2")
+VOICE_NAME = os.environ.get("VOICE_NAME", "re-v1")
+MODEL_ID = os.environ.get("MODEL_ID", "")  # kosong = cari model "Eleven v4" lewat API
+MODEL_NAME = os.environ.get("MODEL_NAME", "Eleven v4")
+STABILITY = float(os.environ.get("STABILITY", "1.0"))  # Robust
+SIMILARITY = float(os.environ.get("SIMILARITY", "0.8"))
+LANGUAGE = os.environ.get("LANGUAGE", "id")
 SPEED = float(os.environ.get("SPEED", "1.2"))  # 0.7 sampai 1.2; 1.2 = paling cepat yang diizinkan ElevenLabs
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KEY = os.environ.get("ELEVENLABS_API_KEY", "")
 
 
-def call(method, path, body=None, accept="application/json"):
+def call(method, path, body=None, accept="application/json", soft=False):
     data = json.dumps(body).encode() if body is not None else None
     req = urllib.request.Request(API + path, data=data, method=method)
     req.add_header("xi-api-key", KEY)
@@ -30,7 +34,24 @@ def call(method, path, body=None, accept="application/json"):
             return r.read()
     except urllib.error.HTTPError as e:
         detail = e.read().decode(errors="replace")[:500]
+        if soft:
+            return e.code, detail
         sys.exit(f"ElevenLabs {method} {path.split('?')[0]} gagal: HTTP {e.code} {detail}")
+
+
+def find_model_id():
+    if MODEL_ID:
+        return MODEL_ID
+    res = call("GET", "/v1/models", soft=True)
+    if not isinstance(res, bytes):
+        print(f"Daftar model tidak bisa dibaca (HTTP {res[0]}), pakai eleven_v4")
+        return "eleven_v4"
+    models = json.loads(res)
+    print("Model tersedia:", ", ".join(f"{m.get('name')}={m.get('model_id')}" for m in models))
+    for m in models:
+        if m.get("name", "").strip().lower() == MODEL_NAME.lower():
+            return m["model_id"]
+    sys.exit(f"Model '{MODEL_NAME}' tidak ditemukan di API.")
 
 
 def find_voice_id():
@@ -66,18 +87,30 @@ def main():
         print("Tidak ada naskah baru.")
         return
     voice_id = find_voice_id()
+    model_id = find_model_id()
+    print(f"Suara {VOICE_NAME} = {voice_id}, model = {model_id}")
     for txt, mp3, text in todo:
-        body = {
-            "text": text,
-            "model_id": MODEL_ID,
-            "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "speed": SPEED},
-        }
-        audio = call("POST", f"/v1/text-to-speech/{voice_id}?output_format=mp3_44100_128", body,
-                     accept="audio/mpeg")
+        settings = {"stability": STABILITY, "similarity_boost": SIMILARITY, "speed": SPEED}
+        body = {"text": text, "model_id": model_id, "voice_settings": settings, "language_code": LANGUAGE}
+        dropped = []
+        path = f"/v1/text-to-speech/{voice_id}?output_format=mp3_44100_128"
+        while True:
+            res = call("POST", path, body, accept="audio/mpeg", soft=True)
+            if isinstance(res, bytes):
+                break
+            code, detail = res
+            print(f"HTTP {code}: {detail}")
+            if code in (400, 422) and "language_code" in body:
+                body.pop("language_code"); dropped.append("language_code"); continue
+            if code in (400, 422) and "speed" in settings:
+                settings.pop("speed"); dropped.append("speed"); continue
+            sys.exit(f"ElevenLabs menolak {txt.name}: HTTP {code}")
         mp3.parent.mkdir(exist_ok=True)
-        mp3.write_bytes(audio)
-        print(f"{txt.name} -> {mp3.name} ({len(text)} karakter, {len(audio)} byte)")
-
+        mp3.write_bytes(res)
+        meta = {"voice": VOICE_NAME, "voice_id": voice_id, "model_id": model_id, "voice_settings": settings,
+                "language_code": body.get("language_code"), "dropped": dropped, "chars": len(text)}
+        mp3.with_suffix(".json").write_text(json.dumps(meta, indent=1))
+        print(f"{txt.name} -> {mp3.name} ({len(text)} karakter, {len(res)} byte), dilewati: {dropped}")
 
 if __name__ == "__main__":
     main()
