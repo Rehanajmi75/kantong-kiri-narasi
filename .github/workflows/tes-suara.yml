@@ -1,0 +1,39 @@
+name: Tes suara gratis (VoxCPM2)
+
+on:
+  workflow_dispatch:
+    inputs:
+      naskah:
+        description: "File naskah"
+        default: "naskah/short-10-sayur-paling-cepat-panen.txt"
+
+permissions:
+  contents: write
+
+jobs:
+  tes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pasang VoxCPM (CPU)
+        run: |
+          pip install --index-url https://download.pytorch.org/whl/cpu torch torchaudio
+          pip install voxcpm soundfile
+      - name: Buat suara
+        run: |
+          name=$(basename "${{ inputs.naskah }}" .txt)
+          python tes-suara/clone.py "${{ inputs.naskah }}" "tes-suara/$name-voxcpm.wav"
+          ffmpeg -loglevel error -y -i "tes-suara/$name-voxcpm.wav" -b:a 160k "tes-suara/$name-voxcpm.mp3"
+          rm "tes-suara/$name-voxcpm.wav"
+      - name: Simpan hasil
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add tes-suara/*.mp3
+          git commit -m "Hasil tes suara VoxCPM2"
+          git pull --rebase origin main
+          git push
