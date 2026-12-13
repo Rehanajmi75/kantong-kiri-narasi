@@ -22,11 +22,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Pasang VoxCPM (CPU) dan ffmpeg
+      - name: Pasang VoxCPM (CPU), Whisper dan ffmpeg
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install --index-url https://download.pytorch.org/whl/cpu torch torchaudio
-          pip install voxcpm soundfile
+          pip install voxcpm soundfile faster-whisper num2words
       - name: Buat MP3 untuk naskah baru
         run: python scripts/tts_gratis.py
       - name: Simpan MP3 ke repo

@@ -1,0 +1,38 @@
+name: Cek narasi (transkrip vs naskah)
+
+on:
+  workflow_dispatch:
+    inputs:
+      files:
+        description: "MP3 yang dicek, dipisah spasi (kosong = semua)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: narasi
+  cancel-in-progress: false
+
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pasang Whisper
+        run: pip install faster-whisper num2words
+      - name: Cek
+        run: python scripts/cek_narasi.py ${{ inputs.files }}
+      - name: Simpan hasil
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add audio/*.cek.json audio-tes/*.cek.json 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Hasil cek narasi"
+          git pull --rebase origin main
+          git push
