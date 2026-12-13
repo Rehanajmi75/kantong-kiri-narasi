@@ -83,7 +83,9 @@ def main():
     print(f"Model dimuat dalam {time.time()-t:.0f} detik", flush=True)
     cek = Cek()
 
-    def buat(mp3, **kw):
+    def buat(mp3, seed=0, **kw):
+        torch.manual_seed(seed)
+        np.random.seed(seed)
         wav = model.generate(cfg_value=2.0, inference_timesteps=STEPS, **kw)
         tmp = mp3.with_suffix(".tmp.wav")
         sf.write(tmp, wav, sr)
