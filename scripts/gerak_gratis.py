@@ -18,7 +18,7 @@ pipe = AnimateDiffPipeline.from_pretrained("stable-diffusion-v1-5/stable-diffusi
 pipe.scheduler = DDIMScheduler.from_pretrained("stable-diffusion-v1-5/stable-diffusion-v1-5", subfolder="scheduler",
                                                clip_sample=False, timestep_spacing="linspace", beta_schedule="linear",
                                                steps_offset=1)
-pipe.enable_vae_slicing()
+pipe.vae.enable_slicing() if hasattr(pipe.vae, "enable_slicing") else None
 t = time.time()
 frames = pipe(prompt=f"{scene['prompt']}, {cfg['gaya']}", negative_prompt=cfg["negatif"], num_frames=16,
               width=cfg.get("lebar", 512), height=cfg.get("tinggi", 768), num_inference_steps=cfg.get("langkah", 20),
