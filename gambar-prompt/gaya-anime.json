@@ -1,0 +1,27 @@
+{
+ "gaya": "classic hand-drawn 2D anime film still, cel shading, clean thin dark brown outlines, flat colors with soft two-tone shadows, richly painted detailed background, warm natural light, 1990s anime film aesthetic, masterpiece, best quality",
+ "negatif": "photo, photorealistic, 3d render, cgi, text, letters, words, label, signboard, watermark, logo, signature, blurry, lowres, deformed, extra fingers, ugly, oversaturated",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 26,
+ "cfg": 6.5,
+ "seed": 51,
+ "adegan": [
+  {
+   "nama": "a1-bakso-meja",
+   "prompt": "medium shot of a wooden counter in an Indonesian bakso stall, a tray of freshly shaped raw beef meatballs, a big pot of broth steaming behind it, stacked ceramic bowls"
+  },
+  {
+   "nama": "a2-lele",
+   "prompt": "medium shot of a backyard catfish pond made of blue tarpaulin on a wooden frame, many catfish crowding at the water surface, splashes, Indonesian house wall behind, morning light"
+  },
+  {
+   "nama": "a3-warung",
+   "prompt": "medium shot of a small Indonesian corner shop at night, shelves packed with colorful snacks and drinks, hanging sachets, a glass counter, warm lamp light"
+  },
+  {
+   "nama": "a4-pasar-lama",
+   "prompt": "medium wide shot of a busy traditional market street in Java in the 1920s, colonial era shophouses, vendors with bamboo baskets of vegetables, people seen from behind, dusty golden afternoon light"
+  }
+ ]
+}
