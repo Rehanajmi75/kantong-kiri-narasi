@@ -74,6 +74,24 @@ def find_voice_id():
     sys.exit(f"Suara '{VOICE_NAME}' tidak ditemukan. Isi VOICE_ID di workflow.")
 
 
+def save_quota():
+    """Catat sisa kredit karakter ElevenLabs ke audio/_kuota.json (hanya angka, tanpa kunci)."""
+    import datetime
+    res = call("GET", "/v1/user/subscription", soft=True)
+    if not isinstance(res, bytes):
+        print(f"Sisa kredit tidak bisa dibaca (HTTP {res[0]})")
+        return
+    sub = json.loads(res)
+    used, limit = sub.get("character_count"), sub.get("character_limit")
+    q = {"checked_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+         "character_count": used, "character_limit": limit,
+         "remaining": (limit - used) if isinstance(used, int) and isinstance(limit, int) else None,
+         "next_reset_unix": sub.get("next_character_count_reset_unix")}
+    (ROOT / "audio").mkdir(exist_ok=True)
+    (ROOT / "audio" / "_kuota.json").write_text(json.dumps(q, indent=1))
+    print(f"Sisa kredit ElevenLabs: {q['remaining']} dari {limit}")
+
+
 def main():
     if not KEY:
         sys.exit("Secret ELEVENLABS_API_KEY belum diisi di Settings > Secrets and variables > Actions.")
@@ -85,6 +103,7 @@ def main():
             todo.append((txt, mp3, text))
     if not todo:
         print("Tidak ada naskah baru.")
+        save_quota()
         return
     voice_id = find_voice_id()
     model_id = find_model_id()
@@ -111,6 +130,8 @@ def main():
                 "language_code": body.get("language_code"), "dropped": dropped, "chars": len(text)}
         mp3.with_suffix(".json").write_text(json.dumps(meta, indent=1))
         print(f"{txt.name} -> {mp3.name} ({len(text)} karakter, {len(res)} byte), dilewati: {dropped}")
+
+    save_quota()
 
 if __name__ == "__main__":
     main()
