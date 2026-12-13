@@ -1,0 +1,62 @@
+[
+ {
+  "dino": "pipo",
+  "teks": "Halo! Aku Pipo!",
+  "nama": "01-pipo_halo",
+  "jeda": 0.5,
+  "file": "01-pipo_halo.mp3",
+  "terdengar": "Halo! Aku Pipo!",
+  "masalah": [],
+  "percobaan": 1
+ },
+ {
+  "dino": "pipo",
+  "teks": "Aku punya sayap! Kepak, kepak!",
+  "nama": "02-01-sayap",
+  "jeda": 0.5,
+  "file": "02-01-sayap.mp3",
+  "terdengar": "Aku punya sayap! Kepak, kepak!",
+  "masalah": [],
+  "percobaan": 1
+ },
+ {
+  "dino": "pipo",
+  "teks": "Pipo mulai dengan huruf P. P... P!",
+  "nama": "03-02-huruf-p",
+  "jeda": 0.5,
+  "file": "03-02-huruf-p.mp3",
+  "terdengar": "Pipo mulai dengan huruf P. P... P!",
+  "masalah": [],
+  "percobaan": 1
+ },
+ {
+  "dino": "pipo",
+  "teks": "P... Pisang! Ayo bilang: Pisang!",
+  "nama": "04-03-pisang",
+  "jeda": 2.2,
+  "file": "04-03-pisang.mp3",
+  "terdengar": "P... Pisang! Ayo bilang, Pisang!",
+  "masalah": [],
+  "percobaan": 1
+ },
+ {
+  "dino": "pipo",
+  "teks": "Pintar!",
+  "nama": "05-pipo_pintar",
+  "jeda": 0.3,
+  "file": "05-pipo_pintar.mp3",
+  "terdengar": "Pintar!",
+  "masalah": [],
+  "percobaan": 1
+ },
+ {
+  "dino": "pipo",
+  "teks": "Dadah!",
+  "nama": "05-pipo_dadah",
+  "jeda": 0.6,
+  "file": "05-pipo_dadah.mp3",
+  "terdengar": "Dadah!",
+  "masalah": [],
+  "percobaan": 1
+ }
+]
