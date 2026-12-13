@@ -1,0 +1,39 @@
+{
+ "gaya": "Japanese anime film background painting, soft gouache and watercolor texture, delicate thin brown line art, gentle cel shading, warm natural light, muted earthy palette, medium shot, wide composition, whole scene visible with space around the subject, rich detailed textures, masterpiece, highly detailed",
+ "negatif": "photo, photorealistic, 3d render, cgi, thick black outlines, comic, text, letters, words, label, watermark, logo, signature, blurry, lowres, deformed, extra fingers, ugly, oversaturated, extreme close-up, macro shot, cropped, signboard, banner, menu board, face close-up",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 26,
+ "cfg": 6.0,
+ "seed": 31,
+ "adegan": [
+  {
+   "nama": "01-meja",
+   "prompt": "a wooden kitchen table seen from a few steps back, a tray of freshly shaped raw beef meatballs in neat rows, a large pot beside it, stacked empty bowls, a window with morning light"
+  },
+  {
+   "nama": "02-pikulan",
+   "prompt": "a traditional Indonesian bakso shoulder pole cart with two wooden boxes resting at the side of a quiet village lane, a small pot with steam on one box, bowls and spoons on the other, trees and houses behind"
+  },
+  {
+   "nama": "03-seratus",
+   "prompt": "the counter of a small bakso food stall seen from the front, many ceramic bowls stacked in tall piles, a big steaming pot of broth with meatballs, glass jars of noodles and vegetables"
+  },
+  {
+   "nama": "04-kios",
+   "prompt": "interior of a small humble bakso eatery, a steaming pot on a gas stove at the back, three simple wooden tables with stools, bottles of sauce on the tables, afternoon light through the doorway"
+  },
+  {
+   "nama": "05-alat",
+   "prompt": "a small eatery kitchen corner seen from across the room, a meat grinder, stacked plastic chairs, new wooden tables, crates of noodles and vegetables, a gas cylinder and a big empty pot waiting to be used"
+  },
+  {
+   "nama": "06-subuh",
+   "prompt": "a modest kitchen before dawn lit by a single warm lamp, dark blue sky outside the window, a big pot of broth just starting to steam on the stove, a tray of meatballs on the table"
+  },
+  {
+   "nama": "07-mangkok",
+   "prompt": "a bowl of Indonesian bakso soup on a wooden table seen from a short distance, meatballs and yellow noodles in clear broth, small dishes of chili sauce and sweet soy sauce, a teapot and glass, a cozy warung behind softly blurred"
+  }
+ ]
+}
