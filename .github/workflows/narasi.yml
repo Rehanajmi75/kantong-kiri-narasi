@@ -1,9 +1,6 @@
-name: Narasi ElevenLabs
+name: Narasi ElevenLabs (manual, dipakai lagi setelah channel menghasilkan)
 
 on:
-  push:
-    branches: [main]
-    paths: ["naskah/**.txt"]
   workflow_dispatch:
 
 permissions:

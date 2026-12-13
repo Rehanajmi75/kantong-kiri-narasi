@@ -1,0 +1,40 @@
+name: Narasi gratis (VoxCPM2)
+
+on:
+  push:
+    branches: [main]
+    paths: ["naskah/**.txt"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: narasi
+  cancel-in-progress: false
+
+jobs:
+  narasi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pasang VoxCPM (CPU) dan ffmpeg
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install --index-url https://download.pytorch.org/whl/cpu torch torchaudio
+          pip install voxcpm soundfile
+      - name: Buat MP3 untuk naskah baru
+        run: python scripts/tts_gratis.py
+      - name: Simpan MP3 ke repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add audio/ 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Tidak ada MP3 baru"; exit 0; fi
+          git commit -m "Narasi gratis baru (VoxCPM2)"
+          git pull --rebase origin main
+          git push
