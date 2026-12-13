@@ -99,6 +99,10 @@ KATA_ANGKA = set(SATUAN) | {"belas", "puluh", "ratus", "ribu", "juta", "miliar",
                              "sepuluh", "sebelas", "seratus", "seribu", "sejuta", "puluhan", "ratusan", "ribuan", "nolnya"}
 
 
+# Kata yang sudah didengar Raihan dan dinyatakan benar, walau Whisper menulisnya lain.
+DIZINKAN = {("bokek", "bokeh"), ("sanering", "sunnering"), ("sachet", "saset")}
+
+
 def _semua_angka(words):
     return all(w in KATA_ANGKA for w in words)
 
@@ -112,6 +116,8 @@ def compare(script_text, heard_text):
         sw, hw = a[i1:i2], b[j1:j2]
         if op == "replace" and difflib.SequenceMatcher(None, "".join(sw), "".join(hw)).ratio() >= 0.85:
             continue  # beda ejaan kecil dari Whisper, bukan salah ucap
+        if len(sw) == len(hw) and all((x, y) in DIZINKAN for x, y in zip(sw, hw)):
+            continue  # sudah dicek telinga, benar
         if _semua_angka(sw) and _semua_angka(hw):
             continue  # beda cara baca angka (1965 = sembilan belas enam lima / seribu sembilan ratus ...), bukan salah kata
         if op == "insert":
