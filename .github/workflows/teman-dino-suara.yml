@@ -34,7 +34,7 @@ jobs:
           for f in naskah/*.json; do
             ep=$(basename "$f" .json)
             if [ -d "audio/$ep" ]; then echo "$ep sudah ada, dilewati"; continue; fi
-            python suara_gratis.py "$f" --ref-dir ref --out "audio/$ep"
+            python suara_jernih.py "$f" --out "audio/$ep"
           done
       - name: Simpan audio ke repo
         run: |

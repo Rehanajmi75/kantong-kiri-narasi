@@ -1,0 +1,89 @@
+{
+ "judul": "Ep08 Halo, Aku Pipo!",
+ "judul_layar": "HALO, AKU PIPO!",
+ "keluaran": "ep08-halo-aku-pipo.mp4",
+ "warna": "pipo",
+ "pemeran": [
+  "pipo"
+ ],
+ "adegan": [
+  {
+   "aksi": "lompat",
+   "kartu": {
+    "huruf": "P",
+    "kata": "PIPO"
+   },
+   "ucapan": [
+    {
+     "dino": "pipo",
+     "teks": "Halo! Aku Pipo!",
+     "pustaka": "pipo_halo.mp3"
+    }
+   ],
+   "jeda": 0.5
+  },
+  {
+   "aksi": "lompat",
+   "kartu": {
+    "huruf": "P",
+    "kata": "PIPO"
+   },
+   "ucapan": [
+    {
+     "dino": "pipo",
+     "teks": "Aku punya sayap! Kepak, kepak!",
+     "file": "audio/01-sayap.mp3"
+    }
+   ],
+   "jeda": 0.5
+  },
+  {
+   "kartu": {
+    "huruf": "P"
+   },
+   "ucapan": [
+    {
+     "dino": "pipo",
+     "teks": "Pipo mulai dengan huruf P. P... P!",
+     "file": "audio/02-huruf-p.mp3"
+    }
+   ],
+   "jeda": 0.5
+  },
+  {
+   "kartu": {
+    "huruf": "P",
+    "kata": "PISANG"
+   },
+   "benda": "pisang",
+   "ucapan": [
+    {
+     "dino": "pipo",
+     "teks": "P... Pisang! Ayo bilang: Pisang!",
+     "file": "audio/03-pisang.mp3"
+    }
+   ],
+   "jeda": 2.2
+  },
+  {
+   "aksi": "lambai",
+   "kartu": {
+    "huruf": "P"
+   },
+   "benda": "pisang",
+   "ucapan": [
+    {
+     "dino": "pipo",
+     "teks": "Pintar!",
+     "pustaka": "pipo_pintar.mp3"
+    },
+    {
+     "dino": "pipo",
+     "teks": "Dadah!",
+     "pustaka": "pipo_dadah.mp3"
+    }
+   ],
+   "jeda": 0.6
+  }
+ ]
+}
