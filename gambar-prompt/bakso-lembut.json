@@ -1,0 +1,13 @@
+{
+ "gaya": "Japanese anime film background painting, soft gouache and watercolor texture, delicate thin brown line art, gentle cel shading, warm natural daylight, muted earthy palette, cozy countryside kitchen, appetizing food close-up, masterpiece, highly detailed",
+ "negatif": "photo, photorealistic, 3d render, cgi, thick black outlines, comic, text, letters, words, label, watermark, logo, signature, blurry, lowres, deformed, extra fingers, ugly, oversaturated",
+ "lebar": 768, "tinggi": 1344, "langkah": 26, "cfg": 6.0, "seed": 21,
+ "adegan": [
+  {"nama": "01-daging", "prompt": "close-up of a wooden chopping board with fresh minced beef, peeled garlic cloves, a small pile of tapioca flour and an egg, sunlight from a window"},
+  {"nama": "02-bulat", "prompt": "close-up of a tray of freshly shaped raw beef meatballs in neat rows on a wooden table, soft morning light"},
+  {"nama": "03-panci", "prompt": "close-up of round beef meatballs floating in a large pot of simmering clear broth over a wood fire, steam rising, bubbles"},
+  {"nama": "04-mangkok", "prompt": "close-up of a ceramic bowl of Indonesian bakso soup, meatballs, yellow noodles, bean sprouts, celery leaves and fried shallots in clear golden broth, gentle steam, on a rustic wooden table"},
+  {"nama": "05-gerobak", "prompt": "an Indonesian bakso street cart parked under a tree in the late afternoon, big steaming pot on the cart, glass display case, warm golden light, quiet village street"},
+  {"nama": "06-sendok", "prompt": "close-up of a ceramic spoon lifting a single beef meatball out of a bowl of soup, steam, small dish of red chili sauce beside it"}
+ ]
+}

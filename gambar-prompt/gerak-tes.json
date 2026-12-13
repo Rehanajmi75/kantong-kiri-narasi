@@ -1,0 +1,9 @@
+{
+ "gaya": "anime film still, soft watercolor painting, delicate line art, warm natural light, gentle motion, highly detailed",
+ "negatif": "photo, 3d render, text, watermark, blurry, lowres, deformed, ugly, flicker",
+ "lebar": 512, "tinggi": 768, "langkah": 20, "cfg": 7.5, "seed": 5,
+ "adegan": [
+  {"nama": "g1-kuah-mendidih", "prompt": "close-up of beef meatballs floating in a pot of simmering clear broth, bubbles rising, steam swirling upward"},
+  {"nama": "g2-uap-mangkok", "prompt": "a bowl of meatball noodle soup on a wooden table, steam gently rising and swirling, soft daylight"}
+ ]
+}

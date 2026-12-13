@@ -9,6 +9,9 @@ on:
       jumlah:
         description: "Jumlah adegan"
         default: "4"
+      jenis:
+        description: "gambar (SDXL) atau gerak (AnimateDiff)"
+        default: "gambar"
 
 permissions:
   contents: write
@@ -39,21 +42,25 @@ jobs:
           pip install torch --index-url https://download.pytorch.org/whl/cpu
           pip install diffusers transformers accelerate safetensors
       - name: Gambar
-        run: python scripts/gambar_gratis.py gambar-prompt/${{ inputs.set }}.json ${{ matrix.idx }}
+        run: |
+          if [ "${{ inputs.jenis }}" = gerak ]; then
+            python scripts/gerak_gratis.py gambar-prompt/${{ inputs.set }}.json ${{ matrix.idx }}
+          else
+            python scripts/gambar_gratis.py gambar-prompt/${{ inputs.set }}.json ${{ matrix.idx }}
+          fi
       - name: Simpan ke cabang sementara
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          f=$(ls gambar/${{ inputs.set }}/*.png)
-          cp $f /tmp/
+          rm -rf /tmp/hasil && cp -r gambar/${{ inputs.set }} /tmp/hasil
           for i in 1 2 3 4 5; do
             if git fetch -q origin gambar-sementara 2>/dev/null; then
               git checkout -qf -B gambar-sementara FETCH_HEAD
             else
               git checkout -q --orphan gambar-sementara && git rm -rqf --cached . && git clean -qfd -e /tmp
             fi
-            mkdir -p gambar/${{ inputs.set }} && cp /tmp/*.png gambar/${{ inputs.set }}/
-            git add gambar/${{ inputs.set }}/*.png
+            mkdir -p gambar/${{ inputs.set }} && cp -r /tmp/hasil/. gambar/${{ inputs.set }}/
+            git add gambar/${{ inputs.set }}
             git commit -qm "Gambar ${{ inputs.set }} ${{ matrix.idx }}" && git push origin gambar-sementara && break
             sleep $((RANDOM % 10 + 5))
           done
