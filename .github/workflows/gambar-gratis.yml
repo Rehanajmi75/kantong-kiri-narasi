@@ -1,0 +1,56 @@
+name: Gambar gratis (SDXL di CPU)
+
+on:
+  workflow_dispatch:
+    inputs:
+      set:
+        description: "Nama file di gambar-prompt tanpa .json"
+        required: true
+      jumlah:
+        description: "Jumlah adegan"
+        default: "4"
+
+permissions:
+  contents: write
+
+jobs:
+  siapkan:
+    runs-on: ubuntu-latest
+    outputs:
+      daftar: ${{ steps.d.outputs.daftar }}
+    steps:
+      - id: d
+        run: echo "daftar=$(python3 -c "import json;print(json.dumps(list(range(int('${{ inputs.jumlah }}')))))")" >> "$GITHUB_OUTPUT"
+  gambar:
+    needs: siapkan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        idx: ${{ fromJson(needs.siapkan.outputs.daftar) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pasang
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install diffusers transformers accelerate safetensors
+      - name: Gambar
+        run: python scripts/gambar_gratis.py gambar-prompt/${{ inputs.set }}.json ${{ matrix.idx }}
+      - name: Simpan ke cabang sementara
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          f=$(ls gambar/${{ inputs.set }}/*.png)
+          cp $f /tmp/
+          for i in 1 2 3 4 5; do
+            git fetch origin gambar-sementara 2>/dev/null && git checkout -B gambar-sementara FETCH_HEAD || git checkout --orphan gambar-sementara
+            git rm -rq --cached . 2>/dev/null || true
+            mkdir -p gambar/${{ inputs.set }} && cp /tmp/*.png gambar/${{ inputs.set }}/
+            git add gambar/${{ inputs.set }}/*.png
+            git commit -qm "Gambar ${{ inputs.set }} ${{ matrix.idx }}" && git push origin gambar-sementara && break
+            sleep $((RANDOM % 10 + 5))
+          done

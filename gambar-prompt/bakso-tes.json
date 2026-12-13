@@ -1,0 +1,11 @@
+{
+ "gaya": "hand-painted anime background art, soft painterly watercolor shading, clean thin line art, warm cozy lighting, gentle muted colors, detailed food illustration, high quality",
+ "negatif": "photo, photorealistic, 3d render, text, letters, watermark, logo, signature, blurry, lowres, deformed, extra fingers, ugly",
+ "lebar": 768, "tinggi": 1344, "langkah": 24, "cfg": 6.5, "seed": 11,
+ "adegan": [
+  {"nama": "01-gerobak", "prompt": "an Indonesian bakso street food cart at dusk on a quiet village road, glass display with meatballs and noodles, big steaming pot, warm hanging lamp, plastic stools, vertical composition"},
+  {"nama": "02-mangkok", "prompt": "top-down view of a bowl of Indonesian bakso meatball soup, round meatballs, yellow noodles, bean sprouts, chopped celery and fried shallots in clear broth, steam rising, small bowl of red chili sauce and a spoon beside it on a wooden table"},
+  {"nama": "03-bahan", "prompt": "a wooden kitchen table with raw minced beef in a bowl, tapioca flour, garlic, eggs and a pile of freshly rolled raw meatballs on a tray, morning light from a window, no people"},
+  {"nama": "04-hitungan", "prompt": "a small open notebook with pencil next to a bowl of bakso and a few coins on the counter of a street food cart at night, warm lamp light, steam, cozy"}
+ ]
+}
