@@ -1,12 +1,8 @@
 {
  "audio": "audio/short-07-rp1000-jadi-rp1-gaji-turun.mp3",
  "naskah": "naskah/short-07-rp1000-jadi-rp1-gaji-turun.txt",
- "terdengar": "Kalau 1.000 rupiah jadi 1 rupiah, gajimu ikut jadi kecil dong. Tenang, redenominasi cuma menghapus 0. Baksul 15.000 jadi 15 rupiah, gaji 5 juta jadi 5.000 rupiah. Perbandingannya sama, jadi yang bisa kamu beli juga tetap sama. Nolnya hilang, nilainya tetap. Yang bikin rugi itu sanering saat nilai uangnya benar-benar dipotong. Dan Indonesia pernah mengalaminya. Follow kantong kiri, biar nggak ketinggalan ceritanya.",
- "masalah": [
-  {
-   "naskah": "bakso",
-   "terdengar": "baksul"
-  }
- ],
- "lolos": false
+ "model": "large-v3",
+ "terdengar": "Kalau seribu rupiah jadi satu rupiah, gajimu ikut jadi kecil dong. Tenang, redenominasi cuma menghapus nol. Bakso lima belas ribu jadi lima belas rupiah. Gaji lima juta jadi lima ribu rupiah. Perbandingannya sama, jadi yang bisa kamu beli juga tetap sama. Nolnya hilang, nilainya tetap. Yang bikin rugi itu sanering saat nilai uangnya benar-benar dipotong. Dan Indonesia pernah mengalaminya. Follow kantong kiri biar nggak ketinggalan ceritanya.",
+ "masalah": [],
+ "lolos": true
 }

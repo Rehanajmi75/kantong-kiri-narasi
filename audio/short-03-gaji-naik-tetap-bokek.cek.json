@@ -1,11 +1,18 @@
 {
  "audio": "audio/short-03-gaji-naik-tetap-bokek.mp3",
  "naskah": "naskah/short-03-gaji-naik-tetap-bokek.txt",
- "terdengar": "Gaji raka naik 1 juta, bulan depan dia tetap bokeh. Kenapa? Begitu gaji naik, kopi sachet diganti kopi kekinian. Motor lama diganti cicilan motor baru. Langganan streaming nambah satu. Satu per satu, kelihatannya kecil. Tapi kalau di jumlah, kenaikan gajinya habis sebelum sempat ditabung. Namanya lifestyle inflation. Gaya hidup naik secepat gaji. Triknya sederhana. Tiap kali gaji naik, sisihkan dulu setengah kenaikannya sebelum dipakai. Follow kantong kiri biar kantongmu nggak bolong.",
+ "model": "large-v3",
+ "terdengar": "Gaji Raka naik 1 juta, bulan depan dia tetap bokeh. Kenapa? Begitu gaji naik, kopi saset diganti kopi kekinian, motor lama diganti cicilan motor baru, langganan streaming nambah 1. Satu persatu kelihatannya kecil, tapi kalau di jumlah, kenaikan gajinya habis sebelum sempat ditabung. Namanya lifestyle inflation, gaya hidup naik secepat gaji. Triknya sederhana, tiap kali gaji naik, sisihkan dulu setengah kenaikannya sebelum dipakai. Follow kantong kiri, biar kantongmu nggak bolong.",
  "masalah": [
   {
    "naskah": "bokek",
-   "terdengar": "bokeh"
+   "terdengar": "bokeh",
+   "detik": 3.3
+  },
+  {
+   "naskah": "sachet",
+   "terdengar": "saset",
+   "detik": 6.7
   }
  ],
  "lolos": false
