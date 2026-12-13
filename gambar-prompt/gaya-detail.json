@@ -1,0 +1,39 @@
+{
+ "gaya": "highly detailed semi-realistic digital painting, rich tactile textures, warm golden side light, soft painterly finish, shallow depth of field, warm appetizing colors, cinematic composition, masterpiece, best quality",
+ "negatif": "text, letters, words, label, signboard, banner, watermark, logo, signature, cartoon, anime, flat colors, thick outlines, line art, lowres, blurry, deformed, extra fingers, ugly, oversaturated, face close-up",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 26,
+ "cfg": 6.0,
+ "seed": 41,
+ "adegan": [
+  {
+   "nama": "1-bakso-meja",
+   "prompt": "medium shot of a wooden counter in an Indonesian bakso stall, a tray of freshly shaped raw beef meatballs, a big pot of broth steaming behind it, stacked ceramic bowls"
+  },
+  {
+   "nama": "2-bakso-mangkok",
+   "prompt": "close-up of a bowl of Indonesian bakso soup, beef meatballs, yellow noodles, celery leaves and fried shallots in clear golden broth, gentle steam, rustic wooden table"
+  },
+  {
+   "nama": "3-galon",
+   "prompt": "medium shot inside a small Indonesian drinking water refill shop, rows of clear blue water gallons on the floor, stainless steel filter tubes on the wall, a hose filling one gallon"
+  },
+  {
+   "nama": "4-warung",
+   "prompt": "medium shot of a small Indonesian corner shop at night, shelves packed with colorful snacks and drinks, hanging sachets, a glass counter, warm lamp light"
+  },
+  {
+   "nama": "5-lele",
+   "prompt": "medium shot of a backyard catfish pond made of blue tarpaulin on a wooden frame, many catfish crowding at the water surface, splashes, Indonesian house wall behind, morning light"
+  },
+  {
+   "nama": "6-paralon",
+   "prompt": "medium shot of white PVC pipes mounted on a house wall in Indonesia, fresh green lettuce and bok choy growing out of round holes in the pipes, small garden, soft morning light"
+  },
+  {
+   "nama": "7-pasar-lama",
+   "prompt": "medium wide shot of a busy traditional market street in Java in the 1920s, colonial era shophouses, vendors with bamboo baskets of vegetables, people seen from behind, dusty golden afternoon light"
+  }
+ ]
+}
