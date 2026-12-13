@@ -1,7 +1,7 @@
 # Kantong Kiri: narasi otomatis
 
 Setiap file `naskah/<nama>.txt` yang di-push ke `main` otomatis dijadikan `audio/<nama>.mp3`
-lewat ElevenLabs (suara "Maliq - Indonesian Social Media Narrator", model Eleven Multilingual v2).
+lewat ElevenLabs (suara "Maliq - Indonesian Social Media Narrator", model Eleven Multilingual v2, kecepatan 1.2).
 
 ## Pengaturan sekali saja
 1. Di ElevenLabs, buat API key khusus repo ini. Izin yang dibutuhkan: **Text to Speech: Access** dan **Voices: Read**.

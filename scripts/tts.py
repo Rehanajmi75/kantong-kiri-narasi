@@ -13,6 +13,7 @@ import urllib.request
 API = "https://api.elevenlabs.io"
 VOICE_NAME = os.environ.get("VOICE_NAME", "Maliq - Indonesian Social Media Narrator")
 MODEL_ID = os.environ.get("MODEL_ID", "eleven_multilingual_v2")
+SPEED = float(os.environ.get("SPEED", "1.2"))  # 0.7 sampai 1.2; 1.2 = paling cepat yang diizinkan ElevenLabs
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KEY = os.environ.get("ELEVENLABS_API_KEY", "")
 
@@ -69,7 +70,7 @@ def main():
         body = {
             "text": text,
             "model_id": MODEL_ID,
-            "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "speed": 1.0},
+            "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "speed": SPEED},
         }
         audio = call("POST", f"/v1/text-to-speech/{voice_id}?output_format=mp3_44100_128", body,
                      accept="audio/mpeg")
