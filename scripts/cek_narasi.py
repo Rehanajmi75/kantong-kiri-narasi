@@ -32,8 +32,17 @@ def norm_words(text):
     return out
 
 
+def load_audio(mp3):
+    """Decode ke 16 kHz mono float32 dengan ffmpeg (hindari decoder PyAV yang versinya bisa tidak cocok)."""
+    import subprocess
+    import numpy as np
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(mp3), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
+
+
 def transcribe(mp3):
-    segs, _ = model().transcribe(str(mp3), language="id", beam_size=5, vad_filter=False)
+    segs, _ = model().transcribe(load_audio(mp3), language="id", beam_size=5, vad_filter=False)
     return " ".join(s.text.strip() for s in segs)
 
 

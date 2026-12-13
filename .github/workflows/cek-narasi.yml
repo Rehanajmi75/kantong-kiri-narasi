@@ -24,7 +24,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Pasang Whisper
-        run: pip install faster-whisper num2words
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install faster-whisper num2words
       - name: Cek
         run: python scripts/cek_narasi.py ${{ inputs.files }}
       - name: Simpan hasil
