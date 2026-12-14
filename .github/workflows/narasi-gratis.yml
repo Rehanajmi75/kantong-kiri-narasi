@@ -14,9 +14,31 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  daftar:
+    runs-on: ubuntu-latest
+    outputs:
+      daftar: ${{ steps.d.outputs.daftar }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: d
+        name: Cari naskah yang belum punya MP3
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, pathlib
+          s = [t.stem for t in sorted(pathlib.Path("naskah").glob("*.txt"))
+               if t.read_text(encoding="utf-8").strip() and not pathlib.Path("audio", t.stem + ".mp3").exists()]
+          print("daftar=" + json.dumps(s))
+          PY
   narasi:
+    needs: daftar
+    if: needs.daftar.outputs.daftar != '[]'
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        naskah: ${{ fromJson(needs.daftar.outputs.daftar) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,7 +49,9 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install --index-url https://download.pytorch.org/whl/cpu torch torchaudio
           pip install voxcpm soundfile faster-whisper
-      - name: Buat MP3 untuk naskah baru
+      - name: Buat MP3 untuk satu naskah
+        env:
+          NASKAH: ${{ matrix.naskah }}
         run: python scripts/tts_gratis.py
       - name: Simpan MP3 ke repo
         run: |
@@ -35,6 +59,5 @@ jobs:
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add audio/ 2>/dev/null || true
           if git diff --cached --quiet; then echo "Tidak ada MP3 baru"; exit 0; fi
-          git commit -m "Narasi gratis baru (VoxCPM2)"
-          git pull --rebase origin main
-          git push
+          git commit -m "Narasi gratis: ${{ matrix.naskah }}"
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push && break; sleep $((RANDOM % 15 + 5)); done

@@ -19,6 +19,9 @@ def main():
     for txt in sorted((ROOT / "naskah").glob("*.txt")):
         mp3 = ROOT / "audio" / (txt.stem + ".mp3")
         text = " ".join(txt.read_text(encoding="utf-8").split())
+        hanya = os.environ.get("NASKAH")  # opsional: satu naskah saja (dipakai matrix di workflow)
+        if hanya and txt.stem != hanya:
+            continue
         if text and not mp3.exists():
             todo.append((txt, mp3, text))
     if not todo:
