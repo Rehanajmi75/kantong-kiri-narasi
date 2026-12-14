@@ -1,0 +1,35 @@
+{
+ "gaya": "highly detailed semi-realistic digital painting, rich tactile textures, warm golden side light, soft painterly finish, shallow depth of field, warm appetizing colors, cinematic composition, masterpiece, best quality, medium shot, whole scene visible with space around the subject, Indonesian setting",
+ "negatif": "text, letters, words, label, signboard, banner, watermark, logo, signature, cartoon, anime, flat colors, thick outlines, line art, lowres, blurry, deformed, extra fingers, ugly, oversaturated, face close-up, extreme close-up, macro shot, Japanese architecture",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 26,
+ "cfg": 6.0,
+ "seed": 73,
+ "adegan": [
+  {
+   "nama": "01-sisa",
+   "prompt": "an Indonesian home kitchen counter with vegetable scraps on a cutting board, peels of carrot and banana, cabbage leaves, a small trash bin beside it"
+  },
+  {
+   "nama": "02-keranjang",
+   "prompt": "a plastic laundry basket with many holes lined with cardboard, half filled with brown crumbly compost bedding made of rice bran and rice husk, on a terrace floor"
+  },
+  {
+   "nama": "03-cincang",
+   "prompt": "a knife chopping vegetable scraps into small pieces on a wooden cutting board, a hand squeezing water out of a handful of chopped scraps"
+  },
+  {
+   "nama": "04-aduk",
+   "prompt": "a small garden trowel stirring dark brown compost mixed with chopped vegetable scraps inside a basket, soft daylight"
+  },
+  {
+   "nama": "05-tutup",
+   "prompt": "a compost basket on a shaded terrace covered with a sheet of newspaper and a piece of cloth tied around, potted plants nearby"
+  },
+  {
+   "nama": "06-kompos",
+   "prompt": "dark rich finished compost being poured from a basket onto the soil of potted chili and tomato plants in a small Indonesian house yard"
+  }
+ ]
+}

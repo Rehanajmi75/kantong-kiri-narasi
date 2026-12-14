@@ -1,0 +1,35 @@
+{
+ "gaya": "highly detailed semi-realistic digital painting, rich tactile textures, warm golden side light, soft painterly finish, shallow depth of field, warm appetizing colors, cinematic composition, masterpiece, best quality, medium shot, whole scene visible with space around the subject, Indonesian setting",
+ "negatif": "text, letters, words, label, signboard, banner, watermark, logo, signature, cartoon, anime, flat colors, thick outlines, line art, lowres, blurry, deformed, extra fingers, ugly, oversaturated, face close-up, extreme close-up, macro shot, Japanese architecture",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 26,
+ "cfg": 6.0,
+ "seed": 74,
+ "adegan": [
+  {
+   "nama": "01-tumpukan",
+   "prompt": "a pile of laundry bags tied with plastic, stacked on the counter of a small Indonesian laundry shop, a digital weighing scale"
+  },
+  {
+   "nama": "02-paket",
+   "prompt": "a twin tub washing machine, a steam iron, a small weighing scale, bottles of detergent and softener and a bundle of clothes hangers arranged in a small room"
+  },
+  {
+   "nama": "03-toko",
+   "prompt": "interior of a small laundry shop with two front loading washing machines, shelves of neatly folded clothes in plastic bags, an ironing table"
+  },
+  {
+   "nama": "04-setrika",
+   "prompt": "an ironing board with a steam iron and a neatly pressed shirt, steam rising, a stack of folded clothes beside it, warm light"
+  },
+  {
+   "nama": "05-kos",
+   "prompt": "a narrow alley of an Indonesian student boarding house area, rows of doors and laundry drying on balconies, a small laundry shop at the corner"
+  },
+  {
+   "nama": "06-rapi",
+   "prompt": "rows of folded clean laundry in clear plastic bags on shelves, each bag with a blank paper tag, soft afternoon light"
+  }
+ ]
+}

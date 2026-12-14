@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "anime screencap, 1990s anime film style, hand-drawn cel animation, painted background, warm soft lighting, cozy atmosphere, masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, torii, kimono",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 62,
+ "adegan": [
+  {
+   "nama": "01-dua-uang",
+   "prompt": "no humans, still life, two stacks of old paper banknotes on a wooden table, one stack red and one stack white, 1940s, oil lamp, dramatic warm light, indonesian colonial era interior"
+  },
+  {
+   "nama": "02-nica",
+   "prompt": "no humans, scenery, 1940s indonesian colonial city street, dutch colonial white buildings, old military jeep parked, overcast sky, tense atmosphere"
+  },
+  {
+   "nama": "03-radio",
+   "prompt": "no humans, still life, an old 1940s wooden radio on a table glowing at night, open window, indonesian village house, warm lamp light, moonlight"
+  },
+  {
+   "nama": "04-cetak",
+   "prompt": "no humans, interior, old printing press machine in a dim 1940s workshop, sheets of paper hanging to dry, warm lamp light, night"
+  },
+  {
+   "nama": "05-kereta",
+   "prompt": "no humans, scenery, old steam train at night in the javanese countryside, rice fields, volcano silhouette, wooden crates being carried in freight car, moonlight"
+  },
+  {
+   "nama": "06-pasar",
+   "prompt": "no humans, scenery, traditional javanese market in the 1940s, bamboo stalls with baskets of rice and vegetables, palm trees, warm morning light"
+  }
+ ]
+}
