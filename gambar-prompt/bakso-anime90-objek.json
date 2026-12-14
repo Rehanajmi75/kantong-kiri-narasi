@@ -1,0 +1,41 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, scenery, background objects, multiple people, people, hands, numbers, writing",
+ "lebar": 1024,
+ "tinggi": 1024,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 555,
+ "adegan": [
+  {
+   "nama": "o1-mangkok",
+   "prompt": "a white ceramic bowl of Indonesian bakso meatball soup with yellow noodles, celery leaves and fried shallots, three-quarter top view, gentle steam, single object, isolated on a plain pure white background, simple background, centered, no humans"
+  },
+  {
+   "nama": "o2-uang",
+   "prompt": "one flat red paper banknote, blank generic design with simple ornament borders and no writing, slightly curved, single object, isolated on a plain pure white background, simple background, centered, no humans"
+  },
+  {
+   "nama": "o3-uang-tumpuk",
+   "prompt": "a thick stack of red paper banknotes tied with a rubber band, generic design without writing, single object, isolated on a plain pure white background, simple background, centered, no humans"
+  },
+  {
+   "nama": "o4-koin",
+   "prompt": "a small pile of shiny silver and gold coins, generic coins without writing, single object, isolated on a plain pure white background, simple background, centered, no humans"
+  },
+  {
+   "nama": "o5-jam",
+   "prompt": "an old red twin-bell alarm clock with a cream clock face and black hands, single object, isolated on a plain pure white background, simple background, centered, no humans"
+  },
+  {
+   "nama": "o6-panci",
+   "prompt": "a large aluminum soup pot with a lid slightly open and rising steam, single object, isolated on a plain pure white background, simple background, centered, no humans"
+  },
+  {
+   "nama": "o7-mangkok-tumpuk",
+   "prompt": "a neat stack of empty white ceramic bowls, single object, isolated on a plain pure white background, simple background, centered, no humans"
+  }
+ ]
+}
