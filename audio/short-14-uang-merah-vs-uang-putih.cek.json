@@ -1,0 +1,20 @@
+{
+ "audio": "audio/short-14-uang-merah-vs-uang-putih.mp3",
+ "naskah": "naskah/short-14-uang-merah-vs-uang-putih.txt",
+ "model": "medium",
+ "terdengar": "Tahun 1946, pegang uang yang salah bisa bikin kamu dituduh mata-mata. Waktu itu ada dua uang yang saling perang. Nenam Maret, Belanda lewat nikah mengedarkan uang yang warnanya merah. Orang menyebutnya uang merah. Republik membalas. Malam 29 Oktober, Bung Hatta mengumumkan uang baru lewat siaran radio dari Yogyakarta. Besoknya, uang Republik Indonesia resmi berlaku. Koran Belanda menyebutnya uang putih. Sebelumnya, mesin cetaknya sempat jalan dari jam 7 pagi sampai jam 10 malam, lalu diam-diam dipindah ke Yogyakarta, Solo, Malang, dan Pono Rogo. Nikah memalsukan uang Republik supaya nilainya jatuh. Pemegang uang merah bisa dituduh mata-mata nikah. Duel ini baru selesai setelah konferensi meja bundar tahun 1949. Kalau kamu hidup tahun itu, kamu bakal simpan uang yang mana? Jawab di komen. Follow kantong kiri buat sejarah uang lainnya.",
+ "masalah": [
+  {
+   "naskah": "nica",
+   "terdengar": "nikah",
+   "detik": 9.1
+  },
+  {
+   "naskah": "nica",
+   "terdengar": "nikah",
+   "detik": 9.1
+  }
+ ],
+ "lolos": false,
+ "percobaan": 1
+}
