@@ -1,8 +1,8 @@
 {
  "model": "cagliostrolab/animagine-xl-4.0",
  "sampler": "euler_a",
- "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
- "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, scenery, background objects, multiple people, cropped feet",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background, child, boy, teenager, young",
  "lebar": 832,
  "tinggi": 1216,
  "langkah": 28,
@@ -12,37 +12,37 @@
   {
    "nama": "t1-pikul",
    "seed": 401,
-   "prompt": "1boy, solo, full body, side view, walking to the right, a middle-aged Indonesian man who sells bakso, warm brown skin, short black hair, thin black mustache, kind round face, wearing a white tank top under an open short-sleeve blue checkered shirt, brown trousers, black rubber sandals, a small red towel on his shoulder, carrying a wooden shoulder pole on one shoulder with a small wooden food cabinet hanging at each end, isolated on a plain pure white background, simple background, no background scenery"
+   "prompt": "1man, solo, mature male, middle-aged man about 45 years old, white background, simple background, full body, side view, walking to the right, an Indonesian man who sells bakso, warm brown skin, short black hair, thin black mustache, kind round face, wearing a white tank top under an open short-sleeve blue checkered shirt, brown trousers, black rubber sandals, a small red towel on his shoulder, carrying a wooden shoulder pole on one shoulder with a small wooden food cabinet hanging at each end"
   },
   {
    "nama": "t2-sendok-a",
    "seed": 401,
-   "prompt": "1boy, solo, full body, three-quarter view, standing, a middle-aged Indonesian man who sells bakso, warm brown skin, short black hair, thin black mustache, kind round face, wearing a white tank top under an open short-sleeve blue checkered shirt, brown trousers, black rubber sandals, a small red towel on his shoulder, holding a metal ladle raised above a white bowl in his other hand, smiling, isolated on a plain pure white background, simple background, no background scenery"
+   "prompt": "1man, solo, mature male, middle-aged man about 45 years old, white background, simple background, full body, three-quarter view, standing, an Indonesian man who sells bakso, warm brown skin, short black hair, thin black mustache, kind round face, wearing a white tank top under an open short-sleeve blue checkered shirt, brown trousers, black rubber sandals, a small red towel on his shoulder, holding a metal ladle raised above a white bowl in his other hand, smiling"
   },
   {
    "nama": "t2-sendok-b",
    "seed": 401,
-   "prompt": "1boy, solo, full body, three-quarter view, standing, a middle-aged Indonesian man who sells bakso, warm brown skin, short black hair, thin black mustache, kind round face, wearing a white tank top under an open short-sleeve blue checkered shirt, brown trousers, black rubber sandals, a small red towel on his shoulder, pouring hot broth from a metal ladle into a white bowl in his other hand, smiling, isolated on a plain pure white background, simple background, no background scenery"
+   "prompt": "1man, solo, mature male, middle-aged man about 45 years old, white background, simple background, full body, three-quarter view, standing, an Indonesian man who sells bakso, warm brown skin, short black hair, thin black mustache, kind round face, wearing a white tank top under an open short-sleeve blue checkered shirt, brown trousers, black rubber sandals, a small red towel on his shoulder, pouring hot broth from a metal ladle into a white bowl in his other hand, smiling"
   },
   {
    "nama": "t3-sajikan",
    "seed": 401,
-   "prompt": "1boy, solo, upper body, facing viewer, a middle-aged Indonesian man who sells bakso, warm brown skin, short black hair, thin black mustache, kind round face, wearing a white tank top under an open short-sleeve blue checkered shirt, brown trousers, black rubber sandals, a small red towel on his shoulder, holding out a white bowl of meatball soup toward the viewer with both hands, big warm smile, isolated on a plain pure white background, simple background, no background scenery"
+   "prompt": "1man, solo, mature male, middle-aged man about 45 years old, white background, simple background, upper body, facing viewer, an Indonesian man who sells bakso, warm brown skin, short black hair, thin black mustache, kind round face, wearing a white tank top under an open short-sleeve blue checkered shirt, brown trousers, black rubber sandals, a small red towel on his shoulder, holding out a white bowl of meatball soup toward the viewer with both hands, big warm smile"
   },
   {
    "nama": "t4-subuh",
    "seed": 401,
-   "prompt": "1boy, solo, full body, facing viewer, standing, a middle-aged Indonesian man who sells bakso, warm brown skin, short black hair, thin black mustache, kind round face, wearing a white tank top under an open short-sleeve blue checkered shirt, brown trousers, black rubber sandals, a small red towel on his shoulder, stretching both arms up and yawning, sleepy eyes, isolated on a plain pure white background, simple background, no background scenery"
+   "prompt": "1man, solo, mature male, middle-aged man about 45 years old, white background, simple background, full body, facing viewer, standing, an Indonesian man who sells bakso, warm brown skin, short black hair, thin black mustache, kind round face, wearing a white tank top under an open short-sleeve blue checkered shirt, brown trousers, black rubber sandals, a small red towel on his shoulder, stretching both arms up and yawning, sleepy eyes"
   },
   {
    "nama": "t5-mikir",
    "seed": 401,
-   "prompt": "1boy, solo, upper body, facing viewer, a middle-aged Indonesian man who sells bakso, warm brown skin, short black hair, thin black mustache, kind round face, wearing a white tank top under an open short-sleeve blue checkered shirt, brown trousers, black rubber sandals, a small red towel on his shoulder, hand on chin, thinking, slight smile, isolated on a plain pure white background, simple background, no background scenery"
+   "prompt": "1man, solo, mature male, middle-aged man about 45 years old, white background, simple background, upper body, facing viewer, an Indonesian man who sells bakso, warm brown skin, short black hair, thin black mustache, kind round face, wearing a white tank top under an open short-sleeve blue checkered shirt, brown trousers, black rubber sandals, a small red towel on his shoulder, hand on chin, thinking, slight smile"
   },
   {
    "nama": "t6-lambai",
    "seed": 401,
-   "prompt": "1boy, solo, upper body, facing viewer, a middle-aged Indonesian man who sells bakso, warm brown skin, short black hair, thin black mustache, kind round face, wearing a white tank top under an open short-sleeve blue checkered shirt, brown trousers, black rubber sandals, a small red towel on his shoulder, waving one hand at the viewer, cheerful open-mouth smile, isolated on a plain pure white background, simple background, no background scenery"
+   "prompt": "1man, solo, mature male, middle-aged man about 45 years old, white background, simple background, upper body, facing viewer, an Indonesian man who sells bakso, warm brown skin, short black hair, thin black mustache, kind round face, wearing a white tank top under an open short-sleeve blue checkered shirt, brown trousers, black rubber sandals, a small red towel on his shoulder, waving one hand at the viewer, cheerful open-mouth smile"
   }
  ]
 }
