@@ -100,7 +100,7 @@ KATA_ANGKA = set(SATUAN) | {"belas", "puluh", "ratus", "ribu", "juta", "miliar",
 
 
 # Kata yang sudah didengar Raihan dan dinyatakan benar, walau Whisper menulisnya lain.
-DIZINKAN = {("bokek", "bokeh"), ("sanering", "sunnering"), ("sachet", "saset")}
+DIZINKAN = {("bokek", "bokeh"), ("sanering", "sunnering"), ("sachet", "saset"), ("nggak", "gak"), ("laundry", "londri")}
 
 
 def _semua_angka(words):
