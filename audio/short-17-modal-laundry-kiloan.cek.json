@@ -1,0 +1,25 @@
+{
+ "audio": "audio/short-17-modal-laundry-kiloan.mp3",
+ "naskah": "naskah/short-17-modal-laundry-kiloan.txt",
+ "model": "medium",
+ "terdengar": "Buka londri kiloan, modalnya berapa sih? Versi paling kecil, ada paket usaha 3.950.000 Mesin cuci 7 kilo, setrika UAP, timbangan, deterjen dan 20 hanger Versi toko dengan 2 mesin cuci dan 2-3 karyawan Ketua asosiasi londri menyebut modalnya 15-20 juta Untung bersihnya sekitar 25-30% dari Om Zed Kuncinya lokasi misalnya dekat kos-kosan mahasiswa Follow kantong kiri buat bedah bisnis receh lainnya",
+ "masalah": [
+  {
+   "naskah": "laundry",
+   "terdengar": "londri",
+   "detik": 0.36
+  },
+  {
+   "naskah": "laundry",
+   "terdengar": "londri",
+   "detik": 0.36
+  },
+  {
+   "naskah": "omzet",
+   "terdengar": "om zed",
+   "detik": 25.54
+  }
+ ],
+ "lolos": false,
+ "percobaan": 1
+}

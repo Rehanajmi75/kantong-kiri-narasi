@@ -1,0 +1,20 @@
+{
+ "audio": "audio/short-16-kopi-susu-setahun.mp3",
+ "naskah": "naskah/short-16-kopi-susu-setahun.txt",
+ "model": "medium",
+ "terdengar": "Kopi susu 25 ribu tiap hari kerja, kelihatannya kecil kan, sebulan ada sekitar 22 hari kerja 25 ribu kali 22 jadi 550 ribu sebulan, setahun 6 juta 600 ribu rupiah Cuma dari kopi, bukan berarti gak boleh ngopi Coba ganti 2 hari seminggu dengan kopi bikin sendiri, lalu sisihkan selisihnya Follow kantong kiri biar kantongmu gak bolong",
+ "masalah": [
+  {
+   "naskah": "nggak",
+   "terdengar": "gak",
+   "detik": 17.56
+  },
+  {
+   "naskah": "nggak",
+   "terdengar": "gak",
+   "detik": 17.56
+  }
+ ],
+ "lolos": false,
+ "percobaan": 2
+}

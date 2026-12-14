@@ -1,0 +1,15 @@
+{
+ "audio": "audio/short-12-untung-es-teh-jumbo.mp3",
+ "naskah": "naskah/short-12-untung-es-teh-jumbo.txt",
+ "model": "medium",
+ "terdengar": "ST jumbo Rp3.000, untungnya berapa sih segelas? Modal 1 gelas dari teh gula es gelas tutup sampai sedotan sekitar Rp1.500. Jual Rp3.000, untung kotornya sekitar Rp1.500. Tapi ada biaya harian sekitar Rp30.000. Jadi 20 gelas pertama cuma buat nutup biaya hari itu. Satu pemilik waralaba bilang standnya laku 120-150 gelas sehari. Tapi kalau sepi, usaha ini bisa mati pelan-pelan. Follow kantong kiri buat bedah bisnis receh lainnya.",
+ "masalah": [
+  {
+   "naskah": "es teh",
+   "terdengar": "st",
+   "detik": 0.0
+  }
+ ],
+ "lolos": false,
+ "percobaan": 1
+}
