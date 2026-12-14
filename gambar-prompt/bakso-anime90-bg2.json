@@ -1,0 +1,25 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, european buildings, multi-storey buildings, cathedral, castle, tower",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 131,
+ "adegan": [
+  {
+   "nama": "02-gang",
+   "prompt": "no humans, scenery, a narrow alley in an Indonesian kampung in the morning, small single-storey plastered houses with red clay tile roofs and wooden windows, potted plants, a banana tree, a bicycle leaning on a wall, electric pole with tangled cables, wide empty concrete path in the lower half of the frame"
+  },
+  {
+   "nama": "03-gerobak",
+   "prompt": "no humans, an Indonesian bakso street food cart parked at the roadside under a shady tree, a blue painted wooden pushcart with two bicycle wheels, a glass display box on top with yellow noodles and meatballs, a big aluminum soup pot with rising steam on one side, two plastic stools, wide empty ground in front"
+  },
+  {
+   "nama": "06-subuh",
+   "prompt": "no humans, scenery, an Indonesian kampung lane at dawn, single-storey houses with red clay tile roofs, a small green mosque dome with a crescent finial in the distance, coconut palms and banana trees, electric poles, deep blue sky with a thin crescent moon, warm street lamps, empty road in the lower half"
+  }
+ ]
+}
