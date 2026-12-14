@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 91,
+ "adegan": [
+  {
+   "nama": "01-meja",
+   "prompt": "no humans, a white bowl of Indonesian bakso meatball soup with yellow noodles, celery leaves and fried shallots on a worn wooden table at a small roadside food stall, a glass bottle of red chili sauce, soy sauce bottle, rising steam, medium shot"
+  },
+  {
+   "nama": "02-gang",
+   "prompt": "no humans, scenery, a narrow Indonesian kampung alley in the early morning, small plastered houses with red clay tile roofs, potted plants, a bicycle leaning on a wall, electric pole with tangled cables, wide empty path in the lower half of the frame"
+  },
+  {
+   "nama": "03-gerobak",
+   "prompt": "no humans, an Indonesian bakso pushcart with a glass display case and a big steaming aluminum pot, parked at the roadside under a shady tree, plastic stools, wide empty ground in front of the cart"
+  },
+  {
+   "nama": "04-kios",
+   "prompt": "no humans, scenery, the front of a small Indonesian meatball soup shop in a town, rolled-up metal shutter, simple wooden tables and plastic chairs, a glass cart with noodles, afternoon light, empty floor in front"
+  },
+  {
+   "nama": "05-dapur",
+   "prompt": "no humans, interior, a simple Indonesian home kitchen with a two-burner gas stove, large aluminum pots, a meat grinder, plastic food containers and wooden shelves, window light"
+  },
+  {
+   "nama": "06-subuh",
+   "prompt": "no humans, scenery, an Indonesian kampung street before dawn, deep blue sky with a thin crescent moon, a small mosque dome in the distance, warm street lamps glowing, quiet, empty road in the lower half"
+  }
+ ]
+}

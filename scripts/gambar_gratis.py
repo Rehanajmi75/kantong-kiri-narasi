@@ -1,5 +1,6 @@
 """Gambar gratis dengan Stable Diffusion XL base 1.0 (lisensi CreativeML Open RAIL++-M, boleh komersial) di CPU.
-Opsional di JSON: "model" (mis. cagliostrolab/animagine-xl-4.0, lisensi sama CreativeML Open RAIL++-M) dan "sampler" ("euler_a" atau "dpm").
+Opsional di JSON: "gaya" boleh berisi {adegan} sebagai tempat isi adegan; per adegan boleh "seed", "lebar", "tinggi", "negatif_tambah".
+Opsional lain: "model" (mis. cagliostrolab/animagine-xl-4.0, lisensi sama CreativeML Open RAIL++-M) dan "sampler" ("euler_a" atau "dpm").
 Pakai: python scripts/gambar_gratis.py gambar-prompt/<set>.json <nomor>
 File JSON: {"gaya": "...", "negatif": "...", "lebar": 768, "tinggi": 1344, "langkah": 24, "adegan": [{"nama": "...", "prompt": "..."}]}
 Hasil: gambar/<set>/<nama>.png
@@ -23,8 +24,12 @@ else:
     pipe.scheduler = DPMSolverMultistepScheduler.from_config(pipe.scheduler.config, use_karras_sigmas=True)
 pipe.enable_attention_slicing()
 t = time.time()
-img = pipe(prompt=f"{scene['prompt']}, {cfg['gaya']}", negative_prompt=cfg["negatif"],
-           width=cfg.get("lebar", 768), height=cfg.get("tinggi", 1344), num_inference_steps=cfg.get("langkah", 24),
-           guidance_scale=cfg.get("cfg", 6.5), generator=torch.Generator().manual_seed(cfg.get("seed", 7) + idx)).images[0]
+gaya = cfg["gaya"]
+teks = gaya.replace("{adegan}", scene["prompt"]) if "{adegan}" in gaya else f"{scene['prompt']}, {gaya}"
+seed = scene.get("seed", cfg.get("seed", 7) + idx)
+img = pipe(prompt=teks, negative_prompt=cfg["negatif"] + scene.get("negatif_tambah", ""),
+           width=scene.get("lebar", cfg.get("lebar", 768)), height=scene.get("tinggi", cfg.get("tinggi", 1344)),
+           num_inference_steps=cfg.get("langkah", 24),
+           guidance_scale=cfg.get("cfg", 6.5), generator=torch.Generator().manual_seed(seed)).images[0]
 img.save(out)
 print(f"{out} jadi dalam {time.time() - t:.0f} detik")
