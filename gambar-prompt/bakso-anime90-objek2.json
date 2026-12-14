@@ -1,0 +1,35 @@
+{
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural light, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Isolated on a plain pure white background, the object fills most of the frame, no shadow on the background.",
+ "negatif": "text, letters, numbers, writing, watermark, logo, signature, frame, border, paper texture, card, table, floor, scenery, background objects, people, hands, photorealistic, 3d render, blurry, cropped, multiple objects, tiny",
+ "lebar": 1024,
+ "tinggi": 1024,
+ "langkah": 26,
+ "cfg": 6.5,
+ "seed": 909,
+ "adegan": [
+  {
+   "nama": "o1-mangkok",
+   "prompt": "one white ceramic bowl of Indonesian bakso: round brown meatballs in clear golden broth with yellow noodles, green celery leaves and fried shallots, seen from a three-quarter top view"
+  },
+  {
+   "nama": "o2-uang",
+   "prompt": "one single red paper banknote lying flat, seen from straight above, plain generic design with a simple ornamental border and an empty oval in the middle, no writing"
+  },
+  {
+   "nama": "o3-uang-tumpuk",
+   "prompt": "one thick neat stack of red paper banknotes lying flat, tied with a brown paper band, seen from a three-quarter view, generic design without writing"
+  },
+  {
+   "nama": "o5-jam",
+   "prompt": "one old red twin-bell alarm clock with a cream face and black hands, front view"
+  },
+  {
+   "nama": "o6-panci",
+   "prompt": "one large dented aluminum soup pot with handles and a lid, a little steam, front three-quarter view"
+  },
+  {
+   "nama": "o7-mangkok-tumpuk",
+   "prompt": "one neat stack of five white ceramic bowls with a thin blue rim stripe, side view"
+  }
+ ]
+}
