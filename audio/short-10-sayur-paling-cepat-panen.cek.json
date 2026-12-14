@@ -1,0 +1,20 @@
+{
+ "audio": "audio/short-10-sayur-paling-cepat-panen.mp3",
+ "naskah": "naskah/short-10-sayur-paling-cepat-panen.txt",
+ "model": "medium",
+ "terdengar": "Sayur ini cuma sekali tanam, tapi bisa dipanen berkali-kali, dan dia termasuk yang paling cepat. Tebak dulu sebelum aku sebut, selada paling sabar sekitar 2-3 bulan dihitung dari semai. Bayam lebih cepat sekitar 1-1.5 bulan. Petik waktu masih muda supaya daunnya lembut. Sawi atau caisim sekitar 1 bulan sampai 40 hari. Bawang daun bisa ditanam dari sisa pangkal yang biasa kamu beli di pasar. Beberapa minggu kemudian, daun barunya sudah bisa dipotong dan sayur yang tadi itu kangkung. Dari biji, sekitar 30-40 hari sudah bisa dipotong. Batangnya tumbuh lagi, jadi bisa dipanen berkali-kali. Untuk pemula, pakai pot atau polybag dulu. Nggak perlu lahan luas. Kamu paling pengen tanam sayur yang mana? Jawab di komen. Follow kantong kiri buat ide bikin sendiri di rumah.",
+ "masalah": [
+  {
+   "naskah": "sebulan",
+   "terdengar": "satu bulan",
+   "detik": 12.76
+  },
+  {
+   "naskah": "pengin",
+   "terdengar": "pengen",
+   "detik": 39.14
+  }
+ ],
+ "lolos": false,
+ "percobaan": 2
+}
