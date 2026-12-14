@@ -1,0 +1,25 @@
+{
+ "audio": "audio/short-17-modal-laundry-kiloan.mp3",
+ "naskah": "naskah/short-17-modal-laundry-kiloan.txt",
+ "model": "medium",
+ "terdengar": "Usaha londri kiloan ternyata bisa mulai dengan modal di bawah 4 juta. Isinya apa aja? Ada paket usaha 3 juta 950 ribu, mesin cuci 2 tabung 7 kilo, setrika UAP, timbangan deterjen, pewangi, dan 20 hangar. Kalau sudah punya mesin cuci, ada paket 2 juta 950 ribu, penjual paketnya menyarankan tarif setrika 3000 per kilo, selimut dan spray 5000 per kilo, versi toko dengan 2 mesin cuci dan 2-3 karyawan, ketua asosiasi londri menyebut modalnya 15-20 juta, untung bersihnya sekitar 25-30 persen dari Om Zed. Kuncinya lokasi, misalnya dekat kos-kosan mahasiswa, follow kantong kiri buat bedah bisnis receh lainnya.",
+ "masalah": [
+  {
+   "naskah": "hanger",
+   "terdengar": "hangar",
+   "detik": 14.46
+  },
+  {
+   "naskah": "sprei",
+   "terdengar": "spray",
+   "detik": 24.4
+  },
+  {
+   "naskah": "omzet",
+   "terdengar": "om zed",
+   "detik": 37.54
+  }
+ ],
+ "lolos": false,
+ "percobaan": 1
+}
