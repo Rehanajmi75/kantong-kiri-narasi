@@ -2,7 +2,7 @@
  "model": "cagliostrolab/animagine-xl-4.0",
  "sampler": "euler_a",
  "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
- "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, minimarket logo, brand name, english text, numbers, snow, mount fuji, cherry blossom, sakura, people, person, crowd",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, minimarket logo, brand name, english text, numbers, snow, mount fuji, cherry blossom, sakura, people, person, crowd, paper lantern, lanterns, japanese street, tokyo, multi-storey building, skyscraper, motorcycle showroom, sports bike",
  "lebar": 1344,
  "tinggi": 768,
  "langkah": 28,
@@ -15,7 +15,7 @@
   },
   {
    "nama": "b02-warung-malam",
-   "prompt": "no humans, the front of a small Indonesian corner grocery kiosk at night, glass display cases full of rice and snacks, a glass cabinet of cigarette packs, bottles of yellow gasoline on a wooden rack, bright fluorescent light, motorbike parked"
+   "prompt": "no humans, scenery, the open front of a tiny Indonesian warung kelontong shop at night on a dark kampung street, small one-room shop with a glass display counter, shelves of snacks and drink bottles inside, plastic snack sachets hanging in strips from the ceiling, one bright fluorescent tube light, single-story plastered houses, red clay tile roofs, corrugated zinc awnings, tangled electric cables on concrete poles, banana trees, open concrete gutter, wide empty ground in front"
   },
   {
    "nama": "b03-pantai-madura",
@@ -23,7 +23,7 @@
   },
   {
    "nama": "b04-gang-siang",
-   "prompt": "no humans, scenery, a busy Indonesian kampung lane in daytime, two small grocery kiosks fifty meters apart, plastered houses, red clay tile roofs, potted plants, laundry hanging"
+   "prompt": "no humans, scenery, a sunny Indonesian kampung lane in daytime, two tiny warung kelontong shops along the lane, single-story plastered houses, red clay tile roofs, corrugated zinc awnings, tangled electric cables on concrete poles, banana trees, open concrete gutter, potted plants, laundry hanging, wide empty path in the lower half"
   },
   {
    "nama": "b05-dalam-warung",
@@ -31,7 +31,7 @@
   },
   {
    "nama": "b06-bensin",
-   "prompt": "no humans, a wooden roadside rack of glass liter bottles filled with yellow gasoline, a funnel, a small manual fuel pump, in front of an Indonesian kiosk, afternoon light, medium shot"
+   "prompt": "no humans, scenery, beside a tiny Indonesian warung kelontong at night, a wooden roadside rack holding rows of glass liter bottles of yellow fuel, a plastic funnel, cracked concrete ground, single-story plastered houses, red clay tile roofs, corrugated zinc awnings, tangled electric cables on concrete poles, banana trees, open concrete gutter, warm light from the shop, empty ground in front"
   },
   {
    "nama": "b07-denpasar-pagi",
@@ -47,7 +47,7 @@
   },
   {
    "nama": "b10-minimarket-tutup",
-   "prompt": "no humans, scenery, Indonesian town street at night, a modern convenience store with metal shutters closed and lights off, across the road a small kiosk still brightly lit"
+   "prompt": "no humans, scenery, a small Indonesian town street at night, a single-story convenience store with its metal rolling shutter closed and lights off, across the road a tiny warung kelontong still brightly lit, single-story plastered houses, red clay tile roofs, corrugated zinc awnings, tangled electric cables on concrete poles, banana trees, open concrete gutter, empty road in the lower half"
   },
   {
    "nama": "b11-subuh",
@@ -59,7 +59,7 @@
   },
   {
    "nama": "b13-denpasar-malam",
-   "prompt": "no humans, scenery, a residential street in Denpasar Bali at night, small grocery kiosk lit, Balinese family temple shrine behind a wall, parked scooter, warm street lamp"
+   "prompt": "no humans, scenery, a quiet residential street in Denpasar Bali at night, a tiny warung kelontong lit by one fluorescent tube, Balinese family shrine with stone carvings behind a brick wall, a parked scooter, frangipani tree, single-story plastered houses, red clay tile roofs, corrugated zinc awnings, tangled electric cables on concrete poles, banana trees, open concrete gutter, empty road in the lower half"
   },
   {
    "nama": "b14-kota-senja",
