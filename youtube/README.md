@@ -45,7 +45,16 @@ Proyek terpisah dari channel lain, karena kuota dihitung per proyek.
 6. **Clients > Create client**, jenis **Desktop app**, beri nama, **Create**, lalu **Download JSON**.
 7. Simpan berkas itu sebagai `rahasia\youtube-client.json` di folder repo `kantong-kiri-narasi` di PC.
 
-### 2. Beri izin (di PC, sekali)
+### 2. Environment dengan persetujuan (buat SEBELUM mengisi secret)
+Di repo `kantong-kiri-narasi` di GitHub: **Settings > Environments > New environment**, nama `youtube-unggah`, lalu:
+1. Centang **Required reviewers**, tambahkan `Rehanajmi75`. Biarkan "Prevent self-review" tidak dicentang.
+2. **Deployment branches and tags**: pilih **Selected branches and tags**, **Add deployment branch or tag rule**, isi `main`.
+3. **Save protection rules**.
+
+Secret YouTube disimpan di environment ini, jadi hanya workflow dari `main` yang bisa memakainya,
+dan setiap run menunggu persetujuanmu.
+
+### 3. Beri izin (di PC, sekali)
 Di folder repo (sesudah `git pull`):
 
 ```
@@ -65,10 +74,6 @@ Kalau tidak pakai `gh`: buka repo di GitHub, **Settings > Environments > youtube
 - `YOUTUBE_TOKEN_JSON`: sama, dari `rahasia\youtube-token.json`.
 
 Jangan pernah menempel isi kedua berkas itu di chat, issue, atau commit.
-
-### 3. Environment dengan persetujuan
-Environment `youtube-unggah` mewajibkan persetujuan Raihan dan hanya bisa dipakai dari branch `main`.
-Secret YouTube disimpan di environment itu, jadi workflow lain tidak bisa membacanya.
 
 ## Cara pakai
 
