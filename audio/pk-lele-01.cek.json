@@ -1,0 +1,9 @@
+{
+ "audio": "audio/pk-lele-01.mp3",
+ "naskah": "naskah/pk-lele-01.txt",
+ "model": "medium",
+ "terdengar": "Lele itu kan ibal, kalau satu langkah ini dilewatkan, lele besar bakal makan yang kecil.",
+ "masalah": [],
+ "lolos": true,
+ "percobaan": 1
+}
