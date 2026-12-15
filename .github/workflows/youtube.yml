@@ -103,7 +103,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add youtube/status-unggahan.md 2>/dev/null || true
+          for b in youtube/status-unggahan.md youtube/status-unggahan.jsonl; do if [ -f "$b" ]; then git add "$b"; fi; done
           if git diff --cached --quiet; then echo "Catatan tidak berubah"; exit 0; fi
           git commit -m "Catatan unggahan YouTube"
           for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done

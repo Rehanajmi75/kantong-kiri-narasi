@@ -93,6 +93,22 @@ Sesudah semua berhasil, branch video dihapus dan `status-unggahan.md` diperbarui
 
 Untuk menyetujui: buka run-nya, klik **Review deployments**, centang `youtube-unggah`, **Approve and deploy**.
 
+## Alur produksi harian (dikerjakan Claude)
+
+Sesudah setup di atas selesai dan unggahan tes pertama berhasil, Shorts naik lewat API, bukan lewat vidIQ:
+
+1. Video final dan paket unggahnya (judul, deskripsi, tag sudah dianalisa ala vidIQ) disiapkan seperti biasa.
+2. `python3 youtube/kirim_batch.py --item <nama> <mp4> <paket.md> "<YYYY-MM-DD HH:MM>" ...`
+   mengecek tiap video, menaruh batch di branch sementara `video-yt-<waktu>`, dan menjalankan `aksi=coba`.
+3. Reels Instagram tetap lewat vidIQ, memakai URL raw dari branch itu (dicetak oleh skrip).
+4. Claude meminta "ya" untuk batch itu dengan judul dan jam tiap video disebut.
+5. Setelah "ya", Claude menjalankan `aksi=jadwal` untuk semua folder batch. Run menunggu Raihan menekan
+   **Approve and deploy** di GitHub (notifikasi datang lewat email/aplikasi GitHub).
+6. Setelah run selesai, branch video terhapus otomatis, dan `status-unggahan.jsonl` di `main` berisi id, URL
+   dan jam tayang tiap video. Claude memindahkannya ke sheet "Kalender Shorts Kantong Kiri".
+
+Selama API belum aktif (secret belum ada, atau unggahan tes belum berhasil), alur lama lewat vidIQ tetap dipakai.
+
 ## Kuota (dicek 15 Des 2026 di Quota Calculator resmi)
 - `videos.insert` sekarang punya ember kuota sendiri: 1 unit per unggahan, batas bawaan **100 unggahan per hari** per proyek.
 - Sisanya dari kuota 10.000 unit/hari: `videos.list` 1 unit, `videos.update` (jadikan publik) 50 unit.

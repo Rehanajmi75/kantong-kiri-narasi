@@ -165,6 +165,9 @@ def jalankan(a):
     print(f"Kategori   : {meta['snippet']['categoryId']}")
     print(f"Privasi    : {st['privacyStatus']}" + (f", tayang {yt.ke_lokal(st['publishAt'], a.zona)} WIB"
                                                     f" ({st['publishAt']})" if "publishAt" in st else ""))
+    if "publishAt" not in st and info.get("jadwal"):
+        utc = yt.jadwal_ke_utc(info["jadwal"], a.zona)
+        print(f"Jadwal info: {info['jadwal']} WIB ({utc}), dipakai kalau aksi jadwal / --jadwal")
     print("Label      : bukan untuk anak, berisi konten sintetis/AI")
     print("Deskripsi  :\n" + "\n".join("  " + b for b in meta["snippet"]["description"].splitlines()))
     if a.coba:
@@ -182,7 +185,7 @@ def jalankan(a):
     print(f"publishAt    : {yt.ke_lokal(hs.get('publishAt'), a.zona)} WIB" if hs.get("publishAt") else "publishAt    : -")
     print(f"uploadStatus : {hs.get('uploadStatus')}")
     yt.catat(f"unggah-{aksi}", meta["snippet"]["title"], vid, url, hs.get("privacyStatus"),
-             hs.get("publishAt"), hs.get("uploadStatus"))
+             hs.get("publishAt"), hs.get("uploadStatus"), folder=a.folder.removeprefix("video/"))
     ringkas = os.environ.get("GITHUB_STEP_SUMMARY")
     if ringkas:
         with open(ringkas, "a", encoding="utf-8") as f:

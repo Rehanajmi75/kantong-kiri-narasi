@@ -18,6 +18,7 @@ FOLDER_RAHASIA = os.path.join(AKAR, "rahasia")
 BERKAS_KLIEN = os.path.join(FOLDER_RAHASIA, "youtube-client.json")
 BERKAS_TOKEN = os.path.join(FOLDER_RAHASIA, "youtube-token.json")
 BERKAS_STATUS = os.path.join(AKAR, "youtube", "status-unggahan.md")
+BERKAS_JSONL = os.path.join(AKAR, "youtube", "status-unggahan.jsonl")
 API = "https://www.googleapis.com/youtube/v3"
 UNGGAH = "https://www.googleapis.com/upload/youtube/v3/videos"
 ZONA_BAWAAN = "Asia/Jakarta"
@@ -195,16 +196,24 @@ KEPALA_STATUS = (
 )
 
 
-def catat(aksi, judul, vid, url, privasi, publish_at, upload_status):
+def catat(aksi, judul, vid, url, privasi, publish_at, upload_status, folder=""):
     sel = lambda s: str(s or "-").replace("|", "/").replace("\n", " ")
+    sekarang = datetime.now(zona())
     baris = "| " + " | ".join(sel(x) for x in [
-        datetime.now(zona()).strftime("%Y-%m-%d %H:%M"), aksi, judul, vid, url,
+        sekarang.strftime("%Y-%m-%d %H:%M"), aksi, judul, vid, url,
         privasi, ke_lokal(publish_at) if publish_at else "-", upload_status]) + " |\n"
     baru = not os.path.exists(BERKAS_STATUS)
     with open(BERKAS_STATUS, "a", encoding="utf-8") as f:
         if baru:
             f.write(KEPALA_STATUS)
         f.write(baris)
+    # Versi mesin, dibaca sesi Claude untuk memperbarui Kalender Shorts.
+    with open(BERKAS_JSONL, "a", encoding="utf-8") as f:
+        f.write(json.dumps({
+            "waktu": sekarang.isoformat(timespec="seconds"), "aksi": aksi, "folder": folder,
+            "judul": judul, "id": vid, "url": url, "privacyStatus": privasi, "publishAt": publish_at,
+            "uploadStatus": upload_status, "run": os.environ.get("GITHUB_RUN_ID", ""),
+        }, ensure_ascii=False) + "\n")
 
 
 def id_terakhir(n):
