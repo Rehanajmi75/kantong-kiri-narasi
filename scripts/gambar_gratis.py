@@ -23,8 +23,10 @@ if cfg.get("sampler") == "euler_a":
 else:
     pipe.scheduler = DPMSolverMultistepScheduler.from_config(pipe.scheduler.config, use_karras_sigmas=True)
 pipe.enable_attention_slicing()
-pipe.enable_vae_slicing()
-pipe.enable_vae_tiling()
+# diffusers baru memindahkan slicing/tiling ke VAE; pakai yang tersedia
+for nama in ("enable_slicing", "enable_tiling"):
+    f = getattr(pipe.vae, nama, None) or getattr(pipe, nama.replace("enable_", "enable_vae_"), None)
+    if f: f()
 t = time.time()
 gaya = cfg["gaya"]
 teks = gaya.replace("{adegan}", scene["prompt"]) if "{adegan}" in gaya else f"{scene['prompt']}, {gaya}"
