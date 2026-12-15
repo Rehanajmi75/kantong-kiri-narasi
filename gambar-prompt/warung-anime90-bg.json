@@ -1,0 +1,69 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, minimarket logo, brand name, english text, numbers, snow, mount fuji, cherry blossom, sakura, people, person, crowd",
+ "lebar": 1344,
+ "tinggi": 768,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 2101,
+ "adegan": [
+  {
+   "nama": "b01-gang-malam",
+   "prompt": "no humans, scenery, a dark narrow Indonesian kampung alley at 2am, only one tiny corner grocery stall at the far end still brightly lit, glowing glass display, wet ground, tangled electric cables, deep blue night"
+  },
+  {
+   "nama": "b02-warung-malam",
+   "prompt": "no humans, the front of a small Indonesian corner grocery kiosk at night, glass display cases full of rice and snacks, a glass cabinet of cigarette packs, bottles of yellow gasoline on a wooden rack, bright fluorescent light, motorbike parked"
+  },
+  {
+   "nama": "b03-pantai-madura",
+   "prompt": "no humans, scenery, a sunny fishing harbor on Madura island Indonesia, colorful traditional wooden boats, salt fields, palm trees, low village houses with clay tile roofs, morning"
+  },
+  {
+   "nama": "b04-gang-siang",
+   "prompt": "no humans, scenery, a busy Indonesian kampung lane in daytime, two small grocery kiosks fifty meters apart, plastered houses, red clay tile roofs, potted plants, laundry hanging"
+  },
+  {
+   "nama": "b05-dalam-warung",
+   "prompt": "no humans, interior of a tiny Indonesian grocery kiosk, wooden shelves crowded with instant noodle packs, soap, snacks, a glass-door drinks fridge, sacks of rice, hanging sachets, warm light"
+  },
+  {
+   "nama": "b06-bensin",
+   "prompt": "no humans, a wooden roadside rack of glass liter bottles filled with yellow gasoline, a funnel, a small manual fuel pump, in front of an Indonesian kiosk, afternoon light, medium shot"
+  },
+  {
+   "nama": "b07-denpasar-pagi",
+   "prompt": "no humans, scenery, a quiet street in Denpasar Bali in the early morning, a small grocery kiosk with rolled-up shutter, a Balinese split gate and frangipani trees in the distance, soft sunrise"
+  },
+  {
+   "nama": "b08-meja-kasir",
+   "prompt": "no humans, a small wooden shop counter with a calculator, an open handwritten ledger book, a plastic cash tray with rupiah banknotes and coins, jars of candy, warm lamp light, medium shot"
+  },
+  {
+   "nama": "b09-kasur",
+   "prompt": "no humans, interior, a thin floor mattress and pillow squeezed behind tall grocery shelves in a tiny Indonesian shop, a small electric fan, a wall clock, dim night light, cramped"
+  },
+  {
+   "nama": "b10-minimarket-tutup",
+   "prompt": "no humans, scenery, Indonesian town street at night, a modern convenience store with metal shutters closed and lights off, across the road a small kiosk still brightly lit"
+  },
+  {
+   "nama": "b11-subuh",
+   "prompt": "no humans, scenery, an Indonesian kampung street before dawn, deep blue sky, a small mosque dome far away, one small grocery kiosk lit, wet asphalt, quiet"
+  },
+  {
+   "nama": "b12-desa-madura-malam",
+   "prompt": "no humans, scenery, a quiet village on Madura island at night, small shops with wooden shutters closed, empty dirt road, palm trees, starry sky, dark and calm"
+  },
+  {
+   "nama": "b13-denpasar-malam",
+   "prompt": "no humans, scenery, a residential street in Denpasar Bali at night, small grocery kiosk lit, Balinese family temple shrine behind a wall, parked scooter, warm street lamp"
+  },
+  {
+   "nama": "b14-kota-senja",
+   "prompt": "no humans, scenery, wide view over a dense Indonesian city neighborhood at dusk, red clay tile roofs, many small warm lights of shops, mosque tower, orange and purple sky"
+  }
+ ]
+}
