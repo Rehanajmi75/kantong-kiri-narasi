@@ -1,0 +1,15 @@
+{
+ "audio": "audio/panjang-01-warung-madura-02-modal.mp3",
+ "naskah": "naskah/panjang-01-warung-madura-02-modal.txt",
+ "model": "medium",
+ "terdengar": "Mulai dari modal. Untuk warung kecil, perkirannya sekitar 13-20 juta rupiah. Wang ini habis untuk rak pajangan, kulkas minuman dan stok pertama. Seorang pedagang di petukangan Jakarta Selatan bilang ke CNBC Indonesia bahwa modal awalnya bisa sampai 15 juta. Untuk warung yang lebih lengkap, modalnya bisa sekitar 70 juta rupiah. Isinya juga khas. Beras di etalase kaca, rokok berbagai merek tersusun rapi di lemari, minuman dingin, mi instan, sabun, dan di depan ada bensin eceran. Banyak barang dijual dalam kemasan kecil, jadi pembeli bisa beli seperlunya, tapi itu belum termasuk sewa tempat. Contohnya, satu warung di Denpasar membayar sewa 22 juta rupiah setahun. Satu warung di Jogja menyewah sekitar 1 juta rupiah sebulan, jadi biaya sewanya bisa sangat beda, tergantung lokasi.",
+ "masalah": [
+  {
+   "naskah": "uang",
+   "terdengar": "wang",
+   "detik": 5.52
+  }
+ ],
+ "lolos": false,
+ "percobaan": 1
+}
