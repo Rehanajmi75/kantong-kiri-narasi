@@ -65,6 +65,18 @@
     {
       "nama": "b14-kota-senja",
       "prompt": "no humans, scenery, wide view over a dense Indonesian kampung neighborhood at dusk seen from a rooftop, hundreds of small red clay tile roofs and rusty zinc roofs, satellite dishes, water tanks, tangled cables, coconut trees, a few small warm shop lights, orange and purple sky"
+    },
+    {
+      "nama": "b02b-warung-malam",
+      "seed": 2311,
+      "prompt": "no humans, scenery, exterior street view at night, seen from across a quiet asphalt road, the open front of a tiny Indonesian warung kelontong in a single-storey plastered building, a lit glass display cabinet full of cigarette packs at the front, rows of hanging coffee and shampoo sachets, stacked rice sacks, plastic crates of bottled drinks, a small wooden rack of glass bottles of yellow fuel on the roadside, corrugated zinc awning with a bare warm light bulb, concrete electric pole with tangled cables, banana tree beside it, wide empty road in the lower half",
+      "negatif_tambah": ", interior, inside the store, supermarket aisle, convenience store interior, neon sign, glowing sign, shop sign, signage"
+    },
+    {
+      "nama": "b02c-warung-malam",
+      "seed": 2412,
+      "prompt": "no humans, scenery, exterior street view at night, seen from across a quiet asphalt road, the open front of a tiny Indonesian warung kelontong in a single-storey plastered building, a lit glass display cabinet full of cigarette packs at the front, rows of hanging coffee and shampoo sachets, stacked rice sacks, plastic crates of bottled drinks, a small wooden rack of glass bottles of yellow fuel on the roadside, corrugated zinc awning with a bare warm light bulb, concrete electric pole with tangled cables, banana tree beside it, wide empty road in the lower half",
+      "negatif_tambah": ", interior, inside the store, supermarket aisle, convenience store interior, neon sign, glowing sign, shop sign, signage"
     }
   ]
 }
