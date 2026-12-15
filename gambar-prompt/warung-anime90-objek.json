@@ -1,59 +1,60 @@
 {
- "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural light, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Isolated on a plain pure white background, the object fills most of the frame, no shadow on the background.",
- "negatif": "text, letters, numbers, writing, watermark, logo, signature, frame, border, paper texture, card, table, floor, scenery, background objects, people, hands, photorealistic, 3d render, blurry, cropped, multiple objects, tiny",
- "lebar": 1024,
- "tinggi": 1024,
- "langkah": 26,
- "cfg": 6.5,
- "seed": 2201,
- "adegan": [
-  {
-   "nama": "o01-botol-bensin",
-   "prompt": "one glass liter bottle filled with yellow gasoline, metal cap"
-  },
-  {
-   "nama": "o02-rak-bensin",
-   "prompt": "one small wooden rack holding six glass bottles of yellow gasoline, a red funnel on top"
-  },
-  {
-   "nama": "o03-mi-instan",
-   "prompt": "a small stack of colorful instant noodle packs, plain packaging"
-  },
-  {
-   "nama": "o04-karung-beras",
-   "prompt": "one white woven sack of rice, open top showing white rice grains, a small scoop"
-  },
-  {
-   "nama": "o05-kalkulator",
-   "prompt": "one old grey desk calculator with big buttons, front view"
-  },
-  {
-   "nama": "o06-kulkas",
-   "prompt": "one glass-door drinks fridge full of colorful bottles and cans, front view"
-  },
-  {
-   "nama": "o07-buku-catatan",
-   "prompt": "one open handwritten ledger notebook with a pen, top view"
-  },
-  {
-   "nama": "o08-kipas",
-   "prompt": "one small blue electric desk fan, three-quarter view"
-  },
-  {
-   "nama": "o09-kantong-plastik",
-   "prompt": "one white plastic shopping bag with groceries, bread and bottles inside"
-  },
-  {
-   "nama": "o10-etalase",
-   "prompt": "one glass display cabinet full of cigarette packs and lighters, front view"
-  },
-  {
-   "nama": "o11-toples",
-   "prompt": "three clear plastic jars of candies and crackers with red lids"
-  },
-  {
-   "nama": "o12-kunci",
-   "prompt": "one bunch of keys on a ring with a small padlock"
-  }
- ]
+  "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural light, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Isolated on a plain pure white background, the object fills most of the frame, no shadow on the background.",
+  "negatif": "text, letters, numbers, writing, watermark, logo, signature, frame, border, paper texture, card, table, floor, scenery, background objects, people, hands, photorealistic, 3d render, blurry, cropped, multiple objects, tiny",
+  "lebar": 1024,
+  "tinggi": 1024,
+  "langkah": 26,
+  "cfg": 6.5,
+  "seed": 2201,
+  "adegan": [
+    {
+      "nama": "o01-botol-bensin",
+      "prompt": "one glass liter bottle filled with yellow gasoline, metal cap"
+    },
+    {
+      "nama": "o02-rak-bensin",
+      "prompt": "one small wooden rack holding six glass bottles of yellow gasoline, a red funnel on top"
+    },
+    {
+      "nama": "o03-mi-instan",
+      "prompt": "a small stack of colorful instant noodle packs, plain packaging"
+    },
+    {
+      "nama": "o04-karung-beras",
+      "prompt": "one white woven sack of rice, open top showing white rice grains, a small scoop"
+    },
+    {
+      "nama": "o05-kalkulator",
+      "prompt": "one old grey desk calculator with big buttons, front view"
+    },
+    {
+      "nama": "o06-kulkas",
+      "prompt": "one glass-door drinks fridge full of colorful bottles and cans, front view"
+    },
+    {
+      "nama": "o07-buku-catatan",
+      "prompt": "a small closed spiral notebook with a plain dark blue cover and a ballpoint pen lying on top, isolated object, plain white background, simple background, centered, no text",
+      "negatif_tambah": ", open book, pages, handwriting, writing, kanji, letters, characters, scribbles, stain, watercolor wash, background texture"
+    },
+    {
+      "nama": "o08-kipas",
+      "prompt": "one small blue electric desk fan, three-quarter view"
+    },
+    {
+      "nama": "o09-kantong-plastik",
+      "prompt": "one white plastic shopping bag with groceries, bread and bottles inside"
+    },
+    {
+      "nama": "o10-etalase",
+      "prompt": "one glass display cabinet full of cigarette packs and lighters, front view"
+    },
+    {
+      "nama": "o11-toples",
+      "prompt": "three clear plastic jars of candies and crackers with red lids"
+    },
+    {
+      "nama": "o12-kunci",
+      "prompt": "one bunch of keys on a ring with a small padlock"
+    }
+  ]
 }
