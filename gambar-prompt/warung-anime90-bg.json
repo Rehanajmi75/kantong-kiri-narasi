@@ -40,7 +40,8 @@
     },
     {
       "nama": "b08-meja-kasir",
-      "prompt": "no humans, a small wooden shop counter with a calculator, an open handwritten ledger book, a plastic cash tray with rupiah banknotes and coins, jars of candy, warm lamp light, medium shot"
+      "prompt": "no humans, scenery, close view of the counter of a small Indonesian warung kelontong, a glass display case filled with cigarette packs and candy, round plastic jars of crackers and sweets on top, a cheap calculator and a small notebook, strings of coffee and shampoo sachets hanging from above, a wall clock, plastic crates of drinks behind, fluorescent tube light, warm night atmosphere, clean empty space in the lower part",
+      "negatif_tambah": ", antique, victorian, table lamp, oil lamp, chandelier, fishbowl, glass globe, wooden desk, european interior"
     },
     {
       "nama": "b09-kasur",
