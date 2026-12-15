@@ -1,0 +1,43 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background, child, boy, teenager, young, shirtless, underwear, boxers, close-up, portrait, upper body, cropped, multiple views",
+ "lebar": 832,
+ "tinggi": 1216,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 733,
+ "adegan": [
+  {
+   "nama": "t1-pegang",
+   "seed": 733,
+   "prompt": "1man, solo, young man, indonesian, brown skin, short hair, black hair, grey t-shirt, black shorts, sandals, full body, white background, simple background, standing, holding basket, looking at viewer, smile"
+  },
+  {
+   "nama": "t2-jongkok",
+   "seed": 733,
+   "prompt": "1man, solo, young man, indonesian, brown skin, short hair, black hair, grey t-shirt, black shorts, sandals, full body, white background, simple background, squatting, holding trowel, looking down"
+  },
+  {
+   "nama": "t3-tabur",
+   "seed": 733,
+   "prompt": "1man, solo, young man, indonesian, brown skin, short hair, black hair, grey t-shirt, black shorts, sandals, full body, white background, simple background, standing, holding bowl, sprinkling, looking down"
+  },
+  {
+   "nama": "t4-jempol",
+   "seed": 733,
+   "prompt": "1man, solo, young man, indonesian, brown skin, short hair, black hair, grey t-shirt, black shorts, sandals, full body, white background, simple background, standing, thumbs up, looking at viewer, grin"
+  },
+  {
+   "nama": "t5-mikir",
+   "seed": 733,
+   "prompt": "1man, solo, young man, indonesian, brown skin, short hair, black hair, grey t-shirt, black shorts, sandals, full body, white background, simple background, standing, hand on own chin, thinking, looking up"
+  },
+  {
+   "nama": "t6-lambai",
+   "seed": 733,
+   "prompt": "1man, solo, young man, indonesian, brown skin, short hair, black hair, grey t-shirt, black shorts, sandals, full body, white background, simple background, standing, waving, hand up, looking at viewer, smile"
+  }
+ ]
+}

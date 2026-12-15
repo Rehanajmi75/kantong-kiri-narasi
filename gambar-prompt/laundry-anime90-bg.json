@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 417,
+ "adegan": [
+  {
+   "nama": "01-toko",
+   "prompt": "no humans, scenery, the front of a small laundry shop in an Indonesian kampung, open front, shelves of folded clothes in clear plastic bags, a plant pot, afternoon light, blank shop sign, empty path in front"
+  },
+  {
+   "nama": "02-dalam",
+   "prompt": "no humans, interior, inside a small laundry shop, two white twin-tub washing machines, shelves with folded clothes in plastic bags, a counter with a scale, fluorescent light"
+  },
+  {
+   "nama": "03-kos",
+   "prompt": "no humans, scenery, a narrow street with student boarding houses in Indonesia, two-storey houses with balconies, clothes hanging on balconies, motorcycles parked, afternoon light"
+  },
+  {
+   "nama": "04-setrika",
+   "prompt": "no humans, interior, an ironing corner, an ironing board with a steam iron, a pile of clean clothes, hangers on a rack, soft window light"
+  },
+  {
+   "nama": "05-jemuran",
+   "prompt": "no humans, scenery, a rooftop drying area with colorful clothes and bedsheets hanging on clotheslines, blue sky, soft breeze, sunlight"
+  },
+  {
+   "nama": "06-sore",
+   "prompt": "no humans, scenery, an Indonesian kampung street in the late afternoon, small houses, potted plants, warm orange sky, empty path in front"
+  }
+ ]
+}

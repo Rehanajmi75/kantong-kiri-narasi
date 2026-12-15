@@ -1,0 +1,43 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background, child, boy, teenager, young, shirtless, underwear, boxers, close-up, portrait, upper body, cropped, multiple views",
+ "lebar": 832,
+ "tinggi": 1216,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 552,
+ "adegan": [
+  {
+   "nama": "t1-tuang",
+   "seed": 552,
+   "prompt": "1girl, solo, young woman, indonesian, brown skin, hijab, beige hijab, orange t-shirt, short sleeves, green apron, blue jeans, sandals, full body, standing, white background, simple background, holding pitcher, pouring, holding cup, looking down, smile"
+  },
+  {
+   "nama": "t2-sodor",
+   "seed": 552,
+   "prompt": "1girl, solo, young woman, indonesian, brown skin, hijab, beige hijab, orange t-shirt, short sleeves, green apron, blue jeans, sandals, full body, standing, white background, simple background, holding cup, offering cup, arm outstretched, looking at viewer, smile, open mouth"
+  },
+  {
+   "nama": "t3-hitung",
+   "seed": 552,
+   "prompt": "1girl, solo, young woman, indonesian, brown skin, hijab, beige hijab, orange t-shirt, short sleeves, green apron, blue jeans, sandals, full body, standing, white background, simple background, holding money, counting money, looking down, smile"
+  },
+  {
+   "nama": "t4-bosan",
+   "seed": 552,
+   "prompt": "1girl, solo, young woman, indonesian, brown skin, hijab, beige hijab, orange t-shirt, short sleeves, green apron, blue jeans, sandals, full body, standing, white background, simple background, sitting, sitting on stool, chin rest, bored, half-closed eyes"
+  },
+  {
+   "nama": "t5-bahu",
+   "seed": 552,
+   "prompt": "1girl, solo, young woman, indonesian, brown skin, hijab, beige hijab, orange t-shirt, short sleeves, green apron, blue jeans, sandals, full body, standing, white background, simple background, shrugging, palms up, arms out, light smile"
+  },
+  {
+   "nama": "t6-lambai",
+   "seed": 552,
+   "prompt": "1girl, solo, young woman, indonesian, brown skin, hijab, beige hijab, orange t-shirt, short sleeves, green apron, blue jeans, sandals, full body, standing, white background, simple background, waving, hand up, looking at viewer, smile"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural light, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Isolated on a plain pure white background, the object fills most of the frame, no shadow on the background.",
+ "negatif": "text, letters, numbers, writing, watermark, logo, signature, frame, border, paper texture, card, table, floor, scenery, background objects, people, hands, photorealistic, 3d render, blurry, cropped, multiple objects, tiny",
+ "lebar": 1024,
+ "tinggi": 1024,
+ "langkah": 26,
+ "cfg": 6.5,
+ "seed": 1201,
+ "adegan": [
+  {
+   "nama": "p01-kucing-duduk",
+   "prompt": "one orange tabby cat sitting, side view, tail curled, calm"
+  },
+  {
+   "nama": "p02-kucing-jalan",
+   "prompt": "one orange tabby cat walking, side view, full body"
+  },
+  {
+   "nama": "p03-ayam",
+   "prompt": "one Indonesian village chicken walking, brown and black feathers, red comb, side view, full body"
+  },
+  {
+   "nama": "p04-motor",
+   "prompt": "one small Indonesian underbone motorcycle, red and black, side view, full body"
+  },
+  {
+   "nama": "p05-sepeda",
+   "prompt": "one old black dutch style bicycle, side view, full body"
+  },
+  {
+   "nama": "p06-gelas-esteh",
+   "prompt": "one tall clear plastic cup of dark iced tea with ice cubes, sealed plastic lid and a straw"
+  },
+  {
+   "nama": "p07-termos",
+   "prompt": "one big orange plastic water cooler jug with a tap"
+  },
+  {
+   "nama": "p08-radio",
+   "prompt": "one old wooden valve radio from the 1940s with a round speaker grille and two knobs, front view"
+  },
+  {
+   "nama": "p09-lampu",
+   "prompt": "one old kerosene hurricane lantern, glass chimney, metal handle"
+  },
+  {
+   "nama": "p10-mesin-cuci",
+   "prompt": "one white twin-tub washing machine with two lids, front three-quarter view"
+  },
+  {
+   "nama": "p11-setrika",
+   "prompt": "one modern steam iron, side view"
+  },
+  {
+   "nama": "p12-timbangan",
+   "prompt": "one simple white kitchen weighing scale with a flat platform"
+  },
+  {
+   "nama": "p13-baju-lipat",
+   "prompt": "one neat stack of folded colorful clothes"
+  },
+  {
+   "nama": "p14-keranjang",
+   "prompt": "one plastic laundry basket with many small holes, light blue, with a lid"
+  },
+  {
+   "nama": "p15-sisa-sayur",
+   "prompt": "a small pile of chopped vegetable scraps, carrot peels, cabbage leaves and onion skins"
+  },
+  {
+   "nama": "p16-sekop",
+   "prompt": "one small garden trowel with a wooden handle"
+  },
+  {
+   "nama": "p17-karung",
+   "prompt": "one woven plastic sack filled with rice husk, tied at the top"
+  },
+  {
+   "nama": "p18-mesin-cetak",
+   "prompt": "one old cast iron printing press machine from the 1940s, three-quarter view"
+  },
+  {
+   "nama": "p19-pot-cabai",
+   "prompt": "one chili plant with red and green chilies in a small terracotta pot"
+  },
+  {
+   "nama": "p20-gantungan",
+   "prompt": "one plastic clothes hanger with a colorful shirt hanging on it"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 211,
+ "adegan": [
+  {
+   "nama": "01-stand",
+   "prompt": "no humans, a small Indonesian roadside iced tea stall, a tiny wooden kiosk with a big orange cooler jug, stacks of tall clear plastic cups, a jar of sugar, under a shady tree on a sunny sidewalk, wide empty ground in front"
+  },
+  {
+   "nama": "02-jalan",
+   "prompt": "no humans, scenery, a busy Indonesian town road at noon, parked small motorcycles, shophouses, electric poles with tangled cables, bright hot sunlight, wide empty sidewalk in the lower half"
+  },
+  {
+   "nama": "03-meja",
+   "prompt": "no humans, close medium shot of a wooden counter at an iced tea stall, a big glass pitcher of dark iced tea, a bucket of ice cubes, a jar of white sugar, plastic cups with straws, warm sunlight"
+  },
+  {
+   "nama": "04-sepi",
+   "prompt": "no humans, scenery, a quiet empty Indonesian street in the late afternoon, a closed small kiosk, long shadows, fallen leaves, warm orange sky, lonely mood"
+  },
+  {
+   "nama": "05-kos",
+   "prompt": "no humans, scenery, a lively street near student boarding houses in Indonesia, two-storey houses with balconies, potted plants, motorcycles parked, afternoon light, empty path in front"
+  },
+  {
+   "nama": "06-dapur",
+   "prompt": "no humans, interior, a simple Indonesian home kitchen in the morning, a gas stove with a big kettle, tea leaves in a jar, a sack of sugar, plastic containers, window light"
+  }
+ ]
+}

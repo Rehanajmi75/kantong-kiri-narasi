@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, modern, smartphone, cars from today, neon",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 146,
+ "adegan": [
+  {
+   "nama": "01-kota",
+   "prompt": "no humans, scenery, a street in an Indonesian town in 1946, old Dutch colonial style white buildings, bicycles, a horse cart, dusty road, tall palm trees, warm afternoon light, vintage period atmosphere"
+  },
+  {
+   "nama": "02-radio",
+   "prompt": "no humans, interior, a modest Indonesian house at night in the 1940s, a wooden table with an old valve radio, a kerosene oil lamp glowing, woven bamboo wall, quiet atmosphere"
+  },
+  {
+   "nama": "03-cetak",
+   "prompt": "no humans, interior, an old 1940s printing workshop, a large cast iron printing press machine, stacks of paper sheets, hanging light bulbs, wooden floor, warm light"
+  },
+  {
+   "nama": "04-malam",
+   "prompt": "no humans, scenery, a dark country road at night in 1940s Indonesia, an old truck loaded with wooden crates covered by canvas, rice fields, moonlight, secret mood"
+  },
+  {
+   "nama": "05-pasar",
+   "prompt": "no humans, scenery, a traditional Indonesian market in the 1940s, wooden stalls with baskets of vegetables and fruit, woven bamboo roofs, morning light, empty path in front"
+  },
+  {
+   "nama": "06-meja",
+   "prompt": "no humans, interior, a grand old meeting hall with a long wooden conference table and chairs, tall windows, flags without symbols, formal historic atmosphere, 1940s"
+  }
+ ]
+}

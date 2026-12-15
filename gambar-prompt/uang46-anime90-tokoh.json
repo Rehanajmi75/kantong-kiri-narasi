@@ -1,0 +1,43 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background, child, boy, teenager, young, shirtless, underwear, boxers, close-up, portrait, upper body, cropped, multiple views",
+ "lebar": 832,
+ "tinggi": 1216,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 646,
+ "adegan": [
+  {
+   "nama": "t1-pegang",
+   "seed": 646,
+   "prompt": "1man, solo, adult male, indonesian, brown skin, mustache, black peci, white shirt, long sleeves, rolled up sleeves, black trousers, sandals, full body, standing, white background, simple background, 1940s, holding paper money, looking at paper, frown"
+  },
+  {
+   "nama": "t2-kaget",
+   "seed": 646,
+   "prompt": "1man, solo, adult male, indonesian, brown skin, mustache, black peci, white shirt, long sleeves, rolled up sleeves, black trousers, sandals, full body, standing, white background, simple background, 1940s, surprised, open mouth, wide-eyed, hands up"
+  },
+  {
+   "nama": "t3-bisik",
+   "seed": 646,
+   "prompt": "1man, solo, adult male, indonesian, brown skin, mustache, black peci, white shirt, long sleeves, rolled up sleeves, black trousers, sandals, full body, standing, white background, simple background, 1940s, hand to own mouth, whispering, looking to the side, sweat"
+  },
+  {
+   "nama": "t4-mikir",
+   "seed": 646,
+   "prompt": "1man, solo, adult male, indonesian, brown skin, mustache, black peci, white shirt, long sleeves, rolled up sleeves, black trousers, sandals, full body, standing, white background, simple background, 1940s, hand on own chin, thinking, looking up"
+  },
+  {
+   "nama": "t5-tunjuk",
+   "seed": 646,
+   "prompt": "1man, solo, adult male, indonesian, brown skin, mustache, black peci, white shirt, long sleeves, rolled up sleeves, black trousers, sandals, full body, standing, white background, simple background, 1940s, pointing forward, serious, looking at viewer"
+  },
+  {
+   "nama": "t6-lambai",
+   "seed": 646,
+   "prompt": "1man, solo, adult male, indonesian, brown skin, mustache, black peci, white shirt, long sleeves, rolled up sleeves, black trousers, sandals, full body, standing, white background, simple background, 1940s, waving, hand up, looking at viewer, smile"
+  }
+ ]
+}

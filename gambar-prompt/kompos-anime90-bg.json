@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 315,
+ "adegan": [
+  {
+   "nama": "01-dapur",
+   "prompt": "no humans, interior, a simple Indonesian home kitchen, vegetable peels and leftover scraps on a cutting board, a plastic basin, a wooden shelf, morning window light"
+  },
+  {
+   "nama": "02-teras",
+   "prompt": "no humans, scenery, the small back porch of an Indonesian house, potted plants, a plastic laundry basket on the floor, tiled floor, morning sunlight, empty floor in front"
+  },
+  {
+   "nama": "03-halaman",
+   "prompt": "no humans, scenery, a small backyard garden of an Indonesian house, chili plants and herbs in pots and polybags, a garden hose, a low wall, warm sunlight"
+  },
+  {
+   "nama": "04-gudang",
+   "prompt": "no humans, interior, a small storage corner in an Indonesian house, sacks of rice husk and rice bran, old newspapers, cardboard, a watering can, soft light"
+  },
+  {
+   "nama": "05-kebun",
+   "prompt": "no humans, scenery, a lush small home vegetable garden in Indonesia, healthy green plants in dark soil, tomato and chili plants, morning dew, golden light"
+  },
+  {
+   "nama": "06-sore",
+   "prompt": "no humans, scenery, the front yard of a simple Indonesian house in the late afternoon, plants, a bench, warm orange sky"
+  }
+ ]
+}
