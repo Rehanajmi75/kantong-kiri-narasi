@@ -1,63 +1,68 @@
 {
- "model": "cagliostrolab/animagine-xl-4.0",
- "sampler": "euler_a",
- "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
- "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background, child, boy, teenager, young, shirtless, underwear, boxers, close-up, portrait, upper body, cropped, multiple views",
- "lebar": 832,
- "tinggi": 1216,
- "langkah": 28,
- "cfg": 5.0,
- "seed": 1300,
- "adegan": [
-  {
-   "nama": "i1-berdiri",
-   "seed": 1301,
-   "prompt": "1girl, solo, mature female, indonesian, brown skin, hijab, maroon hijab, long sleeves, beige blouse, long batik skirt, sandals, full body, standing, white background, simple background, hands together, gentle smile, looking at viewer"
-  },
-  {
-   "nama": "i2-menyerahkan",
-   "seed": 1301,
-   "prompt": "1girl, solo, mature female, indonesian, brown skin, hijab, maroon hijab, long sleeves, beige blouse, long batik skirt, sandals, full body, standing, white background, simple background, holding plastic bag, handing over, outstretched arm, smile, from side"
-  },
-  {
-   "nama": "i3-hitung",
-   "seed": 1301,
-   "prompt": "1girl, solo, mature female, indonesian, brown skin, hijab, maroon hijab, long sleeves, beige blouse, long batik skirt, sandals, full body, standing, white background, simple background, holding calculator, holding notebook, looking down, focused"
-  },
-  {
-   "nama": "i4-melambai",
-   "seed": 1301,
-   "prompt": "1girl, solo, mature female, indonesian, brown skin, hijab, maroon hijab, long sleeves, beige blouse, long batik skirt, sandals, full body, standing, white background, simple background, waving, raised hand, open mouth, smile, looking at viewer"
-  },
-  {
-   "nama": "s1-berdiri",
-   "seed": 1402,
-   "prompt": "1man, solo, mature male, indonesian, brown skin, mustache, black peci cap, white t-shirt, checkered sarong, green and brown sarong, sandals, full body, standing, white background, simple background, hands on hips, smile, looking at viewer"
-  },
-  {
-   "nama": "s2-bensin",
-   "seed": 1402,
-   "prompt": "1man, solo, mature male, indonesian, brown skin, mustache, black peci cap, white t-shirt, checkered sarong, green and brown sarong, sandals, full body, standing, white background, simple background, holding glass bottle, pouring liquid, funnel, looking down"
-  },
-  {
-   "nama": "s3-menguap",
-   "seed": 1402,
-   "prompt": "1man, solo, mature male, indonesian, brown skin, mustache, black peci cap, white t-shirt, checkered sarong, green and brown sarong, sandals, full body, standing, white background, simple background, yawning, stretching, arms up, sleepy, closed eyes"
-  },
-  {
-   "nama": "s4-menunjuk",
-   "seed": 1402,
-   "prompt": "1man, solo, mature male, indonesian, brown skin, mustache, black peci cap, white t-shirt, checkered sarong, green and brown sarong, sandals, full body, standing, white background, simple background, pointing to side, explaining, open mouth, looking at viewer"
-  },
-  {
-   "nama": "s5-karung",
-   "seed": 1402,
-   "prompt": "1man, solo, mature male, indonesian, brown skin, mustache, black peci cap, white t-shirt, checkered sarong, green and brown sarong, sandals, full body, standing, white background, simple background, carrying sack on shoulder, rice sack, walking, from side"
-  },
-  {
-   "nama": "p1-pembeli",
-   "seed": 1503,
-   "prompt": "1man, solo, adult male, indonesian, brown skin, short hair, black jacket, jeans, sneakers, holding motorcycle helmet, holding plastic bag, full body, standing, walking, from side, white background, simple background"
-  }
- ]
+  "model": "cagliostrolab/animagine-xl-4.0",
+  "sampler": "euler_a",
+  "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+  "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background, child, boy, teenager, young, shirtless, underwear, boxers, close-up, portrait, upper body, cropped, multiple views",
+  "lebar": 832,
+  "tinggi": 1216,
+  "langkah": 28,
+  "cfg": 5.0,
+  "seed": 1300,
+  "adegan": [
+    {
+      "nama": "i1-berdiri",
+      "seed": 1301,
+      "prompt": "1girl, solo, mature female, indonesian, brown skin, hijab, maroon hijab, long sleeves, beige blouse, long batik skirt, sandals, full body, standing, white background, simple background, hands together, gentle smile, looking at viewer"
+    },
+    {
+      "nama": "i2-menyerahkan",
+      "seed": 1301,
+      "prompt": "1girl, solo, mature female, indonesian, brown skin, hijab, maroon hijab, long sleeves, beige blouse, long batik skirt, sandals, full body, standing, white background, simple background, holding plastic bag, handing over, outstretched arm, smile, from side"
+    },
+    {
+      "nama": "i3-hitung",
+      "seed": 1301,
+      "prompt": "1girl, solo, mature female, indonesian, brown skin, hijab, maroon hijab, long sleeves, beige blouse, long batik skirt, sandals, full body, standing, white background, simple background, holding calculator, holding notebook, looking down, focused"
+    },
+    {
+      "nama": "i4-melambai",
+      "seed": 1301,
+      "prompt": "1girl, solo, mature female, indonesian, brown skin, hijab, maroon hijab, long sleeves, beige blouse, long batik skirt, sandals, full body, standing, white background, simple background, waving, raised hand, open mouth, smile, looking at viewer"
+    },
+    {
+      "nama": "s1-berdiri",
+      "seed": 1402,
+      "prompt": "1man, solo, mature male, indonesian, brown skin, slim build, short black hair, thin mustache, black songkok, black peci, flat black cap, plain white t-shirt, ankle-length sarong, long sarong covering legs, green and brown checkered sarong, sandals, full body, standing, white background, simple background, hands on hips, smile, looking at viewer",
+      "negatif_tambah": "hat, fedora, straw hat, cowboy hat, bandana, headband, headscarf, fat, obese, chubby, bare legs, thighs, knees, exposed legs, short sarong, skirt slit, shorts, mini skirt"
+    },
+    {
+      "nama": "s2-bensin",
+      "seed": 1402,
+      "prompt": "1man, solo, mature male, indonesian, brown skin, slim build, short black hair, thin mustache, black songkok, black peci, flat black cap, plain white t-shirt, ankle-length sarong, long sarong covering legs, green and brown checkered sarong, sandals, full body, standing, white background, simple background, holding glass bottle, pouring liquid into funnel, looking down",
+      "negatif_tambah": "hat, fedora, straw hat, cowboy hat, bandana, headband, headscarf, fat, obese, chubby, bare legs, thighs, knees, exposed legs, short sarong, skirt slit, shorts, mini skirt"
+    },
+    {
+      "nama": "s3-menguap",
+      "seed": 1402,
+      "prompt": "1man, solo, mature male, indonesian, brown skin, slim build, short black hair, thin mustache, black songkok, black peci, flat black cap, plain white t-shirt, ankle-length sarong, long sarong covering legs, green and brown checkered sarong, sandals, full body, standing, white background, simple background, yawning, one hand covering mouth, other hand on back, sleepy, half-closed eyes",
+      "negatif_tambah": "hat, fedora, straw hat, cowboy hat, bandana, headband, headscarf, fat, obese, chubby, bare legs, thighs, knees, exposed legs, short sarong, skirt slit, shorts, mini skirt"
+    },
+    {
+      "nama": "s4-menunjuk",
+      "seed": 1402,
+      "prompt": "1man, solo, mature male, indonesian, brown skin, slim build, short black hair, thin mustache, black songkok, black peci, flat black cap, plain white t-shirt, ankle-length sarong, long sarong covering legs, green and brown checkered sarong, sandals, full body, standing, white background, simple background, pointing to side with one finger, explaining, open mouth, looking at viewer",
+      "negatif_tambah": "hat, fedora, straw hat, cowboy hat, bandana, headband, headscarf, fat, obese, chubby, bare legs, thighs, knees, exposed legs, short sarong, skirt slit, shorts, mini skirt"
+    },
+    {
+      "nama": "s5-karung",
+      "seed": 1402,
+      "prompt": "1man, solo, mature male, indonesian, brown skin, slim build, short black hair, thin mustache, black songkok, black peci, flat black cap, plain white t-shirt, ankle-length sarong, long sarong covering legs, green and brown checkered sarong, sandals, full body, standing, white background, simple background, carrying rice sack on shoulder, walking, from side",
+      "negatif_tambah": "hat, fedora, straw hat, cowboy hat, bandana, headband, headscarf, fat, obese, chubby, bare legs, thighs, knees, exposed legs, short sarong, skirt slit, shorts, mini skirt"
+    },
+    {
+      "nama": "p1-pembeli",
+      "seed": 1503,
+      "prompt": "1man, solo, adult male, indonesian, brown skin, short hair, black jacket, jeans, sneakers, holding motorcycle helmet, holding plastic bag, full body, standing, walking, from side, white background, simple background"
+    }
+  ]
 }
