@@ -31,33 +31,33 @@
     },
     {
       "nama": "s1-berdiri",
-      "seed": 1402,
-      "prompt": "1man, solo, mature male, indonesian, brown skin, slim build, short black hair, thin mustache, black songkok, black peci, flat black cap, plain white t-shirt, ankle-length sarong, long sarong covering legs, green and brown checkered sarong, sandals, full body, standing, white background, simple background, hands on hips, smile, looking at viewer",
-      "negatif_tambah": ", hat, fedora, straw hat, cowboy hat, bandana, headband, headscarf, fat, obese, chubby, bare legs, thighs, knees, exposed legs, short sarong, skirt slit, shorts, mini skirt"
+      "seed": 777,
+      "prompt": "1man, solo, mature male, mustache, short hair, black hair, dark skin, brown skin, indonesian, white t-shirt, short sleeves, black pants, long pants, sandals, green towel on shoulder, full body, standing, white background, simple background, hands on hips, looking at viewer, smile",
+      "negatif_tambah": ", hat, cap, baseball cap, headwear, sitting, chair, sarong, skirt, fat, obese"
     },
     {
       "nama": "s2-bensin",
-      "seed": 1402,
-      "prompt": "1man, solo, mature male, indonesian, brown skin, slim build, short black hair, thin mustache, black songkok, black peci, flat black cap, plain white t-shirt, ankle-length sarong, long sarong covering legs, green and brown checkered sarong, sandals, full body, standing, white background, simple background, holding glass bottle, pouring liquid into funnel, looking down",
-      "negatif_tambah": ", hat, fedora, straw hat, cowboy hat, bandana, headband, headscarf, fat, obese, chubby, bare legs, thighs, knees, exposed legs, short sarong, skirt slit, shorts, mini skirt"
+      "seed": 777,
+      "prompt": "1man, solo, mature male, mustache, short hair, black hair, dark skin, brown skin, indonesian, white t-shirt, short sleeves, black pants, long pants, sandals, green towel on shoulder, full body, standing, white background, simple background, holding bottle, pouring, funnel, looking down",
+      "negatif_tambah": ", hat, cap, baseball cap, headwear, sitting, chair, sarong, skirt, fat, obese"
     },
     {
       "nama": "s3-menguap",
-      "seed": 1402,
-      "prompt": "1man, solo, mature male, indonesian, brown skin, slim build, short black hair, thin mustache, black songkok, black peci, flat black cap, plain white t-shirt, ankle-length sarong, long sarong covering legs, green and brown checkered sarong, sandals, full body, standing, white background, simple background, yawning, one hand covering mouth, other hand on back, sleepy, half-closed eyes",
-      "negatif_tambah": ", hat, fedora, straw hat, cowboy hat, bandana, headband, headscarf, fat, obese, chubby, bare legs, thighs, knees, exposed legs, short sarong, skirt slit, shorts, mini skirt"
+      "seed": 777,
+      "prompt": "1man, solo, mature male, mustache, short hair, black hair, dark skin, brown skin, indonesian, white t-shirt, short sleeves, black pants, long pants, sandals, green towel on shoulder, full body, standing, white background, simple background, arms up, stretching, yawning, closed eyes",
+      "negatif_tambah": ", hat, cap, baseball cap, headwear, sitting, chair, sarong, skirt, fat, obese"
     },
     {
       "nama": "s4-menunjuk",
-      "seed": 1402,
-      "prompt": "1man, solo, mature male, indonesian, brown skin, slim build, short black hair, thin mustache, black songkok, black peci, flat black cap, plain white t-shirt, ankle-length sarong, long sarong covering legs, green and brown checkered sarong, sandals, full body, standing, white background, simple background, pointing to side with one finger, explaining, open mouth, looking at viewer",
-      "negatif_tambah": ", hat, fedora, straw hat, cowboy hat, bandana, headband, headscarf, fat, obese, chubby, bare legs, thighs, knees, exposed legs, short sarong, skirt slit, shorts, mini skirt"
+      "seed": 777,
+      "prompt": "1man, solo, mature male, mustache, short hair, black hair, dark skin, brown skin, indonesian, white t-shirt, short sleeves, black pants, long pants, sandals, green towel on shoulder, full body, standing, white background, simple background, pointing to the side, index finger, looking at viewer, open mouth",
+      "negatif_tambah": ", hat, cap, baseball cap, headwear, sitting, chair, sarong, skirt, fat, obese"
     },
     {
       "nama": "s5-karung",
-      "seed": 1402,
-      "prompt": "1man, solo, mature male, indonesian, brown skin, slim build, short black hair, thin mustache, black songkok, black peci, flat black cap, plain white t-shirt, ankle-length sarong, long sarong covering legs, green and brown checkered sarong, sandals, full body, standing, white background, simple background, carrying rice sack on shoulder, walking, from side",
-      "negatif_tambah": ", hat, fedora, straw hat, cowboy hat, bandana, headband, headscarf, fat, obese, chubby, bare legs, thighs, knees, exposed legs, short sarong, skirt slit, shorts, mini skirt"
+      "seed": 777,
+      "prompt": "1man, solo, mature male, mustache, short hair, black hair, dark skin, brown skin, indonesian, white t-shirt, short sleeves, black pants, long pants, sandals, green towel on shoulder, full body, standing, white background, simple background, walking, from side, carrying sack, sack on shoulder, looking ahead",
+      "negatif_tambah": ", hat, cap, baseball cap, headwear, sitting, chair, sarong, skirt, fat, obese"
     },
     {
       "nama": "p1-pembeli",
