@@ -1,0 +1,35 @@
+name: Ambil thumbnail YouTube (sampul Reel)
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "ID video YouTube, dipisah koma"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  ambil:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Unduh thumbnail
+        env:
+          IDS: ${{ inputs.ids }}
+        run: |
+          mkdir -p sampul
+          for id in $(echo "$IDS" | tr ',' ' '); do
+            case "$id" in *[!A-Za-z0-9_-]*) echo "ID tidak valid: $id"; exit 1;; esac
+            for jenis in oardefault maxresdefault hqdefault; do
+              if curl -sfL -o "sampul/$id-$jenis.jpg" "https://i.ytimg.com/vi/$id/$jenis.jpg"; then
+                echo "$id $jenis $(python3 -c "import struct,sys;d=open('sampul/$id-$jenis.jpg','rb').read();print(len(d))")"
+              fi
+            done
+          done
+          ls -la sampul
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sampul-yt
+          path: sampul/
+          retention-days: 3
