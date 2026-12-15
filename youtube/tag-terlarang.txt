@@ -1,0 +1,20 @@
+# Tag yang membuat unggah-youtube.py berhenti. Satu per baris, huruf besar/kecil tidak dibedakan.
+# Isinya: tag pancingan yang tidak menggambarkan video (dianggap spam oleh YouTube),
+# label anak-anak (channel ini bukan konten anak), dan nama channel lain.
+fyp
+foryou
+foryoupage
+fypシ
+xyzbca
+viral
+trending
+4k
+subscribe
+like and subscribe
+gratis subscriber
+anak-anak
+untuk anak
+kartun anak
+kids
+nursery rhymes
+teman dino

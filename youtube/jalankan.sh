@@ -1,0 +1,55 @@
+#!/usr/bin/env bash
+# Dipanggil oleh .github/workflows/youtube.yml. Nilai input dibaca dari variabel
+# lingkungan (bukan disisipkan ke skrip) supaya aman dari injeksi.
+set -euo pipefail
+ALAT="$(cd "$(dirname "$0")" && pwd)"
+PY=python3
+
+if [[ "$AKSI" == "daftar" ]]; then
+  read -r -a ids <<< "$VIDEO_ID"
+  exec $PY "$ALAT/youtube-daftar.py" "${ids[@]}"
+fi
+if [[ "$AKSI" == "jadikan-publik" ]]; then
+  read -r -a ids <<< "$VIDEO_ID"
+  [[ ${#ids[@]} -gt 0 ]] || { echo "BERHENTI: isi video_id"; exit 1; }
+  exec $PY "$ALAT/youtube-publik.py" "${ids[@]}"
+fi
+
+case "$CABANG" in
+  video-*|tmp-*) ;;
+  *) echo "BERHENTI: cabang harus branch sementara yang diawali video- atau tmp-"; exit 1 ;;
+esac
+read -r -a folders <<< "$FOLDER"
+[[ ${#folders[@]} -gt 0 ]] || { echo "BERHENTI: isi folder"; exit 1; }
+if [[ -n "$JADWAL" && ${#folders[@]} -gt 1 ]]; then
+  echo "BERHENTI: input jadwal hanya untuk satu folder; untuk batch tulis Jadwal: di info.md tiap video"; exit 1
+fi
+
+opsi=()
+[[ "$BUKAN_SHORTS" == "true" ]] && opsi+=(--bukan-shorts)
+case "$AKSI" in
+  coba)   opsi+=(--coba) ;;
+  privat) ;;
+  jadwal) if [[ -n "$JADWAL" ]]; then opsi+=(--jadwal "$JADWAL"); else opsi+=(--jadwal); fi ;;
+  publik) opsi+=(--publik) ;;
+  *) echo "BERHENTI: aksi $AKSI tidak dikenal"; exit 1 ;;
+esac
+
+# Cek semua folder dulu supaya batch tidak berhenti di tengah karena metadata salah.
+for f in "${folders[@]}"; do
+  [[ "$f" != *..* && "$f" != /* ]] || { echo "BERHENTI: folder $f tidak sah"; exit 1; }
+  echo "::group::Cek $f"
+  cek=(--coba)
+  [[ "$BUKAN_SHORTS" == "true" ]] && cek+=(--bukan-shorts)
+  [[ "$AKSI" == "jadwal" ]] && { if [[ -n "$JADWAL" ]]; then cek+=(--jadwal "$JADWAL"); else cek+=(--jadwal); fi; }
+  [[ "$AKSI" == "publik" ]] && cek+=(--publik)
+  $PY "$ALAT/unggah-youtube.py" "video/$f" "${cek[@]}"
+  echo "::endgroup::"
+done
+[[ "$AKSI" == "coba" ]] && exit 0
+
+for f in "${folders[@]}"; do
+  echo "::group::Unggah $f"
+  $PY "$ALAT/unggah-youtube.py" "video/$f" "${opsi[@]}"
+  echo "::endgroup::"
+done
