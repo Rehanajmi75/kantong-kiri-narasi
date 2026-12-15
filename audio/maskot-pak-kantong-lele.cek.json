@@ -1,0 +1,9 @@
+{
+ "audio": "audio/maskot-pak-kantong-lele.mp3",
+ "naskah": "naskah/maskot-pak-kantong-lele.txt",
+ "model": "medium",
+ "terdengar": "Halo, saya Pak Kantong. Tahu gak, lele itu kanibal. Yang besar bisa makan yang kecil. Makanya, umur 20 hari, pisahkan lele besar dan kecil ya.",
+ "masalah": [],
+ "lolos": true,
+ "percobaan": 3
+}
