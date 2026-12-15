@@ -2,7 +2,7 @@
   "model": "cagliostrolab/animagine-xl-4.0",
   "sampler": "euler_a",
   "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
-  "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, minimarket logo, brand name, english text, numbers, snow, mount fuji, cherry blossom, sakura, people, person, crowd, paper lantern, lanterns, japanese street, tokyo, multi-storey building, skyscraper, motorcycle showroom, sports bike, ornate dome, palace, cathedral, european architecture, istanbul, grand mosque, minaret cluster, castle",
+  "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, minimarket logo, brand name, english text, numbers, snow, mount fuji, cherry blossom, sakura, people, person, crowd, paper lantern, lanterns, japanese street, tokyo, multi-storey building, skyscraper, motorcycle showroom, sports bike, ornate dome, palace, cathedral, european architecture, istanbul, grand mosque, minaret cluster, castle, aerial view, bird's eye view, isometric, rooftops, fantasy village, wooden cottages",
   "lebar": 1344,
   "tinggi": 768,
   "langkah": 28,
@@ -31,7 +31,8 @@
     },
     {
       "nama": "b06-bensin",
-      "prompt": "no humans, scenery, beside a tiny Indonesian warung kelontong at night, a wooden roadside rack holding rows of glass liter bottles of yellow fuel, a plastic funnel, cracked concrete ground, single-story plastered houses, red clay tile roofs, corrugated zinc awnings, tangled electric cables on concrete poles, banana trees, open concrete gutter, warm light from the shop, empty ground in front"
+      "prompt": "no humans, scenery, eye-level street view, the front of a tiny Indonesian roadside warung kelontong at night, at the edge of an asphalt road, a small wooden shelf with rows of glass liter bottles filled with yellow fuel, a plastic funnel and a blue jerrycan beside it, glass display case lit by a warm bulb, single-storey plastered building with corrugated zinc awning, concrete electric pole with tangled cables, banana tree, wide empty roadside in the lower half",
+      "seed": 77
     },
     {
       "nama": "b07-denpasar-pagi",
