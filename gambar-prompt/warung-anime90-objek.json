@@ -17,7 +17,9 @@
     },
     {
       "nama": "o03-mi-instan",
-      "prompt": "a small stack of colorful instant noodle packs, plain packaging"
+      "prompt": "a small stack of five instant noodle packets in plain yellow, red and green plastic wrappers with simple noodle bowl pictures, no lettering, isolated object, plain white background, simple background, centered",
+      "negatif_tambah": ", text, letters, kanji, hiragana, chinese characters, logo, brand",
+      "seed": 31
     },
     {
       "nama": "o04-karung-beras",
@@ -38,7 +40,9 @@
     },
     {
       "nama": "o08-kipas",
-      "prompt": "one small blue electric desk fan, three-quarter view"
+      "prompt": "a small blue electric desk fan standing alone, isolated object, plain white background, simple background, centered, no table, no floor",
+      "negatif_tambah": ", table, desk, floor, shadow, surface",
+      "seed": 31
     },
     {
       "nama": "o09-kantong-plastik",
