@@ -14,6 +14,13 @@ if [[ "$AKSI" == "jadikan-publik" ]]; then
   [[ ${#ids[@]} -gt 0 ]] || { echo "BERHENTI: isi video_id"; exit 1; }
   exec $PY "$ALAT/youtube-publik.py" "${ids[@]}"
 fi
+if [[ "$AKSI" == "thumbnail" ]]; then
+  read -r -a ids <<< "$VIDEO_ID"
+  [[ ${#ids[@]} -gt 0 ]] || { echo "BERHENTI: isi video_id"; exit 1; }
+  dir="video/${FOLDER:-sampul}"
+  [[ "$FOLDER" != *..* && "$FOLDER" != /* ]] || { echo "BERHENTI: folder tidak sah"; exit 1; }
+  exec $PY "$ALAT/youtube-thumbnail.py" "$dir" "${ids[@]}"
+fi
 
 case "$CABANG" in
   video-*|tmp-*) ;;

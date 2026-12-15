@@ -8,7 +8,7 @@ on:
       aksi:
         description: "coba = cek metadata saja (tanpa kunci, tanpa persetujuan)"
         type: choice
-        options: [coba, privat, jadwal, publik, daftar, jadikan-publik]
+        options: [coba, privat, jadwal, publik, daftar, jadikan-publik, thumbnail]
         default: coba
       cabang:
         description: "Branch sementara berisi folder video (harus diawali video- atau tmp-)"
@@ -23,7 +23,7 @@ on:
         type: string
         default: ""
       video_id:
-        description: "Untuk daftar / jadikan-publik: id video dipisah spasi (daftar kosong = 10 terakhir)"
+        description: "Untuk daftar / jadikan-publik / thumbnail: id video dipisah spasi (daftar kosong = 10 terakhir)"
         type: string
         default: ""
       bukan_shorts:
@@ -83,7 +83,7 @@ jobs:
           ref: main
           path: alat
       - name: Ambil branch video
-        if: contains(fromJSON('["privat","jadwal","publik"]'), inputs.aksi)
+        if: contains(fromJSON('["privat","jadwal","publik","thumbnail"]'), inputs.aksi)
         uses: actions/checkout@v4
         with:
           ref: ${{ inputs.cabang }}
@@ -109,7 +109,7 @@ jobs:
           for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done
           exit 1
       - name: Hapus branch video
-        if: success() && inputs.hapus_cabang && contains(fromJSON('["privat","jadwal","publik"]'), inputs.aksi)
+        if: success() && inputs.hapus_cabang && contains(fromJSON('["privat","jadwal","publik","thumbnail"]'), inputs.aksi)
         working-directory: alat
         run: |
           case "$CABANG" in
