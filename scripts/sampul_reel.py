@@ -53,11 +53,11 @@ def buat_sampul(bg_path, judul, sub, keluar):
     atas, bawah = int(H * 0.60), int(H * 0.86)
     for y in range(atas - 120, bawah + 60):
         if y < atas:
-            a = int(225 * (y - (atas - 120)) / 120)
+            a = int(250 * (y - (atas - 120)) / 120)
         elif y > bawah:
-            a = int(225 * (1 - (y - bawah) / 60))
+            a = int(250 * (1 - (y - bawah) / 60))
         else:
-            a = 225
+            a = 250
         d.line([(0, y), (W, y)], fill=GELAP + (max(0, min(255, a)),))
     img = Image.alpha_composite(img.convert("RGBA"), lapis)
     d = ImageDraw.Draw(img)
