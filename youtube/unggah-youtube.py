@@ -184,6 +184,7 @@ def jalankan(a):
     print(f"privacyStatus: {hs.get('privacyStatus')}")
     print(f"publishAt    : {yt.ke_lokal(hs.get('publishAt'), a.zona)} WIB" if hs.get("publishAt") else "publishAt    : -")
     print(f"uploadStatus : {hs.get('uploadStatus')}")
+    pasang_thumbnail(akses, vid, folder)
     yt.catat(f"unggah-{aksi}", meta["snippet"]["title"], vid, url, hs.get("privacyStatus"),
              hs.get("publishAt"), hs.get("uploadStatus"), folder=a.folder.removeprefix("video/"))
     ringkas = os.environ.get("GITHUB_STEP_SUMMARY")
@@ -191,6 +192,26 @@ def jalankan(a):
         with open(ringkas, "a", encoding="utf-8") as f:
             f.write(f"- **{meta['snippet']['title']}**: {url} ({hs.get('privacyStatus')}, "
                     f"publishAt {yt.ke_lokal(hs.get('publishAt'))} WIB, {hs.get('uploadStatus')})\n")
+
+
+def pasang_thumbnail(akses, vid, folder):
+    """thumbnail.jpg / thumbnail.png di folder dipasang sebagai thumbnail. Gagal = peringatan saja
+    (thumbnail kustom butuh channel yang sudah verifikasi nomor HP)."""
+    for nama, jenis in (("thumbnail.jpg", "image/jpeg"), ("thumbnail.png", "image/png")):
+        jalur = os.path.join(folder, nama)
+        if not os.path.exists(jalur):
+            continue
+        with open(jalur, "rb") as f:
+            data = f.read()
+        url = f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}&uploadType=media"
+        req = urllib.request.Request(url, data=data, method="POST", headers={
+            "Authorization": f"Bearer {akses}", "Content-Type": jenis})
+        try:
+            with urllib.request.urlopen(req, timeout=120):
+                print(f"Thumbnail    : {nama} terpasang")
+        except urllib.error.HTTPError as e:
+            print(f"PERINGATAN: thumbnail tidak terpasang ({yt.pesan_galat(e)}); pasang manual di YouTube Studio")
+        return
 
 
 def unggah(akses, video, besar, meta):

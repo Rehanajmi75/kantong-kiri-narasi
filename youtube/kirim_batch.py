@@ -11,7 +11,11 @@ Langkahnya:
  3. Workflow youtube.yml dijalankan dengan aksi=coba (gratis, tanpa kunci) untuk cek ulang di runner.
  4. Mencetak URL raw tiap video (untuk vidIQ/Instagram) dan perintah aksi=jadwal.
     Perintah itu baru boleh dijalankan sesudah Raihan bilang ya untuk batch ini dengan judul tiap video
-    disebut; lalu run menunggu persetujuannya di GitHub. Skrip ini tidak pernah mengunggah ke YouTube.
+    disebut. Skrip ini tidak pernah mengunggah ke YouTube.
+
+Video panjang: tambah --bukan-shorts. Berkas di atas 90 MB dipotong jadi NAMA.mp4.part-000 dst
+(batas berkas GitHub 100 MB); jalankan.sh menyambungnya lagi di runner. --thumbnail NAMA GAMBAR
+menaruh thumbnail.jpg di folder item; unggah-youtube.py memasangnya sesudah video terunggah.
 """
 import argparse
 import json
@@ -27,6 +31,9 @@ REPO = "Rehanajmi75/kantong-kiri-narasi"
 ALAT = os.path.dirname(os.path.abspath(__file__))
 
 
+BATAS_GITHUB = 90 * 1024 * 1024
+
+
 def jalankan(cmd, **kw):
     return subprocess.run(cmd, check=True, text=True, **kw)
 
@@ -37,6 +44,9 @@ def main():
                    metavar=("NAMA", "VIDEO_MP4", "PAKET_MD", "JADWAL_WIB"))
     p.add_argument("--cabang", default=None, help="nama branch, bawaan video-yt-<YYYYMMDD-HHMM>")
     p.add_argument("--tanpa-coba-actions", action="store_true", help="jangan jalankan aksi=coba di Actions")
+    p.add_argument("--bukan-shorts", action="store_true", help="batch video panjang (16:9, lebih dari 3 menit)")
+    p.add_argument("--thumbnail", nargs=2, action="append", default=[], metavar=("NAMA", "GAMBAR"),
+                   help="thumbnail kustom untuk item NAMA (jpg/png, maks 2 MB)")
     a = p.parse_args()
 
     cabang = a.cabang or "video-yt-" + datetime.now().strftime("%Y%m%d-%H%M")
@@ -58,9 +68,28 @@ def main():
                 f.write("\n".join(isi) + "\n")
             print(f"== cek {nama}")
             cek = subprocess.run([sys.executable, os.path.join(ALAT, "unggah-youtube.py"), tujuan,
-                                  "--coba", "--jadwal"], stdout=subprocess.DEVNULL)
+                                  "--coba", "--jadwal"] + (["--bukan-shorts"] if a.bukan_shorts else []),
+                                 stdout=subprocess.DEVNULL)
             if cek.returncode:
                 sys.exit(f"BERHENTI: cek {nama} gagal (alasan di atas); batch tidak dikirim")
+            for tn, gambar in a.thumbnail:
+                if tn == nama:
+                    if os.path.getsize(gambar) > 2_000_000:
+                        sys.exit(f"BERHENTI: thumbnail {gambar} lebih dari 2 MB")
+                    shutil.copy2(gambar, os.path.join(tujuan, "thumbnail" + os.path.splitext(gambar)[1].lower()))
+            mp4 = os.path.join(tujuan, os.path.basename(video))
+            if os.path.getsize(mp4) > BATAS_GITHUB:  # GitHub menolak berkas > 100 MB; jalankan.sh menyambungnya lagi
+                with open(mp4, "rb") as f:
+                    k = 0
+                    while True:
+                        blok = f.read(BATAS_GITHUB)
+                        if not blok:
+                            break
+                        with open(f"{mp4}.part-{k:03d}", "wb") as o:
+                            o.write(blok)
+                        k += 1
+                os.remove(mp4)
+                print(f"   {os.path.basename(mp4)} dipotong jadi {k} bagian")
             folders.append(f"unggah/{nama}")
 
         g = ["git", "-C", kerja, "-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com"]
@@ -78,16 +107,19 @@ def main():
     if not a.tanpa_coba_actions:
         jalankan(["gh", "api", "-X", "POST", f"repos/{REPO}/actions/workflows/youtube.yml/dispatches",
                   "-f", "ref=main", "-f", "inputs[aksi]=coba", "-f", f"inputs[cabang]={cabang}",
-                  "-f", f"inputs[folder]={folder_str}"])
+                  "-f", f"inputs[folder]={folder_str}"] + (["-f", "inputs[bukan_shorts]=true"] if a.bukan_shorts else []))
         print("aksi=coba dijalankan di Actions (cek hasilnya di run terbaru youtube.yml).")
 
+    if a.bukan_shorts:
+        print("\n(Video panjang dipotong per 90 MB di branch; URL raw di bawah hanya berlaku untuk video yang tidak dipotong.)")
     print("\nURL raw tiap video (untuk vidiq_video_upload Instagram, sebelum unggah YouTube menghapus branch):")
     for (nama, video, _, _), fol in zip(a.item, folders):
         print(f"  {nama}: https://raw.githubusercontent.com/{REPO}/{sha}/{fol}/{os.path.basename(video)}")
     print("\nSESUDAH Raihan bilang ya untuk batch ini (judul tiap video disebut), jalankan:")
     print(json.dumps({"aksi": "jadwal", "cabang": cabang, "folder": folder_str, "hapus_cabang": True}))
     print(f"  gh api -X POST repos/{REPO}/actions/workflows/youtube.yml/dispatches -f ref=main "
-          f"-f 'inputs[aksi]=jadwal' -f 'inputs[cabang]={cabang}' -f 'inputs[folder]={folder_str}'")
+          f"-f 'inputs[aksi]=jadwal' -f 'inputs[cabang]={cabang}' -f 'inputs[folder]={folder_str}'"
+          + (" -f 'inputs[bukan_shorts]=true'" if a.bukan_shorts else ""))
     print("Lalu Raihan menyetujui run itu di GitHub (Review deployments).")
 
 

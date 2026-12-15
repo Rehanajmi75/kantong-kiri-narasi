@@ -35,6 +35,21 @@ case "$AKSI" in
   *) echo "BERHENTI: aksi $AKSI tidak dikenal"; exit 1 ;;
 esac
 
+# Video besar (>100 MB, batas berkas GitHub) dikirim sebagai potongan NAMA.mp4.part-000, -001, ...
+# Sambung lagi jadi satu .mp4 sebelum dicek.
+for f in "${folders[@]}"; do
+  [[ "$f" != *..* && "$f" != /* ]] || { echo "BERHENTI: folder $f tidak sah"; exit 1; }
+  shopt -s nullglob
+  potongan=("video/$f"/*.mp4.part-*)
+  shopt -u nullglob
+  if [[ ${#potongan[@]} -gt 0 ]]; then
+    utuh="${potongan[0]%.part-*}"
+    cat "${potongan[@]}" > "$utuh"
+    rm -f "${potongan[@]}"
+    echo "Potongan disambung: $(basename "$utuh") ($(stat -c %s "$utuh") byte)"
+  fi
+done
+
 # Cek semua folder dulu supaya batch tidak berhenti di tengah karena metadata salah.
 for f in "${folders[@]}"; do
   [[ "$f" != *..* && "$f" != /* ]] || { echo "BERHENTI: folder $f tidak sah"; exit 1; }
