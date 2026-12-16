@@ -1,0 +1,14 @@
+{
+ "audio": "audio/short-15-kompos-keranjang.mp3",
+ "naskah": "naskah/short-15-kompos-keranjang.txt",
+ "model": "medium",
+ "terdengar": "Keranjang belanja ini bisa menampung sisa dapur mu sampai 3 bulan dan hasilnya jadi kompos, namanya metode Takakura. Siapkan keranjang yang ada lubangnya. Kalau lubangnya besar, lapisi dengan kardus atau kain. Isi 60% dengan media dari dedak dan sekam, perbandingan 1-1, yang sudah di-fermentasi sekitar seminggu. Cincang sisa dapur kecil-kecil, karena potongan kecil lebih cepat terurai. Peras airnya, masukkan, lalu aduk sekali sehari supaya bakterinya dapat udara. Tutup dengan koran dan kain, lalu pasang tutup keranjangnya supaya serangga nggak masuk. Sekitar 3 bulan keranjangnya penuh. Ambil sebagian komposnya, sisanya biarkan jadi media untuk putaran berikutnya. Kompos yang diambil, diamkan 2 minggu, lalu siap dipakai untuk tanaman. Sisa dapur mu biasanya dibuang ke mana? Cerita di komen. Follow kantong kiri buat ide bikin sendiri di rumah.",
+ "masalah": [
+  {
+   "naskah": "banding",
+   "terdengar": "sampai",
+   "detik": 2.96
+  }
+ ],
+ "lolos": false
+}
