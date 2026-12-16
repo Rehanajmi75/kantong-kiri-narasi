@@ -10,7 +10,7 @@ on:
         description: "Jumlah adegan"
         default: "4"
       jenis:
-        description: "gambar (SDXL) atau gerak (AnimateDiff)"
+        description: "gambar (SDXL), gerak (AnimateDiff) atau inpaint (SDXL hapus area)"
         default: "gambar"
       hanya:
         description: "Opsional: nomor adegan saja, dipisah koma (mis. 1,3) untuk mengulang yang gagal"
@@ -55,6 +55,8 @@ jobs:
         run: |
           if [ "${{ inputs.jenis }}" = gerak ]; then
             python scripts/gerak_gratis.py gambar-prompt/${{ inputs.set }}.json ${{ matrix.idx }}
+          elif [ "${{ inputs.jenis }}" = inpaint ]; then
+            python scripts/inpaint_gratis.py gambar-prompt/${{ inputs.set }}.json ${{ matrix.idx }}
           else
             python scripts/gambar_gratis.py gambar-prompt/${{ inputs.set }}.json ${{ matrix.idx }}
           fi

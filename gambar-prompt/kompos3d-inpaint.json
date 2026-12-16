@@ -1,0 +1,9 @@
+{"gaya": "stylized 3D animated movie render, warm golden morning sunlight, soft global illumination, shallow depth of field, highly detailed",
+ "negatif": "person, people, character, mascot, cartoon character, text, letters, words, logo, watermark, basket, deformed, lowres",
+ "langkah": 30, "cfg": 7.0,
+ "adegan": [
+  {"nama": "teras-bersih-1", "gambar": "gambar-input/kompos3d/contoh.png", "mask": "gambar-input/kompos3d/mask.png",
+   "prompt": "empty back terrace of a small Indonesian house, terracotta tiled floor, wooden roof eaves, green leafy trees, cream plaster wall, wooden door", "seed": 5},
+  {"nama": "teras-bersih-2", "gambar": "gambar-input/kompos3d/contoh.png", "mask": "gambar-input/kompos3d/mask.png",
+   "prompt": "empty back terrace of a small Indonesian house, terracotta tiled floor, wooden roof eaves, green leafy trees, cream plaster wall, wooden door", "seed": 17}
+ ]}

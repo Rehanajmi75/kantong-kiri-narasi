@@ -1,0 +1,9 @@
+{"gaya": "{adegan}, stylized 3D animated movie render, glossy toy-like materials, warm golden morning sunlight, soft global illumination, shallow depth of field, cozy, highly detailed",
+ "negatif": "person, people, character, animal, text, letters, words, logo, watermark, photo, realistic, deformed, lowres, blurry",
+ "lebar": 768, "tinggi": 1344, "langkah": 26, "cfg": 6.5, "seed": 41,
+ "adegan": [
+  {"nama": "01-teras-lebar", "prompt": "empty back terrace of a small Indonesian village house, terracotta tiled floor, potted red chilli plants, blue plastic water drum, wooden table, slippers by wooden door"},
+  {"nama": "02-meja-dapur", "prompt": "rustic wooden table on an Indonesian house terrace, wooden cutting board with knife, bowl of vegetable peels, potted basil, plants and wall behind"},
+  {"nama": "03-pot-cabai", "prompt": "big clay pot with a lush red chilli plant on a terracotta tiled terrace floor, small garden trowel, green garden behind, sun rays"},
+  {"nama": "04-sudut-karung", "prompt": "corner of an Indonesian house terrace, two burlap sacks of rice bran and rice husk, folded cardboard sheets, stack of old newspaper, watering can, plaster wall"}
+ ]}
