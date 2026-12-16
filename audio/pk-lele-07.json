@@ -1,0 +1,13 @@
+{
+ "voice": "re-v1",
+ "voice_id": "WI8nmY8OV5lA83q6ypNq",
+ "model_id": "eleven_v4",
+ "voice_settings": {
+  "stability": 1.0,
+  "similarity_boost": 0.8,
+  "speed": 1.2
+ },
+ "language_code": "id",
+ "dropped": [],
+ "chars": 95
+}
