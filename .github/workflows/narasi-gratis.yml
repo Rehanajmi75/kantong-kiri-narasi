@@ -47,8 +47,8 @@ jobs:
       - name: Pasang VoxCPM (CPU), Whisper dan ffmpeg
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install --index-url https://download.pytorch.org/whl/cpu torch torchaudio
-          pip install voxcpm soundfile faster-whisper
+          pip install --index-url https://download.pytorch.org/whl/cpu torch==2.15.0 torchaudio==2.11.1
+          pip install voxcpm==2.0.3 soundfile faster-whisper
       - name: Buat MP3 untuk satu naskah
         env:
           NASKAH: ${{ matrix.naskah }}
