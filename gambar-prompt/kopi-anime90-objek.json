@@ -15,7 +15,8 @@
   },
   {
    "nama": "o2-kopi-panas",
-   "prompt": "white background, simple background, no humans, a clear glass mug of hot black coffee with steam, on a small saucer, three-quarter view, single object, centered"
+   "prompt": "white background, simple background, no humans, a plain white ceramic mug filled with dark black coffee, wisps of steam, three-quarter view, single object, centered",
+   "seed": 911
   },
   {
    "nama": "o3-celengan",
