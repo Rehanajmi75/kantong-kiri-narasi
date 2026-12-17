@@ -175,7 +175,7 @@ def daftar_video(akses, ids):
     hasil = []
     for i in range(0, len(ids), 50):
         r = panggil("GET", f"{API}/videos", akses, params={
-            "part": "snippet,status,processingDetails,contentDetails",
+            "part": "snippet,status,processingDetails,contentDetails,statistics",
             "id": ",".join(ids[i:i + 50]),
         })
         hasil.extend(r.get("items", []))

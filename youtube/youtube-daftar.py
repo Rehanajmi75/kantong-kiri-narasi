@@ -36,6 +36,9 @@ def main():
                   f"{yt.ke_lokal(st.get('publishAt'))} WIB  uploadStatus={st.get('uploadStatus')}"
                   f"  processed={pr.get('processingStatus', '-')}  durasi={v.get('contentDetails', {}).get('duration')}"
                   + (f"  alasan={alasan}" if alasan else ""))
+            sx = v.get("statistics", {})
+            print(f"    views={sx.get('viewCount', '-')}  likes={sx.get('likeCount', '-')}"
+                  f"  komentar={sx.get('commentCount', '-')}  publishedAt={yt.ke_lokal(v['snippet'].get('publishedAt'))} WIB")
     except yt.Gagal as e:
         yt.berhenti(str(e))
 
