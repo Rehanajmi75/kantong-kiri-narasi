@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 317,
+ "adegan": [
+  {
+   "nama": "01-kedai",
+   "prompt": "no humans, interior of a small modern Indonesian coffee kiosk in the morning, a wooden counter with an espresso machine, stacks of clear plastic cups, jars of palm sugar syrup, a small glass fridge with milk bottles, potted plants, warm morning light, wide empty floor in front"
+  },
+  {
+   "nama": "02-kantor",
+   "prompt": "no humans, interior of a small Indonesian office in the morning, a desk with a laptop, a clear plastic cup of iced milk coffee with a straw, scattered paper, a window with city view, soft morning light, wide empty floor in front"
+  },
+  {
+   "nama": "03-dapur",
+   "prompt": "no humans, interior of a simple Indonesian home kitchen in the morning, a wooden table with a kettle, a glass jar of ground coffee, a can of sweetened condensed milk, a glass mug, a small gas stove, window light, wide empty floor in front"
+  },
+  {
+   "nama": "04-jalan",
+   "prompt": "no humans, scenery, a busy Indonesian city street in the morning, small shophouses, a row of parked motorcycles, electric poles with tangled cables, warm sunrise light, wide empty road in front"
+  },
+  {
+   "nama": "05-meja",
+   "prompt": "no humans, close medium shot of a wooden desk at home, a ceramic piggy bank, a glass jar half full of coins, a small notebook and pen, a mug of coffee, warm lamp light"
+  },
+  {
+   "nama": "06-teras",
+   "prompt": "no humans, scenery, the front porch of a small Indonesian house in the morning, a small wooden bench and a low table, potted plants, a parked motorcycle, warm sunlight, wide empty floor in front"
+  }
+ ]
+}

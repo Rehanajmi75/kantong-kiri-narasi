@@ -1,0 +1,43 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background, child, teenager, shirtless, underwear, boxers, close-up, portrait, upper body, cropped, multiple views",
+ "lebar": 832,
+ "tinggi": 1216,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 419,
+ "adegan": [
+  {
+   "nama": "t1-es-kopi",
+   "seed": 419,
+   "prompt": "1boy, solo, adult male, young office worker, indonesian, brown skin, short black hair, light blue collared shirt with rolled sleeves, black trousers, black shoes, full body, standing, white background, simple background, holding a clear plastic cup of iced milk coffee with a straw, looking at viewer, smile"
+  },
+  {
+   "nama": "t2-mikir",
+   "seed": 419,
+   "prompt": "1boy, solo, adult male, young office worker, indonesian, brown skin, short black hair, light blue collared shirt with rolled sleeves, black trousers, black shoes, full body, standing, white background, simple background, hand on own chin, thinking, looking up"
+  },
+  {
+   "nama": "t3-seduh",
+   "seed": 419,
+   "prompt": "1boy, solo, adult male, young office worker, indonesian, brown skin, short black hair, light blue collared shirt with rolled sleeves, black trousers, black shoes, full body, standing, white background, simple background, holding a glass mug of hot coffee with both hands, gentle steam, looking down, calm smile"
+  },
+  {
+   "nama": "t4-tunjuk",
+   "seed": 419,
+   "prompt": "1boy, solo, adult male, young office worker, indonesian, brown skin, short black hair, light blue collared shirt with rolled sleeves, black trousers, black shoes, full body, standing, white background, simple background, pointing to the side with index finger, explaining, looking at viewer"
+  },
+  {
+   "nama": "t5-kaget",
+   "seed": 419,
+   "prompt": "1boy, solo, adult male, young office worker, indonesian, brown skin, short black hair, light blue collared shirt with rolled sleeves, black trousers, black shoes, full body, standing, white background, simple background, surprised, wide eyes, open mouth, both hands raised"
+  },
+  {
+   "nama": "t6-lambai",
+   "seed": 419,
+   "prompt": "1boy, solo, adult male, young office worker, indonesian, brown skin, short black hair, light blue collared shirt with rolled sleeves, black trousers, black shoes, full body, standing, white background, simple background, waving, hand up, looking at viewer, smile"
+  }
+ ]
+}

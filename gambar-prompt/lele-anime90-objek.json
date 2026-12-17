@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background",
+ "lebar": 1024,
+ "tinggi": 1024,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 563,
+ "adegan": [
+  {
+   "nama": "o1-terpal",
+   "prompt": "white background, simple background, no humans, a neatly folded blue plastic tarpaulin sheet, three-quarter view, single object, centered"
+  },
+  {
+   "nama": "o2-batako",
+   "prompt": "white background, simple background, no humans, a small stack of grey concrete building blocks, three-quarter view, single object, centered"
+  },
+  {
+   "nama": "o3-ember",
+   "prompt": "white background, simple background, no humans, a black plastic bucket full of water with many tiny catfish fingerlings, three-quarter top view, single object, centered"
+  },
+  {
+   "nama": "o4-pakan",
+   "prompt": "white background, simple background, no humans, a small woven sack of brown fish feed pellets with a plastic scoop, three-quarter view, single object, centered"
+  },
+  {
+   "nama": "o5-lele",
+   "prompt": "white background, simple background, no humans, one grey catfish with long whiskers, side view, single object, centered"
+  },
+  {
+   "nama": "o6-jaring",
+   "prompt": "white background, simple background, no humans, a fishing scoop net with a long bamboo handle, side view, single object, centered"
+  }
+ ]
+}

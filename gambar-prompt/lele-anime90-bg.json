@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 733,
+ "adegan": [
+  {
+   "nama": "01-halaman",
+   "prompt": "no humans, scenery, a small backyard of an Indonesian village house, bare ground with an empty space, a banana tree, a low brick wall, a stack of concrete blocks, warm morning sunlight, wide empty ground in front"
+  },
+  {
+   "nama": "02-rangka",
+   "prompt": "no humans, scenery, a backyard with a rectangular frame of stacked grey concrete blocks on the ground, an empty frame ready for a pond, a folded blue tarpaulin beside it, a bucket, warm sunlight"
+  },
+  {
+   "nama": "03-kolam",
+   "prompt": "no humans, scenery, a backyard with a rectangular fish pond made of blue tarpaulin on a concrete block frame, filled with green water, a bamboo pole, banana leaves, warm sunlight, wide empty ground in front"
+  },
+  {
+   "nama": "04-air",
+   "prompt": "no humans, close medium shot looking into a blue tarpaulin fish pond, greenish water with floating fish feed pellets, small ripples, leaves, soft sunlight"
+  },
+  {
+   "nama": "05-malam",
+   "prompt": "no humans, scenery, a backyard fish pond made of blue tarpaulin at night, a single bare bulb on a bamboo pole, dark trees, fireflies, moonlight, wide empty ground in front"
+  },
+  {
+   "nama": "06-panen",
+   "prompt": "no humans, scenery, two blue tarpaulin fish ponds side by side in a backyard, a big plastic basin and a fishing scoop net beside them, warm late afternoon light, wide empty ground in front"
+  }
+ ]
+}
