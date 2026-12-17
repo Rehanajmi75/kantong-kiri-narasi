@@ -2,7 +2,7 @@
  "audio": "audio/short-14-uang-merah-vs-uang-putih.mp3",
  "naskah": "naskah/short-14-uang-merah-vs-uang-putih.txt",
  "model": "large-v3",
- "terdengar": "Tahun 1946, pegang uang yang salah bisa bikin kamu dituduh mata-mata. Waktu itu ada dua uang yang saling perang. 6 Maret, Belanda lewat Nika mengedarkan uang yang warnanya merah. Orang menyebutnya uang merah. Republik membalas. Malam 29 Oktober, Bung Hatta mengumumkan uang baru lewat siaran radio dari Yogyakarta. Besoknya, Oyang Republik Indonesia resmi berlaku. Koran Belanda menyebutnya uang putih. Di Jawa dan Madura, 1 rupiah ori ditukar 50 rupiah uang Jepang. Sebelumnya, mesin cetaknya sempat jalan dari jam 7 pagi sampai jam 10 malam. Lalu, diam-diam dipindah ke Yogyakarta, Solo, Malang, dan Ponorogo. Nika memalsukan uang Republik supaya nilainya jatuh. Pemegang uang merah bisa dituduh mata-mata Nika. Duel ini baru selesai setelah konferensi meja bundar tahun 1916. Kalau kamu hidup tahun itu, simpan yang mana? A. Uang merah. B. Uang putih.",
+ "terdengar": "Tahun 1946, pegang uang yang salah bisa bikin kamu dituduh mata-mata. Waktu itu ada dua uang yang saling perang. 6 Maret, Belanda lewat Nika mengedarkan uang yang warnanya merah. Orang menyebutnya uang merah. Republik membalas. Malam 29 Oktober, Bung Hatta mengumumkan uang baru lewat siaran radio dari Yogyakarta. Besoknya, uang Republik Indonesia resmi berlaku. Koran Belanda menyebutnya uang putih. Di Jawa dan Madura, 1 rupiah ori ditukar 50 rupiah uang Jepang. Sebelumnya, mesin cetaknya sempat jalan dari jam 7 pagi sampai jam 10 malam. Lalu diam-diam dipindah ke Yogyakarta, Solo, Malang, dan Ponorogo. Nika memalsukan uang Republik supaya nilainya jatuh. Pemegang uang merah bisa dituduh mata-mata Nika. Duel ini baru selesai setelah konferensi meja bundar tahun 1916. Kalau kamu hidup tahun itu, simpan yang mana? A. Uang merah. B. Uang putih. Jawab di komen.",
  "masalah": [
   {
    "naskah": "nica",
@@ -11,8 +11,8 @@
   },
   {
    "naskah": "oeang",
-   "terdengar": "oyang",
-   "detik": 24.8
+   "terdengar": "uang",
+   "detik": 2.88
   },
   {
    "naskah": "nica",
@@ -23,11 +23,6 @@
    "naskah": "nica",
    "terdengar": "nika",
    "detik": 11.06
-  },
-  {
-   "naskah": "jawab di komen",
-   "terdengar": "",
-   "detik": null
   }
  ],
  "lolos": false
