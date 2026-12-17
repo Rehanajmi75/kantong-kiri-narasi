@@ -87,6 +87,7 @@ GitHub > **Actions > YouTube Kantong Kiri > Run workflow**, pilih `aksi`:
 | `publik` | Unggah langsung publik | Ya |
 | `daftar` | Cek status video | Ya |
 | `jadikan-publik` | Ubah video privat jadi publik | Ya |
+| `jadikan-privat` | Jadikan privat dan batalkan jadwal tayang (video tidak dihapus) | Ya |
 
 Satu run bisa berisi satu batch (beberapa folder). Semua folder dicek dulu; kalau satu salah, tidak ada yang diunggah.
 Sesudah semua berhasil, branch video dihapus dan `status-unggahan.md` diperbarui di `main`.

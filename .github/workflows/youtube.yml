@@ -8,7 +8,7 @@ on:
       aksi:
         description: "coba = cek metadata saja (tanpa kunci, tanpa persetujuan)"
         type: choice
-        options: [coba, privat, jadwal, publik, daftar, jadikan-publik, thumbnail]
+        options: [coba, privat, jadwal, publik, daftar, jadikan-publik, jadikan-privat, thumbnail]
         default: coba
       cabang:
         description: "Branch sementara berisi folder video (harus diawali video- atau tmp-)"
@@ -23,7 +23,7 @@ on:
         type: string
         default: ""
       video_id:
-        description: "Untuk daftar / jadikan-publik / thumbnail: id video dipisah spasi (daftar kosong = 10 terakhir)"
+        description: "Untuk daftar / jadikan-publik / jadikan-privat / thumbnail: id video dipisah spasi (daftar kosong = 10 terakhir)"
         type: string
         default: ""
       bukan_shorts:
