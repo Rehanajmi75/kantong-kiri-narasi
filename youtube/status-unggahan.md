@@ -12,3 +12,15 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-17 14:17 | unggah-jadwal | Cara Bikin Kompos Keranjang dari Sisa Dapur #shorts | erUC75ntWK4 | https://youtube.com/shorts/erUC75ntWK4 | private | 2026-12-18 12:00 | processed |
 | 2026-12-17 14:17 | jadikan-privat | Cara Bikin Kompos Keranjang dari Sisa Dapur #shorts | cc4e3IYMNWI | https://youtube.com/shorts/cc4e3IYMNWI | private | - | processed |
 | 2026-12-17 20:44 | unggah-jadwal | Uang Merah vs Uang Putih: Perang Uang 1946 #shorts | 8Z-ZbVAq3sE | https://youtube.com/shorts/8Z-ZbVAq3sE | private | 2026-12-18 18:00 | processed |
+| 2026-12-17 20:44 | jadikan-privat | Hell Let Loose [ Menunggu Ngabuburieut ] #gaming #rehanajmi | eMEvYK8RUVY | https://www.youtube.com/watch?v=eMEvYK8RUVY | private | - | uploaded |
+| 2026-12-17 20:44 | jadikan-privat | ROBLOX CDID (RUSH/TERIOS) CAR MEET | 9t52cl17rEg | https://www.youtube.com/watch?v=9t52cl17rEg | private | - | processed |
+| 2026-12-17 20:44 | jadikan-privat | Live Stream Rave Infame | swF8Hz3601I | https://www.youtube.com/watch?v=swF8Hz3601I | private | - | uploaded |
+| 2026-12-17 20:44 | jadikan-privat | Tyler, the Creator at Coachella: Childish Gambino, A$AP Rocky & More Best Moments | 1l-6wEVbMQ0 | https://www.youtube.com/watch?v=1l-6wEVbMQ0 | private | - | processed |
+| 2026-12-17 20:44 | jadikan-privat | How to talk about STIs with a new partner | 96lS4JSgv00 | https://www.youtube.com/watch?v=96lS4JSgv00 | private | - | processed |
+| 2026-12-17 20:44 | jadikan-privat | Call of Duty Mobile - Mencoba peruntungan di class veteran | LoYzHn0Wldw | https://www.youtube.com/watch?v=LoYzHn0Wldw | private | - | processed |
+| 2026-12-17 20:44 | jadikan-privat | Shadows of Death Mobile Live Stream | XQwH1du6Erk | https://www.youtube.com/watch?v=XQwH1du6Erk | private | - | processed |
+| 2026-12-17 20:44 | jadikan-privat | Rave Infame Live Stream | 4bfVWKuh9-U | https://www.youtube.com/watch?v=4bfVWKuh9-U | private | - | uploaded |
+| 2026-12-17 20:44 | jadikan-privat | Up Rising - Pacific Rim 2 trailer #1 | WKhYOSU9EBI | https://www.youtube.com/watch?v=WKhYOSU9EBI | private | - | processed |
+| 2026-12-17 20:44 | jadikan-privat | Avengers :  Infinity War + Guardians of the galaxy | X0ALbMyMcjg | https://www.youtube.com/watch?v=X0ALbMyMcjg | private | - | processed |
+| 2026-12-17 20:44 | jadikan-privat | Mobile Legends | xZ1U-IERigo | https://www.youtube.com/watch?v=xZ1U-IERigo | private | - | uploaded |
+| 2026-12-17 20:44 | jadikan-privat | Mobile Legends | ABYKGhHZKxo | https://www.youtube.com/watch?v=ABYKGhHZKxo | private | - | uploaded |
