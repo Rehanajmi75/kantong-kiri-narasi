@@ -18,7 +18,19 @@ def main():
     p.add_argument("--terakhir", type=int, default=10)
     a = p.parse_args()
     try:
-        ids = a.id or yt.id_terakhir(a.terakhir)
+        if a.id == ["semua"]:
+            akses = yt.access_token()
+            ids, tok = [], None
+            while True:
+                q = {"part": "contentDetails", "playlistId": "UU9-hY57NOQcREweXsoeJDCQ", "maxResults": 50}
+                if tok:
+                    q["pageToken"] = tok
+                r = yt.panggil("GET", f"{yt.API}/playlistItems", akses, params=q)
+                ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
+                tok = r.get("nextPageToken")
+                if not tok:
+                    break
+        ids = ids if a.id == ["semua"] else (a.id or yt.id_terakhir(a.terakhir))
         if not ids:
             yt.berhenti("tidak ada id video. Beri id, atau unggah dulu supaya tercatat.")
         akses = yt.access_token()
