@@ -10,3 +10,4 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-16 21:14 | unggah-jadwal | Siapa Bilang Warung Madura Sepi? Ini Hitungan Omzet Aslinya! | BYykpB1TmMQ | https://www.youtube.com/watch?v=BYykpB1TmMQ | private | 2026-12-19 19:00 | processed |
 | 2026-12-16 21:16 | unggah-jadwal | Omzet Warung Madura 150 Juta Sebulan, Untungnya Berapa? #shorts | P_0SWKApRl0 | https://youtube.com/shorts/P_0SWKApRl0 | private | 2026-12-21 18:00 | processed |
 | 2026-12-17 14:17 | unggah-jadwal | Cara Bikin Kompos Keranjang dari Sisa Dapur #shorts | erUC75ntWK4 | https://youtube.com/shorts/erUC75ntWK4 | private | 2026-12-18 12:00 | processed |
+| 2026-12-17 14:17 | jadikan-privat | Cara Bikin Kompos Keranjang dari Sisa Dapur #shorts | cc4e3IYMNWI | https://youtube.com/shorts/cc4e3IYMNWI | private | - | processed |
