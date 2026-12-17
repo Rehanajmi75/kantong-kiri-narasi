@@ -1,0 +1,14 @@
+{
+ "audio": "audio/cek-14b.mp3",
+ "naskah": "naskah/cek-14b.txt",
+ "model": "large-v3",
+ "terdengar": "Kalau kamu hidup tahun itu, simpan yang mana? A. Uang merah B. Uang putih",
+ "masalah": [
+  {
+   "naskah": "jawab di komen",
+   "terdengar": "",
+   "detik": null
+  }
+ ],
+ "lolos": false
+}

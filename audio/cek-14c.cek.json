@@ -1,0 +1,19 @@
+{
+ "audio": "audio/cek-14c.mp3",
+ "naskah": "naskah/cek-14c.txt",
+ "model": "large-v3",
+ "terdengar": "Besoknya, Oyang Republik Indonesia resmi berlaku.",
+ "masalah": [
+  {
+   "naskah": "koran belanda menyebutnya uang putih",
+   "terdengar": "",
+   "detik": null
+  },
+  {
+   "naskah": "oeang",
+   "terdengar": "oyang",
+   "detik": 1.76
+  }
+ ],
+ "lolos": false
+}
