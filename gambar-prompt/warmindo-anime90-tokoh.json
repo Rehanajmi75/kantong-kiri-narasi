@@ -1,0 +1,43 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background, child, teenager, shirtless, underwear, boxers, close-up, portrait, upper body, cropped, multiple views",
+ "lebar": 832,
+ "tinggi": 1216,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 827,
+ "adegan": [
+  {
+   "nama": "t1-masak",
+   "seed": 827,
+   "prompt": "1boy, solo, adult male, indonesian, brown skin, short black hair, plain green t-shirt, black shorts, dark apron, sandals, full body, standing, white background, simple background, holding a small cooking pot with noodles, looking down, focused"
+  },
+  {
+   "nama": "t2-saji",
+   "seed": 827,
+   "prompt": "1boy, solo, adult male, indonesian, brown skin, short black hair, plain green t-shirt, black shorts, dark apron, sandals, full body, standing, white background, simple background, holding a bowl of instant noodles with a fried egg, presenting the bowl, looking at viewer, smile"
+  },
+  {
+   "nama": "t3-hitung",
+   "seed": 827,
+   "prompt": "1boy, solo, adult male, indonesian, brown skin, short black hair, plain green t-shirt, black shorts, dark apron, sandals, full body, standing, white background, simple background, holding banknotes, counting money, looking down"
+  },
+  {
+   "nama": "t4-tunjuk",
+   "seed": 827,
+   "prompt": "1boy, solo, adult male, indonesian, brown skin, short black hair, plain green t-shirt, black shorts, dark apron, sandals, full body, standing, white background, simple background, pointing up, index finger raised, looking at viewer, smile"
+  },
+  {
+   "nama": "t5-jempol",
+   "seed": 827,
+   "prompt": "1boy, solo, adult male, indonesian, brown skin, short black hair, plain green t-shirt, black shorts, dark apron, sandals, full body, standing, white background, simple background, thumbs up, looking at viewer, grin"
+  },
+  {
+   "nama": "t6-lambai",
+   "seed": 827,
+   "prompt": "1boy, solo, adult male, indonesian, brown skin, short black hair, plain green t-shirt, black shorts, dark apron, sandals, full body, standing, white background, simple background, waving, hand up, looking at viewer, smile"
+  }
+ ]
+}

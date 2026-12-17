@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 241,
+ "adegan": [
+  {
+   "nama": "01-warung",
+   "prompt": "no humans, interior of a small Indonesian roadside noodle stall at night, a long wooden counter with plastic stools, a two-burner gas stove with dented aluminium pots, a rack of colorful instant noodle packets, trays of eggs, hanging bunches of coffee sachets, warm yellow lamp light, wide empty floor in front"
+  },
+  {
+   "nama": "02-depan",
+   "prompt": "no humans, scenery, the front of a small Indonesian corner food stall at night near student boarding houses, open front with a tarp awning, plastic stools outside, parked small motorcycles, warm light spilling onto the street, wide empty pavement in the lower half"
+  },
+  {
+   "nama": "03-kompor",
+   "prompt": "no humans, close medium shot of a small stall kitchen counter, a gas stove with a pot of boiling water and a small frying pan with a fried egg, a plate of chopped cabbage and green mustard leaves, eggs in a tray, steam, warm lamp light"
+  },
+  {
+   "nama": "04-belakang",
+   "prompt": "no humans, interior, a cramped back kitchen of a small Indonesian food stall, a green gas cylinder under the stove, a water jerrycan, a plastic tub of dishes, an electric meter on the wall, crates of bottled tea, bare bulb light"
+  },
+  {
+   "nama": "05-jalan",
+   "prompt": "no humans, scenery, a narrow Indonesian street lined with small shophouses and kiosks for rent, roll-up shutter doors, electric poles with tangled cables, late afternoon light, wide empty road in front"
+  },
+  {
+   "nama": "06-malam",
+   "prompt": "no humans, scenery, a long Indonesian street at night in Yogyakarta with many small lit food stalls in a row, tarp awnings, motorcycles parked, warm glowing lights stretching into the distance, wide empty sidewalk in front"
+  }
+ ]
+}

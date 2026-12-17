@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background",
+ "lebar": 1024,
+ "tinggi": 1024,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 563,
+ "adegan": [
+  {
+   "nama": "o1-mangkok",
+   "prompt": "white background, simple background, no humans, a white ceramic bowl of Indonesian instant noodle soup with a fried egg on top, green mustard leaves and sliced chili, three-quarter top view, gentle steam, single object, centered"
+  },
+  {
+   "nama": "o2-goreng",
+   "prompt": "white background, simple background, no humans, a white plate of Indonesian fried instant noodles with a fried egg, fried shallots and sliced cucumber, three-quarter top view, single object, centered"
+  },
+  {
+   "nama": "o3-telur",
+   "prompt": "white background, simple background, no humans, a cardboard egg tray full of brown chicken eggs, three-quarter view, single object, centered"
+  },
+  {
+   "nama": "o4-gas",
+   "prompt": "white background, simple background, no humans, a small green 3 kg LPG gas cylinder, front view, single object, centered"
+  },
+  {
+   "nama": "o5-panci",
+   "prompt": "white background, simple background, no humans, a dented aluminium cooking pot with a long handle, side view, single object, centered"
+  },
+  {
+   "nama": "o6-kursi",
+   "prompt": "white background, simple background, no humans, a red plastic stool, three-quarter view, single object, centered"
+  }
+ ]
+}
