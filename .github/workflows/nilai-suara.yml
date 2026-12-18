@@ -1,0 +1,40 @@
+name: Nilai kualitas suara narasi
+
+on:
+  workflow_dispatch:
+    inputs:
+      files:
+        description: "MP3 yang dinilai, dipisah spasi"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: narasi
+  cancel-in-progress: false
+
+jobs:
+  nilai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pasang alat
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install praat-parselmouth numpy
+      - name: Nilai
+        run: python scripts/nilai_suara.py ${{ inputs.files }}
+      - name: Simpan hasil
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A '*.suara.json' 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Hasil nilai suara"
+          git pull --rebase origin main
+          git push
