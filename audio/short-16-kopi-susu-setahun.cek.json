@@ -1,0 +1,19 @@
+{
+ "audio": "audio/short-16-kopi-susu-setahun.mp3",
+ "naskah": "naskah/short-16-kopi-susu-setahun.txt",
+ "model": "medium",
+ "terdengar": "Kopi susu Rp25.000 ini setahun bisa jadi Rp6.6 juta. Begini hitungannya. Sebulan ada sekitar 22 hari kerja. Rp25.000 x 22 jadi Rp550.000 sebulan. Kali 12 bulan Rp6.600.000 rupiah. Cuma dari kopi. Itu belum termasuk ongkos kirim kalau kamu pesan lewat aplikasi. Bukan berarti gak boleh ngopi. Coba ganti 2 hari seminggu dengan kopi bikin sendiri. Itu sekitar 8 hari sebulan. Jadi Rp200.000 gak keluar ke kedai. Setahun Rp2.400.000. Tinggal dikurangi modal kopi di rumah. Hitungan ini contoh. Angkanya bisa kamu ganti dengan harga kopi mu sendiri. Lalu sisihkan selisihnya ke tabungan. Kamu tim A, beli kopi di kedai tiap hari? Atau tim B, seduh sendiri di rumah? Jawab di komen. Follow kantong kiri biar kantong mu gak bolong.",
+ "masalah": [
+  {
+   "naskah": "kali",
+   "terdengar": "rupiah x",
+   "detik": 18.42
+  },
+  {
+   "naskah": "nggak",
+   "terdengar": "rupiah gak",
+   "detik": 18.42
+  }
+ ],
+ "lolos": false
+}
