@@ -1,0 +1,26 @@
+{
+ "durasi": 52.95,
+ "hnr_db": 13.77,
+ "jitter_pct": 2.39,
+ "shimmer_pct": 11.33,
+ "f0_median": 119.1,
+ "f0_sd_st": 2.9,
+ "kata_per_mnt": 169.1,
+ "klip_pct": 0.0,
+ "lantai_db": -41.0,
+ "jeda_panjang": 0,
+ "vonis": "lolos",
+ "alasan": [],
+ "referensi": {
+  "durasi": 11.3,
+  "hnr_db": 11.7,
+  "jitter_pct": 2.68,
+  "shimmer_pct": 11.17,
+  "f0_median": 125.7,
+  "f0_sd_st": 3.88,
+  "kata_per_mnt": 156.2,
+  "klip_pct": 0.0,
+  "lantai_db": -55.3,
+  "jeda_panjang": 0
+ }
+}
