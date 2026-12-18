@@ -24,3 +24,6 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-17 20:44 | jadikan-privat | Avengers :  Infinity War + Guardians of the galaxy | X0ALbMyMcjg | https://www.youtube.com/watch?v=X0ALbMyMcjg | private | - | processed |
 | 2026-12-17 20:44 | jadikan-privat | Mobile Legends | xZ1U-IERigo | https://www.youtube.com/watch?v=xZ1U-IERigo | private | - | uploaded |
 | 2026-12-17 20:44 | jadikan-privat | Mobile Legends | ABYKGhHZKxo | https://www.youtube.com/watch?v=ABYKGhHZKxo | private | - | uploaded |
+| 2026-12-18 15:43 | unggah-jadwal | Untung Warmindo Sebulan Ternyata Segini #shorts | 7mWGpHJtbkw | https://youtube.com/shorts/7mWGpHJtbkw | private | 2026-12-19 12:00 | processed |
+| 2026-12-18 15:44 | unggah-jadwal | Modal Laundry Kiloan di Bawah Rp4 Juta, Isinya Apa? #shorts | VcrnHNzOeBk | https://youtube.com/shorts/VcrnHNzOeBk | private | 2026-12-19 18:00 | processed |
+| 2026-12-18 15:44 | unggah-jadwal | Cara Bikin Kolam Terpal Lele, Jangan Lewatkan Ini #shorts | kMOXLO-8dSk | https://youtube.com/shorts/kMOXLO-8dSk | private | 2026-12-20 12:00 | processed |
