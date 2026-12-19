@@ -28,3 +28,5 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-18 15:44 | unggah-jadwal | Modal Laundry Kiloan di Bawah Rp4 Juta, Isinya Apa? #shorts | VcrnHNzOeBk | https://youtube.com/shorts/VcrnHNzOeBk | private | 2026-12-19 18:00 | processed |
 | 2026-12-18 15:44 | unggah-jadwal | Cara Bikin Kolam Terpal Lele, Jangan Lewatkan Ini #shorts | kMOXLO-8dSk | https://youtube.com/shorts/kMOXLO-8dSk | private | 2026-12-20 12:00 | processed |
 | 2026-12-19 19:53 | unggah-jadwal | Kopi Susu Rp25 Ribu Tiap Hari = Rp6,6 Juta Setahun #shorts | 759X1wGI17o | https://youtube.com/shorts/759X1wGI17o | private | 2026-12-21 12:00 | processed |
+| 2026-12-19 19:54 | unggah-jadwal | Omzet Gorengan Sehari Bisa Rp2 Juta dari 1 Gerobak #shorts | v2nuJ9r2l8k | https://youtube.com/shorts/v2nuJ9r2l8k | private | 2026-12-22 12:00 | processed |
+| 2026-12-19 19:56 | unggah-jadwal | Penghasilan Ojol Sehari Ternyata Segini, 73% di Bawah Rp100 Ribu #shorts | _AlnPN2DvtA | https://youtube.com/shorts/_AlnPN2DvtA | private | 2026-12-22 18:00 | processed |
