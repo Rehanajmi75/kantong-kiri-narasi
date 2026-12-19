@@ -1,0 +1,15 @@
+{
+ "audio": "audio/short-20-penghasilan-ojol.mp3",
+ "naskah": "naskah/short-20-penghasilan-ojol.txt",
+ "model": "medium",
+ "terdengar": "73 persen driver ojol bawa pulang kurang dari 100 ribu sehari, angka ini dari survei Lembaga Reset Ideas. Mereka bertanya ke 531 driver di 13 provinsi, hasilnya 73,0 7 persen pendapatan bersihnya dibawah 100 ribu rupiah per hari, yang bisa bawa pulang 150 ribu atau lebih cuma 7,34 persen. Dibawah 100 ribu sehari berarti dibawah 2 juta 600 ribu sebulan, kalau kerja 26 hari. Bandingkan dengan upah minimum Jakarta tahun depan 6,1 juta. Sebelum sampai angka bersih itu, driver menanggung sendiri bensin, pulsa, servis dan sering cicilan motor. Jadi kalau ada driver lama nongkrong di pinggir jalan, bisa jadi dia lagi nunggu order yang nutup ongkos bensin. Kamu lebih sering kasih tip atau cukup bintang 5? Jawab di komen, follow kantong kiri buat hitungan gaji lainnya.",
+ "masalah": [
+  {
+   "naskah": "riset",
+   "terdengar": "reset",
+   "detik": 6.22
+  }
+ ],
+ "lolos": false,
+ "percobaan": 1
+}
