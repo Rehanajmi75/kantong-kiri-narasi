@@ -1,0 +1,28 @@
+{
+ "durasi": 52.77,
+ "hnr_db": 12.54,
+ "jitter_pct": 2.68,
+ "shimmer_pct": 11.67,
+ "f0_median": 113.2,
+ "f0_sd_st": 2.67,
+ "kata_per_mnt": 208.8,
+ "klip_pct": 0.0,
+ "lantai_db": -61.6,
+ "jeda_panjang": 0,
+ "vonis": "ragu",
+ "alasan": [
+  "datar seperti robot (variasi nada 2.67 vs asli 3.88 st)"
+ ],
+ "referensi": {
+  "durasi": 11.3,
+  "hnr_db": 11.7,
+  "jitter_pct": 2.68,
+  "shimmer_pct": 11.17,
+  "f0_median": 125.7,
+  "f0_sd_st": 3.88,
+  "kata_per_mnt": 156.2,
+  "klip_pct": 0.0,
+  "lantai_db": -55.3,
+  "jeda_panjang": 0
+ }
+}
