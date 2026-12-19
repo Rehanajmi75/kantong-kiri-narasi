@@ -2,7 +2,7 @@
  "model": "cagliostrolab/animagine-xl-4.0",
  "sampler": "euler_a",
  "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
- "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, paper lantern, japanese lantern, japanese street",
  "lebar": 768,
  "tinggi": 1344,
  "langkah": 28,
@@ -31,7 +31,7 @@
   },
   {
    "nama": "06-sore",
-   "prompt": "no humans, scenery, an Indonesian street food cart at dusk, a warm lamp hanging on the cart, glowing sky, quiet road, wide empty pavement in front"
+   "prompt": "no humans, scenery, a single Indonesian wooden fried snack cart with a glass display case parked on a quiet roadside at dusk, a bare bulb hanging on the cart, orange and purple sky, coconut trees and electric poles, wide empty pavement in front"
   }
  ]
 }
