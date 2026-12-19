@@ -2,7 +2,7 @@
  "model": "cagliostrolab/animagine-xl-4.0",
  "sampler": "euler_a",
  "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
- "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, katakana, neon sign, japanese street, tokyo, paper lantern",
  "lebar": 768,
  "tinggi": 1344,
  "langkah": 28,
@@ -31,7 +31,7 @@
   },
   {
    "nama": "06-malam",
-   "prompt": "no humans, scenery, an Indonesian city street at night with street lights and blurry traffic lights, a roadside food stall glowing, wide empty pavement in front"
+   "prompt": "no humans, scenery, an Indonesian roadside at night, a small warung kopi stall with a tarp awning and a bare bulb, plastic stools, a few parked small scooters, a street lamp, an electric pole with tangled cables, quiet road, wide empty pavement in front"
   }
  ]
 }
