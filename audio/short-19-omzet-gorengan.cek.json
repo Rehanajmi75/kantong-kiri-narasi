@@ -1,9 +1,8 @@
 {
  "audio": "audio/short-19-omzet-gorengan.mp3",
  "naskah": "naskah/short-19-omzet-gorengan.txt",
- "model": "medium",
- "terdengar": "2 juta rupiah sehari dari satu gerobak gorengan. Ini cerita Didin, 37 tahun, perantau dari Majalengka. Dia jualan gorengan di Condong Chatur, Sleman, Jogja. Mojok menulis omzet rata-ratanya sekitar 2 juta sehari dan saat Ramadhan bisa dua kali lipat. Tapi ingat, omzet itu uang masuk, bukan untung. Dari 2 juta itu masih ada minyak, tepung, sayur, tau, tempe, gas, dan gaji yang bantu menggoreng. Kalau satu gorengan 2000 rupiah, 2 juta itu berarti 1000 gorengan sehari. Bayangkan berapa kali wajahnya diangkat dan itu dari satu gerobak di pinggir jalan. Mojok juga menulis banyak penjual gorengan dari Jakarta sampai Jogja ternyata perantau dari Majalengka dan Indra Mayu. Kamu Tim A, Bakwan, atau Tim B tahu isi? Jawab di komen. Follow kantong kiri buat hitungan usaha lainnya.",
+ "model": "large-v3",
+ "terdengar": "2 juta rupiah sehari dari 1 gerobak gorengan. Ini cerita Didin, 37 tahun, perantau dari Majalengka. Dia jualan gorengan di Condong Catur, Sleman, Jogja. Mojok menulis omzet rata-ratanya sekitar 2 juta sehari, dan saat Ramadan bisa 2 kali lipat. Tapi ingat, omzet itu uang masuk, bukan untung. Dari 2 juta itu masih ada minyak, tepung, sayur, tau, tempe, gas, dan gaji yang bantu menggoreng. Kalau 1 gorengan 2 ribu rupiah, 2 juta itu berarti 1 ribu gorengan sehari. Bayangkan berapa kali wajannya diangkat, dan itu dari 1 gerobak di pinggir jalan. Mojok juga menulis banyak penjual gorengan dari Jakarta sampai Jogja ternyata perantau dari Majalengka dan Indramayu. Kamu tim A, Bakwan, atau tim B tau isi? Jawab di komen. Follow kantong kiri buat hitungan usaha lainnya.",
  "masalah": [],
- "lolos": true,
- "percobaan": 3
+ "lolos": true
 }
