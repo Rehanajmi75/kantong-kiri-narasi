@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 659,
+ "adegan": [
+  {
+   "nama": "01-pangkalan",
+   "prompt": "no humans, scenery, an Indonesian roadside waiting spot for motorcycle taxis under a big shady tree, a few parked small motorcycles with helmets on the seats, a small coffee stall, a plastic bench, afternoon light, wide empty pavement in the lower half"
+  },
+  {
+   "nama": "02-jalan",
+   "prompt": "no humans, scenery, a busy Jakarta street with traffic, motorcycles, a pedestrian bridge, tall buildings in hazy distance, golden hour light, wide empty road lane in front"
+  },
+  {
+   "nama": "03-pom",
+   "prompt": "no humans, scenery, an Indonesian petrol station with fuel pumps without logos, a roof canopy, a small motorcycle parked at the pump, afternoon light, wide empty floor in front"
+  },
+  {
+   "nama": "04-bengkel",
+   "prompt": "no humans, interior, a small Indonesian motorcycle repair shop, tires hanging on the wall, tools on a workbench, oil cans, a motorcycle on a stand, warm light, wide empty floor in front"
+  },
+  {
+   "nama": "05-kontrakan",
+   "prompt": "no humans, interior, a small simple rented room in Jakarta at night, a mattress on the floor, a fan, a calendar on the wall, a helmet on a hook, a phone charger, warm bulb light, wide empty floor in front"
+  },
+  {
+   "nama": "06-malam",
+   "prompt": "no humans, scenery, an Indonesian city street at night with street lights and blurry traffic lights, a roadside food stall glowing, wide empty pavement in front"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background, child, teenager, shirtless, underwear, boxers, close-up, portrait, upper body, cropped, multiple views",
+ "lebar": 832,
+ "tinggi": 1216,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 433,
+ "adegan": [
+  {
+   "nama": "t1-goreng",
+   "prompt": "1boy, solo, adult male, indonesian, brown skin, short black hair, plain maroon t-shirt, brown trousers, sandals, towel around neck, full body, standing, white background, simple background, holding a long wire strainer with fried fritters, looking down, focused",
+   "seed": 433
+  },
+  {
+   "nama": "t2-saji",
+   "prompt": "1boy, solo, adult male, indonesian, brown skin, short black hair, plain maroon t-shirt, brown trousers, sandals, towel around neck, full body, standing, white background, simple background, holding a brown paper bag of fried snacks, presenting it, looking at viewer, smile",
+   "seed": 433
+  },
+  {
+   "nama": "t3-hitung",
+   "prompt": "1boy, solo, adult male, indonesian, brown skin, short black hair, plain maroon t-shirt, brown trousers, sandals, towel around neck, full body, standing, white background, simple background, holding banknotes, counting money, looking down",
+   "seed": 433
+  },
+  {
+   "nama": "t4-tunjuk",
+   "prompt": "1boy, solo, adult male, indonesian, brown skin, short black hair, plain maroon t-shirt, brown trousers, sandals, towel around neck, full body, standing, white background, simple background, pointing up, index finger raised, looking at viewer, smile",
+   "seed": 433
+  },
+  {
+   "nama": "t5-capek",
+   "prompt": "1boy, solo, adult male, indonesian, brown skin, short black hair, plain maroon t-shirt, brown trousers, sandals, towel around neck, full body, standing, white background, simple background, wiping sweat from forehead with towel, tired smile",
+   "seed": 433
+  },
+  {
+   "nama": "t6-lambai",
+   "prompt": "1boy, solo, adult male, indonesian, brown skin, short black hair, plain maroon t-shirt, brown trousers, sandals, towel around neck, full body, standing, white background, simple background, waving, hand up, looking at viewer, smile",
+   "seed": 433
+  }
+ ]
+}

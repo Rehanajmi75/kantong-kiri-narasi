@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 317,
+ "adegan": [
+  {
+   "nama": "01-gerobak",
+   "prompt": "no humans, scenery, a small Indonesian street food cart for fried snacks on the side of a busy road in the afternoon, a glass display case on a wooden cart, a big black wok on a gas stove, a parked bicycle, trees, warm sunlight, wide empty pavement in the lower half"
+  },
+  {
+   "nama": "02-wajan",
+   "prompt": "no humans, close medium shot of a large black wok full of bubbling hot oil with golden fried fritters and tofu, a wire strainer, a gas stove flame, a tray of batter, steam and warm light"
+  },
+  {
+   "nama": "03-belanja",
+   "prompt": "no humans, interior, a simple Indonesian home kitchen table covered with sacks of flour, plastic jerrycans of cooking oil, cabbages, carrots, bean sprouts, blocks of tofu and tempeh on banana leaves, a green gas cylinder on the floor, morning light"
+  },
+  {
+   "nama": "04-etalase",
+   "prompt": "no humans, close medium shot of a glass display case on a street cart filled with piles of fried snacks, fritters, fried tofu, fried tempeh, fried bananas, paper bags, a small plastic cup of green chilies, warm sunlight"
+  },
+  {
+   "nama": "05-jalan",
+   "prompt": "no humans, scenery, a long Indonesian street near a university neighbourhood in Yogyakarta, small shops, motorcycles, several food carts along the roadside, late afternoon golden light, wide empty road in front"
+  },
+  {
+   "nama": "06-sore",
+   "prompt": "no humans, scenery, an Indonesian street food cart at dusk, a warm lamp hanging on the cart, glowing sky, quiet road, wide empty pavement in front"
+  }
+ ]
+}

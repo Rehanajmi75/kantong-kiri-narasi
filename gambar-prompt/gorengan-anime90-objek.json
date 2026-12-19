@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background",
+ "lebar": 1024,
+ "tinggi": 1024,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 571,
+ "adegan": [
+  {
+   "nama": "o1-bakwan",
+   "prompt": "white background, simple background, no humans, a small pile of golden Indonesian vegetable fritters with cabbage and carrot strands, three-quarter view, single object, centered"
+  },
+  {
+   "nama": "o2-tahu",
+   "prompt": "white background, simple background, no humans, a small pile of golden fried stuffed tofu with bean sprouts and carrot filling, three-quarter view, single object, centered"
+  },
+  {
+   "nama": "o3-wajan",
+   "prompt": "white background, simple background, no humans, a big black iron wok with bubbling oil and fried fritters, three-quarter view, single object, centered"
+  },
+  {
+   "nama": "o4-minyak",
+   "prompt": "white background, simple background, no humans, a plain clear plastic jerrycan of yellow cooking oil without label, single object, centered"
+  },
+  {
+   "nama": "o5-tepung",
+   "prompt": "white background, simple background, no humans, a plain white sack of flour tied with string, without label, single object, centered"
+  },
+  {
+   "nama": "o6-kantong",
+   "prompt": "white background, simple background, no humans, a brown paper bag filled with fried snacks and two green chilies, single object, centered"
+  }
+ ]
+}
