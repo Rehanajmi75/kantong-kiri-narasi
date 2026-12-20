@@ -1,0 +1,8 @@
+{"gaya": "stylized 3D animated movie render, warm sunlight rays, floating dust motes, depth of field, cozy lived-in Indonesian home, {adegan}, highly detailed",
+ "negatif": "person, people, character, animal, hands, text, letters, words, logo, brand name, watermark, photo, realistic, deformed, lowres, blurry, electric fan, fan, ceiling fan, air conditioner, empty room, plain background, flat lighting, minimalist, posters with text, calendar",
+ "lebar": 768, "tinggi": 1344, "langkah": 26, "cfg": 6.5, "seed": 2601,
+ "adegan": [
+  {"nama": "r1-ruang-tamu", "prompt": "living room interior, rattan sofa with batik cushions, wooden TV cabinet with an old television, framed family photos, round wall clock, potted monstera, woven mat, terracotta tiled floor, sheer curtains, open empty floor in the foreground"},
+  {"nama": "r2-pojok-jendela", "prompt": "corner of a living room by an open wooden window, wooden shelf with books and glass jars, potted plants, rattan chair, rolled prayer mat, sandals, terracotta tiled floor, curtains, open empty floor in the foreground"},
+  {"nama": "r3-meja-jendela", "prompt": "room with a sunny window, wooden cabinet with a vase of flowers, glass jars of crackers, potted plants, framed photos on a plaster wall, woven basket, terracotta tiled floor, open empty floor in the foreground"}
+ ]}
