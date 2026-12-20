@@ -1,0 +1,82 @@
+{
+ "model": "Wan2.2 TI2V-5B",
+ "ukuran": "704x1280",
+ "frame": 121,
+ "fps": 24,
+ "negatif": "text, letters, subtitles, watermark, logo, extra limbs, extra fingers, deformed hands, melting, flicker, morphing face, warped fan grille, blurry, static, frozen",
+ "catatan": "Draf. Belum dites di PC. Gambar awal di gambar-awal/.",
+ "klip": [
+  {
+   "id": "C01",
+   "dipakai": "0:00-0:04",
+   "gambar_awal": "gambar-awal/C01.png",
+   "prompt": "Stylized 3D animated movie shot. A cute round yellow egg-shaped cartoon mascot with a navy blue cap, big white eyes, thick brown eyebrows, a curly brown moustache, navy overalls with a brown belt, a red chest pocket with a gold coin, thin yellow arms with mitten hands and big red shoes, next to a white pedestal electric fan with a wire grille and blue blades. The mascot slowly drags one mitten hand across the dusty front grille of the pedestal fan, leaving a clean streak; a puff of grey dust drifts into the sunbeam; sheer curtains sway in the background. Slow push in. Cozy lived-in Indonesian home, warm golden sunlight rays with floating dust motes, gentle background motion, soft global illumination, smooth natural motion, no text, no speech."
+  },
+  {
+   "id": "C02",
+   "dipakai": "0:04-0:07.6",
+   "gambar_awal": "gambar-awal/C02.png",
+   "prompt": "Stylized 3D animated movie shot. A cute round yellow egg-shaped cartoon mascot with a navy blue cap, big white eyes, thick brown eyebrows, a curly brown moustache, navy overalls with a brown belt, a red chest pocket with a gold coin, thin yellow arms with mitten hands and big red shoes, next to a white pedestal electric fan with a wire grille and blue blades. The mascot looks at the camera, shrugs with both arms and raises his eyebrows at the dusty fan beside him; dust motes float in the light. Static front camera. Cozy lived-in Indonesian home, warm golden sunlight rays with floating dust motes, gentle background motion, soft global illumination, smooth natural motion, no text, no speech."
+  },
+  {
+   "id": "C03",
+   "dipakai": "0:07.6-0:12.6",
+   "gambar_awal": "gambar-awal/C03.png",
+   "prompt": "Stylized 3D animated movie shot. A cute round yellow egg-shaped cartoon mascot with a navy blue cap, big white eyes, thick brown eyebrows, a curly brown moustache, navy overalls with a brown belt, a red chest pocket with a gold coin, thin yellow arms with mitten hands and big red shoes, next to a white pedestal electric fan with a wire grille and blue blades. The mascot bends down and pulls the fan's black plug out of the power strip on the floor; the cable drops and swings a little; the fan stays still. Static camera, slight pan. Cozy lived-in Indonesian home, warm golden sunlight rays with floating dust motes, gentle background motion, soft global illumination, smooth natural motion, no text, no speech."
+  },
+  {
+   "id": "C04",
+   "dipakai": "0:12.6-0:16.7",
+   "gambar_awal": "gambar-awal/C04.png",
+   "prompt": "Stylized 3D animated movie shot. A cute round yellow egg-shaped cartoon mascot with a navy blue cap, big white eyes, thick brown eyebrows, a curly brown moustache, navy overalls with a brown belt, a red chest pocket with a gold coin, thin yellow arms with mitten hands and big red shoes, next to a white pedestal electric fan with a wire grille and blue blades. The mascot flips open the plastic clips on the rim of the front grille one by one and lifts the round grille away from the fan head. Short side tracking shot. Cozy lived-in Indonesian home, warm golden sunlight rays with floating dust motes, gentle background motion, soft global illumination, smooth natural motion, no text, no speech."
+  },
+  {
+   "id": "C05",
+   "dipakai": "0:16.7-0:21.3",
+   "gambar_awal": "gambar-awal/C05.png",
+   "prompt": "Stylized 3D animated movie shot. A cute round yellow egg-shaped cartoon mascot with a navy blue cap, big white eyes, thick brown eyebrows, a curly brown moustache, navy overalls with a brown belt, a red chest pocket with a gold coin, thin yellow arms with mitten hands and big red shoes, next to a white pedestal electric fan with a wire grille and blue blades. The mascot holds one dusty blade still with one hand and twists the blue center cap clockwise with the other hand until it comes off. Slow push in toward the cap. Cozy lived-in Indonesian home, warm golden sunlight rays with floating dust motes, gentle background motion, soft global illumination, smooth natural motion, no text, no speech."
+  },
+  {
+   "id": "C06",
+   "dipakai": "0:24.2-0:26.6",
+   "gambar_awal": "gambar-awal/C06.png",
+   "prompt": "Stylized 3D animated movie shot. A cute round yellow egg-shaped cartoon mascot with a navy blue cap, big white eyes, thick brown eyebrows, a curly brown moustache, navy overalls with a brown belt, a red chest pocket with a gold coin, thin yellow arms with mitten hands and big red shoes, next to a white pedestal electric fan with a wire grille and blue blades. The mascot pulls the dusty blue blade straight off the motor shaft and lowers it. Static medium shot. Cozy lived-in Indonesian home, warm golden sunlight rays with floating dust motes, gentle background motion, soft global illumination, smooth natural motion, no text, no speech."
+  },
+  {
+   "id": "C07",
+   "dipakai": "0:26.6-0:28.9",
+   "gambar_awal": "gambar-awal/C07.png",
+   "prompt": "Stylized 3D animated movie shot. A cute round yellow egg-shaped cartoon mascot with a navy blue cap, big white eyes, thick brown eyebrows, a curly brown moustache, navy overalls with a brown belt, a red chest pocket with a gold coin, thin yellow arms with mitten hands and big red shoes, next to a white pedestal electric fan with a wire grille and blue blades. The mascot unscrews the round plastic ring nut and lifts the rear grille off the motor. Static shot, camera tilts down slightly. Cozy lived-in Indonesian home, warm golden sunlight rays with floating dust motes, gentle background motion, soft global illumination, smooth natural motion, no text, no speech."
+  },
+  {
+   "id": "C08",
+   "dipakai": "0:28.9-0:35.2",
+   "gambar_awal": "gambar-awal/C08.png",
+   "prompt": "Stylized 3D animated movie shot. A cute round yellow egg-shaped cartoon mascot with a navy blue cap, big white eyes, thick brown eyebrows, a curly brown moustache, navy overalls with a brown belt, a red chest pocket with a gold coin, thin yellow arms with mitten hands and big red shoes, next to a white pedestal electric fan with a wire grille and blue blades. On the back terrace the mascot scrubs a fan blade and a grille in a blue basin of soapy foam; bubbles float up and pop; water splashes softly. Low angle, slow push in. Cozy lived-in Indonesian home, warm golden sunlight rays with floating dust motes, gentle background motion, soft global illumination, smooth natural motion, no text, no speech."
+  },
+  {
+   "id": "C09",
+   "dipakai": "0:35.2-0:40.2",
+   "gambar_awal": "gambar-awal/C09.png",
+   "prompt": "Stylized 3D animated movie shot. A cute round yellow egg-shaped cartoon mascot with a navy blue cap, big white eyes, thick brown eyebrows, a curly brown moustache, navy overalls with a brown belt, a red chest pocket with a gold coin, thin yellow arms with mitten hands and big red shoes, next to a white pedestal electric fan with a wire grille and blue blades. The mascot brushes dust off the dry motor housing on the table with an old toothbrush, then wipes it with a folded dry cloth; dust specks float in the sunlight. Slow push in. Cozy lived-in Indonesian home, warm golden sunlight rays with floating dust motes, gentle background motion, soft global illumination, smooth natural motion, no text, no speech."
+  },
+  {
+   "id": "C10",
+   "dipakai": "0:42.8-0:45.9",
+   "gambar_awal": "gambar-awal/C10.png",
+   "prompt": "Stylized 3D animated movie shot. A cute round yellow egg-shaped cartoon mascot with a navy blue cap, big white eyes, thick brown eyebrows, a curly brown moustache, navy overalls with a brown belt, a red chest pocket with a gold coin, thin yellow arms with mitten hands and big red shoes, next to a white pedestal electric fan with a wire grille and blue blades. Clean grilles and blades dry in bright sun on a towel; light shimmers on the plastic; the mascot looks at them and nods; banana leaves sway. Slow pan. Cozy lived-in Indonesian home, warm golden sunlight rays with floating dust motes, gentle background motion, soft global illumination, smooth natural motion, no text, no speech."
+  },
+  {
+   "id": "C11",
+   "dipakai": "0:45.9-0:51.4",
+   "gambar_awal": "gambar-awal/C11.png",
+   "prompt": "Stylized 3D animated movie shot. A cute round yellow egg-shaped cartoon mascot with a navy blue cap, big white eyes, thick brown eyebrows, a curly brown moustache, navy overalls with a brown belt, a red chest pocket with a gold coin, thin yellow arms with mitten hands and big red shoes, next to a white pedestal electric fan with a wire grille and blue blades. The mascot clicks the front grille back onto the clean fan and closes the clips; the clean blue blades start to spin. Slow pull out. Cozy lived-in Indonesian home, warm golden sunlight rays with floating dust motes, gentle background motion, soft global illumination, smooth natural motion, no text, no speech."
+  },
+  {
+   "id": "C12",
+   "dipakai": "0:51.4-0:58.1",
+   "gambar_awal": "gambar-awal/C12.png",
+   "prompt": "Stylized 3D animated movie shot. A cute round yellow egg-shaped cartoon mascot with a navy blue cap, big white eyes, thick brown eyebrows, a curly brown moustache, navy overalls with a brown belt, a red chest pocket with a gold coin, thin yellow arms with mitten hands and big red shoes, next to a white pedestal electric fan with a wire grille and blue blades. The mascot faces the camera and points at the spinning clean fan with a proud smile; his moustache flutters in the breeze; curtains billow. Slow pull out, front camera. Cozy lived-in Indonesian home, warm golden sunlight rays with floating dust motes, gentle background motion, soft global illumination, smooth natural motion, no text, no speech."
+  }
+ ]
+}

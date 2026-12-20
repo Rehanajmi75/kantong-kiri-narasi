@@ -1,0 +1,142 @@
+{
+ "1": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "wan2.2_ti2v_5B_fp16.safetensors",
+   "weight_dtype": "default"
+  }
+ },
+ "2": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+   "type": "wan",
+   "device": "default"
+  }
+ },
+ "3": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "wan2.2_vae.safetensors"
+  }
+ },
+ "4": {
+  "class_type": "ModelSamplingSD3",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "shift": 8.0
+  }
+ },
+ "5": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "clip": [
+    "2",
+    0
+   ],
+   "text": "Stylized 3D animated movie shot. A cute round yellow egg-shaped cartoon mascot with a navy blue cap, big white eyes, thick brown eyebrows, a curly brown moustache, navy overalls with a brown belt, a red chest pocket with a gold coin, thin yellow arms with mitten hands and big red shoes, next to a white pedestal electric fan with a wire grille and blue blades. The mascot slowly drags one mitten hand across the dusty front grille of the pedestal fan, leaving a clean streak; a puff of grey dust drifts into the sunbeam; sheer curtains sway in the background. Slow push in. Cozy lived-in Indonesian home, warm golden sunlight rays with floating dust motes, gentle background motion, soft global illumination, smooth natural motion, no text, no speech."
+  }
+ },
+ "6": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "clip": [
+    "2",
+    0
+   ],
+   "text": "text, letters, subtitles, watermark, logo, extra limbs, extra fingers, deformed hands, melting, flicker, morphing face, warped fan grille, blurry, static, frozen"
+  }
+ },
+ "7": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "C01.png"
+  }
+ },
+ "8": {
+  "class_type": "Wan22ImageToVideoLatent",
+  "inputs": {
+   "vae": [
+    "3",
+    0
+   ],
+   "width": 704,
+   "height": 1280,
+   "length": 121,
+   "batch_size": 1,
+   "start_image": [
+    "7",
+    0
+   ]
+  }
+ },
+ "9": {
+  "class_type": "KSampler",
+  "inputs": {
+   "model": [
+    "4",
+    0
+   ],
+   "positive": [
+    "5",
+    0
+   ],
+   "negative": [
+    "6",
+    0
+   ],
+   "latent_image": [
+    "8",
+    0
+   ],
+   "seed": 2501,
+   "steps": 20,
+   "cfg": 5.0,
+   "sampler_name": "uni_pc",
+   "scheduler": "simple",
+   "denoise": 1.0
+  }
+ },
+ "10": {
+  "class_type": "VAEDecodeTiled",
+  "inputs": {
+   "samples": [
+    "9",
+    0
+   ],
+   "vae": [
+    "3",
+    0
+   ],
+   "tile_size": 512,
+   "overlap": 64,
+   "temporal_size": 64,
+   "temporal_overlap": 8
+  }
+ },
+ "11": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "10",
+    0
+   ],
+   "fps": 24.0
+  }
+ },
+ "12": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "11",
+    0
+   ],
+   "filename_prefix": "kipas/C01",
+   "format": "auto",
+   "codec": "auto"
+  }
+ }
+}
