@@ -1,15 +1,49 @@
 {
  "audio": "audio/short-22-kurir-paket.mp3",
  "naskah": "naskah/short-22-kurir-paket.txt",
- "model": "medium",
- "terdengar": "2000 rupiah. Segitu kira-kira kurir dapat dari satu paket yang kamu pesan. Menurut laporan Okezone November tahun lalu, kurir SPX dibayar 2000-2600 rupiah per paket. Kalau sehari antar 100 paket, hasilnya 200-260 ribu belum dipotong bensin. Paksel paket sistem lain, ada bayaran dasar 45 ribu sehari, lalu tambahan 1800 rupiah per paket. Mulai paket ke 26, si cepat beda lagi. Gaji pokoknya 1,75 sampai 2,5 juta sebulan, dan bisa jadi 3,5 sampai 4,5 juta kalau ditambah tunjangan. Jadi waktu kurir minta kamu cepat buka pintu, buat dia tiap menit itu ada harganya. Kamu tim A, ongkir lebih mahal biar kurir dapat lebih, atau tim B, ongkir murah aja. Jawab di komen, follow kantong kiri buat hitungan gaji lainnya.",
+ "model": "large-v3",
+ "terdengar": "Rp2.000, segitu kira-kira kurir dapat dari satu paket yang kamu pesan. Menurut laporan Okezon November tahun lalu, kurir SPX dibayar Rp2.000-Rp2.600 per paket. Kalau sehari antar 100 paket, hasilnya Rp200-Rp260.000 belum dipotong bensin. Paksel pakai sistem lain, ada bayaran dasar Rp45.000 sehari, lalu tambahan Rp1.800 per paket. Mulai paket ke Rp26.000, si cepat beda lagi. Gaji pokoknya Rp1.750.000-Rp2.500.000 sebulan, dan bisa jadi Rp3.500.000-Rp4.500.000 kalau ditambah tunjangan. Jadi waktu kurir minta kamu cepat buka pintu, buat dia tiap menit itu ada harganya. Kamu tim A, ongkir lebih mahal biar kurir dapat lebih, atau tim B, ongkir murah aja? Jawab di komen, follow kantong kiri buat hitungan gaji lainnya.",
  "masalah": [
   {
-   "naskah": "paxel pakai",
-   "terdengar": "paksel paket",
-   "detik": 17.62
+   "naskah": "sampai",
+   "terdengar": "rupiah",
+   "detik": null
+  },
+  {
+   "naskah": "sampai",
+   "terdengar": "rupiah",
+   "detik": null
+  },
+  {
+   "naskah": "paxel",
+   "terdengar": "paksel",
+   "detik": 17.24
+  },
+  {
+   "naskah": "sicepat",
+   "terdengar": "ribu rupiah si cepat",
+   "detik": null
+  },
+  {
+   "naskah": "sampai",
+   "terdengar": "puluh ribu rupiah",
+   "detik": null
+  },
+  {
+   "naskah": "juta",
+   "terdengar": "ratus ribu rupiah",
+   "detik": null
+  },
+  {
+   "naskah": "sampai",
+   "terdengar": "ratus ribu rupiah",
+   "detik": null
+  },
+  {
+   "naskah": "juta",
+   "terdengar": "ratus ribu rupiah",
+   "detik": null
   }
  ],
- "lolos": false,
- "percobaan": 3
+ "lolos": false
 }

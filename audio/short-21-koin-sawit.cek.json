@@ -1,40 +1,8 @@
 {
  "audio": "audio/short-21-koin-sawit.mp3",
  "naskah": "naskah/short-21-koin-sawit.txt",
- "model": "medium",
- "terdengar": "Coin 1000 bergambar kelapa sawit ini sudah bukan alat bayar sejak 1 Desember 2023. Bank Indonesia mencabut coin 1000 tahun emisi 1993 bersama coin 500 bergambar bunga melati. Kalau kamu masih menyimpannya, uangnya belum hangus. Coin ini masih bisa ditukar dengan nilai yang sama sampai 1 Desember 2033. Jadi masih ada waktu 7 tahun. Di marketplace, ada yang memajang coin ini sampai 100 juta rupiah. Tapi itu harga yang diminta penjual, bukan harga yang dibayar pembeli. Sebelum percaya, cek dulu apakah ada yang benar-benar membeli. Jadi coin di laci itu nilainya tetap 1000, sampai kamu tukar. Kamu tim A tukar ke bank atau tim B simpan buat koleksi? Jawab di komen, follow kantong kiri buat sejarah uang lainnya.",
- "masalah": [
-  {
-   "naskah": "koin",
-   "terdengar": "coin",
-   "detik": 0.0
-  },
-  {
-   "naskah": "koin",
-   "terdengar": "coin",
-   "detik": 0.0
-  },
-  {
-   "naskah": "koin",
-   "terdengar": "coin",
-   "detik": 0.0
-  },
-  {
-   "naskah": "koin",
-   "terdengar": "coin",
-   "detik": 0.0
-  },
-  {
-   "naskah": "koin",
-   "terdengar": "coin",
-   "detik": 0.0
-  },
-  {
-   "naskah": "koin",
-   "terdengar": "coin",
-   "detik": 0.0
-  }
- ],
- "lolos": false,
- "percobaan": 1
+ "model": "large-v3",
+ "terdengar": "Koin seribu bergambar kelapa sawit ini sudah bukan alat bayar sejak 1 Desember 2023. Bank Indonesia mencabut koin seribu tahun emisi 1993 bersama koin 500 bergambar bunga melati. Kalau kamu masih menyimpannya, uangnya belum hangus. Koin ini masih bisa ditukar dengan nilai yang sama sampai 1 Desember 2033. Jadi masih ada waktu 7 tahun. Di marketplace ada yang memajang koin ini sampai 100 juta rupiah. Tapi itu harga yang diminta penjual, bukan harga yang dibayar pembeli. Sebelum percaya, cek dulu apakah ada yang benar-benar membeli. Jadi koin dilaci itu nilainya tetap seribu, sampai kamu tukar. Kamu tim A tukar ke bank atau tim B simpan buat koleksi? Jawab di komen, follow kantong kiri buat sejarah uang lainnya.",
+ "masalah": [],
+ "lolos": true
 }
