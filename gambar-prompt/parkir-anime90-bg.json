@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, paper lantern, japanese lantern, japanese street, katakana, neon sign, tokyo",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 4201,
+ "adegan": [
+  {
+   "nama": "01-toko",
+   "prompt": "no humans, scenery, the front of a small Indonesian convenience store with glass doors and a plain blank signboard, many small scooters parked in rows in front, afternoon light, wide empty parking area in front"
+  },
+  {
+   "nama": "02-parkiran",
+   "prompt": "no humans, scenery, rows of small parked scooters and motorcycles on a concrete lot in Indonesia, helmets on seats, a big shade tree, afternoon sun, wide empty space in front"
+  },
+  {
+   "nama": "03-kemang",
+   "prompt": "no humans, scenery, a trendy Jakarta street at night with cafes, warm string lights, parked motorcycles along the curb, palm trees, wide empty pavement in front"
+  },
+  {
+   "nama": "04-pos",
+   "prompt": "no humans, scenery, a tiny roadside parking attendant post with a big beach umbrella, a plastic chair, a bottle of water, next to rows of scooters, afternoon light, wide empty pavement in front"
+  },
+  {
+   "nama": "05-bekasi",
+   "prompt": "no humans, scenery, a busy Bekasi street with traffic, shophouses, a pedestrian bridge, hazy afternoon light, wide empty road lane in front"
+  },
+  {
+   "nama": "06-malam",
+   "prompt": "no humans, scenery, a small Indonesian convenience store at night glowing with white light, a plain blank signboard, scooters parked in front, wide empty parking area in front"
+  }
+ ]
+}

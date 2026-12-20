@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background, text, numbers, brand, packaging",
+ "lebar": 1024,
+ "tinggi": 1024,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 1401,
+ "adegan": [
+  {
+   "nama": "o1-koin",
+   "prompt": "white background, simple background, no humans, a single bimetal coin with a silver outer ring and a golden center embossed with an oil palm tree, no numbers, no letters, front view, single object, centered"
+  },
+  {
+   "nama": "o2-melati",
+   "prompt": "white background, simple background, no humans, a single small golden coin embossed with a jasmine flower, no numbers, no letters, front view, single object, centered"
+  },
+  {
+   "nama": "o3-toples",
+   "prompt": "white background, simple background, no humans, a glass jar full of mixed silver and golden coins, three-quarter view, single object, centered"
+  },
+  {
+   "nama": "o4-celengan",
+   "prompt": "white background, simple background, no humans, a terracotta clay piggy bank shaped like a chicken, three-quarter view, single object, centered"
+  },
+  {
+   "nama": "o5-album",
+   "prompt": "white background, simple background, no humans, an open old coin collection album with coins in plastic slots, three-quarter view, single object, centered"
+  },
+  {
+   "nama": "o6-kaca",
+   "prompt": "white background, simple background, no humans, a round magnifying glass with a wooden handle, three-quarter view, single object, centered"
+  }
+ ]
+}

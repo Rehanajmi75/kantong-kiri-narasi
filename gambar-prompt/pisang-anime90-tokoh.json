@@ -1,0 +1,43 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background, child, teenager, shirtless, underwear, boxers, close-up, portrait, upper body, cropped, multiple views, multiple people, 2boys, giant face, inset, ghost, double exposure, logo on shirt, printed shirt, brand, packaging",
+ "lebar": 832,
+ "tinggi": 1216,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 3301,
+ "adegan": [
+  {
+   "nama": "t1-goreng",
+   "prompt": "1boy, solo, middle-aged man, indonesian, brown skin, short black hair with some grey, thin mustache, plain white t-shirt, black peci cap, brown trousers, sandals, full body, standing, white background, simple background, holding a long wire strainer, frying, looking down, focused",
+   "seed": 3301
+  },
+  {
+   "nama": "t2-saji",
+   "prompt": "1boy, solo, middle-aged man, indonesian, brown skin, short black hair with some grey, thin mustache, plain white t-shirt, black peci cap, brown trousers, sandals, full body, standing, white background, simple background, holding a white plate of fried bananas topped with grated cheese, presenting it, smile",
+   "seed": 3301
+  },
+  {
+   "nama": "t3-hitung",
+   "prompt": "1boy, solo, middle-aged man, indonesian, brown skin, short black hair with some grey, thin mustache, plain white t-shirt, black peci cap, brown trousers, sandals, full body, standing, white background, simple background, holding banknotes, counting money, looking down, smile",
+   "seed": 3301
+  },
+  {
+   "nama": "t4-tunjuk",
+   "prompt": "1boy, solo, middle-aged man, indonesian, brown skin, short black hair with some grey, thin mustache, plain white t-shirt, black peci cap, brown trousers, sandals, full body, standing, white background, simple background, pointing up, index finger raised, looking at viewer, smile",
+   "seed": 3301
+  },
+  {
+   "nama": "t5-bata",
+   "prompt": "1boy, solo, middle-aged man, indonesian, brown skin, short black hair with some grey, thin mustache, plain white t-shirt, black peci cap, brown trousers, sandals, full body, standing, white background, simple background, carrying a stack of red bricks in both arms, tired",
+   "seed": 3301
+  },
+  {
+   "nama": "t6-lambai",
+   "prompt": "1boy, solo, middle-aged man, indonesian, brown skin, short black hair with some grey, thin mustache, plain white t-shirt, black peci cap, brown trousers, sandals, full body, standing, white background, simple background, waving, hand up, looking at viewer, smile",
+   "seed": 3301
+  }
+ ]
+}

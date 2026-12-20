@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background, text, numbers, brand, packaging",
+ "lebar": 1024,
+ "tinggi": 1024,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 3401,
+ "adegan": [
+  {
+   "nama": "o1-keju",
+   "prompt": "white background, simple background, no humans, a white plate of fried banana slices topped with lots of grated yellow cheese and drizzled condensed milk, three-quarter top view, single object, centered"
+  },
+  {
+   "nama": "o2-coklat",
+   "prompt": "white background, simple background, no humans, a white plate of fried banana slices topped with chocolate sprinkles and grated cheese, three-quarter top view, single object, centered"
+  },
+  {
+   "nama": "o3-tandan",
+   "prompt": "white background, simple background, no humans, a big bunch of green and yellow plantains, three-quarter view, single object, centered"
+  },
+  {
+   "nama": "o4-wajan",
+   "prompt": "white background, simple background, no humans, a big black iron wok with golden fried bananas in hot oil, three-quarter view, single object, centered"
+  },
+  {
+   "nama": "o5-bata",
+   "prompt": "white background, simple background, no humans, a small stack of red clay bricks, three-quarter view, single object, centered"
+  },
+  {
+   "nama": "o6-keju",
+   "prompt": "white background, simple background, no humans, a block of yellow cheese with a metal grater, three-quarter view, single object, centered"
+  }
+ ]
+}

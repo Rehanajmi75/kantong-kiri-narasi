@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, paper lantern, japanese lantern, japanese street, katakana, neon sign, tokyo",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 2201,
+ "adegan": [
+  {
+   "nama": "01-pagar",
+   "prompt": "no humans, scenery, the front gate of a small Indonesian house with a cardboard parcel on the doorstep, potted plants, a narrow alley, afternoon light, wide empty pavement in front"
+  },
+  {
+   "nama": "02-gudang",
+   "prompt": "no humans, interior, a parcel sorting warehouse with long tables and piles of plain brown cardboard boxes and plastic mailer bags, metal shelves, fluorescent light, wide empty floor in front"
+  },
+  {
+   "nama": "03-gang",
+   "prompt": "no humans, scenery, a narrow Indonesian residential alley with small houses, potted plants, clotheslines, a parked small scooter loaded with parcels, afternoon light, wide empty path in front"
+  },
+  {
+   "nama": "04-jalan",
+   "prompt": "no humans, scenery, a busy Indonesian city road with small motorcycles and cars, shophouses, electric poles with tangled cables, hazy golden light, wide empty road lane in front"
+  },
+  {
+   "nama": "05-pintu",
+   "prompt": "no humans, scenery, the closed front door of a simple Indonesian house with a doormat, sandals, a small window with curtain, afternoon light, wide empty porch floor in front"
+  },
+  {
+   "nama": "06-sore",
+   "prompt": "no humans, scenery, an Indonesian residential street at dusk, small houses with lights on, a warung with a tarp awning, orange sky, wide empty road in front"
+  }
+ ]
+}

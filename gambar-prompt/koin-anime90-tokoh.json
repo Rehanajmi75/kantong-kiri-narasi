@@ -1,0 +1,43 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background, child, teenager, shirtless, underwear, boxers, close-up, portrait, upper body, cropped, multiple views, multiple people, 2boys, giant face, inset, ghost, double exposure, logo on shirt, printed shirt, brand, packaging",
+ "lebar": 832,
+ "tinggi": 1216,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 1301,
+ "adegan": [
+  {
+   "nama": "t1-koin",
+   "prompt": "1boy, solo, adult male, young man, indonesian, brown skin, short black hair, plain mustard yellow t-shirt, dark blue jeans, sneakers, full body, standing, white background, simple background, holding up a small coin between thumb and finger, looking at it, curious",
+   "seed": 1301
+  },
+  {
+   "nama": "t2-mikir",
+   "prompt": "1boy, solo, adult male, young man, indonesian, brown skin, short black hair, plain mustard yellow t-shirt, dark blue jeans, sneakers, full body, standing, white background, simple background, hand on own chin, thinking, looking up",
+   "seed": 1301
+  },
+  {
+   "nama": "t3-kaget",
+   "prompt": "1boy, solo, adult male, young man, indonesian, brown skin, short black hair, plain mustard yellow t-shirt, dark blue jeans, sneakers, full body, standing, white background, simple background, surprised, wide eyes, open mouth, both hands raised",
+   "seed": 1301
+  },
+  {
+   "nama": "t4-tunjuk",
+   "prompt": "1boy, solo, adult male, young man, indonesian, brown skin, short black hair, plain mustard yellow t-shirt, dark blue jeans, sneakers, full body, standing, white background, simple background, pointing up, index finger raised, looking at viewer, smile",
+   "seed": 1301
+  },
+  {
+   "nama": "t5-hp",
+   "prompt": "1boy, solo, adult male, young man, indonesian, brown skin, short black hair, plain mustard yellow t-shirt, dark blue jeans, sneakers, full body, standing, white background, simple background, looking down at a smartphone in both hands, frowning",
+   "seed": 1301
+  },
+  {
+   "nama": "t6-lambai",
+   "prompt": "1boy, solo, adult male, young man, indonesian, brown skin, short black hair, plain mustard yellow t-shirt, dark blue jeans, sneakers, full body, standing, white background, simple background, waving, hand up, looking at viewer, smile",
+   "seed": 1301
+  }
+ ]
+}

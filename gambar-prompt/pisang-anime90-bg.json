@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, paper lantern, japanese lantern, japanese street, katakana, neon sign, tokyo",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 3201,
+ "adegan": [
+  {
+   "nama": "01-gerobak",
+   "prompt": "no humans, scenery, a small Indonesian street stall selling fried banana with cheese in the evening, a glass display cart, a big wok on a gas stove, plastic stools, a hanging bulb, wide empty pavement in front"
+  },
+  {
+   "nama": "02-dapur",
+   "prompt": "no humans, close medium shot of a stall counter with a big wok of golden fried bananas, a plate of grated yellow cheese, chocolate sprinkles in a bowl, sweetened condensed milk can without label, steam, warm light"
+  },
+  {
+   "nama": "03-bata",
+   "prompt": "no humans, scenery, a traditional red brick making yard in a rice field in Central Java, rows of drying red bricks, a small kiln, palm trees, hazy morning sun, wide empty ground in front"
+  },
+  {
+   "nama": "04-pisang",
+   "prompt": "no humans, interior, a storage corner stacked with many green and yellow bunches of plantains on wooden pallets, sacks, morning light, wide empty floor in front"
+  },
+  {
+   "nama": "05-kota",
+   "prompt": "no humans, scenery, a small town street in Pemalang Central Java in the late afternoon, shophouses, becak, motorcycles, wide empty road in front"
+  },
+  {
+   "nama": "06-malam",
+   "prompt": "no humans, scenery, an Indonesian roadside at night with a glowing food stall with a tarp awning, plastic stools, parked scooters, a street lamp, wide empty pavement in front"
+  }
+ ]
+}

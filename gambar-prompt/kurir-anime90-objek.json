@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background, text, numbers, brand, packaging",
+ "lebar": 1024,
+ "tinggi": 1024,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 2401,
+ "adegan": [
+  {
+   "nama": "o1-kardus",
+   "prompt": "white background, simple background, no humans, a plain brown cardboard box sealed with clear tape, three-quarter view, single object, centered"
+  },
+  {
+   "nama": "o2-tumpuk",
+   "prompt": "white background, simple background, no humans, a tall stack of plain brown cardboard parcels and grey plastic mailer bags, three-quarter view, single object, centered"
+  },
+  {
+   "nama": "o3-motor",
+   "prompt": "white background, simple background, no humans, a small plain dark grey scooter motorbike with a big black box rack on the back, no logos, side view, single object, centered"
+  },
+  {
+   "nama": "o4-jam",
+   "prompt": "white background, simple background, no humans, a round red twin bell alarm clock, three-quarter view, single object, centered"
+  },
+  {
+   "nama": "o5-uang",
+   "prompt": "white background, simple background, no humans, a small stack of plain pink and blue banknotes held with a rubber band, no text, three-quarter view, single object, centered"
+  },
+  {
+   "nama": "o6-bel",
+   "prompt": "white background, simple background, no humans, a white doorbell button on a small panel, front view, single object, centered"
+  }
+ ]
+}

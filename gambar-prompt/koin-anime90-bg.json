@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, paper lantern, japanese lantern, japanese street, katakana, neon sign, tokyo",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 1201,
+ "adegan": [
+  {
+   "nama": "01-laci",
+   "prompt": "no humans, interior, close medium shot of an open old wooden drawer in an Indonesian home full of loose coins, old keys, rubber bands and receipts, warm afternoon light from a window"
+  },
+  {
+   "nama": "02-bank",
+   "prompt": "no humans, interior, a simple bank teller counter in Indonesia with glass partitions, a queue number machine without text, potted plant, chairs for waiting customers, bright clean light, wide empty floor in front"
+  },
+  {
+   "nama": "03-meja",
+   "prompt": "no humans, interior, a wooden table in an Indonesian living room with a glass jar half full of coins, an old coin album, a magnifying glass, a cup of tea, warm lamp light"
+  },
+  {
+   "nama": "04-ruang",
+   "prompt": "no humans, interior, a 1990s style Indonesian living room with a cathode ray tube television, a wooden cabinet, a floral sofa, a wall clock, a family photo frame, warm afternoon light, wide empty floor in front"
+  },
+  {
+   "nama": "05-teras",
+   "prompt": "no humans, scenery, the front terrace of a simple Indonesian house with potted plants, a wooden bench, a motorcycle parked by the fence, afternoon light, wide empty floor in front"
+  },
+  {
+   "nama": "06-sore",
+   "prompt": "no humans, scenery, a quiet Indonesian residential street at dusk with small houses, electric poles, coconut trees, orange and purple sky, wide empty road in front"
+  }
+ ]
+}
