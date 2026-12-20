@@ -1,0 +1,28 @@
+{
+ "durasi": 42.09,
+ "hnr_db": 13.4,
+ "jitter_pct": 2.47,
+ "shimmer_pct": 10.53,
+ "f0_median": 119.1,
+ "f0_sd_st": 3.7,
+ "kata_per_mnt": 205.8,
+ "klip_pct": 0.0,
+ "lantai_db": -32.1,
+ "jeda_panjang": 0,
+ "vonis": "ragu",
+ "alasan": [
+  "derau di jeda (-32.1 dB)"
+ ],
+ "referensi": {
+  "durasi": 11.3,
+  "hnr_db": 11.7,
+  "jitter_pct": 2.68,
+  "shimmer_pct": 11.17,
+  "f0_median": 125.7,
+  "f0_sd_st": 3.88,
+  "kata_per_mnt": 156.2,
+  "klip_pct": 0.0,
+  "lantai_db": -55.3,
+  "jeda_panjang": 0
+ }
+}
