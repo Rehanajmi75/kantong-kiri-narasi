@@ -1,0 +1,33 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, minimarket logo, brand name, english text, numbers, snow, mount fuji, cherry blossom, sakura, people, person, crowd, paper lantern, lanterns, japanese street, tokyo, multi-storey building, skyscraper, motorcycle showroom, sports bike, ornate dome, palace, cathedral, european architecture, istanbul, grand mosque, minaret cluster, castle, aerial view, bird's eye view, isometric, rooftops, fantasy village, wooden cottages, electric fan, ceiling fan, air conditioner, empty room, flat background",
+ "langkah": 28,
+ "cfg": 5.0,
+ "lebar": 768,
+ "tinggi": 1344,
+ "seed": 2701,
+ "adegan": [
+  {
+   "nama": "a1-ruang-tamu",
+   "prompt": "no humans, interior of a cozy Indonesian living room in the afternoon, rattan sofa with batik cushions, low wooden table with a jar of crackers and a teapot, old television on a wooden cabinet, framed family photos and a round wall clock on a plastered wall, potted monstera and snake plants, woven mat on terracotta tiled floor, open wooden window with sheer curtains, sunlight beams, wide empty floor in the lower half"
+  },
+  {
+   "nama": "a2-pojok-ruang",
+   "prompt": "no humans, corner of an Indonesian living room, wooden cabinet with small potted plants and framed photos, woven baskets, rolled prayer mat, rattan chair, plastered wall in soft afternoon light, terracotta tiled floor, empty space in the lower half"
+  },
+  {
+   "nama": "a3-teras-belakang",
+   "prompt": "no humans, back terrace of an Indonesian village house, terracotta tiled floor, potted chili and basil plants, coiled green garden hose, blue plastic water drum, laundry drying on a line, broom leaning on the wall, wooden stool, banana trees behind, bright afternoon sun, empty floor in the lower half"
+  },
+  {
+   "nama": "a4-meja-jendela",
+   "prompt": "no humans, inside an Indonesian house, open wooden window with sheer curtains and sunlight beams, potted plants on the windowsill, glass of iced tea and folded newspaper on a wooden shelf, plastered wall, terracotta tiled floor, empty floor in the lower half"
+  },
+  {
+   "nama": "a5-teras-jemur",
+   "prompt": "no humans, sunny back terrace wall of an Indonesian house, a towel spread on the tiled floor, potted plants, wooden bench, laundry line with clothes, banana leaves, clear blue sky, empty floor in the lower half"
+  }
+ ]
+}
