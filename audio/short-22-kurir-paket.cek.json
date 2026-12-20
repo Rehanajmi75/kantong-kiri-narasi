@@ -1,0 +1,15 @@
+{
+ "audio": "audio/short-22-kurir-paket.mp3",
+ "naskah": "naskah/short-22-kurir-paket.txt",
+ "model": "medium",
+ "terdengar": "2000 rupiah. Segitu kira-kira kurir dapat dari satu paket yang kamu pesan. Menurut laporan Okezone November tahun lalu, kurir SPX dibayar 2000-2600 rupiah per paket. Kalau sehari antar 100 paket, hasilnya 200-260 ribu belum dipotong bensin. Paksel paket sistem lain, ada bayaran dasar 45 ribu sehari, lalu tambahan 1800 rupiah per paket. Mulai paket ke 26, si cepat beda lagi. Gaji pokoknya 1,75 sampai 2,5 juta sebulan, dan bisa jadi 3,5 sampai 4,5 juta kalau ditambah tunjangan. Jadi waktu kurir minta kamu cepat buka pintu, buat dia tiap menit itu ada harganya. Kamu tim A, ongkir lebih mahal biar kurir dapat lebih, atau tim B, ongkir murah aja. Jawab di komen, follow kantong kiri buat hitungan gaji lainnya.",
+ "masalah": [
+  {
+   "naskah": "paxel pakai",
+   "terdengar": "paksel paket",
+   "detik": 17.62
+  }
+ ],
+ "lolos": false,
+ "percobaan": 3
+}
