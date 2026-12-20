@@ -1,0 +1,15 @@
+{
+ "audio": "audio/short-24-tukang-parkir.mp3",
+ "naskah": "naskah/short-24-tukang-parkir.txt",
+ "model": "medium",
+ "terdengar": "2000 rupiah per motor, kalau 100 motor, Jukir minimarket dapat segini. Wartawan detik ngobrol dengan beberapa juruparkir di Jakarta dan Bekasi Januari tahun ini. Di satu minimarket di Bekasi, ada sekitar 100 motor sehari, 100x2200 ribu sehari, kalau 30 hari, 6 juta sebulan. Di Kemang, satu Jukir bilang bisa dapat sampai 300 ribu sehari sebelum dibagi dengan teman yang jaga bareng, hitungan kasarnya 6-9 juta sebulan. Bandingkan dengan upah minimum Jakarta tahun ini sekitar 5,7 juta, tapi detik menyebut mereka Jukir liar. Banyak lahan parkir minimarket ini tidak resmi, jadi uangnya tidak masuk ke kas daerah. Kamu tim A parkir minimarket harusnya gratis atau tim B 2000 masih wajar? Jawab di komen. Follow kantong kiri buat hitungan gaji lainnya.",
+ "masalah": [
+  {
+   "naskah": "kali",
+   "terdengar": "x",
+   "detik": null
+  }
+ ],
+ "lolos": false,
+ "percobaan": 3
+}
