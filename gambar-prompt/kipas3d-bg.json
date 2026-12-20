@@ -1,5 +1,5 @@
 {
- "gaya": "{adegan}, lived-in cozy Indonesian home full of small everyday props, clear foreground, midground and background depth layers, warm golden afternoon sunlight streaming through a window with visible light rays and floating dust motes, stylized 3D animated movie render, glossy toy-like materials, soft global illumination, rich textures, shallow depth of field, highly detailed, vertical composition",
+ "gaya": "stylized 3D animated movie render, warm sunlight rays, floating dust motes, depth of field, cozy lived-in Indonesian home, {adegan}, highly detailed",
  "negatif": "person, people, character, animal, hands, text, letters, words, logo, brand name, watermark, photo, realistic, deformed, lowres, blurry, ceiling fan, air conditioner, empty room, plain background, flat lighting, minimalist, clutter-free, posters with text, calendar",
  "lebar": 768,
  "tinggi": 1344,
@@ -9,39 +9,39 @@
  "adegan": [
   {
    "nama": "k01-kipas-berdebu",
-   "prompt": "an old white standing electric pedestal fan with very thick fluffy grey dust caked on its front wire grille and on its three blades, dust clumps visible, inside a modest Indonesian living room, terracotta tiled floor, plaster wall, medium shot at fan height, empty floor space on the left side, living room with a rattan sofa and batik cushions, low wooden TV cabinet with an old CRT television, framed family photos and a round wall clock without numbers on the plaster wall, woven pandan floor mat, potted monstera and snake plants, glass jars of crackers on a side table, sheer curtains by an open window, rubber sandals near the door"
+   "prompt": "old white pedestal fan caked with thick grey dust on grille and blades, rattan sofa, batik cushions, framed photos, potted plants, sheer curtains, empty floor left"
   },
   {
    "nama": "k02-colokan",
-   "prompt": "a dusty white standing electric pedestal fan next to a plaster wall with a white wall power socket at waist height, the fan's black power cable and plug plugged into the socket, Indonesian living room, terracotta tiled floor, medium shot, empty space on the left side, living room with a rattan sofa and batik cushions, low wooden TV cabinet with an old CRT television, framed family photos and a round wall clock without numbers on the plaster wall, woven pandan floor mat, potted monstera and snake plants, glass jars of crackers on a side table, sheer curtains by an open window, rubber sandals near the door"
+   "prompt": "dusty white pedestal fan, its plug in a white wall socket, rattan chair, wall clock, potted monstera, woven mat, sandals, sheer curtains, empty space left"
   },
   {
    "nama": "k03-jaring-depan",
-   "prompt": "close medium shot of the round head of a dusty white electric pedestal fan, round front wire grille held by small plastic clips around its rim, three dusty blades visible behind the grille, Indonesian living room behind, empty space on the left side, living room with a rattan sofa and batik cushions, low wooden TV cabinet with an old CRT television, framed family photos and a round wall clock without numbers on the plaster wall, woven pandan floor mat, potted monstera and snake plants, glass jars of crackers on a side table, sheer curtains by an open window, rubber sandals near the door"
+   "prompt": "close view of dusty white fan head, round front grille with plastic clips on the rim, dusty blades behind, blurred living room with plants and photos, empty space left"
   },
   {
    "nama": "k04-baling-terbuka",
-   "prompt": "the head of a white electric pedestal fan with its front grille removed, three translucent blue plastic blades covered in grey dust, a round plastic spinner cap in the center of the blades, rear wire grille behind, Indonesian living room, medium shot, empty space on the left side, living room with a rattan sofa and batik cushions, low wooden TV cabinet with an old CRT television, framed family photos and a round wall clock without numbers on the plaster wall, woven pandan floor mat, potted monstera and snake plants, glass jars of crackers on a side table, sheer curtains by an open window, rubber sandals near the door"
+   "prompt": "white fan head with front grille removed, three dusty blue plastic blades, round center cap, blurred living room with plants, curtains, empty space left"
   },
   {
    "nama": "k05-motor-terbuka",
-   "prompt": "the head of a white electric pedestal fan with blades and front grille removed, bare round motor housing with a short metal shaft sticking out, round rear wire grille held by a plastic ring nut, light dust on the motor, wooden table, Indonesian living room, medium shot, empty space on the left side, wooden table by the window, a toolbox with a screwdriver, a small plastic tray for screws, living room with a rattan sofa and batik cushions, low wooden TV cabinet with an old CRT television, framed family photos and a round wall clock without numbers on the plaster wall, woven pandan floor mat, potted monstera and snake plants, glass jars of crackers on a side table, sheer curtains by an open window, rubber sandals near the door"
+   "prompt": "bare white fan motor with metal shaft, rear grille with ring nut, on a wooden table, screwdriver, small tray of screws, window, plants, empty space left"
   },
   {
    "nama": "k06-ember-sabun",
-   "prompt": "a big blue plastic basin full of soapy water with white foam bubbles on a terracotta tiled back terrace, two round fan wire grilles and three translucent blue fan blades soaking in the foam, a dish soap bottle without label and a scrub brush beside it, garden hose, potted plants, empty space on the left side, back terrace with potted chilli and basil plants, a coiled green garden hose, a plastic water drum, laundry drying on a line, a broom leaning on the wall, a small wooden stool, banana leaves in the garden behind"
+   "prompt": "blue plastic basin of soapy foam on a tiled back terrace, fan grilles and blue blades soaking, scrub brush, hose, chilli pots, laundry line, empty space left"
   },
   {
    "nama": "k07-motor-sikat",
-   "prompt": "a white electric fan motor housing standing on a wooden table, an old toothbrush and a folded dry microfiber cloth beside it, a little grey dust on the table, no water, Indonesian living room, warm light, medium shot, empty space on the left side, wooden table by the window, a glass of iced tea, an old newspaper, living room with a rattan sofa and batik cushions, low wooden TV cabinet with an old CRT television, framed family photos and a round wall clock without numbers on the plaster wall, woven pandan floor mat, potted monstera and snake plants, glass jars of crackers on a side table, sheer curtains by an open window, rubber sandals near the door"
+   "prompt": "white fan motor on a wooden table, old toothbrush, folded dry cloth, glass of iced tea, newspaper, window, potted plants, no water, empty space left"
   },
   {
    "nama": "k08-jemur",
-   "prompt": "clean fan parts drying in the sun on a terracotta tiled terrace: two round white wire fan grilles and translucent blue plastic fan blades leaning against a plaster wall on a dry towel, sparkling clean, water droplets almost gone, potted plants, bright sun, empty space on the left side, back terrace with potted chilli and basil plants, a coiled green garden hose, a plastic water drum, laundry drying on a line, a broom leaning on the wall, a small wooden stool, banana leaves in the garden behind"
+   "prompt": "clean fan grilles and blue fan blades drying on a towel against a sunny terrace wall, chilli pots, broom, wooden stool, banana leaves, empty space left"
   },
   {
    "nama": "k09-kipas-bersih",
-   "prompt": "a sparkling clean white standing electric pedestal fan with clean translucent blue blades and shiny wire grille, standing in a tidy Indonesian living room, terracotta tiled floor, curtains moving gently, warm late afternoon light, medium shot, empty floor space on the left side, living room with a rattan sofa and batik cushions, low wooden TV cabinet with an old CRT television, framed family photos and a round wall clock without numbers on the plaster wall, woven pandan floor mat, potted monstera and snake plants, glass jars of crackers on a side table, sheer curtains by an open window, rubber sandals near the door"
+   "prompt": "sparkling clean white pedestal fan, clean blue blades, tidy living room, rattan sofa, batik cushions, plants, curtains swaying, empty floor left"
   }
  ]
 }
