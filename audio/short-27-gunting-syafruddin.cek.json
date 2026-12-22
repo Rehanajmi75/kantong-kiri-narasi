@@ -1,0 +1,24 @@
+{
+ "audio": "audio/short-27-gunting-syafruddin.mp3",
+ "naskah": "naskah/short-27-gunting-syafruddin.txt",
+ "model": "medium",
+ "terdengar": "Uang 5 gulden digunting jadi 2, dan ini perintah pemerintah. Maret 1950, Menteri Keuangan Shavruddin Prawiranegara mengeluarkan kebijakan yang dikenal sebagai Gunting Shavruddin. Uang Kertas Dejavah Sebang dan uang Hindia Belanda yang nilainya 2,5 gulden ke atas harus digunting jadi 2. Potongan kiri masih berlaku, tapi nilainya tinggal setengah. Potongan kanan ditukar dengan Surat Utang Pemerintah, Obligasi Republik Indonesia 1950. Jadi, kalau kamu punya 10 gulden, yang bisa dibelanjakan tinggal 5. Sisanya dipinjam negara. Uang yang beredar berkurang dalam sehari, dan pemerintah dapat pinjaman dari rakyatnya sendiri. Kamu tim A, rela uangnya digunting demi negara atau tim B, nggak rela? Jawab di komen. Follow kantong kiri buat sejarah uang lainnya.",
+ "masalah": [
+  {
+   "naskah": "sjafruddin",
+   "terdengar": "shavruddin",
+   "detik": 8.32
+  },
+  {
+   "naskah": "syafruddin",
+   "terdengar": "shavruddin",
+   "detik": 8.32
+  },
+  {
+   "naskah": "de javasche bank",
+   "terdengar": "dejavah sebang",
+   "detik": 14.44
+  }
+ ],
+ "lolos": false
+}
