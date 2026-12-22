@@ -32,3 +32,5 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-19 19:56 | unggah-jadwal | Penghasilan Ojol Sehari Ternyata Segini, 73% di Bawah Rp100 Ribu #shorts | _AlnPN2DvtA | https://youtube.com/shorts/_AlnPN2DvtA | private | 2026-12-22 18:00 | processed |
 | 2026-12-22 08:31 | unggah-jadwal | Koin Rp1.000 Kelapa Sawit Sudah Tidak Berlaku, Masih Bisa Ditukar? #shorts | TDhFXr3w_8k | https://youtube.com/shorts/TDhFXr3w_8k | private | 2026-12-23 12:00 | processed |
 | 2026-12-22 08:32 | unggah-jadwal | Kurir Paket Dibayar Segini per Paket, Cuma Rp2.000? #shorts | skCXQgsA3k0 | https://youtube.com/shorts/skCXQgsA3k0 | private | 2026-12-23 18:00 | processed |
+| 2026-12-22 08:33 | unggah-jadwal | Pisang Keju Rp10 Ribu Laku 700 Porsi Sehari, Dulu Kuli Bata #shorts | sNFJKZVRZ0M | https://youtube.com/shorts/sNFJKZVRZ0M | private | 2026-12-24 12:00 | processed |
+| 2026-12-22 08:34 | unggah-jadwal | Penghasilan Tukang Parkir Minimarket Sehari, Rp2.000 x 100 Motor #shorts | o9oErzJ_T6w | https://youtube.com/shorts/o9oErzJ_T6w | private | 2026-12-24 18:00 | processed |
