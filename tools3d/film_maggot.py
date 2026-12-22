@@ -222,6 +222,7 @@ def load_polyfork():
 
 # ------------------------------------------------------------------ maggots (instanced into one dynamic mesh)
 _MG = None
+TMP = []
 
 
 def maggot_mesh(t, count_frac=1.0):
@@ -390,7 +391,7 @@ def path_keys():
     k = [(0.0, PK_HOME), (c1(0), PK_HOME), (c0(1) + 0.3, SPOT_TALK), (c1(2), SPOT_TALK), (c0(3) + 0.6, PK_HOME),
          (c0(4) - 0.1, PK_HOME), (c0(4) + 0.6, SPOT_SALE), (c1(4) - 0.1, SPOT_SALE), (c0(5) + 0.5, SPOT_CHICK), (c1(5), SPOT_CHICK),
          (c0(6) + 0.8, SPOT_CAGE), (c1(6), SPOT_CAGE), (c0(7) + 0.6, PK_HOME), (c1(7) + 0.2, PK_HOME), (c0(8) + 0.9, SPOT_POT), (c1(8), SPOT_POT),
-         (c0(9) + 0.6, SPOT_TALK), (END, SPOT_TALK)]
+         (c0(9) + 0.6, SPOT_TALK), (c1(9), SPOT_TALK), (c0(10) + 0.8, PK_HOME), (c1(11), PK_HOME), (c0(12) + 0.6, SPOT_TALK), (END, SPOT_TALK)]
     return k
 
 
@@ -471,11 +472,20 @@ def pk_pose(t, cam_eye):
         if t < c0(10):
             pose["handR"] = sr + np.array([-0.3, 0.3 + 0.03 * math.sin(t * 5), 0.25]) * ease((t - c0(9) - 0.5) / 0.4)
         elif t < c0(12):
-            pose["handL"] = sl + np.array([0.25, 0.2, 0.3]) * ease((t - c0(10)) / 0.4)
-            pose["tilt"] = 0.06 * math.sin(t * 1.5)
+            pose["yaw"] = 0.0
+            if t > c0(10) + 0.8:
+                pose["look"] = tray_c if t < c0(11) + 0.6 else "cam"
+                pose["lean"] = 0.18 * win(t, c0(10) + 0.8, c0(11) + 0.8, 0.4)
+                pose["handL"] = kf(t, [(c0(10) + 0.8, sl + [0.2, -0.2, 0.3]), (c0(10) + 1.2, tray_c + [0.15, 0.06, 0.05])]) + np.array([0.02 * math.sin(t * 7), 0, 0])
+            pose["tilt"] = 0.05 * math.sin(t * 1.5)
         elif t < c0(14):
-            pose["handR"] = kf(t, [(c0(12), sr + [-0.3, 0.4, 0.2]), (c0(12) + 1.6, sr + [-0.3, 0.4, 0.2]), (c0(12) + 2.2, sr + [-0.15, -0.3, 0.2])])
-            pose["handL"] = kf(t, [(c0(12) + 1.6, sl + [0.15, -0.3, 0.2]), (c0(12) + 2.2, sl + [0.3, 0.4, 0.2])])
+            hold = c0(12) + 0.4 < t < c0(12) + 2.4
+            pose["handL"] = kf(t, [(c0(12), sl + [0.2, -0.2, 0.3]), (c0(12) + 0.5, sl + [-0.18, -0.02, 0.5]), (c0(12) + 2.2, sl + [-0.18, -0.02, 0.5]), (c0(12) + 2.6, sl + [0.15, -0.3, 0.2])])
+            if hold:
+                tool = ("maggot_hand", pose["handL"])
+                pose["look"] = np.asarray(pose["handL"]) if t < c0(12) + 1.4 else "cam"
+            pose["handR"] = kf(t, [(c0(12) + 2.2, sr + [-0.15, -0.3, 0.2]), (c0(12) + 2.6, sr + [-0.3, 0.35, 0.3]), (c1(12), sr + [-0.3, 0.35, 0.3])]) + \
+                np.array([0.06 * math.sin((t - c0(12)) * 14) * win(t, c0(12) + 2.6, c1(12)), 0, 0])
             pose["brows"] = 0.9
         else:
             pose["handR"] = sr + np.array([-0.25 + 0.12 * math.sin((t - c0(14)) * 10), 0.5, 0.15])
@@ -495,7 +505,9 @@ def camera(t):
             (c0(6) + 0.9, (-0.6, 1.5, 2.7, -1.0, 0.6, -0.8, 40)), (c1(6), (-0.6, 1.48, 2.6, -1.0, 0.6, -0.8, 40)),
             (c0(7) + 0.5, HIGH), (c1(7), (0.08, 2.4, 1.6, -0.05, 0.38, -0.7, 38)),
             (c0(8) + 0.9, (0.1, 1.5, 3.5, -1.25, 0.5, -0.1, 40)), (c1(8), (0.08, 1.48, 3.4, -1.25, 0.5, -0.1, 40)),
-            (c0(9) + 0.6, (0.25, 1.4, 3.6, 0.08, 0.72, -0.3, 38)), (END, (0.22, 1.38, 3.3, 0.08, 0.74, -0.3, 38))]
+            (c0(9) + 0.8, (0.2, 1.75, 4.3, 0.0, 0.55, -0.4, 42)), (c1(9), (0.22, 1.7, 4.1, 0.02, 0.56, -0.4, 42)),
+            (c0(10) + 0.9, (0.1, 1.95, 2.1, -0.05, 0.5, -0.8, 38)), (c1(11), (0.06, 1.9, 2.0, -0.05, 0.5, -0.8, 38)),
+            (c0(12) + 0.6, (0.25, 1.35, 2.9, 0.08, 0.8, -0.3, 38)), (END, (0.22, 1.35, 3.1, 0.08, 0.78, -0.3, 38))]
     v = kf(t, keys)
     dr = np.array([0.012 * math.sin(t * 0.37), 0.008 * math.sin(t * 0.53 + 1), 0.0])
     return dict(eye=tuple(v[:3] + dr), tgt=tuple(v[3:6] + dr * 0.5), fov=float(v[6]))
@@ -578,6 +590,11 @@ def frame3d(t):
                     parts.append((tip + r.normal(0, 0.015, (q, 3)), np.tile([0.93, 0.85, 0.66, 1], (q, 1)), r.uniform(0.012, 0.02, q), False, False))
                 else:
                     parts.append((tip + r.normal(0, 0.015, (q, 3)), np.tile([0.22, 0.15, 0.1, 1], (q, 1)), r.uniform(0.012, 0.02, q), False, False))
+        elif tool[0] == "maggot_hand":
+            hp = np.asarray(tool[1])
+            wig = 0.25 * math.sin(t * 9)
+            mg = E.Mesh(G["maggot_unit"].xf(M(T(*(hp + [0, 0.1, 0.05])), RY(0.6 + wig), S(0.13, 0.05, 0.055)), (0.93, 0.85, 0.66, 1)), dynamic=True)
+            ex.append(dict(mesh=mg, m=np.eye(4), spec=0.9, shin=80, rim=0.35)); TMP.append(mg)
         elif tool[0] == "sieve":
             sv = tool[1]
             ex.append(dict(mesh=G["sieve"], m=M(T(*sv)), spec=0.3))
@@ -598,6 +615,8 @@ def frame3d(t):
     parts.append((*R.motes(t, n=70, box=((-1.5, 0.2, -1.6), (1.6, 2.4, 1.0)), seed=8), False, True))
     img = RD.frame(cam, items, parts, dict(ENV_YARD, time=t), bg=(0.85, 0.9, 0.95))
     mm.free()
+    while TMP:
+        TMP.pop().free()
     return img
 
 

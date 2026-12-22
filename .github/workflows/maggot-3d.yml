@@ -11,7 +11,7 @@ on:
         default: "16 17.8 19.5 21.5 22.8"
       cari:
         description: "nama=kata kunci polyfork, dipisah ;"
-        default: "chick=chicken;sale=bucket;cage=cage"
+        default: "chick=id:chicken-base;sale=id:maintenance-bucket-f1c8e8;cage=id:empty-cage-f400d8"
       audio:
         description: "MP3 narasi"
         default: "audio/short-26-maggot-sampah.mp3"
@@ -51,8 +51,11 @@ jobs:
           for pair in os.environ["CARI"].split(";"):
               if "=" not in pair: continue
               name, q = pair.split("=", 1)
-              js = json.loads(get("https://polyfork.dev/api/assets?" + urllib.parse.urlencode({"q": q, "free": 1})))
-              rs = [r for r in rows(js) if r.get("free", True)]
+              if q.startswith("id:"):
+                  rs = [{"id": q[3:]}]
+              else:
+                  js = json.loads(get("https://polyfork.dev/api/assets?" + urllib.parse.urlencode({"q": q, "free": 1})))
+                  rs = [r for r in rows(js) if r.get("free", True)]
               print(f"== {name} ({q}): {len(rs)} hasil")
               for r in rs[:6]:
                   print("  ", r.get("id"), "|", r.get("name") or r.get("title"), "|", r.get("class"), "|", r.get("kit"))
