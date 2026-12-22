@@ -1,0 +1,20 @@
+{
+ "audio": "audio/short-29-guru-honorer.mp3",
+ "naskah": "naskah/short-29-guru-honorer.txt",
+ "model": "medium",
+ "terdengar": "Satu dari lima guru honorer dibayar kurang dari Rp500.000 sebulan. Ini hasil survei Ideas dan Great Indonesia Dompad Duava dua tahun lalu. Mereka bertanya ke 403 guru di 25 provinsi. Di antara guru honorer dan kontrak, 20,5% digaji di bawah Rp500.000 sebulan dan 74% di bawah Rp2 juta bandingkan dengan upah minimum jawa tengah tahun depan Rp2.655.000. Banyak guru honorer digaji jauh di bawah upah minimum. Padahal kerjanya bukan cuma mengajar di kelas, ada menyiapkan materi, mengoreksi tugas dan mengurus administrasi. Komisi XDPR pernah bilang, gaji ideal guru honorer minima Rp5.000.000 sebulan. Menurut kamu, gaji guru yang layak berapa? E, Rp3.000.000 atau B, Rp5.000.000? Jawab di komen. Follow kantong kiri buat hitungan gaji lainnya.",
+ "masalah": [
+  {
+   "naskah": "edunesia dompet dhuafa",
+   "terdengar": "indonesia dompad duava",
+   "detik": 6.3
+  },
+  {
+   "naskah": "a",
+   "terdengar": "e",
+   "detik": 43.34
+  }
+ ],
+ "lolos": false,
+ "percobaan": 3
+}
