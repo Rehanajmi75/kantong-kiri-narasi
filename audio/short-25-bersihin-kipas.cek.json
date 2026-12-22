@@ -1,0 +1,14 @@
+{
+ "audio": "audio/short-25-bersihin-kipas.mp3",
+ "naskah": "naskah/short-25-bersihin-kipas.txt",
+ "model": "medium",
+ "terdengar": "Debush tebal ini nempel di kipas yang tiap malam kamu pakai. Begini bersihinnya, sampai tuntas, 7 langkah. 1. Cabut kabelnya dari stop contact. Jangan cuma dimatiin. 2. Buka klip di pinggir jaring depan, lalu angkat jaringnya. 3. Tahan baling-balingnya, putar tutup tengahnya searah jarum jam. Dibanyak kipas, ulirnya memang terbalik. 4. Tarik baling-balingnya, lalu buka mur dan lepas jaring belakang. 5. Rendam jaring dan baling-baling di air sabun cuci piring. Gosok pelan, bilas sampai bersih. 6. Bagian motor jangan kena air. Cukup sikat kering dan lap kering. Tunggu semua bagian benar-benar kering. 7. Pasang lagi dengan urutan terbalik. Tutup tengah diputar berlawanan jarum jam. Bersihin total cukup tiap 3 bulan. Kipas kamu terakhir dibersihin kapan? Jawab di komen. Follow kantong kiri buat bikin sendiri di rumah.",
+ "masalah": [
+  {
+   "naskah": "stopkontak",
+   "terdengar": "stop contact",
+   "detik": 10.34
+  }
+ ],
+ "lolos": false
+}
