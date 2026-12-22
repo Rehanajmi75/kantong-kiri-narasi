@@ -495,6 +495,10 @@ def pk_pose(t, cam_eye):
 
 # ------------------------------------------------------------------ camera
 def camera(t):
+    ov = os.environ.get("KK_KAMERA")   # "ex,ey,ez,tx,ty,tz,fov" untuk frame sampul
+    if ov:
+        v = [float(x) for x in ov.split(",")]
+        return dict(eye=tuple(v[:3]), tgt=tuple(v[3:6]), fov=v[6])
     HIGH = (0.1, 2.25, 2.05, -0.05, 0.5, -0.72, 40)
     TALKC = (0.3, 1.4, 3.4, 0.05, 0.72, -0.4, 38)
     WIDE = (0.25, 1.65, 4.1, -0.05, 0.6, -0.65, 40)
@@ -673,6 +677,8 @@ RED = (226, 72, 58); BRN = (60, 30, 20); WHT = (255, 255, 255); GRN = (70, 160, 
 
 def overlay(lay, t):
     d = ImageDraw.Draw(lay)
+    if os.environ.get("KK_TANPA_TEKS"):
+        return
     d.rounded_rectangle([60, 150, 400, 222], radius=36, fill=RED + (255,))
     d.text((230, 187), "KANTONG KIRI", font=F_PILL, fill=WHT, anchor="mm")
     Y = 340
