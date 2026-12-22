@@ -1,23 +1,13 @@
 {
  "audio": "audio/short-27-gunting-syafruddin.mp3",
  "naskah": "naskah/short-27-gunting-syafruddin.txt",
- "model": "medium",
- "terdengar": "Uang 5 gulden digunting jadi 2, dan ini perintah pemerintah. Maret 1950, Menteri Keuangan Shavruddin Prawiranegara mengeluarkan kebijakan yang dikenal sebagai Gunting Shavruddin. Uang Kertas Dejavah Sebang dan uang Hindia Belanda yang nilainya 2,5 gulden ke atas harus digunting jadi 2. Potongan kiri masih berlaku, tapi nilainya tinggal setengah. Potongan kanan ditukar dengan Surat Utang Pemerintah, Obligasi Republik Indonesia 1950. Jadi, kalau kamu punya 10 gulden, yang bisa dibelanjakan tinggal 5. Sisanya dipinjam negara. Uang yang beredar berkurang dalam sehari, dan pemerintah dapat pinjaman dari rakyatnya sendiri. Kamu tim A, rela uangnya digunting demi negara atau tim B, nggak rela? Jawab di komen. Follow kantong kiri buat sejarah uang lainnya.",
+ "model": "large-v3",
+ "terdengar": "Uang lima gulden digunting jadi dua. Dan ini perintah pemerintah. Maret 1950, Menteri Keuangan Syafruddin Prawira Negara mengeluarkan kebijakan yang dikenal sebagai Gunting Syafruddin. Uang kertas de Javachebank dan uang Hindia Belanda yang nilainya dua setengah gulden ke atas harus digunting jadi dua. Potongan kiri masih berlaku, tapi nilainya tinggal setengah. Potongan kanan ditukar dengan surat utang pemerintah. Jadi kalau kamu punya sepuluh gulden, yang bisa dibelanjakan tinggal lima. Sisanya dipinjam negara. Uang yang beredar berkurang dalam sehari. Dan pemerintah dapat pinjaman dari rakyatnya sendiri. Kamu tim A, rela uangnya digunting demi negara? Atau tim B, nggak rela? Jawab di komen. Follow kantong kiri buat sejarah uang lainnya.",
  "masalah": [
   {
-   "naskah": "sjafruddin",
-   "terdengar": "shavruddin",
-   "detik": 8.32
-  },
-  {
-   "naskah": "syafruddin",
-   "terdengar": "shavruddin",
-   "detik": 8.32
-  },
-  {
-   "naskah": "de javasche bank",
-   "terdengar": "dejavah sebang",
-   "detik": 14.44
+   "naskah": "obligasi republik indonesia seribu sembilan ratus lima puluh",
+   "terdengar": "",
+   "detik": null
   }
  ],
  "lolos": false
