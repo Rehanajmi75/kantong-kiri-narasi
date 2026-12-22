@@ -19,6 +19,11 @@ if [[ "$AKSI" == "jadikan-privat" ]]; then
   [[ ${#ids[@]} -gt 0 ]] || { echo "BERHENTI: isi video_id"; exit 1; }
   exec $PY "$ALAT/youtube-privat.py" "${ids[@]}"
 fi
+if [[ "$AKSI" == "tambah-deskripsi" ]]; then
+  read -r -a ids <<< "$VIDEO_ID"
+  [[ ${#ids[@]} -eq 1 ]] || { echo "BERHENTI: isi tepat satu video_id"; exit 1; }
+  exec $PY "$ALAT/youtube-deskripsi.py" "${ids[0]}" "$TEKS"
+fi
 if [[ "$AKSI" == "thumbnail" ]]; then
   read -r -a ids <<< "$VIDEO_ID"
   [[ ${#ids[@]} -gt 0 ]] || { echo "BERHENTI: isi video_id"; exit 1; }

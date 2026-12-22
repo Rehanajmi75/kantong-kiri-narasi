@@ -8,7 +8,7 @@ on:
       aksi:
         description: "coba = cek metadata saja (tanpa kunci, tanpa persetujuan)"
         type: choice
-        options: [coba, privat, jadwal, publik, daftar, jadikan-publik, jadikan-privat, thumbnail]
+        options: [coba, privat, jadwal, publik, daftar, jadikan-publik, jadikan-privat, thumbnail, tambah-deskripsi]
         default: coba
       cabang:
         description: "Branch sementara berisi folder video (harus diawali video- atau tmp-)"
@@ -30,6 +30,10 @@ on:
         description: "Centang untuk video panjang (lewati cek 9:16 dan 3 menit)"
         type: boolean
         default: false
+      teks:
+        description: "Untuk tambah-deskripsi: satu baris yang ditaruh di awal deskripsi"
+        type: string
+        default: ""
       hapus_cabang:
         description: "Hapus branch video setelah semua unggahan berhasil"
         type: boolean
@@ -48,6 +52,7 @@ env:
   FOLDER: ${{ inputs.folder }}
   JADWAL: ${{ inputs.jadwal }}
   VIDEO_ID: ${{ inputs.video_id }}
+  TEKS: ${{ inputs.teks }}
   BUKAN_SHORTS: ${{ inputs.bukan_shorts }}
   HAPUS_CABANG: ${{ inputs.hapus_cabang }}
   ZONA_WAKTU: Asia/Jakarta
