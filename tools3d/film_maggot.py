@@ -322,7 +322,7 @@ def plant_items(t, grow):
     n = 9
     for j in range(n):
         g = np.clip(grow * 1.4 - j / n * 0.4, 0.15, 1.0)
-        s = 1.25 * g
+        s = 0.72 * g
         it.append(dict(mesh=C["leaf"], m=M(T(POT[0], 0.3, POT[2]), RY(j * 2.4), RX(-0.3 - 0.07 * (j % 3) + 0.04 * math.sin(t * 1.2 + j)), S(0.8 * s, 0.95 * s, 1)),
                        col=A.hexc("4f9a5a" if j % 2 else "3f8a4e"), two=True, spec=0.4))
     it.append(R.blob(C, TEX, POT[0], POT[2], 0.75, 0.75, 0.4))
@@ -418,12 +418,12 @@ def pk_pose(t, cam_eye):
     if t < c0(1):                                                 # S0: pour scraps from bucket, then watch
         pose["yaw"] = 0.0
         tilt = ease_io((t - 0.3) / 0.9) * (1 - ease_io((t - 2.6) / 0.6))
-        bm = M(T(TRAY[0] + 0.3, TOPY + 0.04, TRAY[2] - 0.1), RZ(1.5 * tilt))
+        bm = M(T(TRAY[0] + 0.48, TOPY - 0.02, TRAY[2] - 0.05), RZ(1.5 * tilt))
         if t < 3.3:
             tool = ("bucket_hand", bm)
             pose["handL"] = pt(bm, (0.0, 0.2, -0.17)); pose["handR"] = pt(bm, (0.17, 0.05, 0.0))
         pose["look"] = tray_c
-        pose["lean"] = 0.25 * tilt
+        pose["lean"] = 0.08 * tilt
         if t > 3.3:
             pose["look"] = tray_c if t < c1(0) - 0.6 else "cam"
             pose["brows"] = 0.7 * win(t, 3.5, c1(0) + 0.5)
@@ -458,7 +458,7 @@ def pk_pose(t, cam_eye):
     elif t < c0(8):                                               # S7: sieve over tray
         pose["yaw"] = 0.0
         sh = 0.03 * math.sin(t * 22) * win(t, c0(7) + 0.6, c1(7) + 0.2)
-        sv = tray_c + np.array([sh, 0.2, 0.02])
+        sv = tray_c + np.array([sh, 0.09, 0.08])
         pose["handL"] = sv + [0.17, 0, 0]; pose["handR"] = sv + [-0.17, 0, 0]
         tool = ("sieve", sv); pose["look"] = sv; pose["lean"] = 0.2
     elif t < c0(9):                                               # S8: pour kasgot into plant pot
@@ -495,16 +495,16 @@ def pk_pose(t, cam_eye):
 
 # ------------------------------------------------------------------ camera
 def camera(t):
-    HIGH = (0.1, 2.45, 1.55, -0.05, 0.36, -0.7, 38)
+    HIGH = (0.1, 2.25, 2.05, -0.05, 0.5, -0.72, 40)
     TALKC = (0.3, 1.4, 3.4, 0.05, 0.72, -0.4, 38)
     WIDE = (0.25, 1.65, 4.1, -0.05, 0.6, -0.65, 40)
-    keys = [(0.0, HIGH), (c1(0) - 0.4, (0.08, 2.4, 1.6, -0.05, 0.38, -0.7, 38)),
+    keys = [(0.0, HIGH), (c1(0) - 0.4, (0.08, 2.2, 2.1, -0.05, 0.52, -0.72, 40)),
             (c0(1) + 0.5, TALKC), (c1(2), (0.28, 1.38, 3.2, 0.06, 0.74, -0.35, 38)),
             (c0(3) + 0.5, WIDE), (c0(4) + 0.6, (0.75, 1.5, 2.9, 0.55, 0.55, -0.85, 40)), (c1(4), (0.75, 1.5, 2.85, 0.58, 0.55, -0.85, 40)),
             (c0(5) + 0.6, (0.85, 1.35, 3.1, 1.18, 0.45, -0.25, 40)), (c1(5), (0.85, 1.33, 3.0, 1.18, 0.45, -0.25, 40)),
             (c0(6) + 0.9, (-0.6, 1.5, 2.7, -1.0, 0.6, -0.8, 40)), (c1(6), (-0.6, 1.48, 2.6, -1.0, 0.6, -0.8, 40)),
-            (c0(7) + 0.5, HIGH), (c1(7), (0.08, 2.4, 1.6, -0.05, 0.38, -0.7, 38)),
-            (c0(8) + 0.9, (0.1, 1.5, 3.5, -1.25, 0.5, -0.1, 40)), (c1(8), (0.08, 1.48, 3.4, -1.25, 0.5, -0.1, 40)),
+            (c0(7) + 0.5, HIGH), (c1(7), (0.08, 2.2, 2.1, -0.05, 0.52, -0.72, 40)),
+            (c0(8) + 0.9, (-0.2, 1.6, 3.2, -1.25, 0.5, -0.1, 40)), (c1(8), (-0.22, 1.58, 3.1, -1.25, 0.5, -0.1, 40)),
             (c0(9) + 0.8, (0.2, 1.75, 4.3, 0.0, 0.55, -0.4, 42)), (c1(9), (0.22, 1.7, 4.1, 0.02, 0.56, -0.4, 42)),
             (c0(10) + 0.9, (0.1, 1.95, 2.1, -0.05, 0.5, -0.8, 38)), (c1(11), (0.06, 1.9, 2.0, -0.05, 0.5, -0.8, 38)),
             (c0(12) + 0.6, (0.25, 1.35, 2.9, 0.08, 0.8, -0.3, 38)), (END, (0.22, 1.35, 3.1, 0.08, 0.78, -0.3, 38))]
@@ -675,14 +675,14 @@ def overlay(lay, t):
     d = ImageDraw.Draw(lay)
     d.rounded_rectangle([60, 150, 400, 222], radius=36, fill=RED + (255,))
     d.text((230, 187), "KANTONG KIRI", font=F_PILL, fill=WHT, anchor="mm")
-    Y = 470
+    Y = 340
     # hook: 1 KG vs 10 KG counter
     a = fio(t, 0.1, c1(0) + 0.3)
     if a > 0:
         tag(d, W / 2 - 230, Y, "1 KG MAGGOT", RED, a=a)
         kg = 5 + 5 * ease((t - 0.6) / 1.6)
         tag(d, W / 2 + 230, Y, f"{int(round(kg))} KG SAMPAH", YELLOW, BRN, a=fio(t, 0.6, c1(0) + 0.3))
-        tag(d, W / 2, Y + 115, "SEHARI", WHT, BRN, f=F_SM, a=fio(t, 1.4, c1(0) + 0.3))
+        tag(d, W / 2 + 230, Y + 95, "SEHARI", WHT, BRN, f=F_SM, a=fio(t, 1.4, c1(0) + 0.3))
         if t > 2.6:   # time-lapse clock
             al = fio(t, 2.6, c1(0) + 0.2)
             cx, cy, r = 170, 700, 70
@@ -696,8 +696,8 @@ def overlay(lay, t):
     tag(d, W / 2, Y, "SUMBER: DETIK", WHT, BRN, f=F_SM, a=fio(t, c0(2) + 0.1, c1(2) + 0.2))
     tag(d, W / 2, Y + 90, "SWARA HIJAU FARM, KLENDER", YELLOW, BRN, f=F_SM, a=fio(t, c0(2) + 0.8, c1(2) + 0.2))
     tag(d, W / 2, Y, "3 CARA", YELLOW, BRN, a=fio(t, c0(3) + 0.1, c1(6) + 0.2))
-    for k, (txt, si) in enumerate((("1. DIJUAL SEGAR", 4), ("2. PAKAN TERNAK", 5), ("3. INDUKAN", 6))):
-        tag(d, W / 2, Y + 100 + 92 * k, txt, WHT, BRN, f=F_SM, a=fio(t, c0(si), c1(6) + 0.2))
+    for k, (txt, si) in enumerate((("1. JUAL", 4), ("2. PAKAN", 5), ("3. INDUKAN", 6))):
+        tag(d, W / 2 - 320 + 320 * k, Y + 100, txt, WHT, BRN, f=F_SM, a=fio(t, c0(si), c1(6) + 0.2))
     tag(d, W / 2, Y, "KASGOT = PUPUK", (140, 90, 50), a=fio(t, c0(8) + 0.2, c1(8) + 0.2))
     tag(d, W / 2, Y + 100, "bekas maggot", WHT, BRN, f=F_SM, a=fio(t, c0(8) + 0.6, c1(8) + 0.2))
     for k, (txt, col) in enumerate((("PAKAN", YELLOW), ("UANG", GRN), ("PUPUK", (190, 120, 70)))):
