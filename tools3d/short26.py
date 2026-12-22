@@ -1,0 +1,17 @@
+TEKS = [
+    ("1 kilo maggot bisa menghabiskan 5-10 kilo sampah dapur sehari.", "Satu kilo maggot bisa menghabiskan lima sampai sepuluh kilo sampah dapur sehari."),
+    ("Maggot ini larva lalat tentara hitam, beda dengan belatung lalat biasa.", "Maggot ini larva lalat tentara hitam, beda dengan belatung lalat biasa."),
+    ("Angka tadi dari Endang Mintarja, ketua Kelompok Tani Swara Hijau Farm di Klender, Jakarta Timur, kepada Detik.", "Angka tadi dari Endang Mintarja, ketua Kelompok Tani Swara Hijau Farm di Klender, Jakarta Timur, kepada Detik."),
+    ("Di kebunnya, maggot dipakai 3 cara.", "Di kebunnya, maggot dipakai tiga cara."),
+    ("Sebagian dijual segar.", "Sebagian dijual segar."),
+    ("Sebagian jadi pakan ternak.", "Sebagian jadi pakan ternak."),
+    ("Sebagian lagi dibiarkan jadi indukan untuk bertelur lagi.", "Sebagian lagi dibiarkan jadi indukan untuk bertelur lagi."),
+    ("Sisa olahannya juga nggak dibuang.", "Sisa olahannya juga nggak dibuang."),
+    ("Namanya kasgot, bekas maggot, dipakai jadi pupuk tanaman.", "Namanya kasgot, bekas maggot, dipakai jadi pupuk tanaman."),
+    ("Jadi dari sampah sisa makanan, keluar 3 hasil: pakan, uang, dan pupuk.", "Jadi dari sampah sisa makanan, keluar tiga hasil: pakan, uang, dan pupuk."),
+    ("Tapi angka 5-10 kilo itu pengalaman satu peternak.", "Tapi angka lima sampai sepuluh kilo itu pengalaman satu peternak."),
+    ("Hasilnya bisa beda tergantung jenis sampah dan umur larvanya.", "Hasilnya bisa beda tergantung jenis sampah dan umur larvanya."),
+    ("Kamu tim A, berani pegang maggot, atau tim B, lihat dari jauh aja?", "Kamu tim A, berani pegang maggot, atau tim B, lihat dari jauh aja?"),
+    ("Jawab di komen.", "Jawab di komen."),
+    ("Follow Kantong Kiri buat bikin sendiri di rumah.", "Follow Kantong Kiri buat bikin sendiri di rumah."),
+]

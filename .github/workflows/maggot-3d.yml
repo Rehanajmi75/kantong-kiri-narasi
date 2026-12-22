@@ -1,0 +1,95 @@
+name: Maggot 3D (render dengan properti polyfork)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "sheet atau render"
+        default: "sheet"
+      waktu:
+        description: "Detik untuk sheet, dipisah spasi"
+        default: "16 17.8 19.5 21.5 22.8"
+      cari:
+        description: "nama=kata kunci polyfork, dipisah ;"
+        default: "chick=chicken;sale=bucket;cage=cage"
+      audio:
+        description: "MP3 narasi"
+        default: "audio/short-26-maggot-sampah.mp3"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pasang
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq xvfb libgl1-mesa-dri libglx-mesa0 libgl1 ffmpeg
+          pip install -q numpy pillow
+      - name: Ambil model polyfork (hanya di runner, tidak disimpan)
+        env:
+          CARI: ${{ inputs.cari }}
+        run: |
+          mkdir -p /tmp/pf
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.parse
+          def get(u):
+              req = urllib.request.Request(u, headers={"User-Agent": "kantong-kiri-render"})
+              return urllib.request.urlopen(req, timeout=60).read()
+          def rows(x):
+              if isinstance(x, list):
+                  return [r for r in x if isinstance(r, dict) and "id" in r]
+              if isinstance(x, dict):
+                  for v in x.values():
+                      r = rows(v)
+                      if r: return r
+              return []
+          for pair in os.environ["CARI"].split(";"):
+              if "=" not in pair: continue
+              name, q = pair.split("=", 1)
+              js = json.loads(get("https://polyfork.dev/api/assets?" + urllib.parse.urlencode({"q": q, "free": 1})))
+              rs = [r for r in rows(js) if r.get("free", True)]
+              print(f"== {name} ({q}): {len(rs)} hasil")
+              for r in rs[:6]:
+                  print("  ", r.get("id"), "|", r.get("name") or r.get("title"), "|", r.get("class"), "|", r.get("kit"))
+              if not rs: continue
+              aid = rs[0]["id"]
+              open(f"/tmp/pf/{name}-{aid}.glb", "wb").write(get(f"https://polyfork.dev/cdn/{aid}.glb"))
+              print("   ambil", aid)
+          PY
+          ls -la /tmp/pf
+      - name: Render
+        env:
+          MODE: ${{ inputs.mode }}
+          WAKTU: ${{ inputs.waktu }}
+          AUDIO: ${{ github.workspace }}/${{ inputs.audio }}
+          PF_DIR: /tmp/pf
+          KK_ALAT: ${{ github.workspace }}/tools3d
+          KK_TOOLS: ${{ github.workspace }}/tools3d
+          KK_FONTS: ${{ github.workspace }}/tools3d/fonts/
+          KK_TIMING: ${{ github.workspace }}/tools3d/timing26.json
+        run: |
+          Xvfb :99 -screen 0 1280x720x24 >/dev/null 2>&1 &
+          sleep 2; export DISPLAY=:99
+          mkdir -p /tmp/hasil
+          cd tools3d
+          if [ "$MODE" = render ]; then
+            python3 film_maggot.py render /tmp/seg
+            ls /tmp/seg/*.mp4 | sort | sed "s/^/file '/;s/$/'/" > /tmp/seg/list.txt
+            ffmpeg -y -loglevel error -f concat -safe 0 -i /tmp/seg/list.txt -c copy /tmp/hasil/maggot-pf.mp4
+          else
+            python3 film_maggot.py sheet /tmp/hasil/maggot-pf-sheet.jpg $WAKTU
+          fi
+          ls -la /tmp/hasil
+      - name: Simpan ke cabang sementara (dihapus setelah diambil)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan maggot-sementara && git rm -rqf --cached . && git clean -qfd
+          cp /tmp/hasil/* .
+          git add -A && git commit -qm "Hasil render maggot (${{ inputs.mode }})"
+          git push -f origin maggot-sementara
