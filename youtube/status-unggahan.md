@@ -30,3 +30,5 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-19 19:53 | unggah-jadwal | Kopi Susu Rp25 Ribu Tiap Hari = Rp6,6 Juta Setahun #shorts | 759X1wGI17o | https://youtube.com/shorts/759X1wGI17o | private | 2026-12-21 12:00 | processed |
 | 2026-12-19 19:54 | unggah-jadwal | Omzet Gorengan Sehari Bisa Rp2 Juta dari 1 Gerobak #shorts | v2nuJ9r2l8k | https://youtube.com/shorts/v2nuJ9r2l8k | private | 2026-12-22 12:00 | processed |
 | 2026-12-19 19:56 | unggah-jadwal | Penghasilan Ojol Sehari Ternyata Segini, 73% di Bawah Rp100 Ribu #shorts | _AlnPN2DvtA | https://youtube.com/shorts/_AlnPN2DvtA | private | 2026-12-22 18:00 | processed |
+| 2026-12-22 08:31 | unggah-jadwal | Koin Rp1.000 Kelapa Sawit Sudah Tidak Berlaku, Masih Bisa Ditukar? #shorts | TDhFXr3w_8k | https://youtube.com/shorts/TDhFXr3w_8k | private | 2026-12-23 12:00 | processed |
+| 2026-12-22 08:32 | unggah-jadwal | Kurir Paket Dibayar Segini per Paket, Cuma Rp2.000? #shorts | skCXQgsA3k0 | https://youtube.com/shorts/skCXQgsA3k0 | private | 2026-12-23 18:00 | processed |
