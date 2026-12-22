@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, paper lantern, japanese lantern, japanese street, katakana, neon sign, tokyo",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 5201,
+ "adegan": [
+  {
+   "nama": "01-rumah",
+   "prompt": "no humans, scenery, a modest Indonesian living room in 1950, wooden table with a kerosene lamp, rattan chairs, old radio, a calendar without text, warm evening light, wide empty floor in front"
+  },
+  {
+   "nama": "02-kantor",
+   "prompt": "no humans, scenery, an old 1950s Indonesian government office interior, big wooden desk, stacks of paper files, ceiling fan, tall shuttered windows, afternoon light, wide empty floor in front"
+  },
+  {
+   "nama": "03-pasar",
+   "prompt": "no humans, scenery, a traditional Indonesian market street in 1950, wooden stalls with vegetables and baskets, bicycles and a horse cart, old colonial shophouses, hazy morning light, wide empty street in front"
+  },
+  {
+   "nama": "04-bank",
+   "prompt": "no humans, scenery, an old colonial bank hall in Indonesia in 1950, wooden teller counters with brass bars, marble floor, tall arched windows, soft daylight, wide empty floor in front"
+  },
+  {
+   "nama": "05-jalan",
+   "prompt": "no humans, scenery, a 1950 Jakarta street with an old tram, bicycles, becak pedicabs and old cars, colonial buildings, sunny afternoon, wide empty road in front"
+  },
+  {
+   "nama": "06-malam",
+   "prompt": "no humans, scenery, a modest Indonesian house porch at night in 1950, kerosene lamp glowing, wooden bench, potted plants, dark blue sky, wide empty floor in front"
+  }
+ ]
+}

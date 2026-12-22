@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background, text, numbers, brand, packaging",
+ "lebar": 1024,
+ "tinggi": 1024,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 6001,
+ "adegan": [
+  {
+   "nama": "o1-amplop",
+   "prompt": "white background, simple background, no humans, a thin plain white envelope, slightly open, single object, centered"
+  },
+  {
+   "nama": "o2-buku",
+   "prompt": "white background, simple background, no humans, a stack of plain school exercise books with blue covers, no text, single object, centered"
+  },
+  {
+   "nama": "o3-pena",
+   "prompt": "white background, simple background, no humans, a red ballpoint pen, single object, centered"
+  },
+  {
+   "nama": "o4-kapur",
+   "prompt": "white background, simple background, no humans, a small box of white chalk sticks, no text, single object, centered"
+  },
+  {
+   "nama": "o5-tas",
+   "prompt": "white background, simple background, no humans, an old brown leather teacher bag, single object, centered"
+  },
+  {
+   "nama": "o6-jam",
+   "prompt": "white background, simple background, no humans, a round white wall clock, no numbers, single object, centered"
+  }
+ ]
+}

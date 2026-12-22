@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, paper lantern, japanese lantern, japanese street, katakana, neon sign, tokyo",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 5501,
+ "adegan": [
+  {
+   "nama": "01-kios",
+   "prompt": "no humans, scenery, a small shoe cleaning shop in an Indonesian alley, shelves full of white sneakers, brushes and spray bottles on a counter, plain blank sign, afternoon light, wide empty floor in front"
+  },
+  {
+   "nama": "02-wastafel",
+   "prompt": "no humans, scenery, a small back room with a sink, buckets, brushes, shoes drying on a rack, tiled wall, soft daylight, wide empty floor in front"
+  },
+  {
+   "nama": "03-kos",
+   "prompt": "no humans, scenery, a small Indonesian rented room with a mattress, a laptop and a few pairs of sneakers by the door, warm afternoon light, wide empty floor in front"
+  },
+  {
+   "nama": "04-jemur",
+   "prompt": "no humans, scenery, a rooftop in an Indonesian city with many white sneakers drying in the sun on a rack, laundry lines, blue sky, wide empty floor in front"
+  },
+  {
+   "nama": "05-rak",
+   "prompt": "no humans, scenery, a wall of shelves full of clean colorful sneakers without logos in a small shop, warm light, wide empty floor in front"
+  },
+  {
+   "nama": "06-malam",
+   "prompt": "no humans, scenery, the small shoe cleaning shop at night, warm lamp light, shelves of white sneakers, plain blank sign, wide empty floor in front"
+  }
+ ]
+}

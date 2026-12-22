@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, paper lantern, japanese lantern, japanese street, katakana, neon sign, tokyo",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 5801,
+ "adegan": [
+  {
+   "nama": "01-kelas",
+   "prompt": "no humans, scenery, an Indonesian elementary school classroom, green chalkboard with chalk scribbles, wooden desks and benches, red and white flag, morning light through windows, wide empty floor in front"
+  },
+  {
+   "nama": "02-ruangguru",
+   "prompt": "no humans, scenery, a crowded Indonesian teachers room, desks piled with exercise books and papers, old computer, wall fan, afternoon light, wide empty floor in front"
+  },
+  {
+   "nama": "03-rumah",
+   "prompt": "no humans, scenery, a small modest Indonesian house interior at night, a low table with stacks of exercise books and a red pen, a desk lamp, wide empty floor in front"
+  },
+  {
+   "nama": "04-halaman",
+   "prompt": "no humans, scenery, the front yard of a small Indonesian village school with a flagpole, a frangipani tree and a simple one-story building, sunny morning, wide empty yard in front"
+  },
+  {
+   "nama": "05-jalan",
+   "prompt": "no humans, scenery, a rural road in Indonesia through rice fields in the early morning, a small motorbike parked on the side, mist, wide empty road in front"
+  },
+  {
+   "nama": "06-malam",
+   "prompt": "no humans, scenery, the same Indonesian village school at dusk, empty, orange sky, wide empty yard in front"
+  }
+ ]
+}

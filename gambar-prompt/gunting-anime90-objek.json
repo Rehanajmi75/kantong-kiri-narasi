@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background, text, numbers, brand, packaging",
+ "lebar": 1024,
+ "tinggi": 1024,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 5401,
+ "adegan": [
+  {
+   "nama": "o1-gunting",
+   "prompt": "white background, simple background, no humans, a big old black steel scissors, open, three-quarter view, single object, centered"
+  },
+  {
+   "nama": "o3-koran",
+   "prompt": "white background, simple background, no humans, a folded old newspaper with blurry grey columns and no readable text, single object, centered"
+  },
+  {
+   "nama": "o4-obligasi",
+   "prompt": "white background, simple background, no humans, an old cream paper certificate with decorative border and a round red stamp, no readable text, single object, centered"
+  },
+  {
+   "nama": "o5-lampu",
+   "prompt": "white background, simple background, no humans, an old brass kerosene lamp with glass chimney, glowing, single object, centered"
+  },
+  {
+   "nama": "o6-dompet",
+   "prompt": "white background, simple background, no humans, an old worn brown leather wallet, open, single object, centered"
+  },
+  {
+   "nama": "o7-celengan",
+   "prompt": "white background, simple background, no humans, a small clay piggy bank, single object, centered"
+  }
+ ]
+}
