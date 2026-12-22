@@ -34,3 +34,4 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-22 08:32 | unggah-jadwal | Kurir Paket Dibayar Segini per Paket, Cuma Rp2.000? #shorts | skCXQgsA3k0 | https://youtube.com/shorts/skCXQgsA3k0 | private | 2026-12-23 18:00 | processed |
 | 2026-12-22 08:33 | unggah-jadwal | Pisang Keju Rp10 Ribu Laku 700 Porsi Sehari, Dulu Kuli Bata #shorts | sNFJKZVRZ0M | https://youtube.com/shorts/sNFJKZVRZ0M | private | 2026-12-24 12:00 | processed |
 | 2026-12-22 08:34 | unggah-jadwal | Penghasilan Tukang Parkir Minimarket Sehari, Rp2.000 x 100 Motor #shorts | o9oErzJ_T6w | https://youtube.com/shorts/o9oErzJ_T6w | private | 2026-12-24 18:00 | processed |
+| 2026-12-23 00:25 | unggah-jadwal | 1 Kilo Maggot Habiskan Sampai 10 Kilo Sampah Sehari #shorts | AUj5_l7JZRk | https://youtube.com/shorts/AUj5_l7JZRk | private | 2026-12-25 12:00 | processed |
