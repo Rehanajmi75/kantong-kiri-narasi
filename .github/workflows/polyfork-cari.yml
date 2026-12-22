@@ -1,0 +1,22 @@
+name: Polyfork cari properti (hanya baca katalog)
+
+on:
+  workflow_dispatch:
+    inputs:
+      kata:
+        description: "Kata kunci dipisah spasi"
+        default: "chicken hen bucket pot plant crate basket bin tray leaf cabbage banana shovel bag sack"
+
+jobs:
+  cari:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Baca katalog
+        env:
+          KATA: ${{ inputs.kata }}
+        run: |
+          curl -sSL --max-time 30 https://polyfork.dev/llms.txt -o llms.txt || true
+          echo "== llms.txt (awal) =="; head -c 4000 llms.txt; echo
+          grep -oE 'https?://[^ )"]+' llms.txt | sort -u | head -40
+          for k in $KATA; do echo "== $k =="; grep -i "$k" llms.txt | head -8; done
