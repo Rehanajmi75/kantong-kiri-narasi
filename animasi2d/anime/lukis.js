@@ -1,6 +1,6 @@
 // ===== Adegan sesuai panduan gaya 2.5D: hanya lapisan tokoh dan gerobak (transparan). Latar dari lukisan utama, disusun lukis.py =====
 // Garis semua benda ditipiskan dan memakai warna isinya, bukan tinta gelap.
-function P(c,f,s,lw){if(f){c.fillStyle=f;c.fill()}if(s){c.save();c.globalAlpha*=.62;c.strokeStyle=s;c.lineWidth=lw*.55;c.lineJoin=c.lineCap='round';c.stroke();c.restore()}}
+function P(c,f,s,lw){if(f){c.fillStyle=f;c.fill()}if(s){c.save();c.globalAlpha*=GARIS?.9:.62;c.strokeStyle=s;c.lineWidth=lw*(GARIS?.95:.55);c.lineJoin=c.lineCap='round';c.stroke();c.restore()}}
 let JARAK=1850,HZ=1010,GX=0,CAMY=-440;
 function kamera(){CAM.f=2400;CAM.hz=HZ;CAM.y=CAMY;CAM.ap=0;orbit(GX,120,JARAK,-.03);CAHAYA.x=-.8;CAHAYA.y=-.6;CAHAYA.rim='#ffe9b4';LUKIS=1}
 const kedip=t=>{for(const b of[1.7,4.4,6.9]){const x=Math.abs(t-b);if(x<.1)return 1-x/.1}return 0};

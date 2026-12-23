@@ -29,7 +29,7 @@ class Tokoh:
         return np.clip(((A+B*.75)-.012)/.05,0,1)
     def __call__(s,g,t,teduh=(.80,.74,.70),terang=(.99,1.06,1.11),kuat=1.0):  # g: BGRA uint8 ukuran S kali; warna BGR
         S=s.S;g=g.astype(np.float32)/255;g[...,:3]*=g[...,3:]
-        g=cv2.remap(g,s.mx,s.my,cv2.INTER_LINEAR);k=kuwahara(g,int(3.2*S));k=k*.8+g*.2
+        g=cv2.remap(g,s.mx,s.my,cv2.INTER_LINEAR);k=kuwahara(g,int(3.2*S));K_=float(__import__("os").environ.get("SAPU",".8"));k=k*K_+g*(1-K_)
         g=cv2.resize(k,(W,H),interpolation=cv2.INTER_AREA);a=g[...,3:];c=g[...,:3]/np.maximum(a,1e-3)
         lum=c.mean(2,keepdims=True)
         blur=cv2.GaussianBlur(g[...,:3],(0,0),5)/np.maximum(cv2.GaussianBlur(a[...,0],(0,0),5)[...,None],1e-2)

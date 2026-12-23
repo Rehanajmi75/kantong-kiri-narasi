@@ -6,3 +6,5 @@ Lima langkah dari Raihan:
 Lapisan tokoh dan gerobak: `kelompok()` di `../lukis.js`, dirender `grup.js`, lalu disatukan dengan latar oleh `poles.py`.
 `render.sh <adegan> <grup> <keluar> <jumlah frame>`; `cekklip.py` mengukur kedip antar frame.
 Path di skrip masih menunjuk ke `/tmp/kerja`; rapikan sebelum dipakai di GitHub Actions. Perlu `@napi-rs/canvas`, `opencv-python-headless`, `numpy`, `ffmpeg`.
+
+Garis tepi tokoh terlihat (pilihan Raihan, 23 Des): `SET="GARIS=1" node grup.js ...` lalu `SAPU=.35 python susun.py ...`.

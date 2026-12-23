@@ -22,21 +22,23 @@ const campur=(A,B,k)=>A.map((a,i)=>[mix(a[0],B[i][0],k),mix(a[1],B[i][1],k),a[2]
 // isi cel: warna dasar, bayangan di sisi jauh cahaya, garis
 const CAHAYA={x:-.8,y:-.6,rim:null};
 const cw=(a,b,k)=>{const A=rgb(a),B=rgb(b);return`rgb(${A.map((v,i)=>mix(v,B[i],k)|0).join()})`};
+let GARIS=0; // saat LUKIS: 1 = garis tepi tokoh terlihat jelas (pilihan Raihan), 0 = garis sangat tipis
 let LUKIS=0; // 1 = arsiran lembut seperti guas dan garis sangat tipis; 0 = cel tegas
 const mundur=(c,p,f,dx,dy,r)=>{c.save();c.translate(dx,dy);c.filter=`blur(${r}px)`;c.fillStyle=f;c.fill(p);c.restore()};
-function celLukis(c,p,f,b,g,lw,ge){const L=CAHAYA,B=b||cw(f,'#2a1838',.28),k=Math.hypot(c.getTransform().a,c.getTransform().b)||1;
-  if(g){c.save();c.globalAlpha*=.8;c.strokeStyle=cw(g.length==7?g:'#4a2f20',B,.3);c.lineWidth=lw*.62;c.lineJoin=c.lineCap='round';c.stroke(p);c.restore()}
+function celLukis(c,p,f,b,g,lw,ge,luar){const L=CAHAYA,B=b||cw(f,'#2a1838',.28),k=Math.hypot(c.getTransform().a,c.getTransform().b)||1;
+  const tinta=w=>{c.strokeStyle=g;c.lineWidth=w;c.lineJoin=c.lineCap='round';c.stroke(p)};if(g&&GARIS&&luar)tinta(lw*3);
+  if(g&&!GARIS){c.save();c.globalAlpha*=.8;c.strokeStyle=cw(g.length==7?g:'#4a2f20',B,.3);c.lineWidth=lw*.62;c.lineJoin=c.lineCap='round';c.stroke(p);c.restore()}
   c.save();c.clip(p);c.fillStyle=B;c.fill(p);if(b){mundur(c,p,cw(f,B,.38),L.x*ge*.62,L.y*ge*.62,1.1*k);mundur(c,p,f,L.x*ge*1.12,L.y*ge*1.12,1.5*k);
-    if(L.rim){c.save();c.globalAlpha*=.8;mundur(c,p,cw(f,L.rim,.2),L.x*ge*3.4,L.y*ge*3.4,3.4*k);c.restore()}}else{c.fillStyle=f;c.fill(p)}c.restore()}
+    if(L.rim){c.save();c.globalAlpha*=.8;mundur(c,p,cw(f,L.rim,.2),L.x*ge*3.4,L.y*ge*3.4,3.4*k);c.restore()}}else{c.fillStyle=f;c.fill(p)}c.restore();if(g&&GARIS&&!luar)tinta(lw*1.5)}
 function cel(c,p,f,b,g,lw,geser=12){if(LUKIS)return celLukis(c,p,f,b,g,lw,geser);const L=CAHAYA;c.fillStyle=b||f;c.fill(p);
   if(b){c.save();c.clip(p);c.translate(L.x*geser,L.y*geser);if(L.rim){c.fillStyle=cw(f,L.rim,.5);c.fill(p);c.clip(p);c.translate(-L.x*(geser+3.2),-L.y*(geser+3.2))}c.fillStyle=f;c.fill(p);c.restore()}
   if(g){c.strokeStyle=g;c.lineWidth=lw;c.lineJoin=c.lineCap='round';c.stroke(p)}}
 // garis meruncing
-function goresan(c,p,w,f,kuat){if(LUKIS&&!kuat&&w<3.2){c.save();c.globalAlpha*=.62;goresan(c,p,w*.9,f,1);c.restore();return}const n=p.length-1,m=14,a=[],b=[],s=[];for(let i=0;i<=m;i++){const u=i/m*n,j=Math.min(n-1,u|0),v=u-j,P0=p[Math.max(0,j-1)],A=p[j],B=p[j+1],Q=p[Math.min(n,j+2)];
+function goresan(c,p,w,f,kuat){if(LUKIS&&!GARIS&&!kuat&&w<3.2){c.save();c.globalAlpha*=.62;goresan(c,p,w*.9,f,1);c.restore();return}const n=p.length-1,m=14,a=[],b=[],s=[];for(let i=0;i<=m;i++){const u=i/m*n,j=Math.min(n-1,u|0),v=u-j,P0=p[Math.max(0,j-1)],A=p[j],B=p[j+1],Q=p[Math.min(n,j+2)];
     const h=k=>.5*(2*A[k]+(B[k]-P0[k])*v+(2*P0[k]-5*A[k]+4*B[k]-Q[k])*v*v+(3*A[k]-P0[k]-3*B[k]+Q[k])*v*v*v);s.push([h(0),h(1)])}
   s.forEach((q,i)=>{const e=s[Math.min(m,i+1)],d=s[Math.max(0,i-1)],L=Math.hypot(e[0]-d[0],e[1]-d[1])||1,r=w/2*Math.pow(Math.sin(Math.PI*(.06+.88*i/m)),.7);a.push([q[0]-(e[1]-d[1])/L*r,q[1]+(e[0]-d[0])/L*r]);b.unshift([q[0]+(e[1]-d[1])/L*r,q[1]-(e[0]-d[0])/L*r])});poly(c,a.concat(b),f)}
 // tabung lentur: anggota badan dengan siku membulat. r = jari-jari per titik
-const celT=(c,p,f,b,g,lw,ge)=>{if(LUKIS)return celLukis(c,p,f,b,g,lw,ge);c.strokeStyle=g;c.lineWidth=lw*2;c.lineJoin='round';c.stroke(p);cel(c,p,f,b,null,0,ge)};
+const celT=(c,p,f,b,g,lw,ge)=>{if(LUKIS)return celLukis(c,p,f,b,g,lw,ge,1);c.strokeStyle=g;c.lineWidth=lw*2;c.lineJoin='round';c.stroke(p);cel(c,p,f,b,null,0,ge)};
 function tabung(P,r,bulat=1){const s=[],n=P.length-1;for(let i=0;i<n;i++)for(let j=0;j<8;j++){const v=j/8,A=P[i],B=P[i+1],a=P[Math.max(0,i-1)],b=P[Math.min(n,i+2)],T=.55,h=k=>{const m0=(B[k]-a[k])*T/ (i?1:1.0),m1=(b[k]-A[k])*T,v2=v*v,v3=v2*v;return(2*v3-3*v2+1)*A[k]+(v3-2*v2+v)*m0+(-2*v3+3*v2)*B[k]+(v3-v2)*m1};s.push([h(0),h(1),mix(r[i],r[i+1],v*v*(3-2*v))])}
   s.push([...P[n],r[n]]);const a=[],b=[];s.forEach((q,i)=>{const e=s[Math.min(s.length-1,i+1)],d=s[Math.max(0,i-1)],L=Math.hypot(e[0]-d[0],e[1]-d[1])||1,nx=-(e[1]-d[1])/L,ny=(e[0]-d[0])/L;a.push([q[0]+nx*q[2],q[1]+ny*q[2]]);b.unshift([q[0]-nx*q[2],q[1]-ny*q[2]])});
   const p=new Path2D(),an=(u,v)=>Math.atan2(v[1]-u[1],v[0]-u[0]);p.moveTo(...a[0]);a.slice(1).forEach(q=>p.lineTo(...q));const m=s.length-1;
@@ -52,8 +54,8 @@ const JARI={
   tunjuk:{t:[[2,-10],[18,-13],[23,-3],[19,11],[2,10]],j:[[[17,-9],[33,-11],[48,-12]],[[20,-2],[29,0],[26,8]],[[19,4],[27,7],[23,13]],[[15,9],[22,13],[17,17]]],i:[[8,-8],[17,-3],[26,2]]},
   dagu:{t:[[2,-11],[20,-13],[25,0],[20,12],[2,11]],j:[[[17,-9],[27,-15],[30,-25]],[[20,-3],[30,-9],[33,-19]],[[20,3],[30,-2],[32,-11]],[[16,9],[25,6],[27,-1]]],i:[[6,-9],[8,-22],[14,-33]]}};
 function tangan2(c,G,p,an,pose,cermin,s=1){const J=JARI[pose];c.save();c.translate(...p);c.rotate(an);c.scale(s,s*cermin);const jr=[...J.j.map((q,i)=>tabung(q,[5.6,5.2,4.4-(i==3?.5:0)])),tabung(J.i,[6.2,5.6,4.6])],t=halus(J.t);
-  const gK=LUKIS?cw(G.garisK,G.kulitB,.45):G.garisK;c.strokeStyle=gK;c.lineWidth=LUKIS?2.6:4.3;c.lineJoin='round';for(const q of[t,...jr])c.stroke(q);c.fillStyle=G.kulit;c.fill(t);
-  for(let i=3;i>=0;i--){c.strokeStyle=gK;c.lineWidth=LUKIS?1.5:2;c.stroke(jr[i]);c.fillStyle=G.kulit;c.fill(jr[i])}c.fillStyle=G.kulit;c.fill(halus(J.t.map(q=>[q[0]*.93,q[1]*.9])));
+  const gK=LUKIS&&!GARIS?cw(G.garisK,G.kulitB,.45):G.garisK;c.strokeStyle=gK;c.lineWidth=LUKIS&&!GARIS?2.6:4.6;c.lineJoin='round';for(const q of[t,...jr])c.stroke(q);c.fillStyle=G.kulit;c.fill(t);
+  for(let i=3;i>=0;i--){c.strokeStyle=gK;c.lineWidth=LUKIS&&!GARIS?1.5:2.1;c.stroke(jr[i]);c.fillStyle=G.kulit;c.fill(jr[i])}c.fillStyle=G.kulit;c.fill(halus(J.t.map(q=>[q[0]*.93,q[1]*.9])));
   c.save();c.clip(t);c.fillStyle=G.kulitB;c.globalAlpha=.55;c.fill(halus([[0,4],[14,6],[22,7],[20,16],[0,16]]));c.restore();
   c.fillStyle=G.kulit;c.fill(jr[4]);goresan(c,[J.i[0],[mix(J.i[0][0],J.i[1][0],.5)+3,mix(J.i[0][1],J.i[1][1],.5)+4],[J.i[1][0]+5,J.i[1][1]+5],[J.i[2][0]+2,J.i[2][1]+5]],2.2,G.garisK);c.restore()}
 // ---- kepala: yaw -1..1 (0 = depan, 1 = tiga perempat ke kanan)
