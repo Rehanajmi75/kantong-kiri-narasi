@@ -54,14 +54,14 @@ frame=function(t){const c=cx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globa
   const p={mode:'sepeda',crank:-crank*f,f,lean:20,talk:m*.9,smile:.7,blink:blinkK(t),look:[f*.2,0],brow:.3};
   // berhenti: kaki turun ke tanah, satu tangan ke renteng/termos/es
   if(!seated){p.mode='diri';p.f=f;p.lean=8;
-    const B=SEPEDA;const toBike=(x,y)=>[x*f-300,y];
+    const B=SEPEDA;const toBike=(x,y)=>[x*f-430,y];
     if(t<tTermos-.1){p.handA=toBike(B.bar[0]-10,B.bar[1]+120);p.look=[f*.6,.6];p.brow=.5}
     else if(t<tEs-.1){p.handA=toBike(B.rw[0]+40,B.rw[1]-260);p.look=[-f*.8,.2];p.brow=.6}
     else if(t<tKel){p.handA=toBike(B.rw[0]+170,B.rw[1]-230);p.look=[-f*.6,.4];p.brow=.8}
     if(night){// tuang air panas ke gelas lalu serahkan
-      const k=ss(t,tUang-.6,tUang);p.f=1;p.handA=[mix(110,230,k),mix(-330,-360,k)];p.handB=[50,-300];p.look=[.6,.1];p.smile=1}}
+      const k=ss(t,tUang-.6,tUang);p.f=1;p.handA=[mix(110,260,k),mix(-330,-360,k)];p.handB=[50,-300];p.look=[.6,.1];p.smile=1}}
   // penjual berdiri di samping sepeda saat berhenti, di sadel saat mengayuh
-  const px=seated?bx:bx+f*-300;
+  const px=seated?bx:bx+f*-430;
   if(seated){orang(c,ORANG_GAYA.penjual,bx,Z0+10,p,t,'belakang');sepeda(c,bx,Z0,f,t,{roll,crank:-crank,ayun:.12+speed*.05,lari:speed});orang(c,ORANG_GAYA.penjual,bx,Z0+10,p,t,'depan')}
   else{bayang(c,px,Z0+70);orang(c,ORANG_GAYA.penjual,px,Z0+70,p,t);sepeda(c,bx,Z0,f,t,{roll,crank:0,ayun:.06,standar:1})}
   // uap termos dan es berkilau
@@ -77,8 +77,8 @@ frame=function(t){const c=cx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globa
     if(s.lamp>0){c.globalCompositeOperation='lighter';c.fillStyle=rg(c,lp[0],lp[1]+40,10,600*lp[2],[[0,`rgba(255,220,150,${.35*s.lamp})`],[1,'rgba(255,200,120,0)']]);c.fillRect(0,0,W,H)}c.restore()}
   // label dan hitungan uang
   {const B=SEPEDA,rq=P3(bx+(B.bar[0]-60)*f,B.bar[1]-40,Z0),tq=P3(bx+(B.rw[0]-40)*f,B.rw[1]-400,Z0),eq=P3(bx+(B.rw[0]+58)*f,B.rw[1]-300,Z0);
-    pil(c,'RENTENG KOPI',Math.min(Math.max(rq[0],250),830),rq[1]-120,t,tRenteng,tKel);pil(c,'TERMOS AIR PANAS',Math.min(Math.max(tq[0],330),750),tq[1]-60,t,tTermos,tKel,'#c8302c');
-    pil(c,'ES BATU',Math.min(Math.max(eq[0],220),860),eq[1]+40,t,tEs,tKel,'#2f7fb2');
+    pil(c,'RENTENG KOPI',Math.min(Math.max(rq[0],250),830),rq[1]-120,t,tRenteng,tTermos-.05);pil(c,'TERMOS AIR PANAS',Math.min(Math.max(tq[0],330),750),tq[1]-60,t,tTermos,tKel,'#c8302c');
+    pil(c,'ES BATU',Math.min(Math.max(eq[0],220),860),Math.max(eq[1]+40,tq[1]+70),t,tEs,tKel,'#2f7fb2');
     pil(c,'PAGI',260,560,t,tKel,tKel+.6+(tMal-tKel)*.5,'#e0a030',64);pil(c,'MALAM',820,560,t,tMal-.1,tRamai,'#2d3b6e',64);
     if(false){const k=ss(t,tUang,tJuta+.3),v=mix(1000000,1500000,k);pil(c,rupiah(t<tUang+.3?1000000:v)+' SEHARI',540,620,t,tUang-.2,KDUR+1,'#2e8a4e',72);
       seed(4);for(let i=0;i<6;i++){const a0=tUang+i*.18,u=lin(t,a0,a0+.9);if(u<=0||u>=1)continue;const x=mix(720+R(-80,80),540,u),y=mix(300,600,u*u);c.save();c.globalAlpha=1-u*.6;c.translate(x,y);c.rotate(Math.sin(t*8+i)*.4);rr(c,-46,-22,92,44,6,'#6fae6a',INK,4);c.font='800 24px Baloo';c.fillStyle='#fffaf0';c.textAlign='center';c.fillText('Rp',0,8);c.restore()}}}
