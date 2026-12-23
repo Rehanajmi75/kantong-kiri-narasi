@@ -10,6 +10,7 @@
 
     Sumber: <commit> <folder>       folder video di commit branch sementara (branch-nya boleh sudah terhapus),
                                     atau langsung alamat berkas .mp4-nya
+    Sumber: drive <id berkas>       video di Google Drive yang aksesnya "siapa saja yang punya link"
     Jadwal: YYYY-MM-DD HH:MM        opsional, WIB, dipakai kalau --jadwal kosong
     Sampul: 0.1                     opsional, detik untuk gambar sampul
     Caption:
@@ -202,8 +203,9 @@ def baca_post(nama):
     sumber = re.search(r"^Sumber:\s*([0-9a-f]{40})\s+([\w./-]+?)/?\s*$", kepala, re.M)
     jadwal = re.search(r"^Jadwal:\s*(.+?)\s*$", kepala, re.M)
     sampul = re.search(r"^Sampul:\s*([\d.]+)\s*$", kepala, re.M)
-    if not sumber or ".." in sumber.group(2):
-        raise yt.Gagal('baris "Sumber: <commit 40 huruf> <folder>" tidak ada atau salah')
+    drive = re.search(r"^Sumber:\s*drive\s+([\w-]{20,})\s*$", kepala, re.M)
+    if not drive and (not sumber or ".." in sumber.group(2)):
+        raise yt.Gagal('baris "Sumber: <commit 40 huruf> <folder>" atau "Sumber: drive <id>" tidak ada atau salah')
     if not ada or not caption:
         raise yt.Gagal("caption kosong")
     if len(caption) > 2200:
@@ -214,7 +216,8 @@ def baca_post(nama):
     kena = sorted({h for h in re.findall(r"#(\w+)", caption) if h.lower() in larang})
     if kena:
         raise yt.Gagal("tagar terlarang: " + ", ".join(kena))
-    return {"nama": nama, "commit": sumber.group(1), "folder": sumber.group(2), "caption": caption,
+    return {"nama": nama, "commit": "drive" if drive else sumber.group(1),
+            "folder": drive.group(1) if drive else sumber.group(2), "caption": caption,
             "jadwal": jadwal.group(1) if jadwal else None,
             "sampul": float(sampul.group(1)) if sampul else None}
 
@@ -231,7 +234,24 @@ def github(path, terima):
         raise yt.Gagal(f"gagal mengambil video dari GitHub ({e}). Commit lama mungkin sudah dibersihkan GitHub.")
 
 
+def ambil_drive(post, berkas):
+    """Unduh dari Drive tanpa login. Berkas yang tidak dibagikan lewat link dijawab dengan halaman web, bukan video."""
+    url = f"https://drive.usercontent.google.com/download?id={post['folder']}&export=download&confirm=t"
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=300) as r:
+            isi = r.read()
+    except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+        raise yt.Gagal(f"gagal mengambil video dari Drive ({e}). Pastikan aksesnya siapa saja yang punya link")
+    if isi[4:8] != b"ftyp":
+        raise yt.Gagal("Drive tidak memberi berkas MP4. Pastikan aksesnya siapa saja yang punya link")
+    with open(berkas, "wb") as f:
+        f.write(isi)
+    return berkas, hashlib.sha256(isi).hexdigest()
+
+
 def ambil_video(post, tujuan):
+    if post["commit"] == "drive":
+        return ambil_drive(post, os.path.join(tujuan, post["nama"] + ".mp4"))
     pohon = json.loads(github(f"git/trees/{post['commit']}?recursive=1", "application/vnd.github+json"))["tree"]
     pola = re.escape(post["folder"]) + (r"" if post["folder"].endswith(".mp4") else r"/[^/]+\.mp4") + r"(\.part-\d+)?"
     bagian = sorted((x["path"], x["sha"]) for x in pohon if x["type"] == "blob"
