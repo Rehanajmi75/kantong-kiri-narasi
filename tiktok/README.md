@@ -1,0 +1,38 @@
+# TikTok @kantongceritaid lewat Buffer
+
+Video diunggah dari GitHub ke Buffer, lalu Buffer menayangkannya sendiri di TikTok pada jam yang ditentukan.
+**Setiap post langsung publik**, jadi aksi `jadwal` hanya dijalankan sesudah Raihan bilang ya untuk video,
+caption, dan jam itu.
+
+| Berkas | Isi |
+|---|---|
+| `post/<nama>.md` | Satu post: sumber video, sampul (opsional), caption |
+| `tiktok-buffer.py` | Alatnya. Format berkas post ada di bagian atas skrip |
+| `status-tiktok.jsonl` | Catatan post yang sudah dikirim, diisi otomatis. Mencegah kirim dua kali |
+| `../.github/workflows/tiktok.yml` | Menjalankan alat di GitHub Actions |
+
+Key disimpan sebagai secret repo `BUFFER_API_KEY`. Jangan ditulis di chat, berkas, atau log.
+
+## Cara pakai
+
+GitHub > **Actions > TikTok kantongceritaid (lewat Buffer) > Run workflow**, pilih `aksi`:
+
+| aksi | Isian | Arti |
+|---|---|---|
+| `cek-akun` | - | Hanya membaca: key, channel yang tersambung, sisa kuota jadwal |
+| `coba` | `nama`, `jadwal` | Cek video, caption, dan jam, lalu mencetak kode. Tidak memakai key |
+| `uji-unggah` | `nama` | Mengunggah file ke Buffer tanpa membuat post. Buffer menghapusnya sendiri setelah 7 hari |
+| `jadwal` | `nama`, `jadwal`, `kode` | **Menjadwalkan post publik.** Ditolak kalau kode tidak cocok, sudah pernah dikirim, atau antrean penuh |
+| `status` | - | Membaca hasil tayang dan link TikTok dari Buffer, lalu memperbarui catatan |
+
+Alur satu video:
+
+1. Buat `post/<nama>.md` di `main`. Video diambil dari commit branch `video-yt-...`, walau branch-nya sudah
+   terhapus. Commit lama bisa dibersihkan GitHub sewaktu-waktu, jadi jangan menunggu berminggu-minggu.
+2. Jalankan `coba` dengan jam tayang WIB.
+3. Tunjukkan video, caption, dan jam ke Raihan, minta ya.
+4. Jalankan `jadwal` dengan jam yang sama dan kode dari langkah 2.
+5. Sesudah jam tayang, jalankan `status` dan pastikan ada link TikTok-nya.
+
+Semua post diberi label konten AI. Video tidak bisa tayang di TikTok sebelum jam tayang YouTube-nya.
+Untuk membatalkan post yang terjadwal, hapus dari antrean di buffer.com.

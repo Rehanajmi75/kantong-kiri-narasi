@@ -1,0 +1,387 @@
+"""Kirim video Kantong Kiri ke TikTok @kantongceritaid lewat API Buffer (hanya pustaka standar Python).
+
+    python tiktok/tiktok-buffer.py cek-akun                         # hanya membaca: key, channel, kuota, skema
+    python tiktok/tiktok-buffer.py coba <nama> [--jadwal "YYYY-MM-DD HH:MM"]        # tanpa key, tanpa posting
+    python tiktok/tiktok-buffer.py uji-unggah <nama>                # unggah file ke Buffer saja, tidak dijadwalkan
+    python tiktok/tiktok-buffer.py jadwal <nama> --jadwal "..." --kode XXXXXXXX     # tayang otomatis, PUBLIK
+    python tiktok/tiktok-buffer.py status                           # baca hasil tayang dari Buffer, perbarui catatan
+
+<nama> = berkas tiktok/post/<nama>.md:
+
+    Sumber: <commit> <folder>       folder video di commit branch sementara (branch-nya boleh sudah terhapus)
+    Sampul: 0.1                     opsional, detik untuk gambar sampul
+    Caption:
+    teks caption, boleh beberapa baris, sampai akhir berkas
+
+Kode dicetak oleh "coba". Kode berubah kalau video, caption, akun, atau jamnya berubah, jadi "jadwal" hanya
+bisa mengirim persis yang sudah dicek dan disetujui Raihan. Key dibaca dari BUFFER_API_KEY, tidak pernah dicetak.
+"""
+import argparse
+import base64
+import hashlib
+import json
+import os
+import re
+import sys
+import tempfile
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime
+
+AKAR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(AKAR, "youtube"))
+import yt_umum as yt  # noqa: E402
+
+REPO = "Rehanajmi75/kantong-kiri-narasi"
+AKUN = "kantongceritaid"
+API = "https://api.buffer.com"
+UNGGAH = "https://uploads.buffer.com/uploads"
+CATATAN = os.path.join(AKAR, "tiktok", "status-tiktok.jsonl")
+BATAS_SEKALI = 95 * 1000 * 1000  # Buffer menerima sampai 100 MB dalam satu permintaan
+UA = "kantong-kiri-tiktok/1.0"
+
+
+# ---------- Buffer ----------
+
+def kunci():
+    k = (os.environ.get("BUFFER_API_KEY") or "").strip()
+    if not k:
+        raise yt.Gagal("secret BUFFER_API_KEY kosong atau belum ada di Settings > Secrets and variables > Actions")
+    sembunyikan(k)
+    return k
+
+
+def sembunyikan(nilai):
+    if nilai and os.environ.get("GITHUB_ACTIONS") == "true":
+        print(f"::add-mask::{nilai}", flush=True)
+
+
+def kirim(req, batas=120):
+    """Kembalikan (kode HTTP, isi JSON, header). Galat HTTP dijadikan pesan yang aman."""
+    try:
+        with urllib.request.urlopen(req, timeout=batas) as r:
+            teks = r.read().decode("utf-8")
+            return r.status, (json.loads(teks) if teks.strip() else {}), r.headers
+    except urllib.error.HTTPError as e:
+        isi = e.read().decode("utf-8", "replace")[:400]
+        if e.code == 401:
+            raise yt.Gagal("Buffer menolak key (401). Buat key baru di Buffer, lalu perbarui secret BUFFER_API_KEY.")
+        if e.code == 403:
+            raise yt.Gagal(f"key tidak punya izin untuk ini (403). Buat key baru dengan semua izin tercentang. {isi}")
+        if e.code == 429:
+            raise yt.Gagal(f"batas permintaan Buffer habis, coba lagi {e.headers.get('Retry-After', '?')} detik lagi")
+        raise yt.Gagal(f"Buffer menjawab HTTP {e.code}: {isi}")
+    except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+        raise yt.Gagal(f"jaringan ke Buffer gagal: {e}")
+
+
+def gql(kueri, variabel=None):
+    req = urllib.request.Request(API, method="POST",
+                                 data=json.dumps({"query": kueri, "variables": variabel or {}}).encode("utf-8"),
+                                 headers={"Authorization": f"Bearer {kunci()}", "Content-Type": "application/json",
+                                          "Accept": "application/json", "User-Agent": UA})
+    _, isi, _ = kirim(req)
+    if isi.get("errors"):
+        raise yt.Gagal("Buffer: " + "; ".join(
+            f"{g.get('message')} [{(g.get('extensions') or {}).get('code', '')}]" for g in isi["errors"]))
+    return isi["data"]
+
+
+def cari_akun(cetak=False):
+    """Kembalikan (id organisasi, channel TikTok yang benar, batas jadwal)."""
+    orgs = gql("query { account { organizations { id name limits { channels scheduledPosts } } } }"
+               )["account"]["organizations"]
+    cocok, tiktok = [], []
+    for o in orgs:
+        sembunyikan(o["id"])
+        for c in gql("query($o: OrganizationId!) { channels(input: {organizationId: $o}) "
+                     "{ id name displayName service isDisconnected isLocked isQueuePaused externalLink } }",
+                     {"o": o["id"]})["channels"]:
+            if cetak:
+                keadaan = [t for t, x in (("TERPUTUS", c["isDisconnected"]), ("TERKUNCI", c["isLocked"]),
+                                          ("antrean dijeda", c["isQueuePaused"])) if x] or ["tersambung"]
+                print(f"  {c['service']:10} {c['name']} ({c['displayName']}): {', '.join(keadaan)} "
+                      f"{c['externalLink'] or ''}")
+            if c["service"] == "tiktok":
+                tiktok.append(c["name"])
+                if AKUN in {str(c[k] or "").lstrip("@").lower() for k in ("name", "displayName")}:
+                    cocok.append((o["id"], c, o["limits"]["scheduledPosts"]))
+    if len(cocok) != 1:
+        raise yt.Gagal(f"channel TikTok @{AKUN} " + ("ada lebih dari satu" if cocok else "tidak ditemukan") +
+                       f" di Buffer. TikTok yang tersambung: {', '.join(tiktok) or 'tidak ada'}")
+    c = cocok[0][1]
+    if c["isDisconnected"] or c["isLocked"]:
+        raise yt.Gagal(f"channel @{AKUN} terputus atau terkunci di Buffer. Sambungkan ulang di buffer.com")
+    return cocok[0]
+
+
+def post_di_buffer(org, channel):
+    """Semua post channel ini di Buffer, apa pun statusnya."""
+    hasil, setelah = [], None
+    while True:
+        d = gql("query($o: OrganizationId!, $c: [ChannelId!], $a: String) { posts(first: 50, after: $a, "
+                "input: {organizationId: $o, filter: {channelIds: $c}}) { edges { node { id status text dueAt "
+                "sentAt externalLink error { message } } } pageInfo { hasNextPage endCursor } } }",
+                {"o": org, "c": [channel], "a": setelah})["posts"]
+        hasil += [e["node"] for e in d["edges"] or []]
+        if not d["pageInfo"]["hasNextPage"]:
+            return hasil
+        setelah = d["pageInfo"]["endCursor"]
+
+
+def unggah(org, berkas):
+    """Unggah file ke Buffer dan tunggu sampai siap. Belum menjadwalkan apa pun."""
+    besar = os.path.getsize(berkas)
+    b64 = lambda t: base64.b64encode(t.encode()).decode()
+    kepala = {"Authorization": f"Bearer {kunci()}", "Tus-Resumable": "1.0.0", "User-Agent": UA}
+    awal = {**kepala, "Upload-Length": str(besar),
+            "Upload-Metadata": f"filename {b64(os.path.basename(berkas))},organizationId {b64(org)}"}
+    print(f"Mengunggah {besar / 1e6:.1f} MB ke Buffer...", flush=True)
+    with open(berkas, "rb") as f:
+        if besar <= BATAS_SEKALI:
+            _, aset, _ = kirim(urllib.request.Request(UNGGAH, data=f.read(), method="POST", headers={
+                **awal, "Content-Type": "application/offset+octet-stream"}), 600)
+        else:  # protokol tus: buka sesi, lalu kirim per potongan
+            _, _, h = kirim(urllib.request.Request(UNGGAH, data=b"", method="POST", headers=awal))
+            tempat = urllib.parse.urljoin(UNGGAH, h["Location"])
+            if urllib.parse.urlsplit(tempat).hostname != "uploads.buffer.com":
+                raise yt.Gagal("alamat sesi unggah bukan milik Buffer")
+            posisi, aset = 0, {}
+            while posisi < besar:
+                f.seek(posisi)
+                _, aset, h = kirim(urllib.request.Request(tempat, data=f.read(50 * 1000 * 1000), method="PATCH", headers={
+                    **kepala, "Upload-Offset": str(posisi), "Content-Type": "application/offset+octet-stream"}), 600)
+                posisi = int(h["Upload-Offset"])
+                print(f"  {posisi / besar:.0%}", flush=True)
+    if not aset.get("id"):
+        raise yt.Gagal("Buffer tidak memberi id aset sesudah unggah")
+    jeda = 5
+    while aset.get("status") == "processing":
+        if jeda > 600:
+            raise yt.Gagal("Buffer belum selesai memproses video")
+        time.sleep(min(jeda, 60))
+        jeda *= 2
+        d = gql("query($o: OrganizationId!, $i: [AssetId!]) { assets(input: {organizationId: $o, ids: $i}) "
+                "{ edges { node { id status } } } }", {"o": org, "i": [aset["id"]]})
+        aset = {**aset, **d["assets"]["edges"][0]["node"]}
+    if aset.get("status") != "ready":
+        raise yt.Gagal(f"Buffer gagal memproses video (status {aset.get('status')})")
+    v = aset.get("video") or {}
+    print(f"Diterima Buffer: {v.get('width')}x{v.get('height')}, {(v.get('durationMs') or 0) / 1000:.1f} detik, "
+          f"{v.get('frameRate')} fps, {v.get('videoCodec')}/{v.get('audioCodec')}")
+    return aset["id"]
+
+
+# ---------- isi post ----------
+
+def baca_post(nama):
+    if not re.fullmatch(r"[a-z0-9][a-z0-9-]{1,60}", nama or ""):
+        raise yt.Gagal("nama hanya boleh huruf kecil, angka, dan tanda minus")
+    berkas = os.path.join(AKAR, "tiktok", "post", nama + ".md")
+    if not os.path.exists(berkas):
+        raise yt.Gagal(f"tiktok/post/{nama}.md tidak ada")
+    with open(berkas, encoding="utf-8") as f:
+        kepala, ada, caption = f.read().partition("\nCaption:")
+    caption = caption.strip()
+    sumber = re.search(r"^Sumber:\s*([0-9a-f]{40})\s+([\w./-]+?)/?\s*$", kepala, re.M)
+    sampul = re.search(r"^Sampul:\s*([\d.]+)\s*$", kepala, re.M)
+    if not sumber or ".." in sumber.group(2):
+        raise yt.Gagal('baris "Sumber: <commit 40 huruf> <folder>" tidak ada atau salah')
+    if not ada or not caption:
+        raise yt.Gagal("caption kosong")
+    if len(caption) > 2200:
+        raise yt.Gagal(f"caption {len(caption)} karakter, maksimal 2200")
+    larang = {"shorts"}
+    with open(os.path.join(AKAR, "youtube", "tag-terlarang.txt"), encoding="utf-8") as f:
+        larang |= {b.strip().lower() for b in f if b.strip() and not b.startswith("#")}
+    kena = sorted({h for h in re.findall(r"#(\w+)", caption) if h.lower() in larang})
+    if kena:
+        raise yt.Gagal("tagar terlarang: " + ", ".join(kena))
+    return {"nama": nama, "commit": sumber.group(1), "folder": sumber.group(2), "caption": caption,
+            "sampul": float(sampul.group(1)) if sampul else None}
+
+
+def github(path, terima):
+    kepala = {"Accept": terima, "User-Agent": UA}
+    if os.environ.get("GITHUB_TOKEN"):
+        kepala["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    req = urllib.request.Request(f"https://api.github.com/repos/{REPO}/{path}", headers=kepala)
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            return r.read()
+    except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+        raise yt.Gagal(f"gagal mengambil video dari GitHub ({e}). Commit lama mungkin sudah dibersihkan GitHub.")
+
+
+def ambil_video(post, tujuan):
+    pohon = json.loads(github(f"git/trees/{post['commit']}?recursive=1", "application/vnd.github+json"))["tree"]
+    bagian = sorted((x["path"], x["sha"]) for x in pohon if x["type"] == "blob"
+                    and re.fullmatch(re.escape(post["folder"]) + r"/[^/]+\.mp4(\.part-\d+)?", x["path"]))
+    utuh = {re.sub(r"\.part-\d+$", "", p) for p, _ in bagian}
+    if len(utuh) != 1:
+        raise yt.Gagal(f"folder {post['folder']} harus berisi tepat satu video (ada {len(utuh)})")
+    berkas = os.path.join(tujuan, post["nama"] + ".mp4")
+    sidik = hashlib.sha256()
+    with open(berkas, "wb") as f:
+        for _, sha in bagian:
+            isi = github(f"git/blobs/{sha}", "application/vnd.github.raw")
+            sidik.update(isi)
+            f.write(isi)
+    return berkas, sidik.hexdigest()
+
+
+def tayang_youtube(folder):
+    """Jam tayang YouTube untuk folder ini (UTC ISO), atau None kalau tidak tercatat."""
+    jam = None
+    with open(yt.BERKAS_JSONL, encoding="utf-8") as f:
+        for b in map(json.loads, filter(str.strip, f)):
+            if b.get("folder") == folder and b.get("publishAt"):
+                jam = b["publishAt"]
+    return jam
+
+
+def siapkan(nama, jadwal, tujuan):
+    post = baca_post(nama)
+    post["dueAt"] = yt.jadwal_ke_utc(jadwal) if jadwal else None
+    yt_jam = tayang_youtube(post["folder"])
+    if yt_jam and post["dueAt"] and post["dueAt"] < yt_jam:
+        raise yt.Gagal(f"video ini baru tayang di YouTube {yt.ke_lokal(yt_jam)} WIB, TikTok tidak boleh lebih dulu")
+    post["berkas"], post["sha256"] = ambil_video(post, tujuan)
+    lebar, tinggi, detik = yt.info_mp4(post["berkas"])
+    if tinggi <= lebar:
+        raise yt.Gagal(f"video {lebar}x{tinggi} tidak tegak")
+    if not detik or not 3 <= detik <= 600:
+        raise yt.Gagal(f"durasi {detik} detik, TikTok lewat Buffer hanya 3 detik sampai 10 menit")
+    if post["sampul"] is not None and post["sampul"] >= detik:
+        raise yt.Gagal("Sampul lebih besar dari durasi video")
+    bahan = [AKUN, post["caption"], post["sha256"], post["sampul"], post["dueAt"]]
+    post["kode"] = hashlib.sha256(json.dumps(bahan).encode()).hexdigest()[:8] if post["dueAt"] else None
+    print(f"Post       : {nama}  (video {post['folder']} @ {post['commit'][:10]})")
+    print(f"Video      : {lebar}x{tinggi}, {detik:.1f} detik, {os.path.getsize(post['berkas']) / 1e6:.1f} MB")
+    print(f"YouTube    : tayang {yt.ke_lokal(yt_jam)} WIB")
+    print(f"Akun       : TikTok @{AKUN}, PUBLIK, label AI menyala")
+    print(f"Tayang     : {jadwal or '-'} WIB ({post['dueAt'] or 'belum diisi'})")
+    print("Caption    :\n" + "\n".join("  " + b for b in post["caption"].splitlines()))
+    print(f"Kode       : {post['kode'] or '- (isi jadwal untuk mendapat kode)'}")
+    return post
+
+
+# ---------- catatan ----------
+
+def baca_catatan():
+    if not os.path.exists(CATATAN):
+        return []
+    with open(CATATAN, encoding="utf-8") as f:
+        return [json.loads(b) for b in f if b.strip()]
+
+
+def catat(**isi):
+    with open(CATATAN, "a", encoding="utf-8") as f:
+        f.write(json.dumps({"waktu": datetime.now(yt.zona()).isoformat(timespec="seconds"), **isi,
+                            "run": os.environ.get("GITHUB_RUN_ID", "")}, ensure_ascii=False) + "\n")
+
+
+def keadaan_terakhir():
+    """{id post Buffer: baris catatan terakhir}"""
+    return {b["id"]: b for b in baca_catatan()}
+
+
+# ---------- aksi ----------
+
+def cek_akun():
+    print("Channel di Buffer:")
+    org, c, batas = cari_akun(cetak=True)
+    antre = [p for p in post_di_buffer(org, c["id"]) if p["status"] not in ("sent", "error", "draft")]
+    print(f"OK: @{AKUN} tersambung. Post terjadwal {len(antre)} dari maksimal {batas}.")
+    for p in sorted(antre, key=lambda p: p["dueAt"] or ""):
+        print(f"  {yt.ke_lokal(p['dueAt'])} WIB  {p['status']}  {p['text'][:60]!r}")
+    for t in ("CreatePostInput", "PostInputMetaData", "TikTokPostMetadataInput", "AssetInput", "VideoAssetInput",
+              "VideoMetadataInput", "PostStatus", "ShareMode", "SchedulingType"):
+        d = gql("query($n: String!) { __type(name: $n) { inputFields { name type { name kind ofType { name } } } "
+                "enumValues { name } } }", {"n": t})["__type"]
+        if d:
+            print(f"  skema {t}: " + ", ".join(
+                [f"{x['name']}:{x['type']['name'] or (x['type']['ofType'] or {}).get('name')}"
+                 for x in d["inputFields"] or []] + [x["name"] for x in d["enumValues"] or []]))
+
+
+def jadwalkan(nama, jadwal, kode):
+    if not jadwal or not kode:
+        raise yt.Gagal("aksi jadwal butuh jadwal dan kode dari aksi coba")
+    ada = [b for b in keadaan_terakhir().values() if b["nama"] == nama and b["status"] != "error"]
+    if ada:
+        raise yt.Gagal(f"{nama} sudah pernah dikirim ({ada[0]['status']}, {ada[0].get('dueAt')})")
+    with tempfile.TemporaryDirectory() as t:
+        post = siapkan(nama, jadwal, t)
+        if kode.strip().lower() != post["kode"]:
+            raise yt.Gagal("kode tidak cocok: video, caption, atau jam berbeda dari yang disetujui. "
+                           "Jalankan coba lagi dan minta persetujuan ulang")
+        org, c, batas = cari_akun()
+        di_buffer = post_di_buffer(org, c["id"])
+        if any(p["text"].strip() == post["caption"] and p["status"] not in ("error", "draft") for p in di_buffer):
+            raise yt.Gagal("caption yang sama sudah ada di Buffer untuk akun ini")
+        if sum(p["status"] not in ("sent", "error", "draft") for p in di_buffer) >= batas:
+            raise yt.Gagal(f"antrean Buffer penuh ({batas} post)")
+        aset = {"id": unggah(org, post["berkas"])}
+    if post["sampul"] is not None:
+        aset["metadata"] = {"thumbnailOffset": int(post["sampul"] * 1000)}
+    r = gql("mutation($i: CreatePostInput!) { createPost(input: $i) { __typename ... on PostActionSuccess { post "
+            "{ id status dueAt schedulingType } } ... on MutationError { message } } }",
+            {"i": {"channelId": c["id"], "text": post["caption"], "schedulingType": "automatic",
+                   "mode": "customScheduled", "dueAt": post["dueAt"], "assets": [{"video": aset}],
+                   "metadata": {"tiktok": {"isAiGenerated": True}}}})["createPost"]
+    if not r.get("post"):
+        raise yt.Gagal(f"Buffer menolak post ({r['__typename']}): {r.get('message')}")
+    p = r["post"]
+    catat(aksi="jadwal", nama=nama, folder=post["folder"], id=p["id"], status=p["status"], dueAt=p["dueAt"],
+          url=None, galat=None, kode=post["kode"])
+    print(f"\nTerjadwal di Buffer: {yt.ke_lokal(p['dueAt'])} WIB, {p['status']}, {p['schedulingType']}")
+    if p["schedulingType"] != "automatic":
+        print("PERINGATAN: Buffer tidak menyimpannya sebagai tayang otomatis")
+
+
+def status():
+    lama = keadaan_terakhir()
+    if not lama:
+        print("Belum ada post TikTok yang tercatat.")
+        return
+    org, c, _ = cari_akun()
+    kini = {p["id"]: p for p in post_di_buffer(org, c["id"])}
+    for i, b in lama.items():
+        p = kini.get(i)
+        baru = {"status": p["status"], "url": p["externalLink"], "dueAt": p["dueAt"],
+                "galat": (p["error"] or {}).get("message")} if p else {"status": "tidak ada di Buffer"}
+        if any(b.get(k) != v for k, v in baru.items()):
+            catat(**{**{k: v for k, v in b.items() if k not in ("waktu", "run")}, **baru, "aksi": "status"})
+        print(f"{b['nama']}: {baru['status']}, {yt.ke_lokal(b.get('dueAt'))} WIB, "
+              f"{baru.get('url') or '-'} {baru.get('galat') or ''}")
+
+
+def main():
+    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    a.add_argument("aksi", choices=["cek-akun", "coba", "uji-unggah", "jadwal", "status"])
+    a.add_argument("nama", nargs="?", default="")
+    a.add_argument("--jadwal", default="", metavar='"YYYY-MM-DD HH:MM"')
+    a.add_argument("--kode", default="")
+    a = a.parse_args()
+    try:
+        if a.aksi == "cek-akun":
+            cek_akun()
+        elif a.aksi == "status":
+            status()
+        elif a.aksi == "jadwal":
+            jadwalkan(a.nama, a.jadwal, a.kode)
+        else:
+            with tempfile.TemporaryDirectory() as t:
+                post = siapkan(a.nama, a.jadwal, t)
+                if a.aksi == "uji-unggah":
+                    unggah(cari_akun()[0], post["berkas"])
+            print("\nTidak ada yang dijadwalkan atau diposting.")
+    except yt.Gagal as e:
+        yt.berhenti(str(e))
+
+
+if __name__ == "__main__":
+    main()

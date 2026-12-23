@@ -1,0 +1,69 @@
+name: TikTok kantongceritaid (lewat Buffer)
+
+# Hanya dijalankan manual. Hanya aksi "jadwal" yang membuat post, dan hasilnya PUBLIK di TikTok.
+# Aksi itu butuh kode dari "coba", jadi yang terkirim persis yang sudah disetujui Raihan.
+on:
+  workflow_dispatch:
+    inputs:
+      aksi:
+        description: "coba = cek video, caption, jam (tanpa key). jadwal = tayang PUBLIK"
+        type: choice
+        options: [coba, cek-akun, uji-unggah, jadwal, status]
+        default: coba
+      nama:
+        description: "Nama berkas di tiktok/post/ tanpa .md (untuk coba, uji-unggah, jadwal)"
+        type: string
+        default: ""
+      jadwal:
+        description: 'Jam tayang "YYYY-MM-DD HH:MM" WIB (untuk coba dan jadwal)'
+        type: string
+        default: ""
+      kode:
+        description: "Kode 8 huruf dari hasil coba (wajib untuk jadwal)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tiktok
+  cancel-in-progress: false
+
+jobs:
+  tiktok:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      AKSI: ${{ inputs.aksi }}
+      NAMA: ${{ inputs.nama }}
+      JADWAL: ${{ inputs.jadwal }}
+      KODE: ${{ inputs.kode }}
+      ZONA_WAKTU: Asia/Jakarta
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Jalankan
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BUFFER_API_KEY: ${{ inputs.aksi != 'coba' && secrets.BUFFER_API_KEY || '' }}
+        run: |
+          set -o pipefail
+          python -u tiktok/tiktok-buffer.py "$AKSI" "$NAMA" --jadwal "$JADWAL" --kode "$KODE" 2>&1 | tee hasil.txt
+          { echo '```'; grep -v '^::add-mask::' hasil.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Simpan catatan ke main
+        if: always() && (inputs.aksi == 'jadwal' || inputs.aksi == 'status')
+        run: |
+          [ -f tiktok/status-tiktok.jsonl ] || { echo "Belum ada catatan"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add tiktok/status-tiktok.jsonl
+          if git diff --cached --quiet; then echo "Catatan tidak berubah"; exit 0; fi
+          git commit -m "Catatan post TikTok"
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done
+          exit 1
