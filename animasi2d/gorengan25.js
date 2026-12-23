@@ -202,7 +202,7 @@ function frame(t){const c=cx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globa
     o.L=HL(250,mix(40,-170,ua),-.4,'grip',-40);o.R=HR(-250,mix(40,-170,ub),.4,'grip',40);o.look=[ua*.6-ub*.6,-.2*(ua+ub)];o.yaw=.15*ua-.15*ub;o.brow=.6;o.tilt=.04*ua-.04*ub}
   else{o.R=HR(-250,-200+Math.sin(t*12)*25,-.4,'open',-30);o.L=RESTL;o.brow=.7;o.wink=t>E_(21)-.6;o.hop=Math.abs(Math.sin(t*4))*10}
   if(!o.L)o.L=RESTL;if(!o.R)o.R=RESTR;
-  if(sutil){const g=toLocal(sutil[0]-190,sutil[1]-80,sutil[2]+110);o.R=HR(Math.min(g.x,-150),Math.max(g.y,-20),.6,'grip',30)}
+  if(sutil){const g=toLocal(sutil[0]-190,sutil[1]-80,sutil[2]+110);o.R=HR(Math.min(g.x,-215),Math.max(g.y,70),.6,'grip',30)}
   // ---- draw: poles behind, Pak Kantong, counter, items, front
   poles(c,t,s,false);
   stage0(c,t,s);
@@ -231,7 +231,7 @@ function frame(t){const c=cx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globa
   if(t>S_(15)-.4&&t<S_(16)+.2)strainStep(c,t,s);
   frontPanel(c,t,s);wheels(c,t,s);poles(c,t,s,true);roof(c,t,s);
   // daun pisang over the wajan, held by Pak Kantong
-  if(daun){spr(c,'daun',WJ.x-10+OX,TOPY-95-8*Math.sin(t*3),WJ.z-30,.42*daun,.5,.5,{rot:-.12+Math.sin(t*4)*.04})}
+  if(daun){spr(c,'daun',WJ.x-10+OX,TOPY-58-6*Math.sin(t*3),WJ.z-70,.4*daun,.5,.5,{rot:-.08+Math.sin(t*4)*.04})}
   // tossed or held bakwan at the start (screen-local to Pak Kantong)
   if(held&&!held[0].endsWith('3')){const qq=pkQ(),sc=PKS*qq[2];const lx=held.length==4?held[1]:held[1].x,ly=held.length==4?held[2]:held[1].y;c.save();c.translate(qq[0]+lx*sc,qq[1]+ly*sc);c.rotate(t*6);const im=MIP.bakwan[0];c.drawImage(im,-im.width*.5*.45*sc,-im.height*.5*.45*sc,im.width*.45*sc,im.height*.45*sc);c.restore()}
   if(t>=S_(19)-.3&&t<S_(21)){const qq=pkQ(),sc=PKS*qq[2];for(const[h,k,lab]of[[o.L,'bakwan','A'],[o.R,'tahu','B']]){const im=MIP[k][0],x=qq[0]+h.x*sc,y=qq[1]+h.y*sc;c.drawImage(im,x-55*sc,y-70*sc,110*sc,80*sc);
@@ -280,7 +280,7 @@ function strainStep(c,t,s){const a=S_(15),pour=ss(t,a+.3,a+.7)*(1-ss(t,WD(15,'di
 function people(c,t,s){// runner in the rain
   if(t>S_(2)&&t<S_(3)+.5){const u=lin(t,WD(2,'pembeli')-.2,E_(2)+.6),X=mix(380,-1500,u*u),Z=-520;person(c,'p1',X+OX,Z,t,{walk:1,flip:1,s:.92});if(u<.9){const q=pr(X-OX*0,-560,Z);}}
   // queue in the afternoon, then gone in the dark, back with the lamp
-  if(t>S_(11)-.3&&t<S_(16)+.4){const al=1-ss(t,S_(16),S_(16)+.4),ks=['p2','p4','p3','p1'];for(let k=3;k>=0;k--){const ar=S_(11)+.2+k*.45,u=ss(t,ar,ar+1.2),X=mix(1500,730+k*25,u),Z=-330+k*170;c.save();c.globalAlpha=al;person(c,ks[k],X,Z,t,{walk:u<.98,flip:1,s:k==2?.72:.9});c.restore();
+  if(t>S_(11)-.3&&t<S_(16)+.4){const al=1-ss(t,S_(16),S_(16)+.4),ks=['p2','p4','p3','p1'];for(let k=3;k>=0;k--){const ar=S_(11)+.2+k*.45,u=ss(t,ar,ar+1.2),X=mix(1500,540+k*30,u),Z=-470+k*150;c.save();c.globalAlpha=al;person(c,ks[k],X,Z,t,{walk:u<.98,flip:1,s:k==2?.72:.9});c.restore();
       if(k==0&&t>WD(12,'beli')-.3&&t<E_(12)){const q=pr(X,-620,Z);c.save();c.font='800 70px Baloo';c.fillStyle='#ffd23c';c.strokeStyle=INK;c.lineWidth=10;c.strokeText('!',q[0]-10,q[1]);c.fillText('!',q[0]-10,q[1]);c.restore()}}}
   if(t>WD(17,'kelihatan')-.2){for(let k=2;k>=0;k--){const ar=WD(17,'kelihatan')+k*.4,u=ss(t,ar,ar+1.3),X=mix(-1700,-600-k*20,u),Z=-300+k*170,ks=['p3','p2','p4'];person(c,ks[k],X,Z,t,{walk:u<.98,s:k==0?.72:.9})}}}
 function motor(c,t,s){const a=S_(5)-.1,u=lin(t,a,a+1.5);if(u<=0||u>=1.6)return;const X=mix(-1700,1900,u),Z=-720;
