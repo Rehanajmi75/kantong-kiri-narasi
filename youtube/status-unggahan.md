@@ -36,3 +36,4 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-22 08:34 | unggah-jadwal | Penghasilan Tukang Parkir Minimarket Sehari, Rp2.000 x 100 Motor #shorts | o9oErzJ_T6w | https://youtube.com/shorts/o9oErzJ_T6w | private | 2026-12-24 18:00 | processed |
 | 2026-12-23 00:25 | unggah-jadwal | 1 Kilo Maggot Habiskan Sampai 10 Kilo Sampah Sehari #shorts | AUj5_l7JZRk | https://youtube.com/shorts/AUj5_l7JZRk | private | 2026-12-25 12:00 | processed |
 | 2026-12-23 11:40 | unggah-jadwal | Cara Bersihin Kipas Angin Sampai Tuntas, 7 Langkah #shorts | i9in4Qh3o4Q | https://youtube.com/shorts/i9in4Qh3o4Q | private | 2026-12-27 12:00 | processed |
+| 2026-12-23 13:43 | unggah-jadwal | Rahasia Gerobak Gorengan Biar Laris Sampai Malam #shorts | whwBxFZjqTE | https://youtube.com/shorts/whwBxFZjqTE | private | 2026-12-23 15:00 | processed |
