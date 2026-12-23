@@ -1,0 +1,119 @@
+{
+ "durasi": 8,
+ "geser": 30,
+ "dekat": 0.035,
+ "horizon": 1010,
+ "jangkar_y": 0.5,
+ "S": 1.5,
+ "sinar": {
+  "garis": [
+   [
+    330,
+    120,
+    0.16
+   ],
+   [
+    560,
+    70,
+    0.13
+   ],
+   [
+    700,
+    150,
+    0.17
+   ],
+   [
+    930,
+    60,
+    0.12
+   ]
+  ],
+  "miring": -420,
+  "bawah": 1500
+ },
+ "lapisan": [
+  {
+   "file": "langit.png",
+   "jenis": "gambar",
+   "par": 0.05
+  },
+  {
+   "file": "awan.png",
+   "jenis": "gambar",
+   "par": 0.1,
+   "hanyut": 5,
+   "tepi": "kosong"
+  },
+  {
+   "file": "gunung.png",
+   "jenis": "gambar",
+   "par": 0.18,
+   "tepi": "kosong"
+  },
+  {
+   "file": "tanah.png",
+   "jenis": "tanah",
+   "par": 0.3,
+   "par2": 1.25,
+   "tepi": "kosong"
+  },
+  {
+   "file": "sd.png",
+   "jenis": "gambar",
+   "par": 0.36,
+   "tepi": "kosong"
+  },
+  {
+   "file": "pagar.png",
+   "jenis": "gambar",
+   "par": 0.52,
+   "goyang": "pagar-ayun.png",
+   "ayun": 2.4,
+   "tepi": "kosong"
+  },
+  {
+   "file": "pohon.png",
+   "jenis": "gambar",
+   "par": 0.62,
+   "goyang": "pohon-ayun.png",
+   "ayun": 3.2,
+   "tepi": "kosong"
+  },
+  {
+   "file": "langit.png",
+   "jenis": "grup",
+   "par": 1.0,
+   "bayang": [
+    [
+     375,
+     1612,
+     325,
+     34,
+     0.62
+    ],
+    [
+     935,
+     1612,
+     122,
+     17,
+     0.9
+    ]
+   ],
+   "uap": [
+    232,
+    1010
+   ]
+  },
+  {
+   "file": "depan.png",
+   "jenis": "gambar",
+   "par": 1.75,
+   "goyang": "depan-ayun.png",
+   "ayun": 7,
+   "naik": 70,
+   "kabur": 1.1,
+   "tepi": "kosong",
+   "halus": 1
+  }
+ ]
+}

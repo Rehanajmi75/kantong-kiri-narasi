@@ -35,8 +35,8 @@ class Adegan:
                 v=np.clip((s.yy-hz)/(H-hz),0,1.2);pp=l['par']+(l['par2']-l['par'])*v;kk=1+z*pp;mx=(s.xx-W/2)/kk+W/2+s.ox+cx*pp;my=(s.yy-hz)/kk+hz+s.oy+cy*pp
             mx=mx.astype(np.float32);my=my.astype(np.float32)
             if l['wt'] is not None:
-                a=l.get('ayun',3);w=cv2.remap(l['wt'],mx,my,cv2.INTER_LINEAR);ph=s.f1*1.6;angin=.65+.35*np.sin(t*.9+s.xx*.004)
-                mx=mx+w*a*angin*(np.sin(t*1.9+ph)+.5*np.sin(t*3.3+s.f2*2));my=my+w*a*.45*angin*np.sin(t*2.3+ph*1.3)
+                a=l.get('ayun',3);w=cv2.remap(l['wt'],mx,my,cv2.INTER_LINEAR);ph=(s.xx*.011+s.yy*.004) if l.get('halus') else s.f1*1.6;f2=ph*.6 if l.get('halus') else s.f2*2;angin=.65+.35*np.sin(t*.9+s.xx*.004)
+                mx=mx+w*a*angin*(np.sin(t*1.9+ph)+.5*np.sin(t*3.3+f2));my=my+w*a*.45*angin*np.sin(t*2.3+ph*1.3)
             if l.get('naik'):my=np.minimum(my,s.ch-3)
             q=cv2.remap(im,mx.astype(np.float32),my.astype(np.float32),cv2.INTER_CUBIC if l.get('tajam',1) else cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE if l.get('tepi','ulang')=='ulang' else cv2.BORDER_CONSTANT)
             if l.get('kabur'):q=cv2.GaussianBlur(q,(0,0),l['kabur'])
@@ -45,7 +45,7 @@ class Adegan:
     def uap(s,out,t,pos,M):
         x0,y0=pos;x0,y0=M[0][0]*x0+M[0][2],M[1][1]*y0+M[1][2];a=np.zeros((H//4,W//4),np.float32)
         for i in range(14):
-            u=(t*.2+i/14)%1;x=x0+np.sin(u*5+i*1.7+t*.5)*34*(.25+u)+(i%3-1)*26;y=y0-u*300;r=22+u*64;v=.15*np.sin(np.pi*u)**.8
+            u=(t*.2+i/14)%1;x=x0+np.sin(u*5+i*1.7+t*.5)*34*(.25+u)+(i%3-1)*26;y=y0-u*300;r=26+u*70;v=.12*np.sin(np.pi*u)**1.2
             yy,xx=np.ogrid[0:H//4,0:W//4];a=a+v*np.exp(-(((xx*4-x)/r)**2+((yy*4-y)/(r*1.25))**2))
         a=cv2.resize(np.clip(a,0,.6),(W,H),interpolation=cv2.INTER_CUBIC);n=cv2.warpAffine(s.f2,np.float32([[1,0,0],[0,1,-(t*70)%60]]),(W,H),borderMode=cv2.BORDER_WRAP);a=np.clip(a*(1+n*.12),0,.7)[...,None];out[:]=out*(1-a)+np.float32([.90,.97,1.0])*a
     def cahaya(s,o,t,cx):
