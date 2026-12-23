@@ -52,7 +52,7 @@ def SA(i):return 0 if i<=0 else WT[min(i,NS-1)]['a']-.12
 def WK(i,w,fr=.5,k=0):
     i=min(i,NS-1);n=0
     for x in WT[i]['w']:
-        if re.sub(r'[^a-z0-9]','',x[0].lower()).startswith(w):
+        if re.sub(r'[^a-z0-9]','',(x[3] if len(x)>3 else x[0]).lower()).startswith(w):
             if n==k:return x[1]
             n+=1
     return WT[i]['a']+(WT[i]['b']-WT[i]['a'])*fr

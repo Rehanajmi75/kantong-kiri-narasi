@@ -6,7 +6,7 @@ init25=async function(){await init0g();WT=await(await fetch('waktu_kopi_full.jso
   buildG();buildKota();buildOrang();KEY.clear();for(const w of['tiga','juta','starling','untung','ramai','listrik','separuh','malam','lima','belas','hari'])KEY.add(w);buildCaps();return 1};
 const NS=()=>WT.length;
 // waktu kata; kalau Whisper menulisnya lain, pakai posisi relatif di kalimat
-function WK(i,w,fr=.5,k=0){i=Math.min(i,WT.length-1);let n=0;for(const x of WT[i].w){if(x[0].toLowerCase().replace(/[^a-z0-9]/g,'').startsWith(w)){if(n==k)return x[1];n++}}return mix(WT[i].a,WT[i].b,fr)}
+function WK(i,w,fr=.5,k=0){i=Math.min(i,WT.length-1);let n=0;for(const x of WT[i].w){if((x[3]||x[0]).toLowerCase().replace(/[^a-z0-9]/g,'').startsWith(w)){if(n==k)return x[1];n++}}return mix(WT[i].a,WT[i].b,fr)}
 const SA_=i=>i<=0?0:WT[Math.min(i,WT.length-1)].a-.12;
 const blinkK=(t,o=0)=>{for(let b=.7+o;b<80;b+=2.9+((b*5)%1.1)){const x=Math.abs(t-b);if(x<.08)return 1-x/.08}return 0};
 // pil teks (label dunia) dan angka besar
