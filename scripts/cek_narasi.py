@@ -133,7 +133,7 @@ def check(mp3, naskah_path):
         pr["detik"] = _detik(pr, words)
     return {"audio": str(pathlib.Path(mp3).relative_to(ROOT)), "naskah": str(pathlib.Path(naskah_path).relative_to(ROOT)),
             "model": os.environ.get("WHISPER_MODEL", "medium"), "terdengar": heard, "masalah": problems,
-            "lolos": not problems}
+            "lolos": not problems, "kata": words}
 
 
 def main(paths):
