@@ -1,0 +1,53 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "no humans, scenery, traditional hand-painted animation film background painting of {adegan}. watercolor and gouache texture, organic painterly brush strokes, rich natural greens, soft color transitions, atmospheric perspective, soft sunlight filtering through leaves, warm nostalgic atmosphere, wide shot, eye-level view, full bleed. Set in rural Java, Indonesia, tropical. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, text, error, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, sign, poster, banner, 3d, photorealistic, person, people, human, silhouette, cart, food stall, japanese architecture, kanji, hiragana, katakana, torii, shrine, temple, pagoda, paper lantern, lantern, japanese street, neon sign, tokyo, sakura, cherry blossoms, european city, tall building, skyscraper, balcony, cobblestone alley, narrow alley, white border, paper texture edge, frame",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 7101,
+ "adegan": [
+  {
+   "nama": "m1",
+   "prompt": "a quiet village school yard, one big shady tree with a thick trunk on the right side, a long one-storey cream school building with an orange clay tile roof in the middle distance, blue mountain far away, towering white cumulus clouds in a blue summer sky, wide empty sunlit dirt ground with dappled leaf shadows in the lower half, grass and small wildflowers along the bottom edge",
+   "seed": 8101
+  },
+  {
+   "nama": "m2",
+   "prompt": "a quiet village school yard, one big shady tree with a thick trunk on the right side, a long one-storey cream school building with an orange clay tile roof in the middle distance, blue mountain far away, towering white cumulus clouds in a blue summer sky, wide empty sunlit dirt ground with dappled leaf shadows in the lower half, grass and small wildflowers along the bottom edge",
+   "seed": 8213
+  },
+  {
+   "nama": "m3",
+   "prompt": "a quiet village school yard, one big shady tree with a thick trunk on the right side, a long one-storey cream school building with an orange clay tile roof in the middle distance, blue mountain far away, towering white cumulus clouds in a blue summer sky, wide empty sunlit dirt ground with dappled leaf shadows in the lower half, grass and small wildflowers along the bottom edge",
+   "seed": 8377
+  },
+  {
+   "nama": "m4",
+   "prompt": "a quiet village school yard, one big shady tree with a thick trunk on the right side, a long one-storey cream school building with an orange clay tile roof in the middle distance, blue mountain far away, towering white cumulus clouds in a blue summer sky, wide empty sunlit dirt ground with dappled leaf shadows in the lower half, grass and small wildflowers along the bottom edge",
+   "seed": 8492
+  },
+  {
+   "nama": "m5",
+   "prompt": "a quiet village roadside, one big shady tree with a thick trunk on the right side, low cream wall and bamboo fence with bushes, orange clay tile roof houses and banana trees behind it, blue volcano far away, towering white cumulus clouds in a blue summer sky, wide empty sunlit dirt road with dappled leaf shadows in the lower half, grass and small wildflowers along the bottom edge",
+   "seed": 8519
+  },
+  {
+   "nama": "m6",
+   "prompt": "a quiet village roadside, one big shady tree with a thick trunk on the right side, low cream wall and bamboo fence with bushes, orange clay tile roof houses and banana trees behind it, blue volcano far away, towering white cumulus clouds in a blue summer sky, wide empty sunlit dirt road with dappled leaf shadows in the lower half, grass and small wildflowers along the bottom edge",
+   "seed": 8641
+  },
+  {
+   "nama": "m7",
+   "prompt": "a quiet village roadside, one big shady tree with a thick trunk on the right side, low cream wall and bamboo fence with bushes, orange clay tile roof houses and banana trees behind it, blue volcano far away, towering white cumulus clouds in a blue summer sky, wide empty sunlit dirt road with dappled leaf shadows in the lower half, grass and small wildflowers along the bottom edge",
+   "seed": 8705
+  },
+  {
+   "nama": "m8",
+   "prompt": "a quiet village roadside, one big shady tree with a thick trunk on the right side, low cream wall and bamboo fence with bushes, orange clay tile roof houses and banana trees behind it, blue volcano far away, towering white cumulus clouds in a blue summer sky, wide empty sunlit dirt road with dappled leaf shadows in the lower half, grass and small wildflowers along the bottom edge",
+   "seed": 8832
+  }
+ ]
+}
