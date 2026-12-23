@@ -1,0 +1,141 @@
+{
+ "audio": "audio/sampel-32-kopi-tengah.mp3",
+ "naskah": "naskah/sampel-32-kopi-tengah.txt",
+ "model": "medium",
+ "terdengar": "satu sepeda membawa renteng kopi, termos air panas, dan es batu keliling dari pagi sampai malam. Waktu ramai, uang masuknya bisa 1 sampai 1,5 juta.",
+ "masalah": [],
+ "lolos": true,
+ "kata": [
+  {
+   "kata": "satu",
+   "mulai": 0.0,
+   "selesai": 0.6
+  },
+  {
+   "kata": "sepeda",
+   "mulai": 0.6,
+   "selesai": 1.22
+  },
+  {
+   "kata": "membawa",
+   "mulai": 1.22,
+   "selesai": 1.7
+  },
+  {
+   "kata": "renteng",
+   "mulai": 1.7,
+   "selesai": 2.2
+  },
+  {
+   "kata": "kopi,",
+   "mulai": 2.2,
+   "selesai": 3.04
+  },
+  {
+   "kata": "termos",
+   "mulai": 3.22,
+   "selesai": 3.54
+  },
+  {
+   "kata": "air",
+   "mulai": 3.54,
+   "selesai": 3.84
+  },
+  {
+   "kata": "panas,",
+   "mulai": 3.84,
+   "selesai": 4.62
+  },
+  {
+   "kata": "dan",
+   "mulai": 4.94,
+   "selesai": 5.06
+  },
+  {
+   "kata": "es",
+   "mulai": 5.06,
+   "selesai": 5.36
+  },
+  {
+   "kata": "batu",
+   "mulai": 5.36,
+   "selesai": 6.0
+  },
+  {
+   "kata": "keliling",
+   "mulai": 6.54,
+   "selesai": 7.04
+  },
+  {
+   "kata": "dari",
+   "mulai": 7.04,
+   "selesai": 7.4
+  },
+  {
+   "kata": "pagi",
+   "mulai": 7.4,
+   "selesai": 7.86
+  },
+  {
+   "kata": "sampai",
+   "mulai": 7.86,
+   "selesai": 8.2
+  },
+  {
+   "kata": "malam.",
+   "mulai": 8.2,
+   "selesai": 9.0
+  },
+  {
+   "kata": "Waktu",
+   "mulai": 9.8,
+   "selesai": 10.12
+  },
+  {
+   "kata": "ramai,",
+   "mulai": 10.12,
+   "selesai": 10.82
+  },
+  {
+   "kata": "uang",
+   "mulai": 10.96,
+   "selesai": 11.14
+  },
+  {
+   "kata": "masuknya",
+   "mulai": 11.14,
+   "selesai": 11.68
+  },
+  {
+   "kata": "bisa",
+   "mulai": 11.68,
+   "selesai": 11.94
+  },
+  {
+   "kata": "1",
+   "mulai": 11.94,
+   "selesai": 12.46
+  },
+  {
+   "kata": "sampai",
+   "mulai": 12.46,
+   "selesai": 12.78
+  },
+  {
+   "kata": "1",
+   "mulai": 12.78,
+   "selesai": 13.14
+  },
+  {
+   "kata": ",5",
+   "mulai": 13.14,
+   "selesai": 13.4
+  },
+  {
+   "kata": "juta.",
+   "mulai": 13.4,
+   "selesai": 13.86
+  }
+ ],
+ "percobaan": 1
+}
