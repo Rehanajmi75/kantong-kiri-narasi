@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, paper lantern, japanese lantern, japanese street, katakana, neon sign, tokyo",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 6501,
+ "adegan": [
+  {
+   "nama": "01-lapak",
+   "prompt": "no humans, scenery, a small roadside tailor spot under a big faded umbrella with an old treadle sewing machine and a wooden stool, next to a traditional Indonesian market, morning light, wide empty pavement in front"
+  },
+  {
+   "nama": "02-pasar",
+   "prompt": "no humans, scenery, a busy traditional Indonesian market street with stalls, awnings and motorbikes, morning light, wide empty pavement in front"
+  },
+  {
+   "nama": "03-sepi",
+   "prompt": "no humans, scenery, a quiet empty roadside in the afternoon with an umbrella tailor spot and a sewing machine, no customers, long shadows, wide empty pavement in front"
+  },
+  {
+   "nama": "04-hujan",
+   "prompt": "no humans, scenery, a rainy day at an empty roadside tailor spot under an umbrella, puddles, gray sky, wide empty pavement in front"
+  },
+  {
+   "nama": "05-kios",
+   "prompt": "no humans, scenery, a small tailor kiosk with folded clothes, spools of thread on a shelf and a sewing machine, warm light, wide empty floor in front"
+  },
+  {
+   "nama": "06-rumah",
+   "prompt": "no humans, scenery, a simple Indonesian house terrace in the evening with a warm lamp, wide empty floor in front"
+  }
+ ]
+}

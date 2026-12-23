@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background, text, numbers, brand, packaging",
+ "lebar": 1024,
+ "tinggi": 1024,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 6601,
+ "adegan": [
+  {
+   "nama": "o1-mesin",
+   "prompt": "white background, simple background, no humans, an old black treadle sewing machine with a cast iron stand, single object, centered"
+  },
+  {
+   "nama": "o2-jins",
+   "prompt": "white background, simple background, no humans, a pair of blue jeans with a torn knee, single object, centered"
+  },
+  {
+   "nama": "o3-gunting",
+   "prompt": "white background, simple background, no humans, a pair of tailor scissors and a yellow measuring tape, single object, centered"
+  },
+  {
+   "nama": "o4-benang",
+   "prompt": "white background, simple background, no humans, several spools of colorful thread, single object, centered"
+  },
+  {
+   "nama": "o5-uang",
+   "prompt": "white background, simple background, no humans, a few paper banknotes and coins, no text, single object, centered"
+  },
+  {
+   "nama": "o6-celana",
+   "prompt": "white background, simple background, no humans, a pair of neatly folded gray trousers, single object, centered"
+  }
+ ]
+}

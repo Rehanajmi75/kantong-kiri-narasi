@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Detailed gouache and watercolor background, soft cel-shaded characters with thin dark-brown outlines, warm natural sunlight, gentle atmospheric haze, lush organic textures, nostalgic and peaceful mood, traditional animation frame aesthetic, no 3D render, no text. Set in Indonesia. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, paper lantern, japanese lantern, japanese street, katakana, neon sign, tokyo",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 6201,
+ "adegan": [
+  {
+   "nama": "01-booth",
+   "prompt": "no humans, scenery, a small street food booth cart for meatball skewers with a steaming metal pot, plain blank sign, in front of an Indonesian school gate, afternoon light, wide empty pavement in front"
+  },
+  {
+   "nama": "02-kantor",
+   "prompt": "no humans, scenery, a small simple office with a table, chairs, stacks of plain paper brochures and a whiteboard, daylight, wide empty floor in front"
+  },
+  {
+   "nama": "03-dapur",
+   "prompt": "no humans, scenery, a small home kitchen with bowls of raw meatball dough, sauce bottles and stacks of paper cups on a table, warm light, wide empty floor in front"
+  },
+  {
+   "nama": "04-sepi",
+   "prompt": "no humans, scenery, a quiet empty Indonesian roadside in the late afternoon with a small food booth cart, long shadows, no customers, wide empty pavement in front"
+  },
+  {
+   "nama": "05-ramai",
+   "prompt": "no humans, scenery, a busy Indonesian school gate street after school, food carts, motorbikes parked, warm afternoon light, wide empty pavement in front"
+  },
+  {
+   "nama": "06-malam",
+   "prompt": "no humans, scenery, an Indonesian roadside at night with a small food booth cart lit by a single lamp, wide empty pavement in front"
+  }
+ ]
+}

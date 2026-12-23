@@ -1,0 +1,37 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "Hand-painted 1990s Japanese anime illustration of {adegan}. Soft cel shading with thin dark-brown outlines, gouache and watercolor coloring, warm natural sunlight, nostalgic and peaceful mood, traditional animation cel aesthetic, no 3D render, no text. Simple background, plain white background. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, 3d, photorealistic, japanese architecture, kanji, hiragana, torii, kimono, shrine, ramen, chopsticks, koi, border, frame, framed, card, picture frame, scenery, floor, room, wall, gradient background, colored background, shadow on background, text, numbers, brand, packaging",
+ "lebar": 1024,
+ "tinggi": 1024,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 6301,
+ "adegan": [
+  {
+   "nama": "o1-cup",
+   "prompt": "white background, simple background, no humans, a paper cup filled with small round meatballs on wooden skewers with red chili sauce, single object, centered"
+  },
+  {
+   "nama": "o2-panci",
+   "prompt": "white background, simple background, no humans, a steaming silver metal pot with a lid, single object, centered"
+  },
+  {
+   "nama": "o3-brosur",
+   "prompt": "white background, simple background, no humans, a folded blank paper brochure, no text, single object, centered"
+  },
+  {
+   "nama": "o4-saus",
+   "prompt": "white background, simple background, no humans, two plastic squeeze bottles, one red sauce and one brown sauce, no label, single object, centered"
+  },
+  {
+   "nama": "o5-gelas",
+   "prompt": "white background, simple background, no humans, a stack of empty white paper cups, single object, centered"
+  },
+  {
+   "nama": "o6-uang",
+   "prompt": "white background, simple background, no humans, a small stack of blue and red paper banknotes, no text, single object, centered"
+  }
+ ]
+}
