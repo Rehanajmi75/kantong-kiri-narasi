@@ -1,0 +1,27 @@
+name: Cek kata cup di narasi pentol (sampel)
+# Hanya di cabang sampel; hasil cuma dicetak di log, tidak menulis file.
+on:
+  push:
+    branches: [anime-lukis-sampel]
+    paths: [".github/workflows/cek-suara-sampel.yml"]
+permissions:
+  contents: read
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q faster-whisper
+      - run: |
+          python - <<'P'
+          from faster_whisper import WhisperModel
+          m = WhisperModel("large-v3", device="cpu", compute_type="int8")
+          for petunjuk in (None, "Harga satu cup, dua cup, tiga ratus cup."):
+              s, _ = m.transcribe("audio/short-33-pentol.mp3", language="id", word_timestamps=True, beam_size=5, initial_prompt=petunjuk)
+              k = [w for q in s for w in q.words]
+              print("HASIL", petunjuk, "|", "".join(w.word for w in k))
+              print("CUP", [(w.word, round(w.start, 2), round(w.probability, 2)) for w in k if 0.3 < w.start < 0.95 or 10.4 < w.start < 10.8 or 13.5 < w.start < 14.1 or 22.0 < w.start < 22.6 or 28.4 < w.start < 28.95])
+          P
