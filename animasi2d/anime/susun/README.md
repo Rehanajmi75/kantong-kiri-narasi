@@ -14,3 +14,5 @@ Dua adegan lain (teras brosur, lapak sepi): `../dua.js`, `node dua_run.js` untuk
 PILIHAN RAIHAN (24 Des): tokoh, gerobak, dan benda persis gaya awal, latar tetap lukisan. Pakai `ASLI=1` di semua langkah (`SET="ASLI=1" node grup.js`, `ASLI=1 node dua_run.js g`, `ASLI=1 python diam.py / susun.py`).
 
 Sampel 14,6 detik tiga adegan (24 Des): `pisah3.py` (lapisan teras T dan sepi S), `sampel.js teks`, `jalansampel.sh`, `suara_sampel.py`, lalu ffmpeg. Waktu dan teks di `sampel.json`.
+
+Short 33 penuh, 48 detik, 12 adegan (24 Des): `../pentol33.js`, `waktu33.py` (waktu kata, kamera, teks), `penuh.js teks`, `jalanpenuh.sh`, `suara33.py`, lalu ffmpeg loudnorm I=-16.

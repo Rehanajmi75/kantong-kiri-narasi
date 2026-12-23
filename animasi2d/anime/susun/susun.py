@@ -17,6 +17,7 @@ class Adegan:
         r=np.random.RandomState(9);s.debu=[(r.rand(),r.rand(),r.uniform(1.2,3.4),r.uniform(.3,1),r.uniform(0,6.3)) for _ in range(46)];s.daun=[(r.rand(),r.rand(),r.uniform(6,11),r.uniform(0,6.3),r.randint(3)) for _ in range(9)]
         s.sinar=None
     def kamera(s,t):
+        if hasattr(s,'cam'):return s.cam
         D=s.c['durasi'];u=halusk(t/D);return (u*2-1)*s.c['geser'],s.c['dekat']*u,np.sin(t*.7)*3
     def __call__(s,t,g):
         cx,z,cy=s.kamera(t);out=None;hz=s.c['horizon'];grp=None
@@ -28,7 +29,7 @@ class Adegan:
                 # bayangan sentuh di tanah
                 for x,y,rx,ry,a in l['bayang']:
                     b=np.zeros((H//4,W//4),np.float32);cv2.ellipse(b,(int(x/4),int(y/4)),(int(rx/4),int(ry/4)),0,0,360,1,-1);b=cv2.resize(cv2.GaussianBlur(b,(0,0),2.2),(W,H));b=warp(b*(1+s.f1*.05),M,cv2.BORDER_CONSTANT)[...,None];out=out*(1-b*a*(1-np.float32([.58,.48,.47])))
-                of=(q.shape[1]-W)/2;q=warp(q,[[k,0,M[0][2]-k*of],M[1]],cv2.BORDER_CONSTANT);out=q[...,:3]+out*(1-q[...,3:]);s.uap(out,t,l['uap'],M);continue
+                of=(q.shape[1]-W)/2;og=(q.shape[0]-H)/2;q=warp(q,[[k,0,M[0][2]-k*of],[0,k,M[1][2]-k*og]],cv2.BORDER_CONSTANT);out=q[...,:3]+out*(1-q[...,3:]);s.uap(out,t,l['uap'],M);continue
             dx=-cx*p-(l.get('hanyut',0)*(t-s.c['durasi']/2));X=s.ox-W/2*(1-1/k)*-1
             mx=(s.xx-W/2)/k+W/2+s.ox-dx;my=(s.yy-hz)/k+hz+s.oy+cy*p+l.get('naik',0)
             if l['jenis']=='tanah':  # geseran makin besar ke arah kamera
