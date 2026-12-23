@@ -1,0 +1,6 @@
+// node sampel.js <mulai> <langkah> | node sampel.js teks
+const fs=require('fs');const D='/home/claude/kantong-kiri-narasi/animasi2d';const {GlobalFonts}=require('@napi-rs/canvas');GlobalFonts.registerFromPath('/tmp/kerja/baloo.ttf','Baloo');
+const j=require('./jalan.js')([D,D+'/anime'],['lib.js','world25.js','tokoh.js','dunia.js','pentol.js','lukis.js','dua.js']);const S=1.5,T=JSON.parse(fs.readFileSync('sampel.json'));j.ev('ASLI=1;GARIS=.8');
+if(process.argv[2]=='teks'){fs.mkdirSync('teks',{recursive:true});T.teks.forEach((q,i)=>{j.ev(`MAIN.width=1080;MAIN.height=300;caption1(MAIN.getContext('2d'),${JSON.stringify(q.w)},185)`);fs.writeFileSync(`teks/${i}.png`,j.main.toBuffer('image/png'))});process.exit()}
+j.ev(`buatGerobak();lapTeras();MAIN.width=${1200*S};MAIN.height=${1920*S}`);const F=['kelompok','kelompokBrosur','kelompokSepi'];
+T.adegan.forEach((a,n)=>{fs.mkdirSync('gs'+n,{recursive:true});const N=Math.ceil((a.b-a.a+.3)*60);for(let i=+process.argv[2];i<N;i+=+process.argv[3]){const f=`gs${n}/${String(i).padStart(4,'0')}.png`;if(fs.existsSync(f)&&!process.env.ULANG)continue;j.ev(`{const c=MAIN.getContext('2d');c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,1800,2880);c.setTransform(${S},0,0,${S},${60*S},0);${F[n]}(c,${i/60})}`);fs.writeFileSync(f,j.main.toBuffer('image/png'))}});

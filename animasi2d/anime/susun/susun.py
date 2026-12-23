@@ -28,7 +28,7 @@ class Adegan:
                 # bayangan sentuh di tanah
                 for x,y,rx,ry,a in l['bayang']:
                     b=np.zeros((H//4,W//4),np.float32);cv2.ellipse(b,(int(x/4),int(y/4)),(int(rx/4),int(ry/4)),0,0,360,1,-1);b=cv2.resize(cv2.GaussianBlur(b,(0,0),2.2),(W,H));b=warp(b*(1+s.f1*.05),M,cv2.BORDER_CONSTANT)[...,None];out=out*(1-b*a*(1-np.float32([.58,.48,.47])))
-                q=warp(q,M,cv2.BORDER_CONSTANT);out=q[...,:3]+out*(1-q[...,3:]);s.uap(out,t,l['uap'],M);continue
+                of=(q.shape[1]-W)/2;q=warp(q,[[k,0,M[0][2]-k*of],M[1]],cv2.BORDER_CONSTANT);out=q[...,:3]+out*(1-q[...,3:]);s.uap(out,t,l['uap'],M);continue
             dx=-cx*p-(l.get('hanyut',0)*(t-s.c['durasi']/2));X=s.ox-W/2*(1-1/k)*-1
             mx=(s.xx-W/2)/k+W/2+s.ox-dx;my=(s.yy-hz)/k+hz+s.oy+cy*p+l.get('naik',0)
             if l['jenis']=='tanah':  # geseran makin besar ke arah kamera

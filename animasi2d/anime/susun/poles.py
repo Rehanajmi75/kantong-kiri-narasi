@@ -30,7 +30,7 @@ class Tokoh:
     def __call__(s,g,t,teduh=(.80,.74,.70),terang=(.99,1.06,1.11),kuat=1.0):  # g: BGRA uint8 ukuran S kali; warna BGR
         S=s.S;g=g.astype(np.float32)/255;g[...,:3]*=g[...,3:]
         if __import__('os').environ.get('ASLI'):  # gambar tokoh dibiarkan apa adanya, hanya nada cahaya sekitar yang rata
-            g=cv2.resize(g,(W,H),interpolation=cv2.INTER_AREA);n=(np.float32(teduh)+np.float32(terang))/2;return np.dstack([np.clip(g[...,:3]*n,0,g[...,3:]),g[...,3]])
+            g=cv2.resize(g,(round(g.shape[1]*H/g.shape[0]),H),interpolation=cv2.INTER_AREA);n=(np.float32(teduh)+np.float32(terang))/2;return np.dstack([np.clip(g[...,:3]*n,0,g[...,3:]),g[...,3]])
         g=cv2.remap(g,s.mx,s.my,cv2.INTER_LINEAR);k=kuwahara(g,int(3.2*S));K_=float(__import__("os").environ.get("SAPU",".8"));k=k*K_+g*(1-K_)
         g=cv2.resize(k,(W,H),interpolation=cv2.INTER_AREA);a=g[...,3:];c=g[...,:3]/np.maximum(a,1e-3)
         lum=c.mean(2,keepdims=True)
