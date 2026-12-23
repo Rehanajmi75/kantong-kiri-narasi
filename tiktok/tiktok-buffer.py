@@ -1,6 +1,6 @@
 """Kirim video Kantong Kiri ke TikTok @kantongceritaid lewat API Buffer (hanya pustaka standar Python).
 
-    python tiktok/tiktok-buffer.py cek-akun                         # hanya membaca: key, channel, kuota, skema
+    python tiktok/tiktok-buffer.py cek-akun                         # hanya membaca: key, channel, kuota
     python tiktok/tiktok-buffer.py coba <nama> [--jadwal "YYYY-MM-DD HH:MM"]        # tanpa key, tanpa posting
     python tiktok/tiktok-buffer.py uji-unggah <nama>                # unggah file ke Buffer saja, tidak dijadwalkan
     python tiktok/tiktok-buffer.py jadwal <nama> --jadwal "..." --kode XXXXXXXX     # tayang otomatis, PUBLIK
@@ -39,7 +39,7 @@ AKUN = "kantongceritaid"
 API = "https://api.buffer.com"
 UNGGAH = "https://uploads.buffer.com/uploads"
 CATATAN = os.path.join(AKAR, "tiktok", "status-tiktok.jsonl")
-BATAS_SEKALI = 95 * 1000 * 1000  # Buffer menerima sampai 100 MB dalam satu permintaan
+POTONGAN = 20 * 1000 * 1000
 UA = "kantong-kiri-tiktok/1.0"
 
 
@@ -140,21 +140,21 @@ def unggah(org, berkas):
             "Upload-Metadata": f"filename {b64(os.path.basename(berkas))},organizationId {b64(org)}"}
     print(f"Mengunggah {besar / 1e6:.1f} MB ke Buffer...", flush=True)
     with open(berkas, "rb") as f:
-        if besar <= BATAS_SEKALI:
-            _, aset, _ = kirim(urllib.request.Request(UNGGAH, data=f.read(), method="POST", headers={
-                **awal, "Content-Type": "application/offset+octet-stream"}), 600)
-        else:  # protokol tus: buka sesi, lalu kirim per potongan
-            _, _, h = kirim(urllib.request.Request(UNGGAH, data=b"", method="POST", headers=awal))
-            tempat = urllib.parse.urljoin(UNGGAH, h["Location"])
-            if urllib.parse.urlsplit(tempat).hostname != "uploads.buffer.com":
-                raise yt.Gagal("alamat sesi unggah bukan milik Buffer")
-            posisi, aset = 0, {}
-            while posisi < besar:
-                f.seek(posisi)
-                _, aset, h = kirim(urllib.request.Request(tempat, data=f.read(50 * 1000 * 1000), method="PATCH", headers={
-                    **kepala, "Upload-Offset": str(posisi), "Content-Type": "application/offset+octet-stream"}), 600)
-                posisi = int(h["Upload-Offset"])
-                print(f"  {posisi / besar:.0%}", flush=True)
+        # Protokol tus: buka sesi, lalu kirim per potongan. Berlaku untuk video di atas 100 MB juga.
+        _, _, h = kirim(urllib.request.Request(UNGGAH, data=b"", method="POST", headers=awal))
+        tempat = urllib.parse.urljoin(UNGGAH, h["Location"] or "")
+        if urllib.parse.urlsplit(tempat).hostname != "uploads.buffer.com":
+            raise yt.Gagal("alamat sesi unggah bukan milik Buffer")
+        posisi, aset = 0, {}
+        while posisi < besar:
+            f.seek(posisi)
+            _, aset, h = kirim(urllib.request.Request(tempat, data=f.read(POTONGAN), method="PATCH", headers={
+                **kepala, "Upload-Offset": str(posisi), "Content-Type": "application/offset+octet-stream"}), 600)
+            baru = int(h["Upload-Offset"] or 0)
+            if baru <= posisi:
+                raise yt.Gagal("unggahan ke Buffer tidak maju")
+            posisi = baru
+            print(f"  {posisi / besar:.0%}", flush=True)
     if not aset.get("id"):
         raise yt.Gagal("Buffer tidak memberi id aset sesudah unggah")
     jeda = 5
@@ -297,14 +297,6 @@ def cek_akun():
     print(f"OK: @{AKUN} tersambung. Post terjadwal {len(antre)} dari maksimal {batas}.")
     for p in sorted(antre, key=lambda p: p["dueAt"] or ""):
         print(f"  {yt.ke_lokal(p['dueAt'])} WIB  {p['status']}  {p['text'][:60]!r}")
-    for t in ("CreatePostInput", "PostInputMetaData", "TikTokPostMetadataInput", "AssetInput", "VideoAssetInput",
-              "VideoMetadataInput", "PostStatus", "ShareMode", "SchedulingType"):
-        d = gql("query($n: String!) { __type(name: $n) { inputFields { name type { name kind ofType { name } } } "
-                "enumValues { name } } }", {"n": t})["__type"]
-        if d:
-            print(f"  skema {t}: " + ", ".join(
-                [f"{x['name']}:{x['type']['name'] or (x['type']['ofType'] or {}).get('name')}"
-                 for x in d["inputFields"] or []] + [x["name"] for x in d["enumValues"] or []]))
 
 
 def jadwalkan(nama, jadwal, kode):
