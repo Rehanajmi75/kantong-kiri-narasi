@@ -1,13 +1,15 @@
 // ===== Adegan sesuai panduan gaya 2.5D: hanya lapisan tokoh dan gerobak (transparan). Latar dari lukisan utama, disusun lukis.py =====
 // Garis semua benda ditipiskan dan memakai warna isinya, bukan tinta gelap.
-function P(c,f,s,lw){if(f){c.fillStyle=f;c.fill()}if(s){c.save();c.globalAlpha*=GARIS?.9:.62;c.strokeStyle=s;c.lineWidth=lw*(GARIS?.95:.55);c.lineJoin=c.lineCap='round';c.stroke();c.restore()}}
+let ASLI=0; // 1 = tokoh, gerobak, dan benda digambar persis gaya awal (cel tegas, garis penuh, 'bang'); latar tetap lukisan. Pilihan Raihan 24 Des 2026.
+const GY=()=>ASLI?'bang':'mas';
+function P(c,f,s,lw){if(f){c.fillStyle=f;c.fill()}if(s){c.save();if(ASLI)c.lineWidth=lw;else{c.globalAlpha*=GARIS?.9:.62;c.lineWidth=lw*(GARIS?.95:.55)}c.strokeStyle=s;c.lineJoin=c.lineCap='round';c.stroke();c.restore()}}
 let JARAK=1850,HZ=1010,GX=0,CAMY=-440;
-function kamera(){CAM.f=2400;CAM.hz=HZ;CAM.y=CAMY;CAM.ap=0;orbit(GX,120,JARAK,-.03);CAHAYA.x=-.8;CAHAYA.y=-.6;CAHAYA.rim='#ffe9b4';LUKIS=1}
+function kamera(){CAM.f=2400;CAM.hz=HZ;CAM.y=CAMY;CAM.ap=0;orbit(GX,120,JARAK,-.03);CAHAYA.x=-.8;CAHAYA.y=-.6;CAHAYA.rim='#ffe9b4';LUKIS=ASLI?0:1}
 const kedip=t=>{for(const b of[1.7,4.4,6.9]){const x=Math.abs(t-b);if(x<.1)return 1-x/.1}return 0};
 function kelompok(c,t){kamera();c.clearRect(0,0,W,H);gerobakBlk(c,t);
   // cup diulurkan pelan, ditahan, sedikit diturunkan ke anak
   const u=ss(t,.3,2.2),v=ss(t,3.4,5),n=Math.sin(t*1.7),hx=mix(150,206,u)+v*9,hy=mix(-372,-408,u)+v*26+n*1.5,ta=t>.4&&t<5.6?.12+.5*Math.abs(Math.sin(t*4.7)*.7+Math.sin(t*3.1)*.3)*(1-ss(t,4.6,5.4)):0,sy=.32*ss(t,4.9,5.5);
-  pasang(c,'mas',-62,235,1.06,{t,yaw:mix(.5,.78,u),by:.35,tilt:.04+n*.01,nod:.4+n*.1,smile:1,talk:Math.max(ta,sy),blink:kedip(t),look:[.45,.35],lean:mix(8,16,u),tanganL:[-98,-300],poseL:'genggam',sikuL:1,tanganR:[hx-6,hy],sikuR:1,depanR:1,poseR:'genggam',putarR:-.35,bawahR:(c,w,an)=>cup(c,w[0]+30,w[1]-24,1.12,1,.06+n*.01)});
+  pasang(c,GY(),-62,235,1.06,{t,yaw:mix(.5,.78,u),by:.35,tilt:.04+n*.01,nod:.4+n*.1,smile:1,talk:Math.max(ta,sy),blink:kedip(t),look:[.45,.35],lean:mix(8,16,u),tanganL:[-98,-300],poseL:'genggam',sikuL:1,tanganR:[hx-6,hy],sikuR:1,depanR:1,poseR:'genggam',putarR:-.35,bawahR:(c,w,an)=>cup(c,w[0]+30,w[1]-24,1.12,1,.06+n*.01)});
   gerobakDpn(c,t);dandang(c,-232,80,t);tumpukCup(c,-92,60,9);botol(c,-30,54,'#c63c2c','#8e2a26');botol(c,4,48,'#7a4326','#4f2a1c');atap(c,t);
   const a=ss(t,1.2,2.8),m=Math.sin(t*2.1);
   pasang(c,'anak',276,40,.76,{t:t+1,yaw:-.95,by:-.7,tilt:-.1+m*.012,nod:-.5+m*.12,smile:1,talk:a*.3*(1-v),blink:kedip(t+.8),look:[-.4,-.5],sendiL:[[mix(-70,-104,a),mix(-330,-408,a)],[mix(-92,-106,a),mix(-262,-484,a)-m*2-v*6]],depanL:1,poseL:'buka',cerminL:1,putarL:.15,tanganR:[58,-150],hadapKaki:-.8})}
