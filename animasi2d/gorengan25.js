@@ -176,7 +176,7 @@ function frame(t){const c=cx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globa
     if(t>.35&&t<1.25)held=['bakwan',bx,by,-30];else held=['bakwan',toLocalInv(o.L.x+10,o.L.y-60)];o.yaw=.12}
   else if(t<S_(2)){o.brow=.9;o.L=HL(250,-120+Math.sin(t*8)*10,-1.3,'open',-60);o.R=HR(-250,-120+Math.sin(t*8+1)*10,1.3,'open',60);o.mouth=Math.max(m,.3);o.hop=Math.abs(Math.sin((t-S_(1))*5))*18}
   else if(t<S_(3)){ // rain: banana leaf over the wajan, buyer runs
-    const k=ss(t,WD(2,'hujan'),WD(2,'hujan')+.4);o.look=[.2,.6];o.yaw=.18;o.brow=.2;o.R=HR(mix(-200,60,k),mix(80,-120,k),-.6,'grip',30);o.L=HL(mix(215,180,k),mix(110,-110,k),.8,'grip',-30);
+    const k=ss(t,WD(2,'hujan'),WD(2,'hujan')+.4);o.look=[.2,.6];o.yaw=.18;o.brow=.2;o.R=HR(mix(-215,-175,k),mix(110,55,k),-.6,'grip',30);o.L=HL(mix(215,175,k),mix(110,55,k),.8,'grip',-30);
     daun=k;if(t>WD(2,'mati')-.1)o.brow=-.2,o.round=.5;}
   else if(t<S_(4)){o.look=[0,-.8*ss(t,WD(3,'atap')-.4,WD(3,'atap'))*(1-ss(t,WD(3,'roda')-.5,WD(3,'roda')))+.5*ss(t,WD(3,'roda')-.5,WD(3,'roda'))];o.brow=.7;o.yaw=-.1*ss(t,WD(3,'roda')-.5,WD(3,'roda'));o.L=RESTL;o.R=RESTR;o.sq=Math.sin(lin(t,WD(3,'atap')+.4,WD(3,'atap')+.8)*Math.PI)*.05}
   else if(t<S_(5)){const k=ss(t,S_(4),S_(4)+.3);o.R=HR(mix(-215,-160,k),mix(110,40,k),1.6,'grip',30);o.L=HL(mix(215,160,k),mix(110,40,k),-1.6,'grip',-30);o.tilt=.06*k;o.brow=.6;o.look=[0,.1]}
@@ -288,13 +288,13 @@ function motor(c,t,s){const a=S_(5)-.1,u=lin(t,a,a+1.5);if(u<=0||u>=1.6)return;c
   seed(61);for(let i=0;i<22;i++){const tb=a+R(1.4),age=t-tb;if(age<0||age>1.8)continue;const X0=mix(-1700,1900,lin(tb,a,a+1.5))-200;spr(c,'puff',X0-age*80,-60-age*120,Z+R(-60,60),.9+age*1.4,.5,.6,{al:.75*(1-age/1.8)})}}
 function lampG(c,t,s){if(s.lamp<.01)return;const k=cl(s.lamp,0,1.3),Y=mix(-900,-740,cl(k,0,1)),X=40,Z=-140,sw=Math.sin(t*3)*.08*(1-ss(t,WD(17,'lampu')+.5,WD(17,'lampu')+3)),bx=X+Math.sin(sw)*160;
   const top=pr(X,-900,Z),b=pr(bx,Y,Z);poly(c,[[top[0],top[1]],[b[0],b[1]]],null,INK,4*b[2],0);
-  if(s.glow>0){c.save();c.globalCompositeOperation='lighter';c.fillStyle=rg(c,b[0],b[1]+20*b[2],10,700*b[2],[[0,`rgba(255,220,140,${.55*s.glow})`],[.4,`rgba(255,180,90,${.18*s.glow})`],[1,'rgba(255,160,80,0)']]);c.fillRect(0,0,W,H);c.restore()}
+  if(s.glow>0){c.save();c.globalCompositeOperation='lighter';c.fillStyle=rg(c,b[0],b[1]+20*b[2],10,560*b[2],[[0,`rgba(255,220,140,${.5*s.glow})`],[.4,`rgba(255,180,90,${.18*s.glow})`],[1,'rgba(255,160,80,0)']]);c.fillRect(0,0,W,H);c.restore()}
   el(c,b[0],b[1]+26*b[2],24*b[2],30*b[2],s.glow>.3?'#fff6c8':'#e8e2d0',INK,4*b[2]);rr(c,b[0]-12*b[2],b[1]-4*b[2],24*b[2],14*b[2],3,'#9aa0a6',INK,3*b[2]);
   if(s.glow>.3)for(let i=0;i<4;i++){const a=t*(3+i)+i*1.6,x=b[0]+Math.cos(a)*(80+i*20)*b[2],y=b[1]+Math.sin(a*1.3)*50*b[2];el(c,x,y,7*b[2],4*b[2],'#d8c8a8');c.globalAlpha=.6;el(c,x-6*b[2],y-4*b[2],6*b[2],3*b[2],'#fff',null,0,Math.sin(t*60))
     ;el(c,x+6*b[2],y-4*b[2],6*b[2],3*b[2],'#fff',null,0,-Math.sin(t*60));c.globalAlpha=1}}
 function nightG(c,t,s,o){if(s.night<.01)return;const lit=s.glow,b=pr(40,-760,-140);
-  c.save();const d=.94*s.night*(1-.3*lit);c.fillStyle=`rgba(8,12,34,${d})`;
-  if(lit>0){c.globalCompositeOperation='source-over';const g=rg(c,b[0],b[1]+200*b[2],80*b[2],1100*b[2],[[0,`rgba(8,12,34,${d*.2})`],[.5,`rgba(8,12,34,${d*.75})`],[1,`rgba(8,12,34,${d})`]]);c.fillStyle=g}
+  c.save();const d=.94*s.night;c.fillStyle=`rgba(8,12,34,${d})`;
+  if(lit>0){c.globalCompositeOperation='source-over';const g=rg(c,b[0],b[1]+260*b[2],60*b[2],mix(1400,760,lit)*b[2],[[0,`rgba(8,12,34,${d*(1-.88*lit)})`],[.55,`rgba(8,12,34,${d*(1-.45*lit)})`],[1,`rgba(8,12,34,${d})`]]);c.fillStyle=g}
   c.fillRect(0,0,W,H);c.restore();
   // only his eyes in the dark beat
   if(lit<.5&&s.night>.6){const qq=pkQ(),sc=PKS*qq[2],bl=blinkG(t)||(Math.abs(t-(WD(16,'gelap')+.2))<.08?1:0);for(const sx of[-1,1]){const x=qq[0]+sx*60*sc,y=qq[1]-80*sc;el(c,x,y,41*sc,(50*(1-.94*bl)+.5)*sc,'#fffaf0');el(c,x+(o.look?o.look[0]*15:0)*sc,y+4*sc,15*sc,18*sc*(1-bl),'#160d10')}}}
