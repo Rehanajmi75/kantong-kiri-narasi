@@ -1,0 +1,69 @@
+name: Animasi 2.5D (cek frame atau render, di runner)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "cek atau render"
+        default: "cek"
+      waktu:
+        description: "Detik untuk cek frame, dipisah spasi"
+        default: "0.3 3 6 9"
+      halaman:
+        description: "Halaman adegan di animasi2d/ (disalin jadi film25.html di runner)"
+        default: "gorengan25.html"
+      suara:
+        description: "Skrip efek suara di animasi2d/ (disalin jadi audio.py di runner)"
+        default: "audio_gorengan.py"
+      narasi:
+        description: "MP3 narasi"
+        default: "audio/short-31-gorengan-25d.mp3"
+      nama:
+        description: "Nama berkas hasil (tanpa ekstensi)"
+        default: "gorengan25"
+
+permissions:
+  contents: write
+
+jobs:
+  animasi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pasang (hanya di runner)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q playwright numpy scipy opencv-python-headless
+          python3 -m playwright install --with-deps chromium
+      - name: Siapkan halaman dan suara
+        run: |
+          cd animasi2d
+          cp "${{ inputs.halaman }}" film25.html
+          cp "${{ inputs.suara }}" audio.py
+          cp "../${{ inputs.narasi }}" voice.mp3
+          python3 audio.py
+      - name: Cek frame atau render
+        env:
+          MODE: ${{ inputs.mode }}
+          WAKTU: ${{ inputs.waktu }}
+          NAMA: ${{ inputs.nama }}
+        run: |
+          mkdir -p /tmp/hasil
+          cd animasi2d
+          if [ "$MODE" = render ]; then
+            ./buat25.sh voice.mp3 /tmp/hasil/$NAMA.mp4
+            ffprobe -v error -show_entries format=duration:stream=codec_type,width,height,r_frame_rate -of compact /tmp/hasil/$NAMA.mp4
+          else
+            python3 shot25.py /tmp/hasil/$NAMA-cek.jpg $WAKTU
+          fi
+          ls -la /tmp/hasil
+      - name: Simpan ke cabang sementara (dihapus setelah diambil)
+        run: |
+          B=animasi-sementara
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan $B && git rm -rqf --cached . && git clean -qfdx
+          cp /tmp/hasil/* .
+          git add -A && git commit -qm "Hasil animasi 2.5D (${{ inputs.mode }})"
+          git push -f origin $B
