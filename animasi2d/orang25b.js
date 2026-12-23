@@ -16,9 +16,9 @@ function texLimb(key,cols,folds){TEX[key]=paint(64*KT,256*KT,c=>{cylG(c,64*KT,25
     if(folds){c.globalAlpha=.35;for(let i=0;i<folds;i++){const y=(40+i*190/folds)*KT;c.beginPath();c.moveTo(8*KT,y);c.quadraticCurveTo(32*KT,y+14*KT,58*KT,y-4*KT);c.strokeStyle=cols[2];c.lineWidth=5*KT;c.stroke()}c.globalAlpha=1}},
   {passes:[[9,1.6,10],[5,1.1,12],[3,.5,14]],flow:()=>Math.PI/2})}
 // badan depan: kaos atau kemeja dengan lipatan, kerah, saku
-function texTorso(key,G,side){const W0=240,H0=230;TEX[key]=paint(W0*KT,H0*KT,c=>{c.scale(KT,KT);const cx=W0/2,sw=side?62:100,ww=side?58:80;
-    const pth0=()=>{c.beginPath();c.moveTo(cx-24,12);c.quadraticCurveTo(cx-sw*.7,10,cx-sw,34);c.quadraticCurveTo(cx-sw-8,60,cx-sw+6,92);c.lineTo(cx-ww,190);c.quadraticCurveTo(cx-ww-4,212,cx-ww+2,222);
-      c.lineTo(cx+ww-2,222);c.quadraticCurveTo(cx+ww+4,212,cx+ww,190);c.lineTo(cx+sw-6,92);c.quadraticCurveTo(cx+sw+8,60,cx+sw,34);c.quadraticCurveTo(cx+sw*.7,10,cx+24,12);c.quadraticCurveTo(cx,28,cx-24,12);c.closePath()};
+function texTorso(key,G,side){const W0=240,H0=230;TEX[key]=paint(W0*KT,H0*KT,c=>{c.scale(KT,KT);const cx=W0/2,sw=side?58:88,ww=side?60:84;
+    const pth0=()=>{c.beginPath();c.moveTo(cx-24,12);c.quadraticCurveTo(cx-sw*.75,14,cx-sw,46);c.quadraticCurveTo(cx-sw-10,74,cx-sw+2,104);c.quadraticCurveTo(cx-ww-16,160,cx-ww,196);c.quadraticCurveTo(cx-ww-4,212,cx-ww+2,222);
+      c.lineTo(cx+ww-2,222);c.quadraticCurveTo(cx+ww+4,212,cx+ww,190);c.quadraticCurveTo(cx+ww+16,160,cx+sw-2,104);c.quadraticCurveTo(cx+sw+10,74,cx+sw,46);c.quadraticCurveTo(cx+sw*.75,14,cx+24,12);c.quadraticCurveTo(cx,28,cx-24,12);c.closePath()};
     pth0();c.save();c.clip();c.fillStyle=rg(c,cx-50,50,10,260,[[0,G.baju[0]],[.45,G.baju[1]],[1,G.baju[2]]]);c.fillRect(0,0,W0,H0);
     // lipatan dari ketiak dan perut
     c.globalAlpha=.4;c.strokeStyle=G.baju[2];c.lineWidth=5;for(const[a,b,x2,y2]of[[cx-sw+14,96,cx-20,140],[cx+sw-14,98,cx+22,146],[cx-ww+10,186,cx-6,176],[cx+ww-10,180,cx+10,196]]){c.beginPath();c.moveTo(a,b);c.quadraticCurveTo((a+x2)/2,(b+y2)/2+14,x2,y2);c.stroke()}
@@ -27,9 +27,9 @@ function texTorso(key,G,side){const W0=240,H0=230;TEX[key]=paint(W0*KT,H0*KT,c=>
     if(G.dasi){poly(c,[[cx,28],[cx,222]],null,G.baju[2],3,0);for(let i=0;i<4;i++)el(c,cx+5,70+i*40,3,3,G.baju[2])}
     if(!G.dasi&&!side)rr(c,cx+30,70,34,40,6,G.baju[1]);
     c.restore()},
-  {passes:[[12,1.6,10],[6,1.2,12],[3,.5,14]],flow:(x,y)=>1.4+Math.sin(x*.01)*.4,ink:c=>{c.scale(KT,KT);const cx=W0/2,sw=side?62:100,ww=side?58:80;
-    c.beginPath();c.moveTo(cx-24,12);c.quadraticCurveTo(cx-sw*.7,10,cx-sw,34);c.quadraticCurveTo(cx-sw-8,60,cx-sw+6,92);c.lineTo(cx-ww,190);c.quadraticCurveTo(cx-ww-4,212,cx-ww+2,222);
-    c.lineTo(cx+ww-2,222);c.quadraticCurveTo(cx+ww+4,212,cx+ww,190);c.lineTo(cx+sw-6,92);c.quadraticCurveTo(cx+sw+8,60,cx+sw,34);c.quadraticCurveTo(cx+sw*.7,10,cx+24,12);P(c,null,INK,5);
+  {passes:[[12,1.6,10],[6,1.2,12],[3,.5,14]],flow:(x,y)=>1.4+Math.sin(x*.01)*.4,ink:c=>{c.scale(KT,KT);const cx=W0/2,sw=side?58:88,ww=side?60:84;
+    c.beginPath();c.moveTo(cx-24,12);c.quadraticCurveTo(cx-sw*.75,14,cx-sw,46);c.quadraticCurveTo(cx-sw-10,74,cx-sw+2,104);c.quadraticCurveTo(cx-ww-16,160,cx-ww,196);c.quadraticCurveTo(cx-ww-4,212,cx-ww+2,222);
+    c.lineTo(cx+ww-2,222);c.quadraticCurveTo(cx+ww+4,212,cx+ww,190);c.quadraticCurveTo(cx+ww+16,160,cx+sw-2,104);c.quadraticCurveTo(cx+sw+10,74,cx+sw,46);c.quadraticCurveTo(cx+sw*.75,14,cx+24,12);P(c,null,INK,5);
     c.beginPath();c.moveTo(cx-24,12);c.quadraticCurveTo(cx,30,cx+24,12);P(c,null,INK,4);
     if(G.dasi){c.beginPath();c.moveTo(cx-24,12);c.lineTo(cx-4,40);c.lineTo(cx-2,22);P(c,null,INK,3);c.beginPath();c.moveTo(cx+24,12);c.lineTo(cx+4,40);c.lineTo(cx+2,22);P(c,null,INK,3)}}})}
 // kepala tanpa wajah (wajah digambar tiap frame): bentuk bulat dengan rahang, telinga, rambut, topi/helm
@@ -82,34 +82,34 @@ function wajah(c,G,hx,hy,p,side,f){const lk=p.look||[0,0],bl=cl(p.blink||0,0,1),
   if(G.helm&&!side){pth(c,`M${hx-62} ${hy-36} Q${hx} ${hy-58} ${hx+62} ${hy-36}`,null,'rgba(200,240,255,.7)',8)}}
 // pose -> sendi
 function sendi(p){const f=p.f||1,front=p.view!='samping';const o={f,front};
-  if(p.mode=='sepeda'){const B=p.bike||SEPEDA,th=p.crank||0;o.hip=[B.seat[0]*f,B.seat[1]+14];o.sh=[o.hip[0]+f*72,o.hip[1]-172];
+  if(p.mode=='sepeda'){const B=p.bike||SEPEDA,th=p.crank||0;o.hip=[B.seat[0]*f,B.seat[1]+14];o.sh=[o.hip[0]+f*62,o.hip[1]-165];
     o.fa=[B.bb[0]*f+Math.cos(th)*B.cr*f,B.bb[1]+Math.sin(th)*B.cr];o.fb=[B.bb[0]*f-Math.cos(th)*B.cr*f,B.bb[1]-Math.sin(th)*B.cr];
     o.ha=[B.bar[0]*f-f*8,B.bar[1]+8];o.hb=[B.bar[0]*f-f*22,B.bar[1]+12];o.front=false}
-  else if(p.mode=='jalan'){const ph=p.phase||0;o.hip=[0,-355-Math.abs(Math.sin(ph))*8];o.sh=[f*8,o.hip[1]-178];o.fa=[f*Math.sin(ph)*72,-Math.max(0,Math.cos(ph))*30];o.fb=[-f*Math.sin(ph)*72,-Math.max(0,-Math.cos(ph))*30];
-    o.ha=[-f*Math.sin(ph)*50+f*6,-205];o.hb=[f*Math.sin(ph)*50+f*6,-205];o.front=false}
-  else{const sw=Math.sin((p.t||0)*1.6)*3;o.hip=[0,-356];o.sh=[0,-532+sw*.3];o.fa=front?[ -44,0]:[f*22,0];o.fb=front?[46,0]:[-f*30,0];o.ha=p.handA||(front?[-70,-200]:[f*20,-200]);o.hb=p.handB||(front?[72,-200]:[-f*20,-205])}
+  else if(p.mode=='jalan'){const ph=p.phase||0;o.hip=[0,-284-Math.abs(Math.sin(ph))*8];o.sh=[f*8,o.hip[1]-178];o.fa=[f*Math.sin(ph)*72,-Math.max(0,Math.cos(ph))*30];o.fb=[-f*Math.sin(ph)*72,-Math.max(0,-Math.cos(ph))*30];
+    o.ha=[-f*Math.sin(ph)*46+f*6,-180];o.hb=[f*Math.sin(ph)*46+f*6,-180];o.front=false}
+  else{const sw=Math.sin((p.t||0)*1.6)*3;o.hip=[4,-284];o.sh=[0,-462+sw*.3];o.fa=front?[-52,0]:[f*22,0];o.fb=front?[60,-4]:[-f*30,0];o.ha=p.handA||(front?[-104,-238]:[f*20,-230]);o.hb=p.handB||(front?[108,-232]:[-f*20,-232])}
   if(p.lean)o.sh=[o.sh[0]+f*p.lean,o.sh[1]+Math.abs(p.lean)*.25];return o}
 // orang2(c,key,X,Z,p,t,bagian): key = nama GAYA. Untuk sepeda: 'belakang' dulu, sepeda, lalu 'depan'
 function orang2(c,key,X,Z,p,t,bagian='semua',Y=0){const G=GAYA[key];const q=P3(X,Y,Z);if(q[3]<60)return;const k=q[2]*(p.s||1),o=sendi(Object.assign({t},p)),f=o.f,front=o.front;
   c.save();c.translate(q[0],q[1]);c.scale(k,k);
-  const shw=front?92:34;// lebar bahu
-  const SA=[o.sh[0]+(front?-shw:-f*10),o.sh[1]+18],SB=[o.sh[0]+(front?shw:f*12),o.sh[1]+18];// bahu dekat (A) dan jauh (B)
-  const HA=[o.hip[0]+(front?-40:f*6),o.hip[1]],HB=[o.hip[0]+(front?40:-f*6),o.hip[1]];
-  const limb=(sh,hand,bend,lenganPanjang,seg)=>{const[e,h]=ik(sh,hand,118,112,bend);const up=lenganPanjang?TEX[key+'_baju']:TEX[key+'_kulit'];
-    if(seg=='ink'){segInk(c,sh,e,23,19);segInk(c,e,h,19,15);return[e,h]}
-    segFill(c,TEX[key+'_kulit'],sh,e,23,19);segFill(c,lenganPanjang?TEX[key+'_baju']:TEX[key+'_kulit'],e,h,19,15);
+  const shw=front?76:30;// lebar bahu
+  const SA=[o.sh[0]+(front?-shw:-f*10),o.sh[1]+34],SB=[o.sh[0]+(front?shw:f*12),o.sh[1]+34];// bahu dekat (A) dan jauh (B)
+  const HA=[o.hip[0]+(front?-38:f*6),o.hip[1]+6],HB=[o.hip[0]+(front?40:-f*6),o.hip[1]+2];
+  const limb=(sh,hand,bend,lenganPanjang,seg)=>{const[e,h]=ik(sh,hand,104,98,bend);const up=lenganPanjang?TEX[key+'_baju']:TEX[key+'_kulit'];
+    if(seg=='ink'){segInk(c,sh,e,25,20);segInk(c,e,h,20,16);return[e,h]}
+    segFill(c,TEX[key+'_kulit'],sh,e,25,20);segFill(c,lenganPanjang?TEX[key+'_baju']:TEX[key+'_kulit'],e,h,20,16);
     // lengan baju (pendek): menutup bahu sampai separuh lengan atas
-    const sl=[mix(sh[0],e[0],lenganPanjang?1:.52),mix(sh[1],e[1],lenganPanjang?1:.52)];segFill(c,TEX[key+'_baju'],[sh[0],sh[1]-4],sl,30,27);
+    const sl=[mix(sh[0],e[0],lenganPanjang?1:.5),mix(sh[1],e[1],lenganPanjang?1:.5)];segInk(c,sh,sl,28,26,4);segFill(c,TEX[key+'_baju'],sh,sl,28,26);
     if(!lenganPanjang){c.save();c.strokeStyle=INK;c.lineWidth=4;const an=Math.atan2(sl[1]-sh[1],sl[0]-sh[0]);c.beginPath();c.moveTo(sl[0]-Math.sin(an)*28,sl[1]+Math.cos(an)*28);c.lineTo(sl[0]+Math.sin(an)*28,sl[1]-Math.cos(an)*28);c.stroke();c.restore()}
     return[e,h]};
-  const leg=(hp,foot,bend,seg)=>{const[kn,an]=ik(hp,foot,178,170,bend);const panjang=G.celanaPanjang;
-    if(seg=='ink'){segInk(c,hp,kn,32,24);segInk(c,kn,an,24,17);return}
-    segFill(c,TEX[key+(panjang?'_celana':'_kulit')],kn,an,24,17);segFill(c,TEX[key+'_celana'],hp,kn,36,panjang?24:30);
+  const leg=(hp,foot,bend,seg)=>{const[kn,an]=ik(hp,foot,150,140,bend*.6);const panjang=G.celanaPanjang;
+    if(seg=='ink'){segInk(c,hp,kn,36,27);segInk(c,kn,an,27,19);return}
+    segFill(c,TEX[key+(panjang?'_celana':'_kulit')],kn,an,27,19);segFill(c,TEX[key+'_celana'],hp,kn,40,panjang?27:33);
     if(!panjang){c.save();c.strokeStyle=INK;c.lineWidth=4;const a2=Math.atan2(kn[1]-hp[1],kn[0]-hp[0]);c.beginPath();c.moveTo(kn[0]-Math.sin(a2)*30,kn[1]+Math.cos(a2)*30);c.lineTo(kn[0]+Math.sin(a2)*30,kn[1]-Math.cos(a2)*30);c.stroke();c.restore()}
     // kaki: sandal atau sepatu
     const fx=front?0:f;const toe=[an[0]+fx*44,an[1]+4];c.save();
-    if(G.sepatu){capsule(c,[an[0]-fx*12,an[1]+2],front?[an[0],an[1]+10]:toe,front?20:18);P(c,G.sepatu,INK,4)}
-    else{capsule(c,[an[0]-fx*12,an[1]],front?[an[0],an[1]+8]:toe,front?17:15);P(c,G.kulit[1],INK,4);capsule(c,[an[0]-fx*20,an[1]+12],front?[an[0],an[1]+18]:[toe[0]+fx*8,toe[1]+10],front?22:9);P(c,G.sandal,INK,3)}
+    if(G.sepatu){if(front){el(c,an[0]+(hp[0]<o.hip[0]?-8:8),an[1]+6,30,17,G.sepatu,INK,4)}else{capsule(c,[an[0]-fx*12,an[1]+2],toe,18);P(c,G.sepatu,INK,4)}}
+    else{const sd=hp[0]<o.hip[0]?-1:1;if(front){el(c,an[0]+sd*8,an[1]+14,32,11,G.sandal,INK,3);el(c,an[0]+sd*6,an[1]+2,24,15,G.kulit[1],INK,4);for(let k=0;k<4;k++)el(c,an[0]+sd*6-12+k*8,an[1]+12,3.4,3,G.kulit[0])}else{capsule(c,[an[0]-fx*12,an[1]],toe,15);P(c,G.kulit[1],INK,4);capsule(c,[an[0]-fx*20,an[1]+12],[toe[0]+fx*8,toe[1]+10],9);P(c,G.sandal,INK,3)}}
     c.restore()};
   const handPose=(h,e,pose,fl)=>tangan(c,G,h,Math.atan2(h[1]-e[1],h[0]-e[0]),pose,fl,1);
   if(bagian!='depan'){// bagian jauh: kaki dan lengan B
@@ -118,7 +118,7 @@ function orang2(c,key,X,Z,p,t,bagian='semua',Y=0){const G=GAYA[key];const q=P3(X
   if(bagian!='belakang'){
     leg(HA,o.fa,front?-1:-f,'ink');leg(HA,o.fa,front?-1:-f);
     // leher dan badan
-    const nk=[o.sh[0]+(front?0:f*8),o.sh[1]-10];segInk(c,[nk[0],nk[1]+30],[nk[0],nk[1]-20],22,22);segFill(c,TEX[key+'_kulit'],[nk[0],nk[1]+30],[nk[0],nk[1]-20],22,22);
+    const nk=[o.sh[0]+(front?0:f*8),o.sh[1]+4];segInk(c,[nk[0],nk[1]+20],[nk[0],nk[1]-24],21,21);segFill(c,TEX[key+'_kulit'],[nk[0],nk[1]+20],[nk[0],nk[1]-24],21,21);
     const tor=TEX[key+(front?'_t':'_ts')],an=Math.atan2(o.sh[0]-o.hip[0],-(o.sh[1]-o.hip[1]));c.save();c.translate(o.hip[0],o.hip[1]+40);c.rotate(an);if(!front&&f<0)c.scale(-1,1);
     const Ht=Math.hypot(o.sh[0]-o.hip[0],o.sh[1]-o.hip[1])+54,sc=Ht/210;c.drawImage(tor,-120,-Ht-12*sc,240,230*sc);c.restore();
     // handuk kecil di leher penjual
@@ -126,8 +126,8 @@ function orang2(c,key,X,Z,p,t,bagian='semua',Y=0){const G=GAYA[key];const q=P3(X
       capsule(c,[hf*(front?30:10),10],[hf*(front?40:18),78+Math.sin(t*5)*3],12);P(c,G.handuk[1],INK,4);poly(c,[[hf*(front?28:8),60],[hf*(front?50:28),62]],null,G.handuk[2],5,0);c.restore()}
     if(G.tali&&front){poly(c,[[o.sh[0]-30,o.sh[1]-4],[o.sh[0],o.sh[1]+120],[o.sh[0]+30,o.sh[1]-4]],null,G.tali,6,0);rr(c,o.sh[0]-18,o.sh[1]+116,36,46,5,'#f4f6f8',INK,3)}
     // kepala
-    const hd=TEX[key+(front?'_h':'_hs')],hx=nk[0]+(front?0:f*10),hy=nk[1]-64+(p.nod||0)*5;c.save();c.translate(hx,hy);c.rotate((p.tilt||0));if(!front&&f<0)c.scale(-1,1);c.drawImage(hd,-100,-120,200,220);c.restore();
-    c.save();c.translate(hx,hy);c.rotate(p.tilt||0);wajah(c,G,0,0,p,!front,f);c.restore();
+    const HS=1.3,hd=TEX[key+(front?'_h':'_hs')],hx=nk[0]+(front?0:f*10),hy=nk[1]-96+(p.nod||0)*5;c.save();c.translate(hx,hy);c.rotate((p.tilt||0));c.scale(HS,HS);if(!front&&f<0)c.scale(-1,1);c.drawImage(hd,-100,-120,200,220);c.restore();
+    c.save();c.translate(hx,hy);c.rotate(p.tilt||0);c.scale(HS,HS);wajah(c,G,0,0,p,!front,f);c.restore();
     // lengan: depan (keduanya), samping (lengan dekat)
     if(front){for(const[sh,hn,bd,pose]of[[SB,o.hb,1,p.poseB||'buka'],[SA,o.ha,-1,p.poseA||'buka']]){const[e,h]=limb(sh,hn,bd,G.lenganPanjang,'ink');limb(sh,hn,bd,G.lenganPanjang);handPose(h,e,pose,sh===SA?-1:1)}}
     else{const[e,h]=limb(SA,o.ha,f,G.lenganPanjang,'ink');limb(SA,o.ha,f,G.lenganPanjang);handPose(h,e,p.poseA||'genggam',1)}
