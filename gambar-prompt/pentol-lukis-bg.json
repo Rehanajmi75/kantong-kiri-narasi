@@ -1,0 +1,43 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "sampler": "euler_a",
+ "gaya": "no humans, scenery, hand-painted anime film background art of {adegan}. gouache and soft watercolor, painterly visible brushwork, lush saturated greens, gentle warm sunlight, airy atmospheric haze, rich small natural details, nostalgic peaceful countryside mood, eye-level view, wide shot, full bleed. Set in rural Java, Indonesia, tropical. masterpiece, high score, great score, absurdres",
+ "negatif": "lowres, text, error, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, logo, letters, signboard, sign, poster, banner, 3d, photorealistic, person, people, human, silhouette, cart, food stall, japanese architecture, kanji, hiragana, katakana, torii, shrine, temple, pagoda, paper lantern, lantern, japanese street, neon sign, tokyo, sakura, cherry blossoms, european city, tall building, skyscraper, balcony, cobblestone alley, narrow alley, white border, paper texture edge, frame",
+ "lebar": 768,
+ "tinggi": 1344,
+ "langkah": 28,
+ "cfg": 5.0,
+ "seed": 7101,
+ "adegan": [
+  {
+   "nama": "01-sekolah-a",
+   "prompt": "an Indonesian village elementary school front seen from across the road, long low cream and red painted wall with an open iron gate, one-storey school building with orange clay tile roof behind it, one huge shady tree with dappled light, tall white cumulus clouds, blue summer sky, wide empty asphalt road and dirt roadside in the foreground",
+   "seed": 7101
+  },
+  {
+   "nama": "02-sekolah-b",
+   "prompt": "an Indonesian village elementary school front seen from across the road, long low cream and red painted wall with an open iron gate, one-storey school building with orange clay tile roof behind it, one huge shady tree with dappled light, tall white cumulus clouds, blue summer sky, wide empty asphalt road and dirt roadside in the foreground",
+   "seed": 7215
+  },
+  {
+   "nama": "03-kampung-sore-a",
+   "prompt": "a quiet Indonesian village roadside at golden hour, simple one-storey plaster houses with orange clay tile roofs, banana trees and coconut palms, wooden power pole with cables, distant green rice fields and a blue volcano, big glowing orange clouds, long soft shadows, wide empty road in the foreground",
+   "seed": 7303
+  },
+  {
+   "nama": "04-kampung-sore-b",
+   "prompt": "a quiet Indonesian village roadside at golden hour, simple one-storey plaster houses with orange clay tile roofs, banana trees and coconut palms, wooden power pole with cables, distant green rice fields and a blue volcano, big glowing orange clouds, long soft shadows, wide empty road in the foreground",
+   "seed": 7417
+  },
+  {
+   "nama": "05-teras",
+   "prompt": "the front terrace of a modest Indonesian village house in the morning, pale green plaster wall, wooden shutters open, patterned cement tile floor, potted plants, view to a sunny green yard with banana trees, wide empty floor in the foreground",
+   "seed": 7502
+  },
+  {
+   "nama": "06-langit",
+   "prompt": "only sky, towering white cumulus clouds in a deep blue summer sky, soft painted cloud edges, no ground",
+   "seed": 7601
+  }
+ ]
+}
