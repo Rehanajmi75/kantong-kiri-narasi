@@ -39,14 +39,14 @@ frame=function(t){const c=cx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globa
   if(t>=tKel&&t<tRamai){// matahari melintas
     const u=lin(t,tKel,tMal),sx=mix(980,80,u),sy=mix(260,700,u)+Math.sin(u*Math.PI)*-160;c.save();c.globalCompositeOperation='screen';c.fillStyle=rg(c,sx,sy,10,220,[[0,'rgba(255,240,190,.9)'],[.3,'rgba(255,200,120,.35)'],[1,'rgba(255,180,90,0)']]);c.fillRect(0,0,W,H);c.restore()}
   // tiang lampu jalan (malam)
-  const LX=-700,LZ=260;{const a=P3(LX,0,LZ),b=P3(LX,-980,LZ);poly(c,[[a[0],a[1]],[b[0],b[1]]],null,INK,16*a[2],0);poly(c,[[a[0],a[1]],[b[0],b[1]]],null,'#5b636a',9*a[2],0);
+  const LX=120,LZ=380;{const a=P3(LX,0,LZ),b=P3(LX,-980,LZ);poly(c,[[a[0],a[1]],[b[0],b[1]]],null,INK,16*a[2],0);poly(c,[[a[0],a[1]],[b[0],b[1]]],null,'#5b636a',9*a[2],0);
     const h=P3(LX+70,-960,LZ);poly(c,[[b[0],b[1]],[h[0],h[1]]],null,'#5b636a',9*a[2],0);el(c,h[0],h[1]+10*a[2],30*a[2],16*a[2],s.lamp>.5?'#fff3c0':'#cfd5d8',INK,4*a[2])}
   // pembeli (malam): dua orang datang ke gerobak sepeda
   const buyers=[];
   if(night){const a1=tRamai-.3,a2=tRamai;
-    buyers.push({G:ORANG_GAYA.pemuda,X:mix(1500,bx+730,ss(t,a1,a1+1.0)),Z:-110,walk:t<a1+1.0,f:-1,ph:(t-a1)*9});
-    buyers.push({G:ORANG_GAYA.ibu,X:mix(1600,bx+900,ss(t,a2,a2+1.1)),Z:150,walk:t<a2+1.1,f:-1,ph:(t-a2)*9+1})}
-  for(const b of buyers.filter(b=>b.Z>60)){bayang(c,b.X,b.Z);orang(c,b.G,b.X,b.Z,{mode:b.walk?'jalan':'diri',phase:b.ph,f:b.f,talk:0,smile:.8,blink:blinkK(t,b.Z),look:[-.5,0],celanaPanjang:1,lenganPanjang:1},t)}
+    buyers.push({G:ORANG_GAYA.pemuda,X:mix(1500,bx+760,ss(t,a1,a1+1.0)),Z:20,walk:t<a1+1.0,f:-1,ph:(t-a1)*9});
+    buyers.push({G:ORANG_GAYA.ibu,X:mix(1700,bx+1000,ss(t,a2,a2+1.1)),Z:230,walk:t<a2+1.1,f:-1,ph:(t-a2)*9+1})}
+  for(const b of buyers.filter(b=>b.Z>100)){bayang(c,b.X,b.Z);orang(c,b.G,b.X,b.Z,{mode:b.walk?'jalan':'diri',phase:b.ph,f:b.f,talk:0,smile:.8,blink:blinkK(t,b.Z),look:[-.5,0],celanaPanjang:1,lenganPanjang:1},t)}
   // sepeda dan penjual
   const Z0=0,f=-1;bayang(c,bx,Z0,300);
   const seated=!(night&&t>tRamai+.6)&&!(t>=stop&&t<tKel);
@@ -68,7 +68,7 @@ frame=function(t){const c=cx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globa
   {const B=SEPEDA,tp=P3(bx+(B.rw[0]-40)*f,B.rw[1]-330,Z0);seed(3);for(let i=0;i<7;i++){const u=(t*.6+i/7)%1;c.globalAlpha=Math.sin(Math.PI*u)*(t>tTermos&&t<tKel?.45:.18);el(c,tp[0]+Math.sin(u*6+i)*20*tp[2],tp[1]-u*180*tp[2],(14+30*u)*tp[2],(10+22*u)*tp[2],'#fffaf0')}c.globalAlpha=1;
     if(t>tEs&&t<tKel){const ep=P3(bx+(B.rw[0]+58)*f,B.rw[1]-260,Z0);for(let i=0;i<5;i++){const a=t*4+i*1.3,r=(60+20*Math.sin(t*3+i))*ep[2];c.fillStyle='#e9f7ff';c.font=`800 ${(40*ep[2])|0}px Baloo`;c.fillText('✦',ep[0]+Math.cos(a)*r,ep[1]+Math.sin(a)*r*.6)}}}
   // gelas kopi di tangan pembeli pertama
-  for(const b of buyers.filter(b=>b.Z<=60)){bayang(c,b.X,b.Z);orang(c,b.G,b.X,b.Z,{mode:b.walk?'jalan':'diri',phase:b.ph,f:b.f,talk:0,smile:.9,blink:blinkK(t,1.3),look:[-.5,0],handA:b.walk?undefined:[-60,-340],
+  for(const b of buyers.filter(b=>b.Z<=100)){bayang(c,b.X,b.Z);orang(c,b.G,b.X,b.Z,{mode:b.walk?'jalan':'diri',phase:b.ph,f:b.f,talk:0,smile:.9,blink:blinkK(t,1.3),look:[-.5,0],handA:b.walk?undefined:[-60,-340],
     pegang:(cc,h)=>{if(t>tUang){cc.save();poly(cc,[[h[0]-20,h[1]-10],[h[0]+20,h[1]-10],[h[0]+15,h[1]-62],[h[0]-15,h[1]-62]],'rgba(240,246,250,.9)',INK,3);el(cc,h[0],h[1]-58,15,5,'#6b3e22');cc.restore()}}},t)}
   // latar depan
   foreG(c,t,-200);
