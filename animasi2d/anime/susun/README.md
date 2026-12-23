@@ -1,0 +1,8 @@
+# Uji panduan gaya 2.5D (23 Des 2026), satu adegan pentol
+Lima langkah dari Raihan:
+1. Lukisan utama utuh: `siapUtama()` dan `utama()` di `../lukis.js`, diekspor `master.js`.
+2. Lapisan: `siap.py` (guas dan masker goyang). `pisah.py` untuk memotong satu gambar jadi lapisan dan mengisi bagian yang tertutup.
+3. Paralaks, 4. gerak awan, daun, rumput, uap, debu, 5. kamera dan cahaya: `susun.py`, pengaturan di `adegan.json`.
+Lapisan tokoh dan gerobak: `kelompok()` di `../lukis.js`, dirender `grup.js`, lalu disatukan dengan latar oleh `poles.py`.
+`render.sh <adegan> <grup> <keluar> <jumlah frame>`; `cekklip.py` mengukur kedip antar frame.
+Path di skrip masih menunjuk ke `/tmp/kerja`; rapikan sebelum dipakai di GitHub Actions. Perlu `@napi-rs/canvas`, `opencv-python-headless`, `numpy`, `ffmpeg`.

@@ -88,7 +88,7 @@ function kepala(c,G,p){const y=p.yaw||0,f=y<0?-1:1,k=cl(Math.abs(y)),t=p.t||0;c.
   // mulut
   const mx=mix(0,17,k),my=dw?46:38,mw=mix(12,9.5,k)*(dw?1.15:1),ta=cl(p.talk||0),sm=p.smile===undefined?.6:p.smile;
   if(ta>.08){const h=(dw?6:4)+ta*11,q=new Path2D();q.moveTo(mx-mw,my-2);q.quadraticCurveTo(mx,my-1+sm,mx+mw,my-2.5);q.quadraticCurveTo(mx+mw*.7,my+h,mx,my+h);q.quadraticCurveTo(mx-mw*.7,my+h,mx-mw,my-2);c.fillStyle='#7a2a26';c.fill(q);c.save();c.clip(q);el(c,mx,my+h+1,mw*.7,h*.42,'#dd7a6a');c.fillStyle='#fffaf0';c.fillRect(mx-mw,my-4,2*mw,4.6);c.restore();c.strokeStyle=G.garisK;c.lineWidth=2.3;c.stroke(q)}
-  else goresan(c,[[mx-mw,my-sm*3.4],[mx-mw*.3,my+sm*2.6],[mx+mw*.4,my+sm*2.4],[mx+mw,my-sm*3.8]],3,G.garisK);
+  else if(dw)goresan(c,[[mx-mw*1.2,my-sm*2],[mx-mw*.45,my+3.5+sm],[mx+mw*.45,my+3.5+sm],[mx+mw*1.15,my-sm*2.4]],3,G.garisK,1);else goresan(c,[[mx-mw,my-sm*3.4],[mx-mw*.3,my+sm*2.6],[mx+mw*.4,my+sm*2.4],[mx+mw,my-sm*3.8]],3,G.garisK)
   if(dw){const q=halus([[mx-mw*1.2,my-5],[mx-mw*.7,my-9],[mx-1.5,my-9.6],[mx+1.5,my-9.6],[mx+mw*.7,my-9.2],[mx+mw*1.15,my-5.6],[mx+mw*.55,my-4.4],[mx,my-5],[mx-mw*.6,my-4.2]],1,.5);c.fillStyle=G.rambut;c.globalAlpha=.9;c.fill(q);c.globalAlpha=1}
   if(p.keringat){const u=(t*.6)%1;c.fillStyle='rgba(200,235,250,.95)';const q=runcing([[mix(-36,-22,k),-18+u*16,.0],[mix(-31,-17,k),-6+u*16,.5],[mix(-41,-27,k),-6+u*16,.5]]);c.fill(q);c.strokeStyle='#5d8ba6';c.lineWidth=1.6;c.stroke(q)}
   // rambut depan
