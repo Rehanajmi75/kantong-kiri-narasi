@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "cek atau render"
+        description: "cek, render atau sampul"
         default: "cek"
       waktu:
         description: "Detik untuk cek frame, dipisah spasi"
@@ -54,6 +54,8 @@ jobs:
           if [ "$MODE" = render ]; then
             ./buat25.sh voice.mp3 /tmp/hasil/$NAMA.mp4
             ffprobe -v error -show_entries format=duration:stream=codec_type,width,height,r_frame_rate -of compact /tmp/hasil/$NAMA.mp4
+          elif [ "$MODE" = sampul ]; then
+            python3 sampul25.py /tmp/hasil/$NAMA-sampul.png $WAKTU
           else
             python3 shot25.py /tmp/hasil/$NAMA-cek.jpg $WAKTU
           fi
