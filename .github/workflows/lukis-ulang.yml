@@ -1,0 +1,41 @@
+name: Lukis ulang acuan (sampel gaya anime lukis)
+# Hanya jalan di cabang sampel, saat acuan atau workflow ini berubah.
+on:
+  push:
+    branches: [anime-lukis-sampel]
+    paths: ["gambar-prompt/acuan/**", ".github/workflows/lukis-ulang.yml"]
+permissions:
+  contents: write
+jobs:
+  lukis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {nama: r45a, kuat: 0.45, seed: 9101}
+          - {nama: r55a, kuat: 0.55, seed: 9101}
+          - {nama: r55b, kuat: 0.55, seed: 9244}
+          - {nama: r65a, kuat: 0.65, seed: 9101}
+          - {nama: r65b, kuat: 0.65, seed: 9377}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo fallocate -l 10G /swap-ekstra && sudo chmod 600 /swap-ekstra && sudo mkswap /swap-ekstra && sudo swapon /swap-ekstra
+      - run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install diffusers transformers accelerate safetensors
+      - run: |
+          python scripts/lukis_ulang.py gambar-prompt/acuan/pentol-sd.png /tmp/hasil/${{ matrix.nama }}.png ${{ matrix.kuat }} ${{ matrix.seed }} "a quiet village elementary school yard, one big shady tree with a thick trunk on the right, long one-storey cream school building with an orange clay tile roof, low cream wall with a red base, blue volcano far away on the left, towering white cumulus clouds, sunlit dirt ground with dappled leaf shadows, lush green grass and small wildflowers along the bottom edge"
+      - name: Simpan ke cabang gambar sementara
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin gambar-sementara && git checkout -qf -B gambar-sementara FETCH_HEAD
+            mkdir -p gambar/pentol-lukis-ulang && cp /tmp/hasil/*.png gambar/pentol-lukis-ulang/
+            git add gambar/pentol-lukis-ulang && git commit -qm "Lukis ulang ${{ matrix.nama }}" && git push origin gambar-sementara && break
+            sleep $((RANDOM % 10 + 5))
+          done
