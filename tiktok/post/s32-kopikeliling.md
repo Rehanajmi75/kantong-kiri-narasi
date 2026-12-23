@@ -1,5 +1,6 @@
 Sumber: 32478d5f993f5736fdc1c90e906ac1c614e79a82 unggah/s32-kopikeliling
 Jadwal: 2026-12-27 18:00
+Sampul: 1.5
 Caption:
 Untung starling, kopi keliling pakai sepeda, sehari segini.
 

@@ -1,5 +1,6 @@
 Sumber: b55591259a2f29a0ae3492ded85e088af348e53a unggah/s27-gunting
 Jadwal: 2026-12-25 18:00
+Sampul: 3
 Caption:
 Tahun 1950, uang kertas pernah harus digunting jadi dua.
 

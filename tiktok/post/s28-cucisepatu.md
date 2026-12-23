@@ -1,5 +1,6 @@
 Sumber: b55591259a2f29a0ae3492ded85e088af348e53a unggah/s28-cucisepatu
 Jadwal: 2026-12-26 12:00
+Sampul: 3
 Caption:
 Untung jasa cuci sepatu per pasang ternyata segini.
 

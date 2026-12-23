@@ -1,5 +1,6 @@
 Sumber: 5cdb3d19e6219c3dd7c3d75de736b4fc6c6610e9 s11-bakso-final.mp4
 Jadwal: 2026-12-26 21:00
+Sampul: 3
 Caption:
 Modal Rp200 ribu, sekarang omzet baksonya sekitar Rp27 juta sebulan.
 

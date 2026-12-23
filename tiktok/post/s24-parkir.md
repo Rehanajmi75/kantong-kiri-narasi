@@ -1,5 +1,6 @@
 Sumber: 85044ec500fc8aa7e551e686b9164a4780f6c180 unggah/s24-parkir
 Jadwal: 2026-12-24 18:00
+Sampul: 3
 Caption:
 Penghasilan tukang parkir minimarket sehari ternyata segini.
 
