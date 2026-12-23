@@ -56,7 +56,7 @@ for a in np.arange(.4,max(.5,mal-.5),2.3):
 for a in np.arange(mal,T,0.45):q=tt(.06);add(sfx,a+rng.uniform(0,.2),np.sin(2*np.pi*4300*q)*(np.sin(2*np.pi*35*q)>0)*np.sin(np.pi*q/.06),.02*1)
 sfx+=bp(noise(T),250,1100)*.025*np.clip((t-ram)/.6,0,1)
 # bel sepeda waktu datang dan saat berangkat lagi
-for at in (0.25,0.55,kel+.05):add(sfx,at,clink(3200,.5)+clink(4100,.4)*.6,.35)
+for at in (0.25,0.55,kel+.05):add(sfx,at,clink(3200,.5),.35);add(sfx,at,clink(4100,.4),.2)
 # rantai berputar saat mengayuh
 ride=np.where((t<WD(0,'renteng')-.35)|((t>kel)&(t<ram-.4))|((t>ram-.4)&(t<ram+.6)),1.,0.)
 sfx+=bp(noise(T),2500,7000)*.02*ride*(0.6+0.4*np.sin(2*np.pi*6*t))
