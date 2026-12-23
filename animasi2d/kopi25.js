@@ -9,7 +9,7 @@ const kd=(i,w,k=0)=>WD(i,w,k);
 const blinkK=(t,o=0)=>{for(let b=.7+o;b<40;b+=2.9+((b*5)%1.1)){const x=Math.abs(t-b);if(x<.08)return 1-x/.08}return 0};
 // teks label yang muncul di dunia (pil merah) dan uang
 function pil(c,txt,x,y,t,a,b,col='#d8403a',sz=60){if(t<a||t>b)return;const p=back(t,a,a+.35,2.2),al=lin(t,a,a+.08)*(1-lin(t,b-.2,b));c.save();c.globalAlpha=al;c.translate(x,y);c.scale(p,p);c.font=`800 ${sz}px Baloo`;c.textAlign='center';c.textBaseline='middle';
-  const w=c.measureText(txt).width+56,h=sz*1.35;rr(c,-w/2,-h/2+8,w,h,h/2,'rgba(30,14,10,.45)');rr(c,-w/2,-h/2,w,h,h/2,col,INK,6);c.fillStyle='#fffaf0';c.fillText(txt,0,4);c.restore()}
+  const w=c.measureText(txt).width+56,h=sz*1.35;rr(c,-w/2,-h/2+5,w,h,h/2,'rgba(30,14,10,.25)');rr(c,-w/2,-h/2,w,h,h/2,col,INK,6);c.fillStyle='#fffaf0';c.fillText(txt,0,4);c.restore()}
 function rupiah(v){return'Rp'+Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
 // keadaan per waktu
 function sk(t){const o={};const kel=kd(0,'keliling'),mal=kd(0,'malam');
@@ -28,18 +28,18 @@ frame=function(t){const c=cx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globa
   const dt=Math.max(0,t-LASTT);LASTT=t;
   const crank=-(t*6.5)*(speed>0?1:0)-ss(t,0,stop)*14,roll=-bx/118;
   // kamera
-  let cx0=bx+60,cz=-60,dist=1550,ang=.12,ey=-620,hz=800;
-  if(t>=tRenteng-.4&&t<tTermos-.2){const k=ss(t,tRenteng-.4,tRenteng+.3);cx0=mix(bx+60,bx+150,k);dist=mix(1550,980,k);ang=mix(.12,.2,k);ey=mix(-620,-700,k)}
-  else if(t>=tTermos-.2&&t<tKel){const k=ss(t,tTermos-.2,tTermos+.3);cx0=mix(bx+150,bx-180,k);dist=980;ang=mix(.2,-.12,k);ey=-720}
-  else if(t>=tKel&&t<tRamai-.4){cx0=bx-40;dist=1700;ang=.05;ey=-600}
-  else if(night){cx0=bx+140;dist=mix(1700,1350,ss(t,tRamai,tRamai+1));ang=.16;ey=-640}
+  let cx0=bx+20,cz=-40,dist=1150,ang=.1,ey=-560,hz=880;
+  if(t>=tRenteng-.4&&t<tTermos-.2){const k=ss(t,tRenteng-.4,tRenteng+.3);cx0=mix(bx+20,bx-110,k);dist=mix(1150,820,k);ang=mix(.1,.18,k);ey=mix(-560,-600,k)}
+  else if(t>=tTermos-.2&&t<tKel){const k=ss(t,tTermos-.2,tTermos+.3);cx0=mix(bx-110,bx+230,k);dist=mix(820,860,k);ang=mix(.18,-.06,k);ey=-640}
+  else if(t>=tKel&&t<tRamai-.4){cx0=bx-20;dist=1250;ang=.05;ey=-560}
+  else if(night){cx0=bx+300;dist=mix(1350,1150,ss(t,tRamai,tRamai+1));ang=.14;ey=-600}
   orbit(cx0,cz,dist,ang+Math.sin(t*.4)*.01);CAM.y=ey;CAM.hz=hz;CAM.focus=dist;CAM.ap=9;
   // latar: langit dan kampung, dengan waktu berjalan pagi -> malam
   skyG(c,t,s.sore,0);bgG(c,t,-200);
   if(t>=tKel&&t<tRamai){// matahari melintas
     const u=lin(t,tKel,tMal),sx=mix(980,80,u),sy=mix(260,700,u)+Math.sin(u*Math.PI)*-160;c.save();c.globalCompositeOperation='screen';c.fillStyle=rg(c,sx,sy,10,220,[[0,'rgba(255,240,190,.9)'],[.3,'rgba(255,200,120,.35)'],[1,'rgba(255,180,90,0)']]);c.fillRect(0,0,W,H);c.restore()}
   // tiang lampu jalan (malam)
-  const LX=-330,LZ=40;{const a=P3(LX,0,LZ),b=P3(LX,-980,LZ);poly(c,[[a[0],a[1]],[b[0],b[1]]],null,INK,16*a[2],0);poly(c,[[a[0],a[1]],[b[0],b[1]]],null,'#5b636a',9*a[2],0);
+  const LX=-700,LZ=260;{const a=P3(LX,0,LZ),b=P3(LX,-980,LZ);poly(c,[[a[0],a[1]],[b[0],b[1]]],null,INK,16*a[2],0);poly(c,[[a[0],a[1]],[b[0],b[1]]],null,'#5b636a',9*a[2],0);
     const h=P3(LX+70,-960,LZ);poly(c,[[b[0],b[1]],[h[0],h[1]]],null,'#5b636a',9*a[2],0);el(c,h[0],h[1]+10*a[2],30*a[2],16*a[2],s.lamp>.5?'#fff3c0':'#cfd5d8',INK,4*a[2])}
   // pembeli (malam): dua orang datang ke gerobak sepeda
   const buyers=[];

@@ -12,7 +12,10 @@ function ik2(a,b,l1,l2,bend){let dx=b[0]-a[0],dy=b[1]-a[1],d=Math.hypot(dx,dy);c
   const k=Math.acos(Math.max(-1,Math.min(1,(l1*l1+d*d-l2*l2)/(2*l1*Math.max(d,1e-3))))),base=Math.atan2(dy,dx),an=base+bend*k;
   return[[a[0]+Math.cos(an)*l1,a[1]+Math.sin(an)*l1],[a[0]+dx,a[1]+dy]]}
 function strokePts(c,pts,w,col,inkW){c.save();c.lineCap='round';c.lineJoin='round';c.beginPath();c.moveTo(pts[0][0],pts[0][1]);for(const p of pts.slice(1))c.lineTo(p[0],p[1]);
-  if(inkW){c.strokeStyle=INK;c.lineWidth=w+inkW*2;c.stroke()}if(col){c.strokeStyle=col;c.lineWidth=w;c.stroke()}c.restore()}
+  if(inkW){c.strokeStyle=INK;c.lineWidth=w+inkW*2;c.stroke()}if(col){c.strokeStyle=col;c.lineWidth=w;c.stroke();
+    // volume lukisan: kilau tipis di sisi terang dan bayangan di sisi gelap
+    c.save();c.translate(-w*.16,-w*.12);c.strokeStyle='rgba(255,244,226,.22)';c.lineWidth=w*.32;c.stroke();c.restore();
+    c.save();c.translate(w*.2,w*.16);c.strokeStyle='rgba(40,20,10,.16)';c.lineWidth=w*.3;c.stroke();c.restore()}c.restore()}
 // satu kaki: pinggul -> lutut -> pergelangan, lalu telapak dan sandal
 function kaki(c,G,hip,foot,f,dark,celanaPanjang){const[kn,an]=ik2(hip,foot,178,172,-f);const s=dark?.82:1,ce=dark?G.celanaG:G.celana,ku=dark?G.kulitG:G.kulit;
   const mid=[mix(kn[0],an[0],celanaPanjang?1:.38),mix(kn[1],an[1],celanaPanjang?1:.38)];
@@ -108,10 +111,11 @@ function sepeda(c,X,Z,f,t,o={}){const q=P3(X,0,Z),k=q[2];if(q[3]<60)return;const
   for(const[a,b,w]of[[rw,bb,16],[rw,sp,14],[bb,sp,18],[bb,hd,18],[sp,hd,16],[hd,fw,15]]){strokePts(c,[a,b],w,'#1f5f7a',4)}
   strokePts(c,[sp,P([B.seat[0],B.seat[1]+6])],12,'#9aa0a6',4);rr(c,P(B.seat)[0]-46,B.seat[1]-10,92,22,10,'#2a2422',INK,4);
   strokePts(c,[hd,P(B.bar)],12,'#9aa0a6',4);strokePts(c,[P(B.bar),P([B.bar[0]-40,B.bar[1]+4])],14,'#2a2422',4);
-  // renteng kopi menggantung di setang dan palang
-  seed(7);for(let i=0;i<7;i++){const u=i/6,ax=mix(sp[0]+f*30,P(B.bar)[0]-f*20,u),ay=mix(sp[1]-6,B.bar[1]+60,u),sw=Math.sin(t*5+i*.7)*(o.ayun===undefined?.12:o.ayun)-(o.lari||0)*.25*f;
-    const L=150+R(-20,30),cols=[['#c8302c','#f3d24a'],['#1d4f9a','#f2f2f2'],['#7a3e1d','#f0c070'],['#2e7d4f','#f7e6b0']][i%4];
-    c.save();c.translate(ax,ay);c.rotate(sw);for(let j=0;j<7;j++){rr(c,-17,j*22,34,21,3,cols[j%2],INK,2)}c.restore()}
+  // renteng kopi: beberapa untai saset digantung di batang depan setang, bergoyang saat jalan
+  {const hb=P([B.bar[0]-30,B.bar[1]+40]),hk=P([B.bar[0]-150,B.bar[1]+70]);strokePts(c,[hb,hk],8,'#8d949a',3);
+   const cols=[['#c8302c','#f3d24a'],['#1d4f9a','#e9edf2'],['#7a3e1d','#f0c070'],['#2e7d4f','#f7e6b0'],['#c8302c','#f3d24a']];
+   for(let i=0;i<5;i++){const u=i/4,ax=mix(hb[0],hk[0],u),ay=mix(hb[1],hk[1],u),sw=Math.sin(t*4.5+i*.9)*(o.ayun===undefined?.1:o.ayun)-(o.lari||0)*.22*f;
+    c.save();c.translate(ax,ay);c.rotate(sw);const cl=cols[i];for(let j=0;j<8;j++){const y=6+j*25;rr(c,-15,y,30,23,4,cl[0],INK,2.5);rr(c,-15,y+15,30,5,1,cl[1]);c.fillStyle='rgba(255,255,255,.35)';c.fillRect(-11,y+3,6,10)}c.restore()}}
   // gelas plastik bertumpuk di setang
   const gl=[P(B.bar)[0]-f*10,B.bar[1]-10];for(let j=0;j<4;j++)poly(c,[[gl[0]-18,gl[1]-j*10],[gl[0]+18,gl[1]-j*10],[gl[0]+14,gl[1]-j*10-28],[gl[0]-14,gl[1]-j*10-28]],'rgba(235,245,250,.8)',INK,2);
   // pedal dan engkol
