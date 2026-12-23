@@ -94,15 +94,15 @@ function sendi(p){const f=p.f||1,front=p.view!='samping';const o={f,front};
 // orang2(c,key,X,Z,p,t,bagian): key = nama GAYA. Untuk sepeda: 'belakang' dulu, sepeda, lalu 'depan'
 function orang2(c,key,X,Z,p,t,bagian='semua',Y=0){const G=GAYA[key];const q=P3(X,Y,Z);if(q[3]<60)return;const k=q[2]*(p.s||1),o=sendi(Object.assign({t},p)),f=o.f,front=o.front;
   c.save();c.translate(q[0],q[1]);c.scale(k,k);
-  const shw=front?94:30;// lebar bahu
+  const shw=front?84:30;// lebar bahu
   const SA=[o.sh[0]+(front?-shw:-f*10),o.sh[1]+(front?44:34)],SB=[o.sh[0]+(front?shw:f*12),o.sh[1]+(front?44:34)];// bahu dekat (A) dan jauh (B)
   const HA=[o.hip[0]+(front?-38:f*6),o.hip[1]+6],HB=[o.hip[0]+(front?40:-f*6),o.hip[1]+2];
-  const limb=(sh0,hand,bend,lenganPanjang,seg,bag)=>{const[e,h]=ik(sh0,hand,104,98,bend);const atas=bag!='bawah',bawah=bag!='atas';const sh=bag=='luar'?[mix(sh0[0],e[0],.32),mix(sh0[1],e[1],.32)]:sh0;
-    if(seg=='ink'){if(atas)segInk(c,sh,e,25,20);if(bawah)segInk(c,e,h,20,16);return[e,h]}
-    if(atas)segFill(c,TEX[key+'_kulit'],sh,e,25,20);if(bawah){segFill(c,lenganPanjang?TEX[key+'_baju']:TEX[key+'_kulit'],e,h,20,16);if(bag=='bawah')return[e,h]}
-    // lengan baju (pendek): menutup bahu sampai separuh lengan atas
-    const sl=[mix(sh0[0],e[0],lenganPanjang?1:.5),mix(sh0[1],e[1],lenganPanjang?1:.5)];segInk(c,sh,sl,25,24,4);segFill(c,TEX[key+'_baju'],sh,sl,25,24);
-    if(!lenganPanjang){c.save();c.strokeStyle=INK;c.lineWidth=4;const an=Math.atan2(sl[1]-sh[1],sl[0]-sh[0]);c.beginPath();c.moveTo(sl[0]-Math.sin(an)*28,sl[1]+Math.cos(an)*28);c.lineTo(sl[0]+Math.sin(an)*28,sl[1]-Math.cos(an)*28);c.stroke();c.restore()}
+  const limb=(sh,hand,bend,lp,seg)=>{const[e,h]=ik(sh,hand,104,98,bend);const sl=lp?e:[mix(sh[0],e[0],.5),mix(sh[1],e[1],.5)];
+    // satu bentuk lengan: semua garis tinta dulu, lalu semua isi, jadi tidak ada garis di sambungan
+    if(seg=='ink'){segInk(c,sh,e,24,21);segInk(c,e,h,lp?20:19,15);segInk(c,sh,sl,26,lp?22:25);return[e,h]}
+    segFill(c,TEX[key+'_kulit'],sh,e,24,21);segFill(c,lp?TEX[key+'_baju']:TEX[key+'_kulit'],e,h,lp?20:19,15);segFill(c,TEX[key+'_baju'],sh,sl,26,lp?22:25);
+    // keliman lengan: garis warna kain, bukan garis tinta
+    {const an=Math.atan2(sl[1]-sh[1],sl[0]-sh[0]),r=lp?19:23;c.save();c.strokeStyle=G.baju[2];c.globalAlpha=.7;c.lineWidth=5;c.lineCap='round';c.beginPath();c.moveTo(sl[0]-Math.sin(an)*r,sl[1]+Math.cos(an)*r);c.lineTo(sl[0]+Math.sin(an)*r,sl[1]-Math.cos(an)*r);c.stroke();c.restore()}
     return[e,h]};
   const leg=(hp,foot,bend,seg)=>{let kn,an;if(front){an=foot;kn=[mix(hp[0],foot[0],.5)+(hp[0]<o.hip[0]?-5:5),mix(hp[1],foot[1],.5)]}else[kn,an]=ik(hp,foot,150,140,bend*.6);const panjang=G.celanaPanjang;
     if(seg=='ink'){segInk(c,hp,kn,36,27);segInk(c,kn,an,27,19);return}
@@ -121,20 +121,21 @@ function orang2(c,key,X,Z,p,t,bagian='semua',Y=0){const G=GAYA[key];const q=P3(X
     leg(HA,o.fa,front?-1:-f,'ink');leg(HA,o.fa,front?-1:-f);
     // depan: lengan atas digambar di belakang badan supaya bahu menyatu
     const armsF=front?[[SB,o.hb,1,p.poseB||'buka'],[SA,o.ha,-1,p.poseA||'buka']]:[];
-    for(const[sh,hn,bd]of armsF){limb(sh,hn,bd,G.lenganPanjang,'ink','atas');limb(sh,hn,bd,G.lenganPanjang,null,'atas')}
     // leher dan badan
     const nk=[o.sh[0]+(front?0:f*8),o.sh[1]+4];segInk(c,[nk[0],nk[1]+20],[nk[0],nk[1]-24],21,21);segFill(c,TEX[key+'_kulit'],[nk[0],nk[1]+20],[nk[0],nk[1]-24],21,21);
     const tor=TEX[key+(front?'_t':'_ts')],an=Math.atan2(o.sh[0]-o.hip[0],-(o.sh[1]-o.hip[1]));c.save();c.translate(o.hip[0],o.hip[1]+40);c.rotate(an);if(!front&&f<0)c.scale(-1,1);
     const Ht=Math.hypot(o.sh[0]-o.hip[0],o.sh[1]-o.hip[1])+54,sc=Ht/210;c.drawImage(tor,-120,-Ht-12*sc,240,230*sc);c.restore();
     // handuk kecil di leher penjual
-    if(G.handuk){c.save();c.translate(nk[0],nk[1]+16);const hf=front?1:f;capsule(c,[-34*(front?1:.4),6],[34*(front?1:.4),10],13);P(c,G.handuk[0],INK,4);
-      capsule(c,[hf*(front?30:10),10],[hf*(front?40:18),78+Math.sin(t*5)*3],12);P(c,G.handuk[1],INK,4);poly(c,[[hf*(front?28:8),60],[hf*(front?50:28),62]],null,G.handuk[2],5,0);c.restore()}
+    if(G.handuk){c.save();c.translate(nk[0],nk[1]+16);const hf=front?1:f,sw=Math.sin(t*4)*4,wd=front?1:.45;c.lineCap='round';c.lineJoin='round';
+      const kal=()=>{c.beginPath();c.moveTo(-36*wd,-2);c.quadraticCurveTo(0,26,36*wd,-2)};kal();c.strokeStyle=INK;c.lineWidth=30;c.stroke();kal();c.strokeStyle=G.handuk[0];c.lineWidth=22;c.stroke();
+      const uj=()=>{c.beginPath();c.moveTo(hf*30*wd,6);c.quadraticCurveTo(hf*(44*wd+6)+sw*.5,44,hf*(34*wd+4)+sw,84)};uj();c.strokeStyle=INK;c.lineWidth=28;c.stroke();uj();c.strokeStyle=G.handuk[1];c.lineWidth=20;c.stroke();
+      c.strokeStyle=G.handuk[2];c.lineWidth=5;c.beginPath();c.moveTo(hf*(34*wd+4)+sw-9,72);c.lineTo(hf*(34*wd+4)+sw+9,74);c.stroke();c.restore()}
     if(G.tali&&front){poly(c,[[o.sh[0]-30,o.sh[1]-4],[o.sh[0],o.sh[1]+120],[o.sh[0]+30,o.sh[1]-4]],null,G.tali,6,0);rr(c,o.sh[0]-18,o.sh[1]+116,36,46,5,'#f4f6f8',INK,3)}
     // kepala
     const HS=1.22,hd=TEX[key+(front?'_h':'_hs')],hx=nk[0]+(front?0:f*10),hy=nk[1]-96+(p.nod||0)*5;c.save();c.translate(hx,hy);c.rotate((p.tilt||0));c.scale(HS,HS);if(!front&&f<0)c.scale(-1,1);c.drawImage(hd,-100,-120,200,220);c.restore();
     c.save();c.translate(hx,hy);c.rotate(p.tilt||0);c.scale(HS,HS);wajah(c,G,0,0,p,!front,f);c.restore();
     // lengan: depan (keduanya), samping (lengan dekat)
-    if(front){for(const[sh,hn,bd,pose]of armsF){c.save();c.beginPath();c.rect(-3000,sh[1]+10,6000,6000);c.clip();limb(sh,hn,bd,G.lenganPanjang,'ink');limb(sh,hn,bd,G.lenganPanjang);c.restore();const[e,h]=ik(sh,hn,104,98,bd);handPose(h,e,pose,sh===SA?-1:1)}}
+    if(front){for(const[sh,hn,bd,pose]of armsF){c.save();c.beginPath();c.rect(-3000,-3000,6000,6000);c.rect(o.sh[0]-shw+8,-3000,2*shw-16,sh[1]+36+3000);c.clip('evenodd');limb(sh,hn,bd,G.lenganPanjang,'ink');limb(sh,hn,bd,G.lenganPanjang);c.restore();const[e,h]=ik(sh,hn,104,98,bd);handPose(h,e,pose,sh===SA?-1:1)}}
     else{const[e,h]=limb(SA,o.ha,f,G.lenganPanjang,'ink');limb(SA,o.ha,f,G.lenganPanjang);handPose(h,e,p.poseA||'genggam',1)}
     if(p.pegang)p.pegang(c,o)}
   c.restore()}
