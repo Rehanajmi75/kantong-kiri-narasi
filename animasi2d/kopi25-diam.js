@@ -43,8 +43,8 @@ frame=function(t){const c=cx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globa
       pegang:(cc,o)=>{const sh=[o.sh[0]-76,o.sh[1]+34],sh2=[o.sh[0]+76,o.sh[1]+34],[,h1]=ik(sh,[-40,-330],104,98,-1),[,h2]=ik(sh2,[120,-290],104,98,1);termosTangan(cc,h1);gelasKopi(cc,[h2[0]+6,h2[1]+20])}},t)}
   else{orbit(60,0,680,-.03);CAM.y=-390;CAM.hz=760;CAM.focus=680;CAM.ap=7;latarKota(c,t);
     bayang(c,-260,60,110);orang2(c,'penjual',-250,80,{view:'depan',talk:.1,smile:1,brow:.7,look:[.6,0],yaw:.25,handA:[-104,-238],handB:[130,-330],poseB:'buka'},t);
-    bayang(c,200,-40,110);orang2(c,'kantor',170,-40,{view:'depan',talk:.6,smile:1,brow:.8,look:[0,0],yaw:-.1,handA:[-40,-320],poseA:'genggam',handB:[108,-232],
-      pegang:(cc,o)=>{const sh=[o.sh[0]-76,o.sh[1]+34],[,h1]=ik(sh,[-40,-320],104,98,-1);gelasKopi(cc,[h1[0]+4,h1[1]+18])}},t);
+    bayang(c,200,-40,110);orang2(c,'kantor',170,-40,{view:'depan',talk:.6,smile:1,brow:.8,look:[0,0],yaw:-.1,handA:[-70,-300],poseA:'genggam',handB:[108,-232],
+      pegang:(cc,o)=>{const sh=[o.sh[0]-76,o.sh[1]+34],[,h1]=ik(sh,[-70,-300],104,98,-1);gelasKopi(cc,[h1[0]+4,h1[1]+18])}},t);
     orang2(c,'ojol',700,620,{mode:'jalan',f:-1,phase:t*9,talk:0,smile:.6,look:[-.4,0]},t)}
   const b=bloom.getContext('2d');b.globalCompositeOperation='copy';b.filter='blur(7px) contrast(1.3) brightness(.86)';b.drawImage(C,0,0,270,480);b.filter='none';
   c.save();c.globalCompositeOperation='screen';c.globalAlpha=.18;c.drawImage(bloom,0,0,W,H);c.restore();c.drawImage(vig,0,0,W,H);
