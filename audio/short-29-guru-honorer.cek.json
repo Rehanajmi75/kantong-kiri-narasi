@@ -1,0 +1,651 @@
+{
+ "audio": "audio/short-29-guru-honorer.mp3",
+ "naskah": "naskah/short-29-guru-honorer.txt",
+ "model": "medium",
+ "terdengar": "Satu dari lima guru honorer dibayar kurang dari Rp500.000 sebulan. Ini hasil survei IDS dan Great Indonesia Dompad Duafa dua tahun lalu. Mereka bertanya ke 403 guru di 25 provinsi. Di antara guru honorer dan kontrak, 20,5% digaji di bawah Rp500.000 sebulan dan 74% di bawah Rp2 juta. Bandingkan dengan upah minimum Jawa Tengah tahun depan, Rp2.655.000. Banyak guru honorer digaji jauh di bawah upah minimum, padahal kerjanya bukan cuma mengajar di kelas, ada menyiapkan materi, mengoreksi tugas, dan mengurus administrasi. Komisi 10 DPR pernah bilang, gaji ideal guru honorer minimal Rp5 juta sebulan. Menurut kamu gaji guru yang layak berapa? A, Rp3 juta atau B, Rp5 juta? Jawab di komen. Follow kantong kiri buat hitungan gaji lainnya.",
+ "masalah": [
+  {
+   "naskah": "ideas",
+   "terdengar": "ids",
+   "detik": 6.54
+  },
+  {
+   "naskah": "edunesia dompet dhuafa",
+   "terdengar": "indonesia dompad duafa",
+   "detik": 7.68
+  },
+  {
+   "naskah": "x",
+   "terdengar": "sepuluh",
+   "detik": 44.4
+  }
+ ],
+ "lolos": false,
+ "kata": [
+  {
+   "kata": "Satu",
+   "mulai": 0.0,
+   "selesai": 0.52
+  },
+  {
+   "kata": "dari",
+   "mulai": 0.52,
+   "selesai": 0.82
+  },
+  {
+   "kata": "lima",
+   "mulai": 0.82,
+   "selesai": 1.16
+  },
+  {
+   "kata": "guru",
+   "mulai": 1.16,
+   "selesai": 1.36
+  },
+  {
+   "kata": "honorer",
+   "mulai": 1.36,
+   "selesai": 2.04
+  },
+  {
+   "kata": "dibayar",
+   "mulai": 2.04,
+   "selesai": 2.58
+  },
+  {
+   "kata": "kurang",
+   "mulai": 2.58,
+   "selesai": 3.08
+  },
+  {
+   "kata": "dari",
+   "mulai": 3.08,
+   "selesai": 3.36
+  },
+  {
+   "kata": "Rp500",
+   "mulai": 3.36,
+   "selesai": 3.94
+  },
+  {
+   "kata": ".000",
+   "mulai": 3.94,
+   "selesai": 4.3
+  },
+  {
+   "kata": "sebulan.",
+   "mulai": 4.3,
+   "selesai": 5.38
+  },
+  {
+   "kata": "Ini",
+   "mulai": 5.48,
+   "selesai": 5.74
+  },
+  {
+   "kata": "hasil",
+   "mulai": 5.74,
+   "selesai": 6.12
+  },
+  {
+   "kata": "survei",
+   "mulai": 6.12,
+   "selesai": 6.54
+  },
+  {
+   "kata": "IDS",
+   "mulai": 6.54,
+   "selesai": 7.08
+  },
+  {
+   "kata": "dan",
+   "mulai": 7.08,
+   "selesai": 7.44
+  },
+  {
+   "kata": "Great",
+   "mulai": 7.44,
+   "selesai": 7.68
+  },
+  {
+   "kata": "Indonesia",
+   "mulai": 7.68,
+   "selesai": 8.34
+  },
+  {
+   "kata": "Dompad",
+   "mulai": 8.34,
+   "selesai": 8.72
+  },
+  {
+   "kata": "Duafa",
+   "mulai": 8.72,
+   "selesai": 9.22
+  },
+  {
+   "kata": "dua",
+   "mulai": 9.22,
+   "selesai": 9.62
+  },
+  {
+   "kata": "tahun",
+   "mulai": 9.62,
+   "selesai": 9.84
+  },
+  {
+   "kata": "lalu.",
+   "mulai": 9.84,
+   "selesai": 10.6
+  },
+  {
+   "kata": "Mereka",
+   "mulai": 10.82,
+   "selesai": 11.04
+  },
+  {
+   "kata": "bertanya",
+   "mulai": 11.04,
+   "selesai": 11.5
+  },
+  {
+   "kata": "ke",
+   "mulai": 11.5,
+   "selesai": 11.78
+  },
+  {
+   "kata": "403",
+   "mulai": 11.78,
+   "selesai": 12.66
+  },
+  {
+   "kata": "guru",
+   "mulai": 12.66,
+   "selesai": 13.1
+  },
+  {
+   "kata": "di",
+   "mulai": 13.1,
+   "selesai": 13.42
+  },
+  {
+   "kata": "25",
+   "mulai": 13.42,
+   "selesai": 14.1
+  },
+  {
+   "kata": "provinsi.",
+   "mulai": 14.1,
+   "selesai": 15.24
+  },
+  {
+   "kata": "Di",
+   "mulai": 15.44,
+   "selesai": 15.56
+  },
+  {
+   "kata": "antara",
+   "mulai": 15.56,
+   "selesai": 15.84
+  },
+  {
+   "kata": "guru",
+   "mulai": 15.84,
+   "selesai": 16.08
+  },
+  {
+   "kata": "honorer",
+   "mulai": 16.08,
+   "selesai": 16.54
+  },
+  {
+   "kata": "dan",
+   "mulai": 16.54,
+   "selesai": 16.76
+  },
+  {
+   "kata": "kontrak,",
+   "mulai": 16.76,
+   "selesai": 17.5
+  },
+  {
+   "kata": "20",
+   "mulai": 17.88,
+   "selesai": 18.2
+  },
+  {
+   "kata": ",5",
+   "mulai": 18.2,
+   "selesai": 18.78
+  },
+  {
+   "kata": "%",
+   "mulai": 18.78,
+   "selesai": 19.22
+  },
+  {
+   "kata": "digaji",
+   "mulai": 19.22,
+   "selesai": 19.74
+  },
+  {
+   "kata": "di",
+   "mulai": 19.74,
+   "selesai": 20.04
+  },
+  {
+   "kata": "bawah",
+   "mulai": 20.04,
+   "selesai": 20.4
+  },
+  {
+   "kata": "Rp500",
+   "mulai": 20.4,
+   "selesai": 21.24
+  },
+  {
+   "kata": ".000",
+   "mulai": 21.24,
+   "selesai": 21.24
+  },
+  {
+   "kata": "sebulan",
+   "mulai": 21.24,
+   "selesai": 22.44
+  },
+  {
+   "kata": "dan",
+   "mulai": 22.44,
+   "selesai": 22.9
+  },
+  {
+   "kata": "74",
+   "mulai": 22.9,
+   "selesai": 23.54
+  },
+  {
+   "kata": "%",
+   "mulai": 23.54,
+   "selesai": 24.22
+  },
+  {
+   "kata": "di",
+   "mulai": 24.22,
+   "selesai": 24.46
+  },
+  {
+   "kata": "bawah",
+   "mulai": 24.46,
+   "selesai": 24.8
+  },
+  {
+   "kata": "Rp2",
+   "mulai": 24.8,
+   "selesai": 25.08
+  },
+  {
+   "kata": "juta.",
+   "mulai": 25.08,
+   "selesai": 25.92
+  },
+  {
+   "kata": "Bandingkan",
+   "mulai": 26.12,
+   "selesai": 26.56
+  },
+  {
+   "kata": "dengan",
+   "mulai": 26.56,
+   "selesai": 26.8
+  },
+  {
+   "kata": "upah",
+   "mulai": 26.8,
+   "selesai": 27.1
+  },
+  {
+   "kata": "minimum",
+   "mulai": 27.1,
+   "selesai": 27.48
+  },
+  {
+   "kata": "Jawa",
+   "mulai": 27.48,
+   "selesai": 27.76
+  },
+  {
+   "kata": "Tengah",
+   "mulai": 27.76,
+   "selesai": 28.06
+  },
+  {
+   "kata": "tahun",
+   "mulai": 28.06,
+   "selesai": 28.28
+  },
+  {
+   "kata": "depan,",
+   "mulai": 28.28,
+   "selesai": 28.98
+  },
+  {
+   "kata": "Rp2",
+   "mulai": 28.98,
+   "selesai": 29.38
+  },
+  {
+   "kata": ".655",
+   "mulai": 29.38,
+   "selesai": 31.2
+  },
+  {
+   "kata": ".000.",
+   "mulai": 31.2,
+   "selesai": 31.62
+  },
+  {
+   "kata": "Banyak",
+   "mulai": 32.38,
+   "selesai": 32.82
+  },
+  {
+   "kata": "guru",
+   "mulai": 32.82,
+   "selesai": 33.1
+  },
+  {
+   "kata": "honorer",
+   "mulai": 33.1,
+   "selesai": 33.56
+  },
+  {
+   "kata": "digaji",
+   "mulai": 33.56,
+   "selesai": 34.02
+  },
+  {
+   "kata": "jauh",
+   "mulai": 34.02,
+   "selesai": 34.6
+  },
+  {
+   "kata": "di",
+   "mulai": 34.6,
+   "selesai": 34.76
+  },
+  {
+   "kata": "bawah",
+   "mulai": 34.76,
+   "selesai": 34.96
+  },
+  {
+   "kata": "upah",
+   "mulai": 34.96,
+   "selesai": 35.22
+  },
+  {
+   "kata": "minimum,",
+   "mulai": 35.22,
+   "selesai": 35.88
+  },
+  {
+   "kata": "padahal",
+   "mulai": 36.32,
+   "selesai": 36.76
+  },
+  {
+   "kata": "kerjanya",
+   "mulai": 36.76,
+   "selesai": 37.24
+  },
+  {
+   "kata": "bukan",
+   "mulai": 37.24,
+   "selesai": 37.48
+  },
+  {
+   "kata": "cuma",
+   "mulai": 37.48,
+   "selesai": 37.74
+  },
+  {
+   "kata": "mengajar",
+   "mulai": 37.74,
+   "selesai": 38.14
+  },
+  {
+   "kata": "di",
+   "mulai": 38.14,
+   "selesai": 38.38
+  },
+  {
+   "kata": "kelas,",
+   "mulai": 38.38,
+   "selesai": 38.88
+  },
+  {
+   "kata": "ada",
+   "mulai": 39.26,
+   "selesai": 39.38
+  },
+  {
+   "kata": "menyiapkan",
+   "mulai": 39.38,
+   "selesai": 39.94
+  },
+  {
+   "kata": "materi,",
+   "mulai": 39.94,
+   "selesai": 40.68
+  },
+  {
+   "kata": "mengoreksi",
+   "mulai": 40.82,
+   "selesai": 41.26
+  },
+  {
+   "kata": "tugas,",
+   "mulai": 41.26,
+   "selesai": 41.9
+  },
+  {
+   "kata": "dan",
+   "mulai": 42.08,
+   "selesai": 42.22
+  },
+  {
+   "kata": "mengurus",
+   "mulai": 42.22,
+   "selesai": 42.54
+  },
+  {
+   "kata": "administrasi.",
+   "mulai": 42.54,
+   "selesai": 43.74
+  },
+  {
+   "kata": "Komisi",
+   "mulai": 44.04,
+   "selesai": 44.4
+  },
+  {
+   "kata": "10",
+   "mulai": 44.4,
+   "selesai": 44.76
+  },
+  {
+   "kata": "DPR",
+   "mulai": 44.76,
+   "selesai": 45.24
+  },
+  {
+   "kata": "pernah",
+   "mulai": 45.24,
+   "selesai": 45.54
+  },
+  {
+   "kata": "bilang,",
+   "mulai": 45.54,
+   "selesai": 46.22
+  },
+  {
+   "kata": "gaji",
+   "mulai": 46.66,
+   "selesai": 46.8
+  },
+  {
+   "kata": "ideal",
+   "mulai": 46.8,
+   "selesai": 47.14
+  },
+  {
+   "kata": "guru",
+   "mulai": 47.14,
+   "selesai": 47.46
+  },
+  {
+   "kata": "honorer",
+   "mulai": 47.46,
+   "selesai": 48.12
+  },
+  {
+   "kata": "minimal",
+   "mulai": 48.12,
+   "selesai": 48.74
+  },
+  {
+   "kata": "Rp5",
+   "mulai": 48.74,
+   "selesai": 49.32
+  },
+  {
+   "kata": "juta",
+   "mulai": 49.32,
+   "selesai": 49.66
+  },
+  {
+   "kata": "sebulan.",
+   "mulai": 49.66,
+   "selesai": 50.1
+  },
+  {
+   "kata": "Menurut",
+   "mulai": 50.82,
+   "selesai": 51.14
+  },
+  {
+   "kata": "kamu",
+   "mulai": 51.14,
+   "selesai": 51.56
+  },
+  {
+   "kata": "gaji",
+   "mulai": 51.56,
+   "selesai": 52.0
+  },
+  {
+   "kata": "guru",
+   "mulai": 52.0,
+   "selesai": 52.28
+  },
+  {
+   "kata": "yang",
+   "mulai": 52.28,
+   "selesai": 52.5
+  },
+  {
+   "kata": "layak",
+   "mulai": 52.5,
+   "selesai": 52.76
+  },
+  {
+   "kata": "berapa?",
+   "mulai": 52.76,
+   "selesai": 53.2
+  },
+  {
+   "kata": "A,",
+   "mulai": 53.74,
+   "selesai": 53.96
+  },
+  {
+   "kata": "Rp3",
+   "mulai": 54.1,
+   "selesai": 54.44
+  },
+  {
+   "kata": "juta",
+   "mulai": 54.44,
+   "selesai": 55.06
+  },
+  {
+   "kata": "atau",
+   "mulai": 55.06,
+   "selesai": 55.46
+  },
+  {
+   "kata": "B,",
+   "mulai": 55.46,
+   "selesai": 55.9
+  },
+  {
+   "kata": "Rp5",
+   "mulai": 56.18,
+   "selesai": 56.32
+  },
+  {
+   "kata": "juta?",
+   "mulai": 56.32,
+   "selesai": 57.04
+  },
+  {
+   "kata": "Jawab",
+   "mulai": 57.2,
+   "selesai": 57.48
+  },
+  {
+   "kata": "di",
+   "mulai": 57.48,
+   "selesai": 57.64
+  },
+  {
+   "kata": "komen.",
+   "mulai": 57.64,
+   "selesai": 57.92
+  },
+  {
+   "kata": "Follow",
+   "mulai": 57.92,
+   "selesai": 58.68
+  },
+  {
+   "kata": "kantong",
+   "mulai": 58.68,
+   "selesai": 59.0
+  },
+  {
+   "kata": "kiri",
+   "mulai": 59.0,
+   "selesai": 59.34
+  },
+  {
+   "kata": "buat",
+   "mulai": 59.34,
+   "selesai": 59.6
+  },
+  {
+   "kata": "hitungan",
+   "mulai": 59.6,
+   "selesai": 60.12
+  },
+  {
+   "kata": "gaji",
+   "mulai": 60.12,
+   "selesai": 60.38
+  },
+  {
+   "kata": "lainnya.",
+   "mulai": 60.38,
+   "selesai": 60.8
+  }
+ ]
+}
