@@ -37,3 +37,6 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-23 00:25 | unggah-jadwal | 1 Kilo Maggot Habiskan Sampai 10 Kilo Sampah Sehari #shorts | AUj5_l7JZRk | https://youtube.com/shorts/AUj5_l7JZRk | private | 2026-12-25 12:00 | processed |
 | 2026-12-23 11:40 | unggah-jadwal | Cara Bersihin Kipas Angin Sampai Tuntas, 7 Langkah #shorts | i9in4Qh3o4Q | https://youtube.com/shorts/i9in4Qh3o4Q | private | 2026-12-27 12:00 | processed |
 | 2026-12-23 13:43 | unggah-jadwal | Rahasia Gerobak Gorengan Biar Laris Sampai Malam #shorts | whwBxFZjqTE | https://youtube.com/shorts/whwBxFZjqTE | private | 2026-12-23 15:00 | processed |
+| 2026-12-23 15:22 | unggah-jadwal | Uang Digunting Jadi Dua, Kisah Gunting Syafruddin 1950 #shorts | bAmySctZ2Yc | https://youtube.com/shorts/bAmySctZ2Yc | private | 2026-12-25 18:00 | processed |
+| 2026-12-23 15:23 | unggah-jadwal | Untung Jasa Cuci Sepatu per Pasang, Modal Rp2 Juta #shorts | 0iQHYiMW7xs | https://youtube.com/shorts/0iQHYiMW7xs | private | 2026-12-26 12:00 | processed |
+| 2026-12-23 15:24 | unggah-jadwal | Gaji Guru Honorer Ternyata Segini, 1 dari 5 di Bawah Rp500 Ribu #shorts | 6YK0Qt36qBE | https://youtube.com/shorts/6YK0Qt36qBE | private | 2026-12-26 18:00 | processed |
