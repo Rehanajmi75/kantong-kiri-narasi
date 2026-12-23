@@ -89,12 +89,12 @@ function sendi(p){const f=p.f||1,front=p.view!='samping';const o={f,front};
     o.ha=[B.bar[0]*f-f*8,B.bar[1]+8];o.hb=[B.bar[0]*f-f*22,B.bar[1]+12];o.front=false}
   else if(p.mode=='jalan'){const ph=p.phase||0;o.hip=[0,-284-Math.abs(Math.sin(ph))*8];o.sh=[f*8,o.hip[1]-178];o.fa=[f*Math.sin(ph)*72,-Math.max(0,Math.cos(ph))*30];o.fb=[-f*Math.sin(ph)*72,-Math.max(0,-Math.cos(ph))*30];
     o.ha=[-f*Math.sin(ph)*46+f*6,-180];o.hb=[f*Math.sin(ph)*46+f*6,-180];o.front=false}
-  else{const sw=Math.sin((p.t||0)*1.6)*3;o.hip=[4,-284];o.sh=[0,-462+sw*.3];o.fa=front?[-52,0]:[f*22,0];o.fb=front?[60,-4]:[-f*30,0];o.ha=p.handA||(front?[-118,-242]:[f*20,-230]);o.hb=p.handB||(front?[122,-236]:[-f*20,-232])}
+  else{const sw=Math.sin((p.t||0)*1.6)*3;o.hip=[4,-284];o.sh=[0,-462+sw*.3];o.fa=front?[-52,0]:[f*22,0];o.fb=front?[60,-4]:[-f*30,0];o.ha=p.handA||(front?[-136,-246]:[f*20,-230]);o.hb=p.handB||(front?[140,-240]:[-f*20,-232])}
   if(p.lean)o.sh=[o.sh[0]+f*p.lean,o.sh[1]+Math.abs(p.lean)*.25];return o}
 // orang2(c,key,X,Z,p,t,bagian): key = nama GAYA. Untuk sepeda: 'belakang' dulu, sepeda, lalu 'depan'
 function orang2(c,key,X,Z,p,t,bagian='semua',Y=0){const G=GAYA[key];const q=P3(X,Y,Z);if(q[3]<60)return;const k=q[2]*(p.s||1),o=sendi(Object.assign({t},p)),f=o.f,front=o.front;
   c.save();c.translate(q[0],q[1]);c.scale(k,k);
-  const shw=front?84:30;// lebar bahu
+  const shw=front?102:30;// lebar bahu
   const SA=[o.sh[0]+(front?-shw:-f*10),o.sh[1]+(front?44:34)],SB=[o.sh[0]+(front?shw:f*12),o.sh[1]+(front?44:34)];// bahu dekat (A) dan jauh (B)
   const HA=[o.hip[0]+(front?-38:f*6),o.hip[1]+6],HB=[o.hip[0]+(front?40:-f*6),o.hip[1]+2];
   const limb=(sh,hand,bend,lp,seg)=>{const[e,h]=ik(sh,hand,104,98,bend);const sl=lp?e:[mix(sh[0],e[0],.5),mix(sh[1],e[1],.5)];
