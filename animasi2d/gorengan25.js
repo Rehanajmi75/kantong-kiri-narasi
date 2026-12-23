@@ -155,8 +155,8 @@ function camG(t){const keys=[ // [time, target x, target z, dist, angle, eye y, 
   [S_(11),200,-80,1650,.3,-640,770],[S_(12),300,-140,1050,.12,-700,750],[S_(13),280,-100,1250,0,-680,760],[S_(14),340,-150,800,-.14,-760,710],
   [S_(15),280,-130,1100,-.25,-700,750],[S_(16),220,-80,1350,0,-660,760],[S_(17),220,-80,1250,.1,-660,760],[S_(18),220,-60,1900,.28,-620,800],
   [S_(19),230,-40,1150,0,-650,760],[S_(21),230,-40,1250,-.06,-650,760],[GDUR,230,-40,1350,-.1,-650,760]];
-  let i=0;while(i<keys.length-2&&t>keys[i+1][0])i++;const a=keys[i],b=keys[i+1],dur=Math.max(.01,b[0]-a[0]),u=ss(t,a[0],a[0]+Math.min(dur,1.1)),m=k=>mix(a[k],b[k],u);
-  const drift=(t-a[0])*18;orbit(m(1),m(2),m(3)-drift,m(4)+Math.sin(t*.31)*.012);CAM.y=m(5);CAM.hz=m(6)}
+  let i=0;while(i<keys.length-1&&t>=keys[i+1][0])i++;const b=keys[i],a=keys[Math.max(0,i-1)],nx=keys[Math.min(keys.length-1,i+1)],dur=Math.max(.3,nx[0]-b[0]),u=ss(t,b[0],b[0]+Math.min(dur*.6,1.1)),m=k=>mix(a[k],b[k],u);
+  const drift=(t-b[0])*18;orbit(m(1),m(2),m(3)-drift,m(4)+Math.sin(t*.31)*.012);CAM.y=m(5);CAM.hz=m(6)}
 // ---------------------------------------------------------------- the frame
 function frame(t){const c=cx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over';c.filter='none';CAM.f=1300;
   const s=st(t);OX=220*s.push;camG(t);const m=env(t);
@@ -231,7 +231,7 @@ function frame(t){const c=cx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globa
   if(t>S_(15)-.4&&t<S_(16)+.2)strainStep(c,t,s);
   frontPanel(c,t,s);wheels(c,t,s);poles(c,t,s,true);roof(c,t,s);
   // daun pisang over the wajan, held by Pak Kantong
-  if(daun){spr(c,'daun',WJ.x-10+OX,TOPY-58-6*Math.sin(t*3),WJ.z-70,.4*daun,.5,.5,{rot:-.08+Math.sin(t*4)*.04})}
+  if(daun){spr(c,'daun',WJ.x-10+OX,TOPY-34-5*Math.sin(t*3),WJ.z-90,.34*daun,.5,.5,{rot:-.08+Math.sin(t*4)*.04})}
   // tossed or held bakwan at the start (screen-local to Pak Kantong)
   if(held&&!held[0].endsWith('3')){const qq=pkQ(),sc=PKS*qq[2];const lx=held.length==4?held[1]:held[1].x,ly=held.length==4?held[2]:held[1].y;c.save();c.translate(qq[0]+lx*sc,qq[1]+ly*sc);c.rotate(t*6);const im=MIP.bakwan[0];c.drawImage(im,-im.width*.5*.45*sc,-im.height*.5*.45*sc,im.width*.45*sc,im.height*.45*sc);c.restore()}
   if(t>=S_(19)-.3&&t<S_(21)){const qq=pkQ(),sc=PKS*qq[2];for(const[h,k,lab]of[[o.L,'bakwan','A'],[o.R,'tahu','B']]){const im=MIP[k][0],x=qq[0]+h.x*sc,y=qq[1]+h.y*sc;c.drawImage(im,x-55*sc,y-70*sc,110*sc,80*sc);
@@ -280,7 +280,7 @@ function strainStep(c,t,s){const a=S_(15),pour=ss(t,a+.3,a+.7)*(1-ss(t,WD(15,'di
 function people(c,t,s){// runner in the rain
   if(t>S_(2)&&t<S_(3)+.5){const u=lin(t,WD(2,'pembeli')-.2,E_(2)+.6),X=mix(380,-1500,u*u),Z=-520;person(c,'p1',X+OX,Z,t,{walk:1,flip:1,s:.92});if(u<.9){const q=pr(X-OX*0,-560,Z);}}
   // queue in the afternoon, then gone in the dark, back with the lamp
-  if(t>S_(11)-.3&&t<S_(16)+.4){const al=1-ss(t,S_(16),S_(16)+.4),ks=['p2','p4','p3','p1'];for(let k=3;k>=0;k--){const ar=S_(11)+.2+k*.45,u=ss(t,ar,ar+1.2),X=mix(1500,540+k*30,u),Z=-470+k*150;c.save();c.globalAlpha=al;person(c,ks[k],X,Z,t,{walk:u<.98,flip:1,s:k==2?.72:.9});c.restore();
+  if(t>S_(11)-.3&&t<S_(16)+.4){const al=1-ss(t,S_(16),S_(16)+.4),ks=['p2','p4','p3','p1'];for(let k=3;k>=0;k--){const ar=S_(11)+.2+k*.45,u=ss(t,ar,ar+1.2),X=mix(1500,660+k*30,u),Z=-420+k*150;c.save();c.globalAlpha=al;person(c,ks[k],X,Z,t,{walk:u<.98,flip:1,s:k==2?.72:.9});c.restore();
       if(k==0&&t>WD(12,'beli')-.3&&t<E_(12)){const q=pr(X,-620,Z);c.save();c.font='800 70px Baloo';c.fillStyle='#ffd23c';c.strokeStyle=INK;c.lineWidth=10;c.strokeText('!',q[0]-10,q[1]);c.fillText('!',q[0]-10,q[1]);c.restore()}}}
   if(t>WD(17,'kelihatan')-.2){for(let k=2;k>=0;k--){const ar=WD(17,'kelihatan')+k*.4,u=ss(t,ar,ar+1.3),X=mix(-1700,-600-k*20,u),Z=-300+k*170,ks=['p3','p2','p4'];person(c,ks[k],X,Z,t,{walk:u<.98,s:k==0?.72:.9})}}}
 function motor(c,t,s){const a=S_(5)-.1,u=lin(t,a,a+1.5);if(u<=0||u>=1.6)return;const X=mix(-1700,1900,u),Z=-720;
@@ -293,8 +293,8 @@ function lampG(c,t,s){if(s.lamp<.01)return;const k=cl(s.lamp,0,1.3),Y=mix(-900,-
   if(s.glow>.3)for(let i=0;i<4;i++){const a=t*(3+i)+i*1.6,x=b[0]+Math.cos(a)*(80+i*20)*b[2],y=b[1]+Math.sin(a*1.3)*50*b[2];el(c,x,y,7*b[2],4*b[2],'#d8c8a8');c.globalAlpha=.6;el(c,x-6*b[2],y-4*b[2],6*b[2],3*b[2],'#fff',null,0,Math.sin(t*60))
     ;el(c,x+6*b[2],y-4*b[2],6*b[2],3*b[2],'#fff',null,0,-Math.sin(t*60));c.globalAlpha=1}}
 function nightG(c,t,s,o){if(s.night<.01)return;const lit=s.glow,b=pr(40,-760,-140);
-  c.save();const d=.93*s.night*(1-.55*lit);c.fillStyle=`rgba(8,12,34,${d})`;
-  if(lit>0){c.globalCompositeOperation='source-over';const g=rg(c,b[0],b[1]+200*b[2],80*b[2],1100*b[2],[[0,`rgba(8,12,34,${d*.15})`],[.55,`rgba(8,12,34,${d*.6})`],[1,`rgba(8,12,34,${d})`]]);c.fillStyle=g}
+  c.save();const d=.94*s.night*(1-.3*lit);c.fillStyle=`rgba(8,12,34,${d})`;
+  if(lit>0){c.globalCompositeOperation='source-over';const g=rg(c,b[0],b[1]+200*b[2],80*b[2],1100*b[2],[[0,`rgba(8,12,34,${d*.2})`],[.5,`rgba(8,12,34,${d*.75})`],[1,`rgba(8,12,34,${d})`]]);c.fillStyle=g}
   c.fillRect(0,0,W,H);c.restore();
   // only his eyes in the dark beat
   if(lit<.5&&s.night>.6){const qq=pkQ(),sc=PKS*qq[2],bl=blinkG(t)||(Math.abs(t-(WD(16,'gelap')+.2))<.08?1:0);for(const sx of[-1,1]){const x=qq[0]+sx*60*sc,y=qq[1]-80*sc;el(c,x,y,41*sc,(50*(1-.94*bl)+.5)*sc,'#fffaf0');el(c,x+(o.look?o.look[0]*15:0)*sc,y+4*sc,15*sc,18*sc*(1-bl),'#160d10')}}}
