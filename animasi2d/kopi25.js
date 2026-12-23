@@ -29,10 +29,10 @@ frame=function(t){const c=cx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globa
   const crank=-(t*6.5)*(speed>0?1:0)-ss(t,0,stop)*14,roll=-bx/118;
   // kamera
   let cx0=bx+20,cz=-40,dist=1150,ang=.1,ey=-560,hz=880;
-  if(t>=tRenteng-.4&&t<tTermos-.2){const k=ss(t,tRenteng-.4,tRenteng+.3);cx0=mix(bx+20,bx-110,k);dist=mix(1150,820,k);ang=mix(.1,.18,k);ey=mix(-560,-600,k)}
-  else if(t>=tTermos-.2&&t<tKel){const k=ss(t,tTermos-.2,tTermos+.3);cx0=mix(bx-110,bx+230,k);dist=mix(820,860,k);ang=mix(.18,-.06,k);ey=-640}
+  if(t>=tRenteng-.4&&t<tTermos-.2){const k=ss(t,tRenteng-.4,tRenteng+.3);cx0=mix(bx+20,bx+90,k);dist=mix(1150,1050,k);ang=mix(.1,.16,k);ey=mix(-560,-700,k)}
+  else if(t>=tTermos-.2&&t<tKel){const k=ss(t,tTermos-.2,tTermos+.3);cx0=mix(bx+90,bx+300,k);dist=mix(1050,1000,k);ang=mix(.16,-.04,k);ey=-700}
   else if(t>=tKel&&t<tRamai-.4){cx0=bx-20;dist=1250;ang=.05;ey=-560}
-  else if(night){cx0=bx+300;dist=mix(1350,1150,ss(t,tRamai,tRamai+1));ang=.14;ey=-600}
+  else if(night){cx0=bx+470;dist=mix(1500,1300,ss(t,tRamai,tRamai+1));ang=.12;ey=-660}
   orbit(cx0,cz,dist,ang+Math.sin(t*.4)*.01);CAM.y=ey;CAM.hz=hz;CAM.focus=dist;CAM.ap=9;
   // latar: langit dan kampung, dengan waktu berjalan pagi -> malam
   skyG(c,t,s.sore,0);bgG(c,t,-200);
@@ -44,8 +44,8 @@ frame=function(t){const c=cx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globa
   // pembeli (malam): dua orang datang ke gerobak sepeda
   const buyers=[];
   if(night){const a1=tRamai-.3,a2=tRamai;
-    buyers.push({G:ORANG_GAYA.pemuda,X:mix(1300,bx+520,ss(t,a1,a1+1.0)),Z:-110,walk:t<a1+1.0,f:-1,ph:(t-a1)*9});
-    buyers.push({G:ORANG_GAYA.ibu,X:mix(1400,bx+680,ss(t,a2,a2+1.1)),Z:150,walk:t<a2+1.1,f:-1,ph:(t-a2)*9+1})}
+    buyers.push({G:ORANG_GAYA.pemuda,X:mix(1500,bx+730,ss(t,a1,a1+1.0)),Z:-110,walk:t<a1+1.0,f:-1,ph:(t-a1)*9});
+    buyers.push({G:ORANG_GAYA.ibu,X:mix(1600,bx+900,ss(t,a2,a2+1.1)),Z:150,walk:t<a2+1.1,f:-1,ph:(t-a2)*9+1})}
   for(const b of buyers.filter(b=>b.Z>60)){bayang(c,b.X,b.Z);orang(c,b.G,b.X,b.Z,{mode:b.walk?'jalan':'diri',phase:b.ph,f:b.f,talk:0,smile:.8,blink:blinkK(t,b.Z),look:[-.5,0],celanaPanjang:1,lenganPanjang:1},t)}
   // sepeda dan penjual
   const Z0=0,f=-1;bayang(c,bx,Z0,300);
@@ -59,7 +59,7 @@ frame=function(t){const c=cx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globa
     else if(t<tEs-.1){p.handA=toBike(B.rw[0]+40,B.rw[1]-260);p.look=[-f*.8,.2];p.brow=.6}
     else if(t<tKel){p.handA=toBike(B.rw[0]+170,B.rw[1]-230);p.look=[-f*.6,.4];p.brow=.8}
     if(night){// tuang air panas ke gelas lalu serahkan
-      const k=ss(t,tUang-.6,tUang);p.f=1;p.handA=[mix(110,260,k),mix(-330,-360,k)];p.handB=[50,-300];p.look=[.6,.1];p.smile=1}}
+      const k=ss(t,tUang-.6,tUang);p.f=1;p.handA=[mix(110,240,k),mix(-330,-360,k)];p.handB=[50,-300];p.look=[.6,.1];p.smile=1}}
   // penjual berdiri di samping sepeda saat berhenti, di sadel saat mengayuh
   const px=seated?bx:bx+f*-430;
   if(seated){orang(c,ORANG_GAYA.penjual,bx,Z0+10,p,t,'belakang');sepeda(c,bx,Z0,f,t,{roll,crank:-crank,ayun:.12+speed*.05,lari:speed});orang(c,ORANG_GAYA.penjual,bx,Z0+10,p,t,'depan')}
@@ -68,7 +68,7 @@ frame=function(t){const c=cx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globa
   {const B=SEPEDA,tp=P3(bx+(B.rw[0]-40)*f,B.rw[1]-330,Z0);seed(3);for(let i=0;i<7;i++){const u=(t*.6+i/7)%1;c.globalAlpha=Math.sin(Math.PI*u)*(t>tTermos&&t<tKel?.45:.18);el(c,tp[0]+Math.sin(u*6+i)*20*tp[2],tp[1]-u*180*tp[2],(14+30*u)*tp[2],(10+22*u)*tp[2],'#fffaf0')}c.globalAlpha=1;
     if(t>tEs&&t<tKel){const ep=P3(bx+(B.rw[0]+58)*f,B.rw[1]-260,Z0);for(let i=0;i<5;i++){const a=t*4+i*1.3,r=(60+20*Math.sin(t*3+i))*ep[2];c.fillStyle='#e9f7ff';c.font=`800 ${(40*ep[2])|0}px Baloo`;c.fillText('✦',ep[0]+Math.cos(a)*r,ep[1]+Math.sin(a)*r*.6)}}}
   // gelas kopi di tangan pembeli pertama
-  for(const b of buyers.filter(b=>b.Z<=60)){bayang(c,b.X,b.Z);orang(c,b.G,b.X,b.Z,{mode:b.walk?'jalan':'diri',phase:b.ph,f:b.f,talk:0,smile:.9,blink:blinkK(t,1.3),look:[-.5,0],handA:b.walk?undefined:[-70,-330],
+  for(const b of buyers.filter(b=>b.Z<=60)){bayang(c,b.X,b.Z);orang(c,b.G,b.X,b.Z,{mode:b.walk?'jalan':'diri',phase:b.ph,f:b.f,talk:0,smile:.9,blink:blinkK(t,1.3),look:[-.5,0],handA:b.walk?undefined:[-60,-340],
     pegang:(cc,h)=>{if(t>tUang){cc.save();poly(cc,[[h[0]-20,h[1]-10],[h[0]+20,h[1]-10],[h[0]+15,h[1]-62],[h[0]-15,h[1]-62]],'rgba(240,246,250,.9)',INK,3);el(cc,h[0],h[1]-58,15,5,'#6b3e22');cc.restore()}}},t)}
   // latar depan
   foreG(c,t,-200);
