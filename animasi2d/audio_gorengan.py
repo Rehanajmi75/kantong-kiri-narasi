@@ -1,7 +1,7 @@
 # Suara Short gerobak gorengan 2.5D: narasi + efek + musik, semua dari kode. T sama dengan panjang render.
 import subprocess,numpy as np,json,re
 from scipy.signal import butter,sosfilt
-SR=48000;T=49.6;N=int(SR*T);D=0.2
+SR=48000;T=69.6;N=int(SR*T);D=0.2
 rng=np.random.default_rng(14)
 WT=json.load(open('waktu_gorengan.json'))
 S=lambda i:WT[i]['a'];E=lambda i:WT[i]['b']

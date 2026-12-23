@@ -1,10 +1,10 @@
 // ===== Short Kantong Kiri: gerobak gorengan (format rantai masalah-solusi), gaya 2.5D =====
 // Dipakai bersama lib.js, art.js, film.js, world25.js. Waktu tiap kata dari Whisper (waktu_gorengan.json, sudah termasuk D=0,2).
-const GDUR=49.6;
+const GDUR=69.6;
 let WT=[];
 const S_=i=>WT[i].a, E_=i=>WT[i].b;
 const WD=(i,w,k=0)=>{let n=0;for(const x of WT[i].w){if(x[0].toLowerCase().replace(/[^a-z]/g,'').startsWith(w)){if(n==k)return x[1];n++}}return WT[i].a};
-const blinkG=t=>{const p=[.9,3.3,6.1,9.9,12.6,16.2,19.4,23.1,26.6,31.2,34.6,39.9,42.4,45.1,47.9];for(const b of p){const x=Math.abs(t-b);if(x<.09)return 1-x/.09}return 0};
+const blinkG=t=>{const p=[];for(let x=.9;x<70;x+=3.1+((x*7)%1.3))p.push(x);for(const b of p){const x=Math.abs(t-b);if(x<.09)return 1-x/.09}return 0};
 // world layout (ground Y=0, up negative, Z away from the lens)
 const TOPY=-290,GX0=-380,GX1=380,GZ0=-260,GZ1=-40,PKZ=40,PKX=70,PKS=1.04;
 const WJ={x:120,z:-150,r:100},ETA={x0:-350,x1:-80,z0:-245,z1:-75,h:225};
@@ -143,7 +143,7 @@ function rain(c,t,k){if(k<.02)return;seed(5);c.save();c.globalAlpha=.55*k;c.stro
 // ---------------------------------------------------------------- Pak Kantong helpers
 function pkQ(Y=0){return pr(PKX,Y-345*PKS,PKZ)}
 function toLocal(X,Y,Z){const q=pkQ(),p=pr(X,Y,Z),s=PKS*q[2];return{x:(p[0]-q[0])/s,y:(p[1]-q[1])/s}}
-function PK(c,t,o){const m=env(t),q=pkQ();c.save();const be=pr(GX0,TOPY,GZ1+40),bf=pr(GX1,TOPY,GZ1+40);c.beginPath();c.moveTo(-50,-50);c.lineTo(W+50,-50);c.lineTo(W+50,Math.min(be[1],bf[1])+(o.clipDy||0));c.lineTo(-50,Math.min(be[1],bf[1])+(o.clipDy||0));c.closePath();c.clip();
+function PK(c,t,o,clip=true){const m=env(t),q=pkQ();c.save();if(clip){const be=pr(GX0,TOPY,GZ1+40),bf=pr(GX1,TOPY,GZ1+40);c.beginPath();c.moveTo(-50,-50);c.lineTo(W+50,-50);c.lineTo(W+50,Math.min(be[1],bf[1])+(o.clipDy||0));c.lineTo(-50,Math.min(be[1],bf[1])+(o.clipDy||0));c.closePath();c.clip()}
   pakW(c,PKX+OX,-(o.hop||0),PKZ,PKS,{yaw:o.yaw||0,pit:o.pit===undefined?.12:o.pit,tilt:(o.tilt||0)+Math.sin(t*2.3)*.015,sq:-m*.018+(o.sq||0),mouth:o.mouth===undefined?m:o.mouth,round:o.round||0,blink:o.eyesShut?1:blinkG(t),wink:o.wink,brow:(o.brow===undefined?.35+m*.45:o.brow),look:o.look||[0,.05],cap:-m*4+(o.cap||0),legs:1,L:o.L,R:o.R});c.restore()}
 const HR=(x,y,a,p,b)=>({x,y,a,p,b}),HL=(x,y,a,p,b)=>({x,y,a,p,b,f:-1});
 const RESTR={x:-215,y:110,a:2.4,p:'rest',b:40},RESTL={x:215,y:110,a:-2.4,p:'rest',b:-40,f:-1};
@@ -153,7 +153,7 @@ function camG(t){const keys=[ // [time, target x, target z, dist, angle, eye y, 
   [S_(4),60,-60,1500,.1,-680,750],[E_(4)+.6,220,-60,1450,.18,-660,760],[S_(5),180,-120,1200,.26,-620,760],[S_(6),40,-140,1000,.06,-640,770],
   [S_(7),60,-110,1250,-.04,-650,760],[S_(8),330,-140,820,-.18,-780,700],[S_(9),340,-150,760,-.08,-800,690],[S_(10),300,-110,1150,-.12,-690,740],
   [S_(11),200,-80,1650,.3,-640,770],[S_(12),300,-140,1050,.12,-700,750],[S_(13),280,-100,1250,0,-680,760],[S_(14),340,-150,800,-.14,-760,710],
-  [S_(15),280,-130,1100,-.25,-700,750],[S_(16),220,-80,1350,0,-660,760],[S_(17),220,-80,1250,.1,-660,760],[S_(18),220,-60,1900,.28,-620,800],
+  [S_(15),280,-130,1100,-.25,-700,750],[S_(16),220,-80,1350,0,-660,760],[S_(17),130,-110,1550,.12,-660,770],[S_(18),220,-60,1900,.28,-620,800],
   [S_(19),230,-40,1150,0,-650,760],[S_(21),230,-40,1250,-.06,-650,760],[GDUR,230,-40,1350,-.1,-650,760]];
   let i=0;while(i<keys.length-1&&t>=keys[i+1][0])i++;const b=keys[i],a=keys[Math.max(0,i-1)],nx=keys[Math.min(keys.length-1,i+1)],dur=Math.max(.3,nx[0]-b[0]),u=ss(t,b[0],b[0]+Math.min(dur*.6,1.1)),m=k=>mix(a[k],b[k],u);
   const drift=(t-b[0])*18;orbit(m(1),m(2),m(3)-drift,m(4)+Math.sin(t*.31)*.012);CAM.y=m(5);CAM.hz=m(6)}
@@ -205,6 +205,7 @@ function frame(t){const c=cx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globa
   if(sutil){const g=toLocal(sutil[0]-190,sutil[1]-80,sutil[2]+110);o.R=HR(Math.min(g.x,-215),Math.max(g.y,70),.6,'grip',30)}
   // ---- draw: poles behind, Pak Kantong, counter, items, front
   poles(c,t,s,false);
+  PK(c,t,o,false);
   stage0(c,t,s);
   counter(c,t,s);
   PK(c,t,o);
@@ -282,7 +283,7 @@ function people(c,t,s){// runner in the rain
   // queue in the afternoon, then gone in the dark, back with the lamp
   if(t>S_(11)-.3&&t<S_(16)+.4){const al=1-ss(t,S_(16),S_(16)+.4),ks=['p2','p4','p3','p1'];for(let k=3;k>=0;k--){const ar=S_(11)+.2+k*.45,u=ss(t,ar,ar+1.2),X=mix(1500,660+k*30,u),Z=-420+k*150;c.save();c.globalAlpha=al;person(c,ks[k],X,Z,t,{walk:u<.98,flip:1,s:k==2?.72:.9});c.restore();
       if(k==0&&t>WD(12,'beli')-.3&&t<E_(12)){const q=pr(X,-620,Z);c.save();c.font='800 70px Baloo';c.fillStyle='#ffd23c';c.strokeStyle=INK;c.lineWidth=10;c.strokeText('!',q[0]-10,q[1]);c.fillText('!',q[0]-10,q[1]);c.restore()}}}
-  if(t>WD(17,'kelihatan')-.2){for(let k=2;k>=0;k--){const ar=WD(17,'kelihatan')+k*.4,u=ss(t,ar,ar+1.3),X=mix(-1700,-600-k*20,u),Z=-300+k*170,ks=['p3','p2','p4'];person(c,ks[k],X,Z,t,{walk:u<.98,s:k==0?.72:.9})}}}
+  if(t>WD(17,'kelihatan')-.2){for(let k=2;k>=0;k--){const ar=WD(17,'kelihatan')+k*.4,u=ss(t,ar,ar+1.3),X=mix(-1700,[-60,-150,-250][k],u),Z=[-430,-330,-230][k],ks=['p3','p2','p4'];person(c,ks[k],X,Z,t,{walk:u<.98,s:k==0?.72:.9})}}}
 function motor(c,t,s){const a=S_(5)-.1,u=lin(t,a,a+1.5);if(u<=0||u>=1.6)return;const X=mix(-1700,1900,u),Z=-720;
   if(u<1){const q=P3(X,0,Z);CAM.ap=6;spr(c,'motor',X,Math.sin(t*30)*4,Z,.9,.5,1)}
   seed(61);for(let i=0;i<22;i++){const tb=a+R(1.4),age=t-tb;if(age<0||age>1.8)continue;const X0=mix(-1700,1900,lin(tb,a,a+1.5))-200;spr(c,'puff',X0-age*80,-60-age*120,Z+R(-60,60),.9+age*1.4,.5,.6,{al:.75*(1-age/1.8)})}}
