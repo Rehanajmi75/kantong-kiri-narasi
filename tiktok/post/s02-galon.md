@@ -1,5 +1,5 @@
 Sumber: 5cdb3d19e6219c3dd7c3d75de736b4fc6c6610e9 reels/short-02-untung-galon-isi-ulang.mp4
-Jadwal: 2026-12-23 21:00
+Jadwal: 2026-12-23 20:00
 Caption:
 Air galon isi ulang cuma Rp5-6 ribu, kok bisa untung?
 

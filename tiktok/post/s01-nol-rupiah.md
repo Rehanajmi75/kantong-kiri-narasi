@@ -1,5 +1,5 @@
 Sumber: 5cdb3d19e6219c3dd7c3d75de736b4fc6c6610e9 reels/short-01-kenapa-rupiah-banyak-nol-narasi.mp4
-Jadwal: 2026-12-23 22:00
+Jadwal: 2026-12-23 21:00
 Caption:
 Kenapa uang rupiah nolnya banyak banget?
 

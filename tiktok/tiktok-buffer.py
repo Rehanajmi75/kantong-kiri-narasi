@@ -31,7 +31,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 
 AKAR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(AKAR, "youtube"))
@@ -179,6 +179,17 @@ def unggah(org, berkas):
 
 # ---------- isi post ----------
 
+def jam_utc(teks):
+    """'YYYY-MM-DD HH:MM' WIB -> UTC. Buffer hanya butuh beberapa menit, tidak 15 menit seperti YouTube."""
+    try:
+        t = datetime.strptime(teks.strip(), "%Y-%m-%d %H:%M").replace(tzinfo=yt.zona()).astimezone(timezone.utc)
+    except ValueError:
+        raise yt.Gagal(f'format jadwal harus "YYYY-MM-DD HH:MM", bukan "{teks}"')
+    if t < datetime.now(timezone.utc) + timedelta(minutes=1):
+        raise yt.Gagal(f"jadwal {teks} sudah lewat atau kurang dari 1 menit lagi")
+    return t.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def baca_post(nama):
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]{1,60}", nama or ""):
         raise yt.Gagal("nama hanya boleh huruf kecil, angka, dan tanda minus")
@@ -251,7 +262,7 @@ def tayang_youtube(folder):
 def siapkan(nama, jadwal, tujuan):
     post = baca_post(nama)
     jadwal = jadwal or post["jadwal"]
-    post["dueAt"] = yt.jadwal_ke_utc(jadwal) if jadwal else None
+    post["dueAt"] = jam_utc(jadwal) if jadwal else None
     yt_jam = tayang_youtube(post["folder"])
     if yt_jam and post["dueAt"] and post["dueAt"] < yt_jam:
         raise yt.Gagal(f"video ini baru tayang di YouTube {yt.ke_lokal(yt_jam)} WIB, TikTok tidak boleh lebih dulu")
