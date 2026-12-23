@@ -7,6 +7,8 @@ const GAYA={
     topi:['#3f86a8','#2f6f8f','#1d4a60'],handuk:['#f6f1e4','#e2d9c3','#c9473b'],sandal:'#6a4a34',kumis:1},
   kantor:{kulit:['#e8b48a','#cf9466','#a56c45'],baju:['#fbfaf5','#e9e6dc','#c9c3b2'],celana:['#4a5570','#36405a','#232a3d'],rambut:'#191311',
     dasi:'#2f5f9a',tali:'#c93a3a',sepatu:'#2a2220',celanaPanjang:1,lenganPanjang:1},
+  barista:{kulit:['#e6ad80','#cb8b5c','#a0623a'],baju:['#3a3d44','#2a2c32','#191a1e'],celana:['#4f6b8f','#3d5576','#283a55'],rambut:'#17110e',
+    topi:['#c8a070','#a8804f','#7a5a32'],sepatu:'#f2efe6',celanaPanjang:1},
   ojol:{kulit:['#d99c6c','#bd7f52','#8e5532'],baju:['#7fd06a','#4fae3e','#2f7a28'],celana:['#3b3f48','#2c2f36','#1c1e23'],rambut:'#15110f',
     helm:['#5ec04c','#3f9a30','#2a6a20'],sepatu:'#30302e',celanaPanjang:1,lenganPanjang:1}};
 const TEX={};

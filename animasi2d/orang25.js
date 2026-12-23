@@ -99,20 +99,23 @@ function sepeda(c,X,Z,f,t,o={}){const q=P3(X,0,Z),k=q[2];if(q[3]<60)return;const
   // rak belakang: termos dan kotak es
   const rk=[B.rw[0]*f,B.rw[1]-150];
   rr(c,rk[0]-110,rk[1]-14,220,20,6,'#6c7378',INK,4);
+  if(o.listrik){const bx=rk[0];rr(c,bx-100,rk[1]-190,200,176,14,'#f1e3c8',INK,5);rr(c,bx-100,rk[1]-190,200,40,10,'#7a4a2a',INK,4);c.save();c.font='800 34px Baloo';c.fillStyle='#7a4a2a';c.textAlign='center';c.fillText('KOPI',bx,rk[1]-110);c.fillText('SUSU',bx,rk[1]-74);c.restore()}else{
   const te=[rk[0]-f*40,rk[1]-14];rr(c,te[0]-42,te[1]-150,84,150,14,'#c8302c',INK,5);rr(c,te[0]-30,te[1]-170,60,24,6,'#efe4c8',INK,4);rr(c,te[0]-42,te[1]-92,84,16,4,'#f3d24a',INK,3);
   c.save();c.font='800 26px Baloo';c.fillStyle='#fff6dc';c.textAlign='center';c.fillText('PANAS',te[0],te[1]-40);c.restore();
   const es=[rk[0]+f*58,rk[1]-14];rr(c,es[0]-56,es[1]-96,112,96,10,'#eef2f2',INK,5);rr(c,es[0]-60,es[1]-108,120,20,6,'#d6e4e8',INK,4);
   c.save();c.font='800 34px Baloo';c.fillStyle='#3a8fc0';c.textAlign='center';c.fillText('ES',es[0],es[1]-36);c.restore();
+  }
   // roda
   for(const w of[B.rw,B.fw]){const W0=P(w);el(c,W0[0],W0[1],B.r,B.r,null,INK,12);el(c,W0[0],W0[1],B.r-4,B.r-4,null,'#3a3a3c',7);
     for(let i=0;i<12;i++){const a=roll+i*TAU/12;poly(c,[[W0[0],W0[1]],[W0[0]+Math.cos(a)*(B.r-8),W0[1]+Math.sin(a)*(B.r-8)]],null,'#b9bec4',2,0)}el(c,W0[0],W0[1],10,10,'#8d949a',INK,3)}
   // rangka
   const bb=P(B.bb),sp=P([B.seat[0]+8,B.seat[1]+30]),hd=P([B.bar[0]-34,B.bar[1]+70]),rw=P(B.rw),fw=P(B.fw);
-  for(const[a,b,w]of[[rw,bb,16],[rw,sp,14],[bb,sp,18],[bb,hd,18],[sp,hd,16],[hd,fw,15]]){strokePts(c,[a,b],w,'#1f5f7a',4)}
+  for(const[a,b,w]of[[rw,bb,16],[rw,sp,14],[bb,sp,18],[bb,hd,18],[sp,hd,16],[hd,fw,15]]){strokePts(c,[a,b],w,o.listrik?'#2c2f36':'#1f5f7a',4)}
+  if(o.listrik){const m=[mix(bb[0],hd[0],.45),mix(bb[1],hd[1],.45)];c.save();c.translate(m[0],m[1]);c.rotate(Math.atan2(hd[1]-bb[1],hd[0]-bb[0]));rr(c,-70,-22,140,44,10,'#3f9a5a',INK,4);c.fillStyle='#e9f7ec';c.fillRect(-50,-6,30,12);c.restore()}
   strokePts(c,[sp,P([B.seat[0],B.seat[1]+6])],12,'#9aa0a6',4);rr(c,P(B.seat)[0]-46,B.seat[1]-10,92,22,10,'#2a2422',INK,4);
   strokePts(c,[hd,P(B.bar)],12,'#9aa0a6',4);strokePts(c,[P(B.bar),P([B.bar[0]-40,B.bar[1]+4])],14,'#2a2422',4);
   // renteng kopi: beberapa untai saset digantung di batang depan setang, bergoyang saat jalan
-  {const hb=P([B.bar[0]-30,B.bar[1]+40]),hk=P([B.bar[0]-150,B.bar[1]+70]);strokePts(c,[hb,hk],8,'#8d949a',3);
+  if(!o.listrik){const hb=P([B.bar[0]-30,B.bar[1]+40]),hk=P([B.bar[0]-150,B.bar[1]+70]);strokePts(c,[hb,hk],8,'#8d949a',3);
    const cols=[['#c8302c','#f3d24a'],['#1d4f9a','#e9edf2'],['#7a3e1d','#f0c070'],['#2e7d4f','#f7e6b0'],['#c8302c','#f3d24a']];
    for(let i=0;i<5;i++){const u=i/4,ax=mix(hb[0],hk[0],u),ay=mix(hb[1],hk[1],u),sw=Math.sin(t*4.5+i*.9)*(o.ayun===undefined?.1:o.ayun)-(o.lari||0)*.22*f;
     c.save();c.translate(ax,ay);c.rotate(sw);const cl=cols[i];for(let j=0;j<8;j++){const y=6+j*25;rr(c,-15,y,30,23,4,cl[0],INK,2.5);rr(c,-15,y+15,30,5,1,cl[1]);c.fillStyle='rgba(255,255,255,.35)';c.fillRect(-11,y+3,6,10)}c.restore()}}
