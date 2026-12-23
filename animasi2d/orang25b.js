@@ -121,6 +121,8 @@ function orang2(c,key,X,Z,p,t,bagian='semua',Y=0){const G=GAYA[key];const q=P3(X
     leg(HA,o.fa,front?-1:-f,'ink');leg(HA,o.fa,front?-1:-f);
     // depan: lengan atas digambar di belakang badan supaya bahu menyatu
     const armsF=front?[[SB,o.hb,1,p.poseB||'buka'],[SA,o.ha,-1,p.poseA||'buka']]:[];
+    // tampak depan: lengan utuh di belakang badan (menyambung ke bahu baju); bagian yang menyilang di depan dada digambar lagi di atas badan
+    for(const[sh,hn,bd]of armsF){limb(sh,hn,bd,G.lenganPanjang,'ink');limb(sh,hn,bd,G.lenganPanjang)}
     // leher dan badan
     const nk=[o.sh[0]+(front?0:f*8),o.sh[1]+4];segInk(c,[nk[0],nk[1]+20],[nk[0],nk[1]-24],21,21);segFill(c,TEX[key+'_kulit'],[nk[0],nk[1]+20],[nk[0],nk[1]-24],21,21);
     const tor=TEX[key+(front?'_t':'_ts')],an=Math.atan2(o.sh[0]-o.hip[0],-(o.sh[1]-o.hip[1]));c.save();c.translate(o.hip[0],o.hip[1]+40);c.rotate(an);if(!front&&f<0)c.scale(-1,1);
@@ -135,7 +137,7 @@ function orang2(c,key,X,Z,p,t,bagian='semua',Y=0){const G=GAYA[key];const q=P3(X
     const HS=1.22,hd=TEX[key+(front?'_h':'_hs')],hx=nk[0]+(front?0:f*10),hy=nk[1]-96+(p.nod||0)*5;c.save();c.translate(hx,hy);c.rotate((p.tilt||0));c.scale(HS,HS);if(!front&&f<0)c.scale(-1,1);c.drawImage(hd,-100,-120,200,220);c.restore();
     c.save();c.translate(hx,hy);c.rotate(p.tilt||0);c.scale(HS,HS);wajah(c,G,0,0,p,!front,f);c.restore();
     // lengan: depan (keduanya), samping (lengan dekat)
-    if(front){for(const[sh,hn,bd,pose]of armsF){c.save();c.beginPath();c.rect(-3000,-3000,6000,6000);c.rect(o.sh[0]-shw+8,-3000,2*shw-16,sh[1]+36+3000);c.clip('evenodd');limb(sh,hn,bd,G.lenganPanjang,'ink');limb(sh,hn,bd,G.lenganPanjang);c.restore();const[e,h]=ik(sh,hn,104,98,bd);handPose(h,e,pose,sh===SA?-1:1)}}
+    if(front){for(const[sh,hn,bd,pose]of armsF){c.save();c.beginPath();c.rect(o.sh[0]-76,o.sh[1]+40,152,o.hip[1]-o.sh[1]+20);c.clip();limb(sh,hn,bd,G.lenganPanjang,'ink');limb(sh,hn,bd,G.lenganPanjang);c.restore();const[e,h]=ik(sh,hn,104,98,bd);handPose(h,e,pose,sh===SA?-1:1)}}
     else{const[e,h]=limb(SA,o.ha,f,G.lenganPanjang,'ink');limb(SA,o.ha,f,G.lenganPanjang);handPose(h,e,p.poseA||'genggam',1)}
     if(p.pegang)p.pegang(c,o)}
   c.restore()}
