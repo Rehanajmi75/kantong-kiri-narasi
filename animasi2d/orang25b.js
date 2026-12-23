@@ -132,7 +132,7 @@ function orang2(c,key,X,Z,p,t,bagian='semua',Y=0){const G=GAYA[key];const q=P3(X
     const HS=1.22,hd=TEX[key+(front?'_h':'_hs')],hx=nk[0]+(front?0:f*10),hy=nk[1]-96+(p.nod||0)*5;c.save();c.translate(hx,hy);c.rotate((p.tilt||0));c.scale(HS,HS);if(!front&&f<0)c.scale(-1,1);c.drawImage(hd,-100,-120,200,220);c.restore();
     c.save();c.translate(hx,hy);c.rotate(p.tilt||0);c.scale(HS,HS);wajah(c,G,0,0,p,!front,f);c.restore();
     // lengan: depan (keduanya), samping (lengan dekat)
-    if(front){for(const[sh,hn,bd,pose]of armsF){const[e,h]=limb(sh,hn,bd,G.lenganPanjang,'ink','luar');limb(sh,hn,bd,G.lenganPanjang,null,'luar');handPose(h,e,pose,sh===SA?-1:1)}}
+    if(front){for(const[sh,hn,bd,pose]of armsF){c.save();c.beginPath();c.rect(-3000,sh[1]+10,6000,6000);c.clip();limb(sh,hn,bd,G.lenganPanjang,'ink');limb(sh,hn,bd,G.lenganPanjang);c.restore();const[e,h]=ik(sh,hn,104,98,bd);handPose(h,e,pose,sh===SA?-1:1)}}
     else{const[e,h]=limb(SA,o.ha,f,G.lenganPanjang,'ink');limb(SA,o.ha,f,G.lenganPanjang);handPose(h,e,p.poseA||'genggam',1)}
     if(p.pegang)p.pegang(c,o)}
   c.restore()}
