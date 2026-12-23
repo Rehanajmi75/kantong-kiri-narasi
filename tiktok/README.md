@@ -37,5 +37,7 @@ Alur satu video atau satu batch:
 4. Jalankan `jadwal` dengan isian yang sama dan kode dari langkah 2.
 5. Sesudah jam tayang, jalankan `status` dan pastikan ada link TikTok-nya.
 
+Kamis 21.00 khusus horor (keputusan Raihan, 23 Des 2026), jadi video lama Kantong Kiri melewati hari Kamis.
+
 Semua post diberi label konten AI. Video tidak bisa tayang di TikTok sebelum jam tayang YouTube-nya.
 Untuk membatalkan post yang terjadwal, hapus dari antrean di buffer.com.

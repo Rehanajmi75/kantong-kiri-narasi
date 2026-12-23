@@ -1,5 +1,5 @@
 Sumber: 7f4334ddd6314928870d4f33409734d728dbec4f unggah/s17-laundry
-Jadwal: 2027-01-03 21:00
+Jadwal: 2027-01-05 21:00
 Caption:
 Modal laundry kiloan di bawah Rp4 juta, isinya apa?
 

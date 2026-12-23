@@ -1,5 +1,5 @@
 Sumber: 4bcfc065d700c755ad642cc10bffbedeafb4d793 reels/short-08-sanering-vs-redenominasi.mp4
-Jadwal: 2026-12-28 21:00
+Jadwal: 2026-12-29 21:00
 Caption:
 Sanering dan redenominasi itu mirip namanya, beda nasib uangmu.
 
