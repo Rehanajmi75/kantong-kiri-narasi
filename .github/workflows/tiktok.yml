@@ -11,11 +11,11 @@ on:
         options: [coba, cek-akun, uji-unggah, jadwal, status]
         default: coba
       nama:
-        description: "Nama berkas di tiktok/post/ tanpa .md (untuk coba, uji-unggah, jadwal)"
+        description: "Nama berkas di tiktok/post/ tanpa .md, boleh beberapa dipisah spasi"
         type: string
         default: ""
       jadwal:
-        description: 'Jam tayang "YYYY-MM-DD HH:MM" WIB (untuk coba dan jadwal)'
+        description: 'Opsional, untuk satu nama: "YYYY-MM-DD HH:MM" WIB. Kosong = baris Jadwal: di berkas'
         type: string
         default: ""
       kode:

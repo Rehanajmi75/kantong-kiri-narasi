@@ -1,0 +1,12 @@
+Sumber: 7f4334ddd6314928870d4f33409734d728dbec4f unggah/s13-lele
+Jadwal: 2027-01-04 21:00
+Caption:
+Mau ternak lele di rumah? Jangan lewatkan yang satu ini.
+
+Lele itu kanibal, jadi sekitar umur 20 hari pisahkan yang besar dan yang kecil. Kolam terpalnya diisi air 20-30 cm dulu, didiamkan 7-10 hari, baru bibitnya ditebar. Sekitar tiga bulan siap panen.
+
+Kamu pernah ternak lele di rumah? Cerita di komen.
+
+Sumber: detikFinance
+
+#ternaklele #kolamterpal #budidayalele #kantongceritaid

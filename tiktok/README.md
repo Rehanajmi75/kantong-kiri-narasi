@@ -6,7 +6,7 @@ caption, dan jam itu.
 
 | Berkas | Isi |
 |---|---|
-| `post/<nama>.md` | Satu post: sumber video, sampul (opsional), caption |
+| `post/<nama>.md` | Satu post: sumber video, jam tayang, sampul (opsional), caption |
 | `tiktok-buffer.py` | Alatnya. Format berkas post ada di bagian atas skrip |
 | `status-tiktok.jsonl` | Catatan post yang sudah dikirim, diisi otomatis. Mencegah kirim dua kali |
 | `../.github/workflows/tiktok.yml` | Menjalankan alat di GitHub Actions |
@@ -25,13 +25,16 @@ GitHub > **Actions > TikTok kantongceritaid (lewat Buffer) > Run workflow**, pil
 | `jadwal` | `nama`, `jadwal`, `kode` | **Menjadwalkan post publik.** Ditolak kalau kode tidak cocok, sudah pernah dikirim, atau antrean penuh |
 | `status` | - | Membaca hasil tayang dan link TikTok dari Buffer, lalu memperbarui catatan |
 
-Alur satu video:
+`nama` boleh berisi beberapa nama dipisah spasi. Semua dicek dulu, lalu dikirim dengan satu kode. `jadwal` boleh
+kosong kalau berkas post punya baris `Jadwal:`. Paket gratis Buffer hanya menampung 10 post terjadwal sekaligus.
+
+Alur satu video atau satu batch:
 
 1. Buat `post/<nama>.md` di `main`. Video diambil dari commit branch `video-yt-...`, walau branch-nya sudah
    terhapus. Commit lama bisa dibersihkan GitHub sewaktu-waktu, jadi jangan menunggu berminggu-minggu.
-2. Jalankan `coba` dengan jam tayang WIB.
+2. Jalankan `coba`, dengan jam tayang WIB di isian `jadwal` atau di berkas post.
 3. Tunjukkan video, caption, dan jam ke Raihan, minta ya.
-4. Jalankan `jadwal` dengan jam yang sama dan kode dari langkah 2.
+4. Jalankan `jadwal` dengan isian yang sama dan kode dari langkah 2.
 5. Sesudah jam tayang, jalankan `status` dan pastikan ada link TikTok-nya.
 
 Semua post diberi label konten AI. Video tidak bisa tayang di TikTok sebelum jam tayang YouTube-nya.

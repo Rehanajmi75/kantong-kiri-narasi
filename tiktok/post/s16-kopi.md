@@ -1,0 +1,12 @@
+Sumber: 384f75eb57cf8090fa6ffd748a06f1bfceca0d14 unggah/s16-kopi
+Jadwal: 2027-01-06 21:00
+Caption:
+Kopi susu Rp25 ribu tiap hari kerja, setahun jadi Rp6,6 juta.
+
+Bukan berarti nggak boleh ngopi. Ganti dua hari seminggu dengan kopi bikinan sendiri, setahun bisa hemat sekitar Rp2,4 juta, dikurangi modal kopi di rumah.
+
+Kamu tim A, beli di kedai, atau tim B, seduh sendiri? Jawab di komen.
+
+Hitungan sendiri, untuk gambaran.
+
+#kopisusu #aturuang #tipshemat #kantongceritaid

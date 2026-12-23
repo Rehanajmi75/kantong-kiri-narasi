@@ -8,11 +8,14 @@
 
 <nama> = berkas tiktok/post/<nama>.md:
 
-    Sumber: <commit> <folder>       folder video di commit branch sementara (branch-nya boleh sudah terhapus)
+    Sumber: <commit> <folder>       folder video di commit branch sementara (branch-nya boleh sudah terhapus),
+                                    atau langsung alamat berkas .mp4-nya
+    Jadwal: YYYY-MM-DD HH:MM        opsional, WIB, dipakai kalau --jadwal kosong
     Sampul: 0.1                     opsional, detik untuk gambar sampul
     Caption:
     teks caption, boleh beberapa baris, sampai akhir berkas
 
+Beberapa nama boleh dipisah spasi (satu batch, satu kode). Jamnya lalu diambil dari baris Jadwal: tiap berkas.
 Kode dicetak oleh "coba". Kode berubah kalau video, caption, akun, atau jamnya berubah, jadi "jadwal" hanya
 bisa mengirim persis yang sudah dicek dan disetujui Raihan. Key dibaca dari BUFFER_API_KEY, tidak pernah dicetak.
 """
@@ -186,6 +189,7 @@ def baca_post(nama):
         kepala, ada, caption = f.read().partition("\nCaption:")
     caption = caption.strip()
     sumber = re.search(r"^Sumber:\s*([0-9a-f]{40})\s+([\w./-]+?)/?\s*$", kepala, re.M)
+    jadwal = re.search(r"^Jadwal:\s*(.+?)\s*$", kepala, re.M)
     sampul = re.search(r"^Sampul:\s*([\d.]+)\s*$", kepala, re.M)
     if not sumber or ".." in sumber.group(2):
         raise yt.Gagal('baris "Sumber: <commit 40 huruf> <folder>" tidak ada atau salah')
@@ -200,6 +204,7 @@ def baca_post(nama):
     if kena:
         raise yt.Gagal("tagar terlarang: " + ", ".join(kena))
     return {"nama": nama, "commit": sumber.group(1), "folder": sumber.group(2), "caption": caption,
+            "jadwal": jadwal.group(1) if jadwal else None,
             "sampul": float(sampul.group(1)) if sampul else None}
 
 
@@ -217,8 +222,9 @@ def github(path, terima):
 
 def ambil_video(post, tujuan):
     pohon = json.loads(github(f"git/trees/{post['commit']}?recursive=1", "application/vnd.github+json"))["tree"]
+    pola = re.escape(post["folder"]) + (r"" if post["folder"].endswith(".mp4") else r"/[^/]+\.mp4") + r"(\.part-\d+)?"
     bagian = sorted((x["path"], x["sha"]) for x in pohon if x["type"] == "blob"
-                    and re.fullmatch(re.escape(post["folder"]) + r"/[^/]+\.mp4(\.part-\d+)?", x["path"]))
+                    and re.fullmatch(pola, x["path"]))
     utuh = {re.sub(r"\.part-\d+$", "", p) for p, _ in bagian}
     if len(utuh) != 1:
         raise yt.Gagal(f"folder {post['folder']} harus berisi tepat satu video (ada {len(utuh)})")
@@ -244,6 +250,7 @@ def tayang_youtube(folder):
 
 def siapkan(nama, jadwal, tujuan):
     post = baca_post(nama)
+    jadwal = jadwal or post["jadwal"]
     post["dueAt"] = yt.jadwal_ke_utc(jadwal) if jadwal else None
     yt_jam = tayang_youtube(post["folder"])
     if yt_jam and post["dueAt"] and post["dueAt"] < yt_jam:
@@ -260,7 +267,7 @@ def siapkan(nama, jadwal, tujuan):
     post["kode"] = hashlib.sha256(json.dumps(bahan).encode()).hexdigest()[:8] if post["dueAt"] else None
     print(f"Post       : {nama}  (video {post['folder']} @ {post['commit'][:10]})")
     print(f"Video      : {lebar}x{tinggi}, {detik:.1f} detik, {os.path.getsize(post['berkas']) / 1e6:.1f} MB")
-    print(f"YouTube    : tayang {yt.ke_lokal(yt_jam)} WIB")
+    print(f"YouTube    : tayang {yt.ke_lokal(yt_jam) + ' WIB' if yt_jam else 'tidak ada di catatan unggahan'}")
     print(f"Akun       : TikTok @{AKUN}, PUBLIK, label AI menyala")
     print(f"Tayang     : {jadwal or '-'} WIB ({post['dueAt'] or 'belum diisi'})")
     print("Caption    :\n" + "\n".join("  " + b for b in post["caption"].splitlines()))
@@ -299,37 +306,66 @@ def cek_akun():
         print(f"  {yt.ke_lokal(p['dueAt'])} WIB  {p['status']}  {p['text'][:60]!r}")
 
 
+def siapkan_semua(nama, jadwal, tujuan):
+    """Cek semua post dulu, supaya batch tidak berhenti di tengah karena isinya salah."""
+    daftar = nama.split()
+    if not daftar or len(set(daftar)) != len(daftar):
+        raise yt.Gagal("nama kosong atau ada yang dobel")
+    if jadwal and len(daftar) > 1:
+        raise yt.Gagal("isian jadwal hanya untuk satu nama; untuk batch tulis baris Jadwal: di tiap berkas")
+    semua = []
+    for n in daftar:
+        semua.append(siapkan(n, jadwal, tujuan))
+        print()
+    if len({p["dueAt"] for p in semua}) != len(semua) and len(semua) > 1:
+        raise yt.Gagal("ada post tanpa jadwal atau dengan jam yang sama")
+    if len(semua) == 1:
+        return semua, semua[0]["kode"]
+    kode = hashlib.sha256(" ".join(p["kode"] for p in semua).encode()).hexdigest()[:8]
+    print(f"Kode batch : {kode}  ({len(semua)} post)")
+    return semua, kode
+
+
 def jadwalkan(nama, jadwal, kode):
-    if not jadwal or not kode:
-        raise yt.Gagal("aksi jadwal butuh jadwal dan kode dari aksi coba")
-    ada = [b for b in keadaan_terakhir().values() if b["nama"] == nama and b["status"] != "error"]
+    if not kode:
+        raise yt.Gagal("aksi jadwal butuh kode dari aksi coba")
+    ada = [b for b in keadaan_terakhir().values() if b["nama"] in nama.split() and b["status"] != "error"]
     if ada:
-        raise yt.Gagal(f"{nama} sudah pernah dikirim ({ada[0]['status']}, {ada[0].get('dueAt')})")
+        raise yt.Gagal("sudah pernah dikirim: " + ", ".join(f"{b['nama']} ({b['status']})" for b in ada))
     with tempfile.TemporaryDirectory() as t:
-        post = siapkan(nama, jadwal, t)
-        if kode.strip().lower() != post["kode"]:
+        semua, benar = siapkan_semua(nama, jadwal, t)
+        if not benar or kode.strip().lower() != benar:
             raise yt.Gagal("kode tidak cocok: video, caption, atau jam berbeda dari yang disetujui. "
                            "Jalankan coba lagi dan minta persetujuan ulang")
         org, c, batas = cari_akun()
         di_buffer = post_di_buffer(org, c["id"])
-        if any(p["text"].strip() == post["caption"] and p["status"] not in ("error", "draft") for p in di_buffer):
-            raise yt.Gagal("caption yang sama sudah ada di Buffer untuk akun ini")
-        if sum(p["status"] not in ("sent", "error", "draft") for p in di_buffer) >= batas:
-            raise yt.Gagal(f"antrean Buffer penuh ({batas} post)")
-        aset = {"id": unggah(org, post["berkas"])}
+        teks = {p["text"].strip() for p in di_buffer if p["status"] not in ("error", "draft")}
+        dobel = [p["nama"] for p in semua if p["caption"] in teks]
+        if dobel:
+            raise yt.Gagal("caption yang sama sudah ada di Buffer: " + ", ".join(dobel))
+        antre = sum(p["status"] not in ("sent", "error", "draft") for p in di_buffer)
+        if antre + len(semua) > batas:
+            raise yt.Gagal(f"antrean Buffer tidak cukup: terisi {antre} dari {batas}, mau menambah {len(semua)}")
+        for post in semua:
+            print(f"== {post['nama']}")
+            buat_post(org, c["id"], post)
+
+
+def buat_post(org, channel, post):
+    aset = {"id": unggah(org, post["berkas"])}
     if post["sampul"] is not None:
         aset["metadata"] = {"thumbnailOffset": int(post["sampul"] * 1000)}
     r = gql("mutation($i: CreatePostInput!) { createPost(input: $i) { __typename ... on PostActionSuccess { post "
             "{ id status dueAt schedulingType } } ... on MutationError { message } } }",
-            {"i": {"channelId": c["id"], "text": post["caption"], "schedulingType": "automatic",
+            {"i": {"channelId": channel, "text": post["caption"], "schedulingType": "automatic",
                    "mode": "customScheduled", "dueAt": post["dueAt"], "assets": [{"video": aset}],
                    "metadata": {"tiktok": {"isAiGenerated": True}}}})["createPost"]
     if not r.get("post"):
         raise yt.Gagal(f"Buffer menolak post ({r['__typename']}): {r.get('message')}")
     p = r["post"]
-    catat(aksi="jadwal", nama=nama, folder=post["folder"], id=p["id"], status=p["status"], dueAt=p["dueAt"],
+    catat(aksi="jadwal", nama=post["nama"], folder=post["folder"], id=p["id"], status=p["status"], dueAt=p["dueAt"],
           url=None, galat=None, kode=post["kode"])
-    print(f"\nTerjadwal di Buffer: {yt.ke_lokal(p['dueAt'])} WIB, {p['status']}, {p['schedulingType']}")
+    print(f"Terjadwal di Buffer: {yt.ke_lokal(p['dueAt'])} WIB, {p['status']}, {p['schedulingType']}")
     if p["schedulingType"] != "automatic":
         print("PERINGATAN: Buffer tidak menyimpannya sebagai tayang otomatis")
 
@@ -367,9 +403,11 @@ def main():
             jadwalkan(a.nama, a.jadwal, a.kode)
         else:
             with tempfile.TemporaryDirectory() as t:
-                post = siapkan(a.nama, a.jadwal, t)
+                semua, _ = siapkan_semua(a.nama, a.jadwal, t)
                 if a.aksi == "uji-unggah":
-                    unggah(cari_akun()[0], post["berkas"])
+                    org = cari_akun()[0]
+                    for post in semua:
+                        unggah(org, post["berkas"])
             print("\nTidak ada yang dijadwalkan atau diposting.")
     except yt.Gagal as e:
         yt.berhenti(str(e))
