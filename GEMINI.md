@@ -10,7 +10,7 @@ Keadaan di bagian 12 dibaca **23 Desember 2026, sekitar 12.30 WIB**. Cek ulang s
 - **Tujuan:** pendapatan iklan YouTube. Short yang sama juga tayang sebagai Reels Instagram.
 - **Target:** 2 Short sehari, jam **12.00 dan 18.00 WIB**. Kualitas lebih penting daripada buru-buru.
 - **Pemilik:** Raihan. Bicara dengannya dalam bahasa Indonesia, singkat dan jelas.
-- **Kamu yang mengatur** topik, naskah, gaya, judul, dan jadwal. Jangan minta dia memilih hal-hal kecil.
+- **Untuk tugas yang dia berikan ke kamu**, putuskan sendiri hal-hal kecil. Jangan minta dia memilih satu per satu.
 
 ### Yang harus menunggu "ya" dari Raihan
 1. **Tayang ke publik**, per batch. Sebutkan judul, hook satu baris, dan jam tayang tiap video.
@@ -18,10 +18,12 @@ Keadaan di bagian 12 dibaca **23 Desember 2026, sekitar 12.30 WIB**. Cek ulang s
 3. Pengeluaran uang, langganan, atau memasang sesuatu di komputernya.
 4. Menghapus video, branch, atau file yang bukan buatanmu.
 
-### Pembagian peran
-- **Produksi (langkah 1 sampai 9 di bawah):** Gemini.
-- **Unggah dan jadwal (langkah 10 sampai 12):** **BELUM DIPUTUSKAN.** Sampai Raihan bilang Gemini juga memegang unggah, berhenti setelah `aksi=coba` lolos dan laporkan bahwa batch siap.
-- Claude masih bekerja di repo yang sama. Ambil hanya pekerjaan yang ditugaskan Raihan ke kamu, dan jangan ubah file atau branch yang sedang dipakai Claude (lihat bagian 12).
+### Pembagian peran (keputusan Raihan, 23 Desember 2026)
+- **Claude memegang seluruh produksi**, termasuk memilih topik dan mengisi slot harian.
+- **Unggah, jadwal, Reels, dan kalender juga tetap di Claude.** Jangan jalankan aksi `youtube.yml` selain `coba` dan `daftar`.
+- **Gemini hanya mengerjakan tugas yang langsung diberikan Raihan.** Tanpa tugas dari dia, jangan mulai produksi. Panduan di bawah dipakai untuk tugas itu.
+- Kalau tugasnya membuat Short, kerjakan langkah 1 sampai 9, siapkan batch sampai `aksi=coba` lolos, lalu berhenti dan laporkan. Claude yang melanjutkan setelah Raihan bilang "ya".
+- Jangan ubah file atau branch yang sedang dipakai Claude (lihat bagian 12).
 
 ## 2. Larangan
 
@@ -319,6 +321,8 @@ python3 -c "import sys; sys.path.insert(0,'scripts'); import sampul_reel as s; s
 
 ## 11. Batch, unggah, dan jadwal
 
+Bagian kamu berhenti setelah "Siapkan batch". Sisanya dikerjakan Claude, dan ditulis di sini sebagai acuan kalau Raihan mengubah pembagian peran.
+
 ### Cek slot kosong
 Ini mencetak semua video yang dijadwalkan lewat alat di repo dan belum tayang. Jalankan `git pull` dulu.
 
@@ -326,7 +330,7 @@ Ini mencetak semua video yang dijadwalkan lewat alat di repo dan belum tayang. J
 python3 -c "import json,datetime as d; z=d.timezone(d.timedelta(hours=7)); n=d.datetime.now(z); r=[json.loads(x) for x in open('youtube/status-unggahan.jsonl',encoding='utf-8') if x.strip()]; print(*sorted({d.datetime.fromisoformat(x['publishAt'].replace('Z','+00:00')).astimezone(z).strftime('%Y-%m-%d %H:%M ')+x['judul'] for x in r if x.get('publishAt') and d.datetime.fromisoformat(x['publishAt'].replace('Z','+00:00'))>n}),sep='\n')"
 ```
 
-Pastikan dua hari ke depan selalu terisi. Slot yang sudah direncanakan tapi belum dijadwalkan tidak muncul di sini, jadi cocokkan juga dengan bagian 12 atau tanya Raihan.
+Slot yang sudah direncanakan tapi belum dijadwalkan tidak muncul di sini, jadi cocokkan juga dengan bagian 12 atau tanya Raihan.
 
 ### Siapkan batch
 ```
