@@ -19,7 +19,7 @@ function panah(c,x,y,t,a,turun=1){if(t<a)return;const k=back(t,a,a+.4,2),d=turun
   c.beginPath();c.moveTo(-34,-70*d);c.lineTo(34,-70*d);c.lineTo(34,0);c.lineTo(70,0);c.lineTo(0,70*d);c.lineTo(-70,0);c.lineTo(-34,0);c.closePath();c.fill();c.stroke();c.restore()}
 function uangTangan(c,h,n=4){c.save();c.translate(h[0],h[1]);for(let i=0;i<n;i++){c.save();c.rotate(-.5+i*.22);rr(c,-14,-96,60,96,6,['#4c8fc9','#d8574a','#4c8fc9','#e2a23c','#d8574a'][i%5],INK,3);c.fillStyle='rgba(255,255,255,.5)';c.fillRect(-4,-80,40,8);c.restore()}c.restore()}
 // kamera dengan dorongan halus di awal adegan (pengganti potongan kasar)
-function kam(x,z,d,ang,y,hz,u){const k=1+.06*(1-ss(u,0,.45));orbit(x,z,d*k,ang+Math.sin(u*.35)*.006);CAM.y=y;CAM.hz=hz;CAM.focus=d;CAM.ap=7}
+function kam(x,z,d,ang,y,hz,u){d*=1.12;const k=1+.06*(1-ss(u,0,.45));orbit(x,z,d*k,ang+Math.sin(u*.35)*.006);CAM.y=y;CAM.hz=hz+190;CAM.focus=d;CAM.ap=7}
 function malam(c,d){if(d<=0)return;c.save();c.fillStyle=`rgba(14,18,44,${.62*d})`;c.fillRect(0,0,W,H);c.globalCompositeOperation='lighter';c.fillStyle=rg(c,700,1000,40,900,[[0,`rgba(255,210,140,${.22*d})`],[1,'rgba(255,200,120,0)']]);c.fillRect(0,0,W,H);c.restore()}
 const ph=(G)=>({});
 // penjual tampak depan di samping sepeda terparkir (sepeda di kiri layar)
@@ -47,20 +47,20 @@ frame=function(t){const c=cx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globa
   else if(i==4){// belanja harian: kopi, gelas, es, air panas = 300 ribu
     kam(-80,0,640,.03,-390,770,u);latarKota(c,t);
     penjualDepan(c,t,m,{poseA:'genggam',handA:[-60,-330],poseB:'buka',look:[-.3,.4],brow:.6,
-      pegang:(cc,o)=>{const sh=[o.sh[0]-94,o.sh[1]+34],[,h1]=ik(sh,[-60,-330],104,98,-1);termosTangan(cc,h1)}},60,0);
+      pegang:(cc,o)=>{const sh=[o.sh[0]-94,o.sh[1]+44],[,h1]=ik(sh,[-60,-330],104,98,-1);termosTangan(cc,h1)}},60,0);
     const it=[['KOPI',WK(4,'kopi',.2),'#7a3e1d'],['GELAS',WK(4,'gelas',.35),'#3a6fa8'],['ES',WK(4,'es',.5),'#3a8fc0'],['AIR PANAS',WK(4,'air',.62),'#c8302c']];
     L(()=>{it.forEach(([n,a,cl],k)=>pil(c,n,[300,780,300,780][k],[1300,1300,1450,1450][k],t,a,KDUR,cl,54));angka(c,'-Rp300 RB',540,1640,t,WK(4,'tiga',.85),KDUR,110,'#ff8a7a')})}
   else if(i==5){// sisa 200-300 ribu: penjual menghitung uang
     kam(-40,0,580,.02,-380,760,u);latarKota(c,t);
-    penjualDepan(c,t,m,{poseA:'genggam',handA:[-50,-300],poseB:'genggam',handB:[60,-300],look:[.1,.5],smile:.9,brow:.6,
-      pegang:(cc,o)=>{const sh=[o.sh[0]-94,o.sh[1]+34],[,h1]=ik(sh,[-50,-300],104,98,-1);uangTangan(cc,h1,3+((t*3)|0)%3)}},40,0,false);
+    penjualDepan(c,t,m,{poseA:'genggam',handA:[-50,-300],poseB:'buka',handB:[110,-250],look:[.1,.5],smile:.9,brow:.6,
+      pegang:(cc,o)=>{const sh=[o.sh[0]-94,o.sh[1]+44],[,h1]=ik(sh,[-50,-300],104,98,-1);uangTangan(cc,h1,3+((t*3)|0)%3)}},40,0,false);
     L(()=>{pil(c,'SISA',540,1330,t,SA_(5)+.1,KDUR,'#2e7d4f',60);angka(c,'Rp200-300 RB',540,1480,t,WK(5,'dua',.55),KDUR,112)})}
   else if(i==6){// waktu ramai: antre pembeli, penjual menuang kopi
     kam(80,0,760,.04,-390,770,u);latarKota(c,t);bayang(c,-430,240,300);sepeda(c,-430,240,1,t,{crank:0,ayun:.05,standar:1});
     const kk=ss(u,.2,1.2);bayang(c,mix(900,330,kk),-20,110);orang2(c,'kantor',mix(900,330,kk),-20,{mode:kk<1?'jalan':undefined,f:-1,phase:t*9,view:kk<1?'samping':'depan',talk:0,smile:.9,brow:.5,blink:blinkK(t,1),look:[-.7,.1],yaw:-.25,poseA:'buka',handA:[-118,-242],handB:[122,-236]},t);
     bayang(c,560,-140,110);orang2(c,'ojol',560,-140,{view:'depan',talk:0,smile:.7,brow:.4,blink:blinkK(t,2),look:[-.6,0],yaw:-.3,handA:[-118,-242],handB:[122,-236]},t);
     bayang(c,-90,40,110);orang2(c,'penjual',-90,40,{view:'depan',talk:m*.5,smile:1,brow:.6,blink:blinkK(t),look:[.5,.5],yaw:.2,tilt:.05,handA:[-40,-330],poseA:'genggam',handB:[120,-290],poseB:'genggam',
-      pegang:(cc,o)=>{const sh=[o.sh[0]-94,o.sh[1]+34],sh2=[o.sh[0]+94,o.sh[1]+34],[,h1]=ik(sh,[-40,-330],104,98,-1),[,h2]=ik(sh2,[120,-290],104,98,1);termosTangan(cc,h1);gelasKopi(cc,[h2[0]+6,h2[1]+20])}},t);
+      pegang:(cc,o)=>{const sh=[o.sh[0]-94,o.sh[1]+44],sh2=[o.sh[0]+94,o.sh[1]+44],[,h1]=ik(sh,[-40,-330],104,98,-1),[,h2]=ik(sh2,[120,-290],104,98,1);termosTangan(cc,h1);gelasKopi(cc,[h2[0]+6,h2[1]+20])}},t);
     L(()=>{pil(c,'WAKTU RAMAI',540,1420,t,SA_(6)+.1,KDUR,'#e07a1f',60);angka(c,'Rp1-1,5 JUTA',540,1580,t,WK(6,'satu',.6),KDUR,116)})}
   else if(i==7){// saingan baru: kopi susu sepeda listrik lewat, penjual menoleh kaget
     kam(0,0,760,.04,-400,800,u);latarKota(c,t);bayang(c,-430,240,300);sepeda(c,-430,240,1,t,{crank:0,ayun:.05,standar:1});
@@ -83,8 +83,8 @@ frame=function(t){const c=cx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globa
     L(()=>{pil(c,'Rp200 RB x',540,1300,t,SA_(10)+.1,KDUR,'#2e7d4f',60);angka(c,d+' HARI',540,1460,t,t15-.2,KDUR,128);pil(c,'BALIK MODAL Rp3 JUTA',540,1640,t,t15+1.3,KDUR,'#3a6fa8',54)})}
   else if(i==11){// tim A starling atau tim B sepeda listrik: dua sisi
     kam(0,0,980,.04,-400,820,u);latarKota(c,t);
-    bayang(c,-500,60,300);sepeda(c,-500,60,1,t,{crank:0,ayun:.06,standar:1});bayang(c,-160,0,110);orang2(c,'penjual',-160,0,{view:'depan',talk:0,smile:.9,brow:.6,blink:blinkK(t),look:[.1,0],yaw:-.1,poseB:'buka',handB:[150,-330]},t);
-    bayang(c,560,60,300);sepeda(c,560,60,-1,t,{crank:0,ayun:.06,standar:1,listrik:1});bayang(c,220,0,110);orang2(c,'barista',220,0,{view:'depan',talk:0,smile:.9,brow:.6,blink:blinkK(t,1),look:[-.1,0],yaw:.1,poseA:'buka',handA:[-150,-330]},t);
+    bayang(c,-500,60,300);sepeda(c,-500,60,1,t,{crank:0,ayun:.06,standar:1});bayang(c,-230,0,110);orang2(c,'penjual',-230,0,{view:'depan',talk:0,smile:.9,brow:.6,blink:blinkK(t),look:[.1,0],yaw:-.1,poseB:'buka',handB:[150,-330]},t);
+    bayang(c,560,60,300);sepeda(c,560,60,-1,t,{crank:0,ayun:.06,standar:1,listrik:1});bayang(c,290,0,110);orang2(c,'barista',290,0,{view:'depan',talk:0,smile:.9,brow:.6,blink:blinkK(t,1),look:[-.1,0],yaw:.1,poseA:'buka',handA:[-150,-330]},t);
     const tb=WK(11,'b',.55);L(()=>{pil(c,'A  KOPI SACHET',290,1480,t,WK(11,'a',.15),KDUR,'#c8302c',48);pil(c,'B  KOPI SUSU',800,1620,t,tb,KDUR,'#2e7d4f',48)})}
   else{// jawab di komen, follow
     kam(-40,0,600,.02,-380,760,u);latarKota(c,t);penjualDepan(c,t,m,{smile:1,brow:.8,poseB:'buka',handB:[150,-420+Math.sin(t*9)*40],poseA:'buka'},40,0);
