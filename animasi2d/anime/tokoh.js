@@ -22,14 +22,14 @@ const campur=(A,B,k)=>A.map((a,i)=>[mix(a[0],B[i][0],k),mix(a[1],B[i][1],k),a[2]
 // isi cel: warna dasar, bayangan di sisi jauh cahaya, garis
 const CAHAYA={x:-.8,y:-.6,rim:null};
 const cw=(a,b,k)=>{const A=rgb(a),B=rgb(b);return`rgb(${A.map((v,i)=>mix(v,B[i],k)|0).join()})`};
-let GARIS=0; // saat LUKIS: 1 = garis tepi tokoh terlihat jelas (pilihan Raihan), 0 = garis sangat tipis
+let GARIS=0; // saat LUKIS: angka = garis tepi tokoh terlihat jelas, 1 normal, .8 untuk jarak dekat (pilihan Raihan), 0 = garis sangat tipis
 let LUKIS=0; // 1 = arsiran lembut seperti guas dan garis sangat tipis; 0 = cel tegas
 const mundur=(c,p,f,dx,dy,r)=>{c.save();c.translate(dx,dy);c.filter=`blur(${r}px)`;c.fillStyle=f;c.fill(p);c.restore()};
 function celLukis(c,p,f,b,g,lw,ge,luar){const L=CAHAYA,B=b||cw(f,'#2a1838',.28),k=Math.hypot(c.getTransform().a,c.getTransform().b)||1;
-  const tinta=w=>{c.strokeStyle=g;c.lineWidth=w;c.lineJoin=c.lineCap='round';c.stroke(p)};if(g&&GARIS&&luar)tinta(lw*3);
+  const tinta=w=>{c.strokeStyle=g;c.lineWidth=w;c.lineJoin=c.lineCap='round';c.stroke(p)};if(g&&GARIS&&luar)tinta(lw*3*GARIS);
   if(g&&!GARIS){c.save();c.globalAlpha*=.8;c.strokeStyle=cw(g.length==7?g:'#4a2f20',B,.3);c.lineWidth=lw*.62;c.lineJoin=c.lineCap='round';c.stroke(p);c.restore()}
   c.save();c.clip(p);c.fillStyle=B;c.fill(p);if(b){mundur(c,p,cw(f,B,.38),L.x*ge*.62,L.y*ge*.62,1.1*k);mundur(c,p,f,L.x*ge*1.12,L.y*ge*1.12,1.5*k);
-    if(L.rim){c.save();c.globalAlpha*=.8;mundur(c,p,cw(f,L.rim,.2),L.x*ge*3.4,L.y*ge*3.4,3.4*k);c.restore()}}else{c.fillStyle=f;c.fill(p)}c.restore();if(g&&GARIS&&!luar)tinta(lw*1.5)}
+    if(L.rim){c.save();c.globalAlpha*=.8;mundur(c,p,cw(f,L.rim,.2),L.x*ge*3.4,L.y*ge*3.4,3.4*k);c.restore()}}else{c.fillStyle=f;c.fill(p)}c.restore();if(g&&GARIS&&!luar)tinta(lw*1.5*GARIS)}
 function cel(c,p,f,b,g,lw,geser=12){if(LUKIS)return celLukis(c,p,f,b,g,lw,geser);const L=CAHAYA;c.fillStyle=b||f;c.fill(p);
   if(b){c.save();c.clip(p);c.translate(L.x*geser,L.y*geser);if(L.rim){c.fillStyle=cw(f,L.rim,.5);c.fill(p);c.clip(p);c.translate(-L.x*(geser+3.2),-L.y*(geser+3.2))}c.fillStyle=f;c.fill(p);c.restore()}
   if(g){c.strokeStyle=g;c.lineWidth=lw;c.lineJoin=c.lineCap='round';c.stroke(p)}}

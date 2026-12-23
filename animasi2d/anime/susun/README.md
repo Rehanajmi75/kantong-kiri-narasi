@@ -8,3 +8,5 @@ Lapisan tokoh dan gerobak: `kelompok()` di `../lukis.js`, dirender `grup.js`, la
 Path di skrip masih menunjuk ke `/tmp/kerja`; rapikan sebelum dipakai di GitHub Actions. Perlu `@napi-rs/canvas`, `opencv-python-headless`, `numpy`, `ffmpeg`.
 
 Garis tepi tokoh terlihat (pilihan Raihan, 23 Des): `SET="GARIS=1" node grup.js ...` lalu `SAPU=.35 python susun.py ...`.
+
+Dua adegan lain (teras brosur, lapak sepi): `../dua.js`, `node dua_run.js` untuk latar acuan dan kelompok, `python diam.py <Brosur|Sepi> <latar> <keluar.jpg>` untuk gambar diam.
