@@ -173,7 +173,7 @@ def unggah(org, berkas):
             raise yt.Gagal("Buffer belum selesai memproses video")
         time.sleep(min(jeda, 60))
         jeda *= 2
-        d = gql("query($o: OrganizationId!, $i: [AssetId!]) { assets(input: {organizationId: $o, ids: $i}) "
+        d = gql("query($o: OrganizationId!, $i: [AssetId!]!) { assets(input: {organizationId: $o, ids: $i}) "
                 "{ edges { node { id status } } } }", {"o": org, "i": [aset["id"]]})
         aset = {**aset, **d["assets"]["edges"][0]["node"]}
     if aset.get("status") != "ready":
@@ -344,7 +344,7 @@ def aset_siap(org, post):
             lama = [b for b in map(json.loads, filter(str.strip, f))
                     if b["isi"] == post["sha256"] and datetime.fromisoformat(b["waktu"]) > batas]
         if lama:
-            d = gql("query($o: OrganizationId!, $i: [AssetId!]) { assets(input: {organizationId: $o, ids: $i}) "
+            d = gql("query($o: OrganizationId!, $i: [AssetId!]!) { assets(input: {organizationId: $o, ids: $i}) "
                     "{ edges { node { id status } } } }", {"o": org, "i": [lama[-1]["aset"]]})["assets"]["edges"]
             if d and d[0]["node"]["status"] == "ready":
                 print(f"{post['nama']}: memakai file yang sudah ada di Buffer")
