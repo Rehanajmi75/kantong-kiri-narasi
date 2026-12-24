@@ -67,6 +67,17 @@ for f in "${folders[@]}"; do
   fi
 done
 
+# Video privat: branch hanya berisi NAMA.mp4.r2 (satu baris sha256), videonya diambil dari R2.
+for f in "${folders[@]}"; do
+  shopt -s nullglob
+  for p in "video/$f"/*.mp4.r2; do
+    python3 "$ALAT/../r2/r2.py" ambil "$(tr -d '[:space:]' < "$p")" "${p%.r2}"
+    rm -f "$p"
+    echo "Diambil dari R2, sha256 cocok: $(basename "${p%.r2}") ($(stat -c %s "${p%.r2}") byte)"
+  done
+  shopt -u nullglob
+done
+
 # Cek semua folder dulu supaya batch tidak berhenti di tengah karena metadata salah.
 for f in "${folders[@]}"; do
   [[ "$f" != *..* && "$f" != /* ]] || { echo "BERHENTI: folder $f tidak sah"; exit 1; }

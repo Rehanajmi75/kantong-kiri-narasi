@@ -2,7 +2,7 @@ name: Video 2.5D (anime dan Pak Kantong)
 # Render video dari kode di animasi2d/anime/rakit/. Dua cara menjalankan:
 # 1. Manual: Actions > Run workflow, isi nomor video. mode=cek hanya membuat lembar frame, mode=render membuat videonya.
 # 2. Di cabang benda-sehari-hari: jalan saat rakit/render.txt berubah, isinya nomor video.
-# Hasil render ada di cabang video-sementara-<nomor>, lembar cek di cek-sementara-<nomor>. Tidak ada yang diunggah atau ditayangkan.
+# Hasil render ada di cabang video-sementara-<nomor> (simpan=cabang) atau privat di R2 (simpan=r2, lihat r2/README.md), lembar cek di cek-sementara-<nomor>. Tidak ada yang diunggah atau ditayangkan.
 on:
   push:
     branches: [benda-sehari-hari]
@@ -11,10 +11,14 @@ on:
     inputs:
       video: {description: "Nomor video, dipisah spasi (misalnya 41 42)", required: true, type: string}
       mode: {description: "cek = lembar frame, render = video utuh", type: choice, options: [cek, render], default: cek}
+      simpan: {description: "Untuk render: cabang = video terlihat publik di repo, r2 = privat di Cloudflare R2", type: choice, options: [cabang, r2], default: cabang}
       waktu: {description: "Untuk cek: detik yang dilihat, dipisah spasi", type: string, default: "0 3 8 14 20 27 34 41"}
 permissions:
   contents: write
-env: {KERJA: /tmp/kerja, NM: /tmp/kerja/node_modules}
+env:
+  KERJA: /tmp/kerja
+  NM: /tmp/kerja/node_modules
+  SIMPAN: ${{ inputs.simpan || 'cabang' }}
 jobs:
   daftar:
     runs-on: ubuntu-latest
@@ -71,7 +75,15 @@ jobs:
           fi
           N=$(echo $F | tr ',' '\n' | wc -l); test $(ls /tmp/o | wc -l) = $N
           ffmpeg -v error -framerate 60 -start_number ${F%%,*} -i /tmp/o/%05d.$X -vf "${E}scale=out_color_matrix=bt709:out_range=tv" -c:v libx264 -crf 16 -maxrate 10M -bufsize 20M -preset medium -pix_fmt yuv420p -color_primaries bt709 -color_trc bt709 -colorspace bt709 /tmp/b-${{ matrix.k }}.mp4
+      - name: Titip potongan di R2
+        if: env.SIMPAN == 'r2'
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: python3 r2/r2.py taruh-bagian ${{ github.run_id }} ${{ matrix.v }}-${{ matrix.k }} /tmp/b-${{ matrix.k }}.mp4
       - uses: actions/upload-artifact@v4
+        if: env.SIMPAN != 'r2'
         with: {name: "v${{ matrix.v }}-${{ matrix.k }}", path: "/tmp/b-*.mp4", retention-days: 3}
   gabung:
     needs: [daftar, bagian]
@@ -80,7 +92,15 @@ jobs:
     strategy: {fail-fast: false, matrix: {v: "${{ fromJson(needs.daftar.outputs.v) }}"}}
     steps:
       - uses: actions/checkout@v4
+      - name: Ambil potongan dari R2
+        if: env.SIMPAN == 'r2'
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: mkdir -p /tmp/b && python3 r2/r2.py ambil-bagian ${{ github.run_id }} ${{ matrix.v }} /tmp/b
       - uses: actions/download-artifact@v4
+        if: env.SIMPAN != 'r2'
         with: {pattern: "v${{ matrix.v }}-*", path: /tmp/b, merge-multiple: true}
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; pip install -q numpy scipy opencv-python-headless; mkdir -p /tmp/kerja
@@ -88,8 +108,35 @@ jobs:
           for k in 0 1 2 3 4 5 6 7 8 9; do echo "file /tmp/b/b-$k.mp4"; done > /tmp/d.txt
           ffmpeg -v error -f concat -safe 0 -i /tmp/d.txt -i /tmp/s.wav -map 0:v -map 1:a -c:v copy -af loudnorm=I=-15:TP=-1.5:LRA=9 -ar 48000 -c:a aac -b:a 192k -movflags +faststart -shortest /tmp/video-${{ matrix.v }}.mp4
           ffprobe -v error -show_entries format=duration,size:stream=codec_type,width,height,r_frame_rate -of compact /tmp/video-${{ matrix.v }}.mp4
+      - name: Simpan ke R2 (privat), lembar frame ke cek-sementara
+        if: env.SIMPAN == 'r2'
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          python3 r2/r2.py taruh-render ${{ matrix.v }} /tmp/video-${{ matrix.v }}.mp4 && python3 r2/r2.py buang-bagian ${{ github.run_id }} ${{ matrix.v }}
+          ffmpeg -hide_banner -i /tmp/video-${{ matrix.v }}.mp4 -af ebur128 -f null - 2>&1 | grep -E "^ +(I|Peak):" | tail -2 || true
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/video-${{ matrix.v }}.mp4)
+          ffmpeg -v error -y -i /tmp/video-${{ matrix.v }}.mp4 -vf "fps=20/$D,scale=324:-2,tile=5x4" -frames:v 1 -q:v 3 /tmp/cek-${{ matrix.v }}.jpg
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          B=cek-sementara-${{ matrix.v }}; git checkout -q --orphan $B && git rm -rqf --cached . && git clean -qfdx; cp /tmp/cek-${{ matrix.v }}.jpg .
+          git add -f *.jpg && git commit -qm "Lembar hasil render ${{ matrix.v }}" && git push -qf origin $B
       - name: Simpan ke cabang sementara (dihapus setelah diambil)
+        if: env.SIMPAN != 'r2'
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           B=video-sementara-${{ matrix.v }}; git checkout -q --orphan $B && git rm -rqf --cached . && git clean -qfdx; cp /tmp/video-${{ matrix.v }}.mp4 .
           git add -f *.mp4 && git commit -qm "Video draft ${{ matrix.v }}" && git push -qf origin $B
+  pemakaian:
+    needs: gabung
+    if: ${{ !cancelled() && inputs.simpan == 'r2' && needs.gabung.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: bash r2/catat-pakai.sh

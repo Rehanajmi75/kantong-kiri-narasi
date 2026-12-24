@@ -7,14 +7,14 @@ on:
       aksi:
         description: "cek = sambungan. arsip = salin yang belum ada. periksa = cocokkan ulang semua video"
         type: choice
-        options: [cek, arsip, periksa, titip, selesai, tiket]
+        options: [cek, arsip, periksa, titip, selesai]
         default: cek
       nama:
-        description: "titip dan tiket: diisi oleh r2.py. selesai: sha256 titipan. Lainnya: kosong"
+        description: "titip: diisi oleh r2.py. selesai: sha256 titipan. Lainnya: kosong"
         type: string
         default: ""
       kunci:
-        description: "Hanya untuk titip dan tiket: sandi sekali pakai, diisi oleh r2.py"
+        description: "Hanya untuk titip: sandi sekali pakai, diisi oleh r2.py"
         type: string
         default: ""
 
@@ -31,12 +31,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     permissions:
-      contents: write # hanya untuk menghapus branch kiriman sesudah titip
+      contents: write # untuk pemakaian.json, dan menghapus branch kiriman sesudah titip
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
-          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -49,3 +48,10 @@ jobs:
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
         run: python -u r2/r2.py "$AKSI" "$NAMA"
+      - name: Catat pemakaian
+        if: always() && inputs.aksi != 'periksa'
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: bash r2/catat-pakai.sh

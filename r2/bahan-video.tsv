@@ -1,0 +1,7 @@
+# Video yang tidak memakai penyusun animasi2d/anime/rakit (Short 34 ke atas). Dipisah tab: nama, berkas yang wajib ada, catatan.
+# Berkas "-" berarti ada bahan yang hilang, jadi videonya tidak pernah dihapus dari R2.
+# Video yang tidak ada di sini dan nomornya di bawah 34 juga dianggap tidak bisa dibuat ulang.
+s31-gerobak-gorengan	animasi2d/gorengan25.html animasi2d/gorengan25.js animasi2d/audio_gorengan.py animasi2d/waktu_gorengan.json	GitHub Actions, animasi25.yml, mode=render, isian lain bawaan (dicocokkan 24 Des 2026)
+s32-kopikeliling	animasi2d/kopi25-full.html animasi2d/kopi25-full.js animasi2d/audio_kopi_full.py animasi2d/waktu_kopi_full.json	GitHub Actions, animasi25.yml, mode=render, halaman=kopi25-full.html, suara=audio_kopi_full.py, narasi=audio/short-32-kopi-keliling.mp3 (dicocokkan 24 Des 2026)
+s26-maggot	-	Gambarnya bisa dibuat ulang dengan maggot-3d.yml, musik dan efek suaranya tidak ada di repo
+s33-pentol	-	Kodenya ada di animasi2d/anime/susun, tapi langkahnya belum pernah dibuktikan dari repo

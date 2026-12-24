@@ -3,21 +3,21 @@
 Dijalankan oleh .github/workflows/r2.yml:
 
     python r2/r2.py cek                 # sambungan, izin tulis dan baca, isi bucket, pemakaian
-    python r2/r2.py arsip               # salin video di arsip.tsv dan bahan di bahan.tsv yang belum ada
+    python r2/r2.py arsip               # salin video di arsip.tsv yang belum ada
+    python r2/r2.py pakai               # tulis pemakaian.json
     python r2/r2.py periksa             # baca ulang semua video arsip dan cocokkan sha256-nya
     python r2/r2.py titip <branch>      # buka kiriman terenkripsi dari branch tertutup-r2-..., simpan, hapus branch-nya
     python r2/r2.py selesai <sha256>    # sesudah tayang: pindahkan titipan ke video-jadi
 
 Dijalankan oleh sesi Claude, tanpa kunci R2:
 
-    python r2/r2.py kirim <berkas> <kunci tujuan>                       # kirim video rahasia lewat jalur terenkripsi
+    python r2/r2.py kirim <berkas> <kunci tujuan>                       # simpan ke R2 lewat jalur terenkripsi
     python r2/r2.py catat <nama.mp4> <commit> <jalur> <berkas lokal>    # tambah satu video final ke arsip.tsv
 
 Kuncinya dibaca dari R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY dan tidak pernah dicetak.
 Repo dan log Actions PUBLIK: skrip ini tidak mencetak link, dan untuk titipan dan isi kantong-horor hanya
 mencetak jumlah, ukuran, dan awal sha256, bukan namanya.
 """
-import glob
 import hashlib
 import hmac
 import http.client
@@ -34,7 +34,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 AKAR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(AKAR, "youtube"))
@@ -48,7 +48,7 @@ KOSONG = hashlib.sha256(b"").hexdigest()
 BAGIAN = 90 * 1024 * 1024  # GitHub menolak berkas di atas 100 MB
 BATAS_GRATIS = 10e9
 REM = 9e9  # unggahan ditolak kalau hasilnya lewat ini
-POLA_KUNCI = re.compile(r"(kantong-kiri|kantong-horor)/(video-jadi|menunggu-tayang|bahan)(/[A-Za-z0-9][A-Za-z0-9._-]*){1,4}")
+POLA_KUNCI = re.compile(r"(kantong-kiri|kantong-horor)/(video-jadi|menunggu-tayang|hasil-render|bahan)(/[A-Za-z0-9][A-Za-z0-9._-]*){1,4}")
 TIPE = {".mp4": "video/mp4", ".mp3": "audio/mpeg", ".wav": "audio/wav", ".jpg": "image/jpeg", ".png": "image/png",
         ".txt": "text/plain; charset=utf-8", ".md": "text/markdown; charset=utf-8"}
 
@@ -82,30 +82,6 @@ def endpoint():
     return f"https://{akses()[0]}.r2.cloudflarestorage.com"
 
 
-def kunci_ttd(rahasia, hari):
-    k = ("AWS4" + rahasia).encode()
-    for b in (hari, "auto", "s3", "aws4_request"):
-        k = hmac.new(k, b.encode(), hashlib.sha256).digest()
-    return k
-
-
-def link_sementara(metode, kunci, detik, kepala=None):
-    """Link bertanda tangan yang berlaku sebentar. RAHASIA: jangan pernah dicetak tanpa enkripsi."""
-    dasar = endpoint()
-    _, id_kunci, rahasia = akses()
-    waktu = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    h = {"host": urllib.parse.urlsplit(dasar).netloc, **(kepala or {})}
-    nama, lingkup = ";".join(sorted(h)), f"{waktu[:8]}/auto/s3/aws4_request"
-    jalur = f"/{BUCKET}/" + urllib.parse.quote(kunci, safe="/-_.~")
-    q = {"X-Amz-Algorithm": "AWS4-HMAC-SHA256", "X-Amz-Credential": f"{id_kunci}/{lingkup}", "X-Amz-Date": waktu,
-         "X-Amz-Expires": str(detik), "X-Amz-SignedHeaders": nama}
-    q = "&".join(f"{k}={urllib.parse.quote(v, safe='-_.~')}" for k, v in sorted(q.items()))
-    kanonik = "\n".join([metode, jalur, q, "".join(f"{k}:{h[k]}\n" for k in sorted(h)), nama, "UNSIGNED-PAYLOAD"])
-    teks = "\n".join(["AWS4-HMAC-SHA256", waktu, lingkup, hashlib.sha256(kanonik.encode()).hexdigest()])
-    ttd = hmac.new(kunci_ttd(rahasia, waktu[:8]), teks.encode(), hashlib.sha256).hexdigest()
-    return f"{dasar}{jalur}?{q}&X-Amz-Signature={ttd}"
-
-
 def tanda_tangan(metode, host, jalur, kueri, kepala, sidik, waktu):
     """AWS Signature V4 untuk satu permintaan. Kembalikan semua header yang harus dikirim."""
     _, id_kunci, rahasia = akses()
@@ -116,7 +92,10 @@ def tanda_tangan(metode, host, jalur, kueri, kepala, sidik, waktu):
     kanonik = "\n".join([metode, jalur, kueri, "".join(f"{k}:{h[k]}\n" for k in sorted(h)), nama, sidik])
     lingkup = f"{hari}/auto/s3/aws4_request"
     teks = "\n".join(["AWS4-HMAC-SHA256", waktu, lingkup, hashlib.sha256(kanonik.encode()).hexdigest()])
-    ttd = hmac.new(kunci_ttd(rahasia, hari), teks.encode(), hashlib.sha256).hexdigest()
+    k = ("AWS4" + rahasia).encode()
+    for b in (hari, "auto", "s3", "aws4_request"):
+        k = hmac.new(k, b.encode(), hashlib.sha256).digest()
+    ttd = hmac.new(k, teks.encode(), hashlib.sha256).hexdigest()
     del h["host"]  # diisi sendiri oleh urllib, dengan nilai yang sama
     h["authorization"] = f"AWS4-HMAC-SHA256 Credential={id_kunci}/{lingkup}, SignedHeaders={nama}, Signature={ttd}"
     return h
@@ -195,15 +174,16 @@ def lihat(kunci):
         raise
 
 
-def daftar(awalan=""):
-    """[(kunci, ukuran)] semua objek dengan awalan ini."""
+def daftar(awalan="", waktu=False):
+    """[(kunci, ukuran)] semua objek dengan awalan ini, atau [(kunci, ukuran, waktu diunggah)]."""
     hasil, lanjut = [], None
     while True:
         q = {"list-type": "2", "prefix": awalan, **({"continuation-token": lanjut} if lanjut else {})}
         akar = ET.fromstring(minta("GET", kueri=q)[1])
         ns = {"s": akar.tag[1:].split("}")[0]} if akar.tag.startswith("{") else {}
         p = "s:" if ns else ""
-        hasil += [(c.find(p + "Key", ns).text, int(c.find(p + "Size", ns).text)) for c in akar.findall(p + "Contents", ns)]
+        hasil += [(c.find(p + "Key", ns).text, int(c.find(p + "Size", ns).text)) +
+                  ((c.find(p + "LastModified", ns).text,) if waktu else ()) for c in akar.findall(p + "Contents", ns)]
         if (akar.findtext(p + "IsTruncated", "false", ns)) != "true":
             return hasil
         lanjut = akar.findtext(p + "NextContinuationToken", None, ns)
@@ -237,6 +217,13 @@ def simpan(berkas, kunci, sha, ganti=False):
     return True
 
 
+def salin(asal, tujuan):
+    """Salin di dalam bucket, metadatanya ikut."""
+    _, isi = minta("PUT", tujuan, kepala={"x-amz-copy-source": f"/{BUCKET}/" + urllib.parse.quote(asal, safe="/-_.~")})
+    if b"<Error>" in isi:
+        raise Gagal("R2 gagal menyalin")
+
+
 def baca_ulang(kunci, sha):
     with tempfile.TemporaryDirectory() as t:
         if minta("GET", kunci, simpan=os.path.join(t, "isi"))[1] != sha:
@@ -254,16 +241,19 @@ def kunci_titipan(kunci, sha):
 def cari_titipan(sha):
     if not re.fullmatch(r"[0-9a-f]{64}", sha or ""):
         raise Gagal("sha256 harus 64 huruf")
-    cocok = [k for u in UTAMA for k, _ in daftar(f"{u}/menunggu-tayang/") if re.search(rf"--{sha[:16]}\.\w+$", k)]
-    if len(cocok) != 1:
-        raise Gagal(f"titipan {sha[:12]} " + ("ada lebih dari satu" if cocok else "tidak ada di menunggu-tayang"))
+    cocok = [k for d in ("kantong-kiri/menunggu-tayang/", "kantong-horor/menunggu-tayang/", "kantong-kiri/hasil-render/")
+             for k, _ in daftar(d) if re.search(rf"--{sha[:16]}\.\w+$", k)]
+    if not cocok:
+        raise Gagal(f"video {sha[:12]} tidak ada di R2")
     return cocok[0]
 
 
 def cari(sha):
-    """Kunci video dengan sha256 ini: arsip yang tercatat di arsip.tsv, atau titipan."""
-    arsip_ = ["kantong-kiri/video-jadi/" + b[0] for b in baca_tsv("arsip.tsv", 5) if b[4] == sha]
-    return arsip_[0] if arsip_ and lihat(arsip_[0]) is not None else cari_titipan(sha)
+    """Kunci video dengan sha256 ini, di mana pun letaknya: arsip, titipan, atau hasil render."""
+    for b in baca_tsv("arsip.tsv", 5):
+        if b[4] == sha and lihat("kantong-kiri/video-jadi/" + b[0]) is not None:
+            return "kantong-kiri/video-jadi/" + b[0]
+    return cari_titipan(sha)
 
 
 def ambil(sha, berkas):
@@ -324,77 +314,92 @@ def cek():
     finally:
         minta("DELETE", uji)
     print("OK: bisa menulis, membaca lagi, dan menghapus berkas ujinya sendiri")
-    kelompok = {}
-    for k, n in semua:
-        g = "/".join(k.split("/")[:2]) if k.startswith(tuple(u + "/" for u in UTAMA)) and k.count("/") > 1 else (
-            k.split("/")[0] + "/" if "/" in k else "(di luar folder)")
-        a = kelompok.setdefault(g, [0, 0])
-        a[0] += not k.endswith("/")
-        a[1] += n
-    for g, (n, b) in sorted(kelompok.items()):
-        print(f"  {g:36} {n:4} berkas  {b / 1e6:9.1f} MB")
-    total = sum(n for _, n in semua)
-    print(f"Terpakai {total / 1e9:.2f} GB dari jatah gratis {BATAS_GRATIS / 1e9:.0f} GB")
+    for f, n in pemakaian().items():
+        print(f"  {f:32} {n / 1e6:9.1f} MB")
+
+
+def belum_selesai():
+    """Ukuran unggahan bertahap yang belum selesai. Ikut memakan tempat sampai R2 membuangnya sesudah 7 hari."""
+    total = 0
+    akar = ET.fromstring(minta("GET", kueri={"uploads": ""})[1])
+    ns = akar.tag.split("}")[0] + "}" if akar.tag.startswith("{") else ""
+    for u in akar.findall(ns + "Upload"):
+        q = {"uploadId": u.findtext(ns + "UploadId")}
+        b = ET.fromstring(minta("GET", u.findtext(ns + "Key"), kueri=q)[1])
+        total += sum(int(x.findtext(ns + "Size") or 0) for x in b.findall(ns + "Part"))
+    return total
+
+
+def pemakaian():
+    """{folder: byte}, tanpa nama berkas."""
+    per = {}
+    for k, n in daftar():
+        b = k.split("/")
+        f = "/".join(b[:2]) if b[0] in UTAMA and len(b) > 2 else b[0] if b[0] in UTAMA else "lainnya"
+        per[f] = per.get(f, 0) + n
+    per["unggahan-belum-selesai"] = belum_selesai()
+    return dict(sorted(per.items()))
 
 
 def cukup(tambahan):
-    pakai = sum(n for _, n in daftar())
+    pakai = sum(pemakaian().values())
     if pakai + tambahan > REM:
         raise Gagal(f"rem pemakaian: terpakai {pakai / 1e9:.2f} GB, tambahan {tambahan / 1e9:.2f} GB, "
                     f"padahal batasnya {REM / 1e9:.0f} GB")
 
 
+def pakai():
+    """Tulis r2/pemakaian.json. Dipakai pantauan harian."""
+    per = pemakaian()
+    with open(os.path.join(AKAR, "r2", "pemakaian.json"), "w", encoding="utf-8") as f:
+        json.dump({"waktu": datetime.now(timezone(timedelta(hours=7))).isoformat(timespec="seconds"),
+                   "total_byte": sum(per.values()), "per_folder": per}, f, indent=1)
+        f.write("\n")
+    print(f"Terpakai {sum(per.values()) / 1e9:.2f} GB dari jatah gratis {BATAS_GRATIS / 1e9:.0f} GB")
+
+
 def arsip():
-    baris = baca_tsv("arsip.tsv", 5)
-    ada = dict(daftar("kantong-kiri/video-jadi/"))
-    cukup(sum(int(b[3]) for b in baris if "kantong-kiri/video-jadi/" + b[0] not in ada))
-    baru, gagal = 0, []
-    for nama, ref, jalur, ukuran, sha in baris:
-        kunci = "kantong-kiri/video-jadi/" + nama
+    """Salin video di arsip.tsv yang belum ada di R2, kecuali yang memang sudah waktunya dihapus."""
+    import rapikan
+    baris = {b[4]: b for b in baca_tsv("arsip.tsv", 5)}
+    tunggu = [(nama, baris[sha], tujuan) for apa, nama, sha, _, tujuan, _ in rapikan.rencana() if apa == "belum ada"]
+    cukup(sum(int(b[3]) for _, b, _ in tunggu))
+    gagal = 0
+    for nama, (_, ref, jalur, ukuran, sha), tujuan in tunggu:
         try:
-            h = lihat(kunci) if kunci in ada else None
-            if h is not None and h.get("x-amz-meta-sha256") == sha and h["content-length"] == ukuran:
-                print(f"  sudah ada   {nama}", flush=True)
-                continue
+            if ref == "-":
+                raise Gagal("tidak ada di R2, padahal asalnya dari R2")
             with tempfile.TemporaryDirectory() as t:
                 b = os.path.join(t, "v.mp4")
                 ambil_git(ref, jalur, b)
                 if sha_berkas(b) != sha:
                     raise Gagal("yang diambil dari GitHub tidak cocok dengan arsip.tsv")
-                simpan(b, kunci, sha)
-            baru += 1
+                simpan(b, tujuan, sha)
             print(f"  disalin, dibaca ulang, cocok   {nama}  {int(ukuran) / 1e6:.1f} MB", flush=True)
         except Gagal as e:
-            gagal.append(nama)
+            gagal += 1
             print(f"  GAGAL   {nama}: {e}", flush=True)
-    print(f"Video: {baru} baru disalin, {len(baris) - baru - len(gagal)} sudah ada, {len(gagal)} gagal, dari {len(baris)}.")
-    n = m = 0
-    for pola, folder in baca_tsv("bahan.tsv", 2):
-        for b in sorted(glob.glob(os.path.join(AKAR, pola))):
-            try:
-                n += simpan(b, f"kantong-kiri/bahan/{folder}/{os.path.basename(b)}", sha_berkas(b), ganti=True)
-                m += 1
-            except Gagal as e:
-                gagal.append(b)
-                print(f"  GAGAL   {os.path.relpath(b, AKAR)}: {e}", flush=True)
-    print(f"Bahan: {m} berkas ada di R2, {n} di antaranya baru disalin.")
+    print(f"{len(tunggu) - gagal} video baru disalin, {gagal} gagal.")
     if gagal:
-        raise Gagal(f"{len(gagal)} berkas gagal, jalankan arsip lagi")
+        raise Gagal("ada yang gagal, jalankan arsip lagi")
 
 
 def periksa():
-    baris = baca_tsv("arsip.tsv", 5)
-    salah = 0
-    for nama, _, _, _, sha in baris:
+    """Unduh ulang semua video arsip yang ada di R2 dan cocokkan."""
+    import rapikan
+    salah = n = 0
+    for apa, nama, sha, asal, _, _ in rapikan.rencana():
+        if not asal or apa == "hapus render":
+            continue
+        n += 1
         try:
-            baca_ulang("kantong-kiri/video-jadi/" + nama, sha)
-            print(f"  cocok   {nama}", flush=True)
+            baca_ulang(asal, sha)
         except Gagal as e:
             salah += 1
             print(f"  SALAH   {nama}: {e}", flush=True)
     if salah:
-        raise Gagal(f"{salah} dari {len(baris)} video tidak cocok")
-    print(f"Semua {len(baris)} video cocok.")
+        raise Gagal(f"{salah} dari {n} video tidak cocok")
+    print(f"Semua {n} video cocok.")
 
 
 def sandi_isian():
@@ -407,66 +412,81 @@ def sandi_isian():
     return sandi
 
 
-def sandikan(isi, sandi, buka=False):
-    r = subprocess.run(["openssl", "enc", "-aes-256-cbc", "-pbkdf2", "-a", "-A", *(["-d"] if buka else ["-salt"]),
-                        "-pass", "env:SANDI"], input=isi, capture_output=True, env={**os.environ, "SANDI": sandi})
-    if r.returncode:
-        raise Gagal("tidak bisa dibuka, sandinya salah" if buka else "openssl gagal")
-    return r.stdout
-
-
-def tiket(permintaan):
-    """Buat link sementara untuk sesi Claude. Permintaan dan jawabannya terenkripsi, karena log ini publik."""
-    sandi = sandi_isian()
-    m = json.loads(sandikan(permintaan.encode(), sandi, buka=True))
-    if m["metode"] == "GET":
-        kunci = cari(m["sha256"]) if m.get("sha256") else m["kunci"]
-        h = lihat(kunci) if kunci.startswith(tuple(u + "/" for u in UTAMA)) else None
-        if h is None:
-            raise Gagal("yang diminta tidak ada di R2")
-        jawab = {"link": link_sementara("GET", kunci, 1800), "sha256": h.get("x-amz-meta-sha256"), "kunci": kunci}
-    elif m["metode"] == "PUT":
-        if not POLA_KUNCI.fullmatch(m["kunci"]) or not re.fullmatch(r"[0-9a-f]{64}", m["sha256"]):
-            raise Gagal("tujuan di luar susunan folder")
-        cukup(int(m["ukuran"]))
-        kepala = {"content-length": str(int(m["ukuran"])), "if-none-match": "*", "x-amz-meta-sha256": m["sha256"],
-                  "content-type": TIPE.get(os.path.splitext(m["kunci"])[1], "application/octet-stream")}
-        jawab = {"link": link_sementara("PUT", m["kunci"], 1800, kepala), "kepala": kepala}
-    else:
-        raise Gagal("permintaan tidak dikenali")
-    print("TIKET " + sandikan(json.dumps(jawab).encode(), sandi).decode())
-
-
-def titip(cabang):
-    if not re.fullmatch(r"tertutup-r2-[0-9a-f]{12}", cabang or ""):
-        raise Gagal("branch harus bernama tertutup-r2-<12 huruf>")
-    sandi = sandi_isian()
+def enkripsi_ke_branch(kepala, berkas, sandi, cabang, alamat):
+    """Push berkas terenkripsi, per 90 MB, ke branch yatim. Baris pertama isinya: kepala (JSON)."""
     with tempfile.TemporaryDirectory() as t:
-        enc, buka, video = (os.path.join(t, n) for n in ("isi.enc", "isi", "video"))
+        utuh, kerja = os.path.join(t, "utuh"), os.path.join(t, "git")
+        with open(utuh, "wb") as keluar:
+            enc = subprocess.Popen(["openssl", "enc", "-aes-256-cbc", "-pbkdf2", "-salt", "-pass", "env:SANDI"],
+                                   stdin=subprocess.PIPE, stdout=keluar, env={**os.environ, "SANDI": sandi})
+            enc.stdin.write(json.dumps(kepala).encode() + b"\n")
+            with open(berkas, "rb") as f:
+                shutil.copyfileobj(f, enc.stdin, 1 << 20)
+            enc.stdin.close()
+            if enc.wait():
+                raise Gagal("openssl gagal mengenkripsi")
+        os.mkdir(kerja)
+        with open(utuh, "rb") as f:
+            i = 0
+            while blok := f.read(BAGIAN):
+                with open(os.path.join(kerja, f"isi.enc.part-{i:03d}"), "wb") as o:
+                    o.write(blok)
+                i += 1
+        os.remove(utuh)
+        g = ["git", "-C", kerja, "-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com"]
+        for p in (["init", "-q"], ["checkout", "-q", "--orphan", cabang], ["add", "."],
+                  ["commit", "-q", "-m", "Kiriman sementara (terenkripsi)"], ["push", "-q", alamat, f"HEAD:refs/heads/{cabang}"]):
+            if subprocess.run(g + p, capture_output=True).returncode:
+                raise Gagal(f"git {p[0]} gagal")
+
+
+def buka_dari_branch(cabang, sandi, keluar):
+    """Kebalikan enkripsi_ke_branch: tulis berkasnya, kembalikan kepalanya sesudah sha256-nya cocok."""
+    with tempfile.TemporaryDirectory() as t:
+        enc, buka = os.path.join(t, "enc"), os.path.join(t, "isi")
         ambil_git(cabang, "isi.enc", enc)
-        r = subprocess.run(["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-pass", "stdin", "-in", enc, "-out", buka],
-                           input=sandi.encode(), capture_output=True)
+        r = subprocess.run(["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-pass", "env:SANDI", "-in", enc, "-out", buka],
+                           capture_output=True, env={**os.environ, "SANDI": sandi})
         if r.returncode:
-            raise Gagal("kiriman tidak bisa dibuka, kuncinya salah")
-        with open(buka, "rb") as f, open(video, "wb") as o:
+            raise Gagal("kiriman tidak bisa dibuka, sandinya salah")
+        with open(buka, "rb") as f, open(keluar, "wb") as o:
             try:
                 kepala = json.loads(f.readline(4000))
-                kunci, sha = kepala["kunci"], kepala["sha256"]
+                sha = kepala["sha256"]
             except (ValueError, KeyError, TypeError):
                 raise Gagal("isi kiriman tidak dikenali")
             shutil.copyfileobj(f, o, 1 << 20)
+    if sha_berkas(keluar) != sha:
+        raise Gagal("isi kiriman berbeda dari sha256-nya")
+    return kepala
+
+
+def nama_branch(cabang):
+    if not re.fullmatch(r"tertutup-r2-[0-9a-f]{12}", cabang or ""):
+        raise Gagal("branch harus bernama tertutup-r2-<12 huruf>")
+    return cabang
+
+
+def buang(cabang):
+    github(f"git/refs/heads/{nama_branch(cabang)}", metode="DELETE")
+    print("Branch terenkripsinya sudah dihapus.")
+
+
+def titip(cabang):
+    nama_branch(cabang)
+    with tempfile.TemporaryDirectory() as t:
+        video = os.path.join(t, "video")
+        kepala = buka_dari_branch(cabang, sandi_isian(), video)
+        kunci, sha = kepala.get("kunci") or "", kepala["sha256"]
         if not POLA_KUNCI.fullmatch(kunci):
             raise Gagal("tujuan kiriman di luar susunan folder")
-        if sha_berkas(video) != sha:
-            raise Gagal("isi kiriman berbeda dari sha256-nya")
         if "/menunggu-tayang/" in kunci:
             kunci = kunci_titipan(kunci, sha)
         cukup(os.path.getsize(video))
         baru = simpan(video, kunci, sha)
         print(f"Kiriman {sha[:12]} ({os.path.getsize(video) / 1e6:.1f} MB) " +
               ("tersimpan dan dibaca ulang, cocok" if baru else "sudah ada sebelumnya"))
-    github(f"git/refs/heads/{cabang}", metode="DELETE")
-    print("Branch terenkripsinya sudah dihapus.")
+    buang(cabang)
 
 
 def selesai(sha):
@@ -477,104 +497,102 @@ def selesai(sha):
     if ada is not None and ada.get("x-amz-meta-sha256") != sha:
         raise Gagal("di video-jadi sudah ada berkas lain dengan nama itu, titipan tidak dipindahkan")
     if ada is None:
-        _, isi = minta("PUT", tujuan, kepala={"x-amz-copy-source": f"/{BUCKET}/" + urllib.parse.quote(asal, safe="/-_.~")})
-        if b"<Error>" in isi:
-            raise Gagal("R2 gagal menyalin titipan")
+        salin(asal, tujuan)
     baca_ulang(tujuan, sha)
     minta("DELETE", asal)
     print(f"Titipan {sha[:12]} pindah ke video-jadi, isinya cocok.")
 
 
-def kirim(berkas, kunci):
-    """Enkripsi berkas, push ke branch sementara, lalu jalankan aksi titip. Kunci enkripsinya tidak ditulis di mana pun."""
-    if not POLA_KUNCI.fullmatch(kunci):
-        raise Gagal("tujuan harus seperti kantong-horor/menunggu-tayang/ep03.mp4 (lihat r2/README.md)")
-    sha, sandi = sha_berkas(berkas), secrets.token_hex(32)
-    cabang = "tertutup-r2-" + secrets.token_hex(6)
-    with tempfile.TemporaryDirectory() as t:
-        enc = subprocess.Popen(["openssl", "enc", "-aes-256-cbc", "-pbkdf2", "-salt", "-pass", "env:SANDI"],
-                               stdin=subprocess.PIPE, stdout=open(os.path.join(t, "utuh"), "wb"),
-                               env={**os.environ, "SANDI": sandi})
-        enc.stdin.write(json.dumps({"kunci": kunci, "sha256": sha}).encode() + b"\n")
-        with open(berkas, "rb") as f:
-            shutil.copyfileobj(f, enc.stdin, 1 << 20)
-        enc.stdin.close()
-        if enc.wait():
-            raise Gagal("openssl gagal mengenkripsi")
-        kerja = os.path.join(t, "git")
-        os.mkdir(kerja)
-        with open(os.path.join(t, "utuh"), "rb") as f:
-            i = 0
-            while blok := f.read(BAGIAN):
-                with open(os.path.join(kerja, f"isi.enc.part-{i:03d}"), "wb") as o:
-                    o.write(blok)
-                i += 1
-        g = ["git", "-C", kerja, "-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com"]
-        for p in (["init", "-q"], ["checkout", "-q", "--orphan", cabang], ["add", "."],
-                  ["commit", "-q", "-m", "Kiriman sementara (terenkripsi)"],
-                  ["push", "-q", f"https://github.com/{REPO}", f"HEAD:refs/heads/{cabang}"]):
-            subprocess.run(g + p, check=True)
-    isi = json.dumps({"ref": "main", "inputs": {"aksi": "titip", "nama": cabang, "kunci": sandi}})
-    subprocess.run(["gh", "api", "-X", "POST", f"repos/{REPO}/actions/workflows/r2.yml/dispatches", "--input", "-"],
-                   input=isi.encode(), check=True)
-    print(f"Terkirim: branch {cabang}, aksi titip dijalankan. Cek run terbaru r2.yml.\nsha256 {sha}")
+def gh(*a, **k):
+    r = subprocess.run(["gh", "api", *a], capture_output=True, **k)
+    if r.returncode:
+        raise Gagal("gh gagal: " + r.stderr.decode("utf-8", "replace")[:200])
+    return r.stdout
 
 
-def jalankan_aksi(aksi, nama, sandi):
-    """Jalankan r2.yml dari sesi Claude, tunggu selesai, kembalikan log-nya."""
+def jalankan_aksi(aksi, nama, sandi=""):
+    """Jalankan r2.yml dari sesi Claude dan tunggu sampai berhasil."""
     awal = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    gh = lambda *a, **k: subprocess.run(["gh", "api", *a], check=True, capture_output=True, **k).stdout
     gh("-X", "POST", f"repos/{REPO}/actions/workflows/r2.yml/dispatches", "--input", "-",
        input=json.dumps({"ref": "main", "inputs": {"aksi": aksi, "nama": nama, "kunci": sandi}}).encode())
-    for _ in range(90):
+    for _ in range(100):
         time.sleep(5)
         for r in json.loads(gh(f"repos/{REPO}/actions/workflows/r2.yml/runs?per_page=5&created=%3E%3D{awal}"))["workflow_runs"]:
-            j = json.loads(gh(f"repos/{REPO}/actions/runs/{r['id']}/jobs"))["jobs"] if r["status"] == "completed" else []
-            if j:
-                log = gh(f"repos/{REPO}/actions/jobs/{j[0]['id']}/logs").decode("utf-8", "replace")
-                if nama in log:
-                    if r["conclusion"] != "success":
-                        raise Gagal("run gagal: " + (re.findall(r"BERHENTI: (.+)", log) or [r["conclusion"]])[-1])
-                    return log
-    raise Gagal("run tidak selesai dalam 8 menit")
+            if r["status"] != "completed":
+                continue
+            j = json.loads(gh(f"repos/{REPO}/actions/runs/{r['id']}/jobs"))["jobs"]
+            log = gh(f"repos/{REPO}/actions/jobs/{j[0]['id']}/logs").decode("utf-8", "replace") if j else ""
+            if nama in log:
+                if r["conclusion"] != "success":
+                    raise Gagal("run gagal: " + (re.findall(r"BERHENTI: (.+)", log) or [r["conclusion"]])[-1])
+                return
+    raise Gagal("run belum selesai dalam 8 menit, cek r2.yml")
 
 
-def minta_tiket(**m):
-    sandi = secrets.token_hex(32)
-    log = jalankan_aksi("tiket", sandikan(json.dumps(m).encode(), sandi).decode(), sandi)
-    return json.loads(sandikan(re.search(r"TIKET (\S+)", log).group(1).encode(), sandi, buka=True))
+def kirim(berkas, kunci):
+    """Dari sesi Claude: simpan berkas ke R2 tanpa pernah terlihat di repo publik."""
+    if not POLA_KUNCI.fullmatch(kunci):
+        raise Gagal("tujuan harus seperti kantong-horor/menunggu-tayang/ep03.mp4 (lihat r2/README.md)")
+    sha, sandi, cabang = sha_berkas(berkas), secrets.token_hex(32), "tertutup-r2-" + secrets.token_hex(6)
+    enkripsi_ke_branch({"kunci": kunci, "sha256": sha}, berkas, sandi, cabang, f"https://github.com/{REPO}")
+    jalankan_aksi("titip", cabang, sandi)
+    print(f"Tersimpan di R2 dan cocok.\nsha256 {sha}")
 
 
-def unduh(apa, berkas):
-    """Dari sesi Claude: ambil video dari R2. apa = sha256 atau kunci lengkapnya."""
-    t = minta_tiket(metode="GET", **({"sha256": apa} if re.fullmatch(r"[0-9a-f]{64}", apa) else {"kunci": apa}))
-    try:
-        with urllib.request.urlopen(t["link"], timeout=300) as r, open(berkas, "wb") as f:
-            shutil.copyfileobj(r, f, 1 << 20)
-    except urllib.error.HTTPError as e:
-        raise Gagal(f"R2 menjawab HTTP {e.code}")
-    except (http.client.HTTPException, OSError) as e:
-        raise Gagal(f"R2 tidak terjangkau dari sini ({getattr(e, 'reason', type(e).__name__)})")
-    if t["sha256"] and sha_berkas(berkas) != t["sha256"]:
-        raise Gagal("isi yang terunduh berbeda")
-    print(f"Terunduh: {berkas}, {os.path.getsize(berkas) / 1e6:.1f} MB, sha256 {sha_berkas(berkas)}")
+def taruh_render(video, berkas):
+    """Dipakai video-draf.yml: simpan hasil render privat di hasil-render/."""
+    if not re.fullmatch(r"\d+", video):
+        raise Gagal("nomor video salah")
+    sha = sha_berkas(berkas)
+    cukup(os.path.getsize(berkas))
+    simpan(berkas, kunci_titipan(f"kantong-kiri/hasil-render/short-{video}.mp4", sha), sha)
+    print(f"Tersimpan di R2, dibaca ulang, cocok: short-{video}, {os.path.getsize(berkas) / 1e6:.1f} MB")
+    print(f"r2:{sha}:{os.path.getsize(berkas)}")
+
+
+def taruh_bagian(run, nama, berkas):
+    """Dipakai video-draf.yml: titip satu potongan render sampai semuanya digabung."""
+    if not re.fullmatch(r"\d+", run) or not re.fullmatch(r"\d+-\d+", nama):
+        raise Gagal("nama potongan salah")
+    cukup(os.path.getsize(berkas))
+    simpan(berkas, f"kantong-kiri/hasil-render/bagian/{run}/{nama}.mp4", sha_berkas(berkas), ganti=True)
+
+
+def ambil_bagian(run, video, folder):
+    for k, _ in daftar(f"kantong-kiri/hasil-render/bagian/{int(run)}/{int(video)}-"):
+        minta("GET", k, simpan=os.path.join(folder, f"b-{k.rsplit('-', 1)[1]}"))
+
+
+def buang_bagian(run, video):
+    for k, _ in daftar(f"kantong-kiri/hasil-render/bagian/{int(run)}/{int(video)}-"):
+        minta("DELETE", k)
 
 
 def catat(nama, commit, jalur, berkas):
-    """Tambah satu baris arsip.tsv. jalur = berkas mp4 di commit itu, tanpa .part-000."""
-    if not re.fullmatch(r"(panjang/)?[a-z0-9][a-z0-9-]*\.mp4", nama) or not re.fullmatch(r"[0-9a-f]{40}", commit):
-        raise Gagal("nama harus seperti s46-topik.mp4, dan commit harus 40 huruf")
+    """Tambah satu baris arsip.tsv. jalur = berkas mp4 di commit itu, tanpa .part-000.
+
+    Untuk hasil render yang sudah ada di R2: catat <nama.mp4> r2 <sha256> <ukuran byte>.
+    """
+    if not re.fullmatch(r"(panjang/)?[a-z0-9][a-z0-9-]*\.mp4", nama) or not re.fullmatch(r"r2|[0-9a-f]{40}", commit):
+        raise Gagal("nama harus seperti s46-topik.mp4, dan commit harus 40 huruf atau r2")
     if nama in [b[0] for b in baca_tsv("arsip.tsv", 5)]:
         raise Gagal(f"{nama} sudah ada di arsip.tsv")
-    sha = sha_berkas(berkas)
+    if commit == "r2":
+        if not re.fullmatch(r"[0-9a-f]{64}", jalur) or not berkas.isdigit():
+            raise Gagal("sha256 atau ukurannya salah")
+        baris = [nama, "-", "-", berkas, jalur]
+    else:
+        baris = [nama, commit, jalur, str(os.path.getsize(berkas)), sha_berkas(berkas)]
+    sha = baris[4]
     with open(os.path.join(AKAR, "r2", "arsip.tsv"), "a", encoding="utf-8") as f:
-        f.write("\t".join([nama, commit, jalur, str(os.path.getsize(berkas)), sha]) + "\n")
-    print(f"{nama} tercatat. Push, lalu jalankan r2.yml aksi=arsip.\nsha256 {sha}")
+        f.write("\t".join(baris) + "\n")
+    print(f"{nama} tercatat di r2/arsip.tsv, sha256 {sha}. Push ke main.")
 
 
 def main():
-    aksi = {"cek": cek, "arsip": arsip, "periksa": periksa, "titip": titip, "selesai": selesai, "kirim": kirim, "catat": catat, "tiket": tiket,
-            "unduh": unduh}
+    aksi = {"cek": cek, "arsip": arsip, "periksa": periksa, "titip": titip, "selesai": selesai, "kirim": kirim, "catat": catat, "buang": buang, "pakai": pakai,
+            "ambil": ambil, "taruh-render": taruh_render, "taruh-bagian": taruh_bagian, "ambil-bagian": ambil_bagian,
+            "buang-bagian": buang_bagian}
     arg = [a for a in sys.argv[1:] if a]
     if not arg or arg[0] not in aksi:
         berhenti("aksi: " + ", ".join(aksi))

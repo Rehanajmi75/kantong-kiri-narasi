@@ -13,6 +13,9 @@ Langkahnya:
     Perintah itu baru boleh dijalankan sesudah Raihan bilang ya untuk batch ini dengan judul tiap video
     disebut. Skrip ini tidak pernah mengunggah ke YouTube.
 
+Video privat: isi VIDEO_MP4 dengan "r2:<sha256>:<byte>", persis seperti yang dicetak video-draf.yml dengan simpan=r2.
+Branch-nya lalu tidak berisi video. Judul, deskripsi, dan jadwalnya tetap terlihat di branch itu.
+
 Video panjang: tambah --bukan-shorts. Berkas di atas 90 MB dipotong jadi NAMA.mp4.part-000 dst
 (batas berkas GitHub 100 MB); jalankan.sh menyambungnya lagi di runner. --thumbnail NAMA GAMBAR
 menaruh thumbnail.jpg di folder item; unggah-youtube.py memasangnya sesudah video terunggah.
@@ -60,17 +63,24 @@ def main():
                 sys.exit(f"BERHENTI: nama folder {nama} hanya boleh huruf kecil, angka dan tanda minus")
             tujuan = os.path.join(kerja, "unggah", nama)
             os.makedirs(tujuan)
-            shutil.copy2(video, tujuan)
+            m = re.fullmatch(r"r2:([0-9a-f]{64}):(\d+)", video)
+            if m:  # video privat di R2: branch hanya berisi sha256-nya, runner yang mengambil videonya
+                with open(os.path.join(tujuan, nama + ".mp4.r2"), "w") as f:
+                    f.write(m.group(1) + "\n")
+            elif not os.path.isfile(video):
+                sys.exit(f"BERHENTI: {video} tidak ada")
+            else:
+                shutil.copy2(video, tujuan)
             with open(paket, encoding="utf-8") as f:
                 isi = [b for b in f.read().splitlines() if not re.match(r"^\s*Jadwal\s*:", b, re.I)]
             isi.append(f"Jadwal: {jadwal}")
             with open(os.path.join(tujuan, "info.md"), "w", encoding="utf-8") as f:
                 f.write("\n".join(isi) + "\n")
-            print(f"== cek {nama}")
-            cek = subprocess.run([sys.executable, os.path.join(ALAT, "unggah-youtube.py"), tujuan,
+            print(f"== cek {nama}" + (" (videonya di R2, jadi dicek di Actions dengan aksi=coba)" if m else ""))
+            cek = m or subprocess.run([sys.executable, os.path.join(ALAT, "unggah-youtube.py"), tujuan,
                                   "--coba", "--jadwal"] + (["--bukan-shorts"] if a.bukan_shorts else []),
                                  stdout=subprocess.DEVNULL)
-            if cek.returncode:
+            if not m and cek.returncode:
                 sys.exit(f"BERHENTI: cek {nama} gagal (alasan di atas); batch tidak dikirim")
             for tn, gambar in a.thumbnail:
                 if tn == nama:
@@ -78,7 +88,7 @@ def main():
                         sys.exit(f"BERHENTI: thumbnail {gambar} lebih dari 2 MB")
                     shutil.copy2(gambar, os.path.join(tujuan, "thumbnail" + os.path.splitext(gambar)[1].lower()))
             mp4 = os.path.join(tujuan, os.path.basename(video))
-            if os.path.getsize(mp4) > BATAS_GITHUB:  # GitHub menolak berkas > 100 MB; jalankan.sh menyambungnya lagi
+            if not m and os.path.getsize(mp4) > BATAS_GITHUB:  # GitHub menolak berkas > 100 MB; jalankan.sh menyambungnya lagi
                 with open(mp4, "rb") as f:
                     k = 0
                     while True:
@@ -114,6 +124,9 @@ def main():
         print("\n(Video panjang dipotong per 90 MB di branch; URL raw di bawah hanya berlaku untuk video yang tidak dipotong.)")
     print("\nURL raw tiap video (untuk vidiq_video_upload Instagram, sebelum unggah YouTube menghapus branch):")
     for (nama, video, _, _), fol in zip(a.item, folders):
+        if video.startswith("r2:"):
+            print(f"  {nama}: tidak ada, videonya privat di R2")
+            continue
         print(f"  {nama}: https://raw.githubusercontent.com/{REPO}/{sha}/{fol}/{os.path.basename(video)}")
     print("\nSESUDAH Raihan bilang ya untuk batch ini (judul tiap video disebut), jalankan:")
     print(json.dumps({"aksi": "jadwal", "cabang": cabang, "folder": folder_str, "hapus_cabang": True}))

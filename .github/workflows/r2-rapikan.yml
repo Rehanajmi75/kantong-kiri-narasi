@@ -1,0 +1,45 @@
+name: R2 rapikan (aturan 7 hari dan pemakaian)
+
+# Menyalin bahan, memindahkan, dan menghapus video di R2 menurut catatan tayang di repo. Aturannya di r2/rapikan.py.
+# Jadwal GitHub bisa terlambat atau terlewat, jadi ikut jalan sesudah workflow YouTube, TikTok, dan render.
+on:
+  schedule:
+    - cron: "10 0,1,2 * * *" # 07.10, 08.10, 09.10 WIB
+  workflow_run:
+    workflows: ["YouTube Kantong Kiri (unggah, jadwal, cek status)", "TikTok kantongceritaid (lewat Buffer)", "Video 2.5D (anime dan Pak Kantong)"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      terapkan:
+        description: "Kosong = hanya menampilkan daftar"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: r2-rapikan
+  cancel-in-progress: false
+
+jobs:
+  rapikan:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Rapikan
+        env:
+          MODE: ${{ (github.event_name != 'workflow_dispatch' || inputs.terapkan) && 'terapkan' || '' }}
+        run: python -u r2/rapikan.py $MODE
+      - name: Catat pemakaian
+        if: always()
+        run: bash r2/catat-pakai.sh

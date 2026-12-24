@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       aksi:
-        description: "coba = cek metadata saja (tanpa kunci, tanpa persetujuan)"
+        description: "coba = cek metadata saja (tanpa kunci YouTube, tanpa persetujuan)"
         type: choice
         options: [coba, privat, jadwal, publik, daftar, jadikan-publik, jadikan-privat, thumbnail, tambah-deskripsi]
         default: coba
@@ -76,6 +76,10 @@ jobs:
         with:
           python-version: "3.12"
       - name: Cek metadata (tidak mengunggah)
+        env: # hanya untuk mengambil video privat dari R2, bukan kunci YouTube
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
         run: bash alat/youtube/jalankan.sh
 
   tulis:
@@ -101,6 +105,9 @@ jobs:
         env:
           YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
           YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
         run: bash alat/youtube/jalankan.sh
       - name: Simpan catatan status ke main
         if: always()

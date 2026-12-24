@@ -1,6 +1,4 @@
-# Bahan yang disalin dari main ke kantong-kiri/bahan/<folder>/ di R2: pola berkas, folder. Dipisah tab.
-audio/*.mp3	suara
-audio-final/*.mp3	suara
+# Bahan bersama yang disalin dari main ke kantong-kiri/bahan/<folder>/ di R2: pola berkas, folder. Dipisah tab.
+# Bahan tiap video disalin sendiri oleh rapikan.py ke kantong-kiri/bahan/<video>/.
 animasi2d/anime/latar/*.png	latar
-panduan/gambar/*.jpg	karakter
-tiktok/sampul/*.jpg	sampul
+panduan/gambar/*.jpg	karakter-dan-gaya
