@@ -42,3 +42,4 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-23 15:24 | unggah-jadwal | Gaji Guru Honorer Ternyata Segini, 1 dari 5 di Bawah Rp500 Ribu #shorts | 6YK0Qt36qBE | https://youtube.com/shorts/6YK0Qt36qBE | private | 2026-12-26 18:00 | processed |
 | 2026-12-23 17:00 | unggah-jadwal | Untung Starling Kopi Keliling Sehari, Modal Rp3 Juta #shorts | uhpmSr_yhus | https://youtube.com/shorts/uhpmSr_yhus | private | 2026-12-27 18:00 | processed |
 | 2026-12-24 11:29 | unggah-jadwal | Jualan Pentol Modal Rp3,5 Juta, Benar Laku 300 Cup Sehari? #shorts | IQcMz6nIbeU | https://youtube.com/shorts/IQcMz6nIbeU | private | 2026-12-28 12:00 | processed |
+| 2026-12-24 14:09 | unggah-jadwal | Penghasilan Tukang Jahit Keliling: Rp50 Ribu Sehari, Kadang Nol #shorts | Zjed67f2qtY | https://youtube.com/shorts/Zjed67f2qtY | private | 2026-12-28 18:00 | processed |
