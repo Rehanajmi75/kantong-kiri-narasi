@@ -80,7 +80,7 @@ a.kk-jdl{text-underline-offset:3px}
 .kk .kk-nihil{color:var(--color-fg-muted);font-size:14px;padding:18px 4px;text-align:center}
 .kk-lagi{appearance:none;font:inherit;font-size:14px;min-height:44px;border:1px solid var(--color-border-line);border-radius:calc(var(--cds-radius) - 2px);background:none;color:var(--color-fg);cursor:pointer}
 @container kk (max-width:1040px){
-.kk-seg{display:flex}.kk-plat{flex:1}
+.kk-seg{display:flex}.kk-plat{flex:1;padding:6px 8px}
 .kk-lompat{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-bottom:12px}
 .kk-ke{appearance:none;font:inherit;font-size:12px;line-height:1.3;border:1px solid var(--color-border-line);border-radius:calc(var(--cds-radius) - 2px);background:var(--color-panel);color:var(--color-fg-muted);min-height:52px;padding:6px 2px;cursor:pointer}
 .kk-ke b{display:block;font-size:18px;color:var(--color-fg)}
@@ -103,12 +103,13 @@ a.kk-jdl{text-underline-offset:3px}
 <div class="kk-panel" id="jadwal" role="tabpanel" aria-labelledby="tab-jadwal">
 <section>
   <p class="kk-lead">Berikutnya tayang: <b data-draw="berikut" data-source="jadwal">—</b>.</p>
-  <p class="kk-sub" style="margin-top:8px">YouTube dibaca <span data-draw="baca-YouTube" data-source="jadwal">—</span>, TikTok <span data-draw="baca-TikTok" data-source="jadwal">—</span>. Instagram diunggah manual, jadi tidak ada di sini.</p>
+  <p class="kk-sub" style="margin-top:8px">YouTube dibaca <span data-draw="baca-YouTube" data-source="jadwal">—</span>, TikTok <span data-draw="baca-TikTok" data-source="jadwal">—</span>, Instagram <span data-draw="baca-Instagram" data-source="jadwal">—</span>.</p>
 </section>
 <section id="papan">
   <div class="kk-seg" role="group" aria-label="Platform">
     <button class="kk-plat" type="button" id="plat-youtube" data-plat="YouTube" aria-pressed="true">YouTube</button>
     <button class="kk-plat" type="button" id="plat-tiktok" data-plat="TikTok" aria-pressed="false">TikTok</button>
+    <button class="kk-plat" type="button" id="plat-instagram" data-plat="Instagram" aria-pressed="false">Instagram</button>
   </div>
   <div class="kk-lompat" role="group" aria-label="Lompat ke kolom">
     <button class="kk-ke" type="button" data-ke="draft"><b data-draw="n" data-source="hitung" data-field="youtube" data-where="status=Draft">—</b><span>Draft</span></button>
@@ -257,9 +258,9 @@ dash.calc('kelompok', {inputs: ['video'], title: 'Perbandingan per kelompok', de
   return out;
 }});
 
-dash.calc('hitung', {inputs: ['jadwal'], title: 'Jumlah post per status', description: 'Satu video di dua platform dihitung dua post.', fn: (jadwal) => ['Draft', 'Produksi', 'Siap', 'Terjadwal', 'Published'].map((status) => {
+dash.calc('hitung', {inputs: ['jadwal'], title: 'Jumlah post per status', description: 'Satu video di tiga platform dihitung tiga post.', fn: (jadwal) => ['Draft', 'Produksi', 'Siap', 'Terjadwal', 'Published'].map((status) => {
   const a = jadwal.filter((j) => j.status === status);
-  return {status, jumlah: a.length, youtube: a.filter((j) => j.platform === 'YouTube').length, tiktok: a.filter((j) => j.platform === 'TikTok').length};
+  return {status, jumlah: a.length, youtube: a.filter((j) => j.platform === 'YouTube').length, tiktok: a.filter((j) => j.platform === 'TikTok').length, instagram: a.filter((j) => j.platform === 'Instagram').length};
 })});
 
 const nf = new Intl.NumberFormat('id-ID', {maximumFractionDigits: 1});
@@ -294,11 +295,11 @@ dash.draw('hari', (el) => {
 
 const epoch = (s) => Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10), +s.slice(11, 13) - 7, +s.slice(14, 16));
 const hariWib = (n = 0) => new Date(Date.now() + 7 * 36e5 + n * 864e5).toISOString().slice(0, 10);
-for (const p of ['YouTube', 'TikTok']) dash.draw('baca-' + p, (el) => { const d = dash.data('jadwal'), r = d.status === 'ok' && d.data.find((x) => x.platform === p); el.textContent = r ? tgl(r.dibaca) + ' jam ' + jamT(r.dibaca) + ' WIB' : '—'; });
+for (const p of ['YouTube', 'TikTok', 'Instagram']) dash.draw('baca-' + p, (el) => { const d = dash.data('jadwal'), r = d.status === 'ok' && d.data.find((x) => x.platform === p); el.textContent = r ? tgl(r.dibaca) + ' jam ' + jamT(r.dibaca) + ' WIB' : '—'; });
 dash.draw('berikut', (el) => {
   const d = dash.data('jadwal'); if (d.status !== 'ok') { el.textContent = '—'; return; }
   const a = d.data.filter((j) => j.status === 'Terjadwal' && epoch(j.waktu) > Date.now()).sort((x, y) => epoch(x.waktu) - epoch(y.waktu)), n = a[0];
-  el.textContent = n ? n.video + ', ' + (n.waktu.slice(0, 10) === hariWib() ? 'hari ini' : tgl(n.waktu)) + ' jam ' + jamT(n.waktu) + ' di ' + a.filter((j) => j.waktu === n.waktu && j.video === n.video).map((j) => j.platform).join(' dan ') : 'belum ada yang terjadwal';
+  el.textContent = n ? n.video + ', ' + (n.waktu.slice(0, 10) === hariWib() ? 'hari ini' : tgl(n.waktu)) + ' jam ' + jamT(n.waktu) + ' di ' + a.filter((j) => j.waktu === n.waktu && j.video === n.video).map((j) => j.platform).join(', ').replace(/, ([^,]*)$/, ' dan $1') : 'belum ada yang terjadwal';
 });
 let plat = 'YouTube', semua = false;
 const TAMPIL = 5;

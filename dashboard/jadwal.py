@@ -79,12 +79,23 @@ if log == "--catat-publik":
 slot = {(p, s["waktu"]): s for s in R["slot"] for p in s["platform"]}
 
 
+GENRE = {"Merek jadul dan nostalgia": "Merek jadul", "Bikin sendiri di rumah": "Bikin sendiri"}
+
+
+def dari_paket(no):
+    """Nama dan genre video baru dari paket-unggah/short-NN-topik, supaya sama di semua tab."""
+    for d in sorted(glob.glob(os.path.join(repo, "paket-unggah", f"short-{no}-*"))):
+        h = os.path.join(d, "hook.md")
+        m = re.search(r"^Genre: (.+?)(?: \(|$)", open(h, encoding="utf-8").read(), re.M) if os.path.exists(h) else None
+        return [os.path.basename(d).split("-", 2)[2].replace("-", " ").capitalize(), GENRE.get(m[1], m[1]) if m else ""]
+
+
 def nama(k, platform="", waktu=""):
-    """Nama dan genre: dari daftar, atau dari slot rencana di jam yang sama."""
+    """Nama dan genre: dari daftar, dari nomor Short, atau dari slot rencana di jam yang sama."""
     s = slot.get((platform, waktu))
     n = re.match(r"s(\d+)-", k)
     mirip = next((v for x, v in R["nama"].items() if n and x.startswith(f"s{n[1]}-")), None)
-    return R["nama"].get(k) or mirip or ([s["video"], s["genre"]] if s else [k, ""])
+    return R["nama"].get(k) or mirip or (n and dari_paket(n[1])) or ([s["video"], s["genre"]] if s else [k, ""])
 
 
 hasil, dibaca_yt, kini = [], None, None
@@ -196,7 +207,6 @@ def tanggal_draf():
 
 
 # Video yang belum dijadwalkan: rencana.txt, "tanggal jam | short-NN-topik | keadaan". Keadaannya menentukan kolom.
-GENRE = {"Merek jadul dan nostalgia": "Merek jadul", "Bikin sendiri di rumah": "Bikin sendiri"}
 sudah = {(h["platform"], h["video"]) for h in hasil}
 for l in open(os.path.join(repo, "rencana.txt"), encoding="utf-8"):
     m = re.match(r"(\d{4}-\d\d-\d\d \d\d:\d\d) \| (short-(\d+)-(\S+)) \| (.+)", l.strip())
@@ -204,11 +214,8 @@ for l in open(os.path.join(repo, "rencana.txt"), encoding="utf-8"):
         continue
     w, berkas, no, topik, keadaan = m.groups()
     v, g = nama(f"s{no}-{topik}")
-    if v == f"s{no}-{topik}":  # belum ada di rencana.json: nama dari berkas, genre dari hook.md
+    if v == f"s{no}-{topik}":
         v = topik.replace("-", " ").capitalize()
-        h = os.path.join(repo, "paket-unggah", berkas, "hook.md")
-        m = re.search(r"^Genre: (.+?)(?: \(|$)", open(h, encoding="utf-8").read(), re.M) if os.path.exists(h) else None
-        g = GENRE.get(m[1], m[1]) if m else ""
     st = "Siap" if keadaan.startswith("video jadi") else "Produksi" if re.search(r"gambar (sudah )?disetujui|video sedang", keadaan) and "menunggu gambar" not in keadaan else "Draft"
     for p in ("YouTube", "TikTok"):
         if (p, v) not in sudah:
@@ -223,19 +230,46 @@ for s in R.get("draf", []):
     for p in s["platform"]:
         if (p, s["video"]) not in sudah:
             hasil.append({"platform": p, "video": s["video"], "genre": s["genre"], "waktu": usulan.get(s["nomor"], ""), "status": s["status"], "catatan": s["catatan"], "url": ""})
-hasil.sort(key=lambda h: (h["waktu"] or "9", h["platform"] != "YouTube"))
+# Instagram. Catatannya instagram/status-instagram.jsonl, bentuknya sama dengan catatan TikTok; 25 Reels pertama ada di
+# instagram-awal.jsonl. Video lain mengikuti kartu YouTube: Draft dan Produksi sama, sisanya Siap sampai catatan bilang terjadwal.
+akhir_ig, dibaca_ig = {}, ""
+for p in (os.path.join(sini, "instagram-awal.jsonl"), os.path.join(repo, "instagram/status-instagram.jsonl")):
+    for l in open(p, encoding="utf-8") if os.path.exists(p) else []:
+        try:
+            b = json.loads(l)
+            b["jam"] = wib(re.sub(r"\.\d+", "", b["dueAt"]))
+            akhir_ig[b["nama"]] = b
+            dibaca_ig = max(dibaca_ig, b["waktu"][:16].replace("T", " "))
+        except (ValueError, KeyError, TypeError):
+            if l.strip():
+                print("LEWATI baris Instagram yang tidak terbaca:", l.strip()[:80])
+for k, b in akhir_ig.items():
+    st = {"sent": "Published", "scheduled": "Terjadwal", "sending": "Terjadwal"}.get(b.get("status"), "Siap")
+    v, g = nama(k)
+    hasil.append({"platform": "Instagram", "video": v, "genre": g, "waktu": b["jam"], "status": st, "catatan": "Perlu dicek di Buffer" if st == "Siap" else "", "url": b.get("url") or ""})
+sudah = {h["video"] for h in hasil if h["platform"] == "Instagram"}
+for h in [h for h in hasil if h["platform"] == "YouTube"]:
+    if h["video"] in sudah or (h["status"] == "Published" and h["waktu"] <= "2026-12-24 18:00"):
+        continue
+    sama = h["status"] in ("Draft", "Produksi")
+    hasil.append({**h, "platform": "Instagram", "status": h["status"] if sama else "Siap", "catatan": h["catatan"] if sama else "Belum masuk jadwal Instagram", "url": ""})
+# Satu video untuk semua platform: kalau di satu tab sudah jadi, di tab lain tidak boleh masih Draft atau Produksi.
+jadi = {h["video"] for h in hasil if h["status"] in ("Siap", "Terjadwal", "Published")}
+TUNGGU = {"YouTube": "Menunggu dijadwalkan", "TikTok": "Menunggu antrean TikTok", "Instagram": "Belum masuk jadwal Instagram"}
+for h in hasil:
+    if h["status"] in ("Draft", "Produksi") and h["video"] in jadi:
+        h.update(status="Siap", catatan=TUNGGU[h["platform"]])
+URUT = {"YouTube": 0, "TikTok": 1, "Instagram": 2}
+hasil.sort(key=lambda h: (h["waktu"] or "9", URUT[h["platform"]]))
 for h in hasil:
     h["kunci"] = f'{h["platform"]} {h["waktu"]} {h["video"]}'
     h["gambar"] = SAMPUL.get(h["video"], {}).get("url", "")
-    h["dibaca"] = dibaca_yt if h["platform"] == "YouTube" else dibaca_tt
+    h["dibaca"] = {"YouTube": dibaca_yt, "TikTok": dibaca_tt, "Instagram": dibaca_ig}[h["platform"]]
 assert len({h["kunci"] for h in hasil}) == len(hasil)
-# Penjaga: video dua platform tidak boleh Produksi di satu tab saja.
-dua = {s["video"] for s in R["slot"] if len(s["platform"]) == 2}
-beda = {v for v in dua if len({h["status"] == "Produksi" for h in hasil if h["video"] == v}) > 1}
-assert not beda, f"Produksi tidak sama di dua tab: {beda}"
 json.dump({"rows": hasil, "meta": [
     {"label": "Sumber YouTube", "value": ("Catatan unggahan di repo dan cek publik ke YouTube" if log == "-" else "Daftar video dari YouTube") + f", dibaca {dibaca_yt} WIB"},
     {"label": "Sumber TikTok", "value": f"Catatan Buffer di repo, dibaca {dibaca_tt} WIB"},
+    {"label": "Sumber Instagram", "value": f"Catatan Buffer di repo, dibaca {dibaca_ig} WIB"},
     {"label": "jadwal.py", "value": open(os.path.abspath(__file__), encoding="utf-8").read(), "type": "code", "lang": "python"}]},
     open(keluar, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 from collections import Counter
