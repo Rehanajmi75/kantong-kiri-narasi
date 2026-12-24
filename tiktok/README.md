@@ -25,6 +25,7 @@ GitHub > **Actions > TikTok kantongceritaid (lewat Buffer) > Run workflow**, pil
 | `uji-unggah` | `nama` | Mengunggah file ke Buffer tanpa membuat post. Buffer menghapusnya sendiri setelah 7 hari |
 | `jadwal` | `nama`, `jadwal`, `kode` | **Menjadwalkan post publik.** Ditolak kalau kode tidak cocok, sudah pernah dikirim, atau antrean penuh |
 | `ganti` | `nama`, `kode` | Mengganti video dan sampul post yang **masih terjadwal**. Caption dan jam tetap. Perlu ya dari Raihan. Terbukti jalan 24 Des 2026 |
+| `geser` | `nama`, `jadwal`, `kode` | Memindahkan jam tayang post yang **masih terjadwal**, satu jam untuk semua nama. Jalankan tanpa kode dulu untuk mengecek dan mendapat kodenya |
 | `status` | - | Membaca hasil tayang dan link TikTok dari Buffer, memperbarui catatan, dan membaca ulang label AI serta sampul post terjadwal |
 
 `nama` boleh berisi beberapa nama dipisah spasi. Semua dicek dulu, lalu dikirim dengan satu kode. `jadwal` boleh
