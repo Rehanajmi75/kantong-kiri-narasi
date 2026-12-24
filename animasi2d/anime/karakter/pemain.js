@@ -1,5 +1,5 @@
 // ===== Pemain: orang rekaan, bukan tiruan orang sungguhan =====
-const HITAM={rambut:'#27201f',rambutT:'#544540',garisR:'#130d0d'};
+var HITAM={rambut:'#27201f',rambutT:'#544540',garisR:'#130d0d'};
 Object.assign(TG,{
 damar:{...HITAM,nama:'Damar',umur:'24 th',peran:'barista, ojol',gayaRambut:'gondrong',kulit:'#c78c5e',kulitB:'#9c6340',garisK:'#5b2f20',iris:'#4a2a1b',sandal:'#4b3a30',
   wajah:{panjang:1.1,wPipi:.92,wRahang:.95,wDagu:.96,wPelipis:.95,mata:{w:11.6,h:9.2,miring:.6,datar:.95,bawah:.62,iris:8.2,sayu:1,bulu:4,y:8},alis:{t:6.2,busur:1.6,l:1.15,y:7},hidung:{tipe:'mancung',w:.95},mulut:{w:12},jenggotTipis:1,lalat:[24,33]},
@@ -10,6 +10,9 @@ jaya:{nama:'Pak Jaya',umur:'48 th',peran:'pedagang, juragan warung',gayaRambut:'
 karso:{nama:'Mbah Karso',umur:'72 th',peran:'kakek, petani, pensiunan',gayaRambut:'peci',rambut:'#e9e4da',rambutT:'#c2bab0',rambutB:'#c2bab0',alis:'#d8d2c6',bulu:'#ece7dc',buluB:'#c6beb2',buluG:'#7d756c',kulit:'#b27a52',kulitB:'#87573a',garisK:'#4a281b',iris:'#5a4030',irisT:'#9a7a5c',sandal:'#4b3a30',
   wajah:{panjang:1.06,wPelipis:.95,wPipi:.86,wRahang:.84,wDagu:.88,mata:{w:10.2,h:7,miring:-2,iris:6.8,sayu:1,kantung:1,bulu:3.2},alis:{t:6.6,busur:3,l:1.2,miring:-3,lebat:1,y:9},hidung:{tipe:'mancung',w:1.3},mulut:{w:11,y:47},kumis:['tipis',1.05,1.15],jenggot:1,kerut:1,telinga:1.22,rona:.14},
   badanT:{bahu:39,dada:40,pinggang:38,pinggul:42,lengan:.8,kaki:.82,leher:12.5,tinggi:.92,kepala:1,bungkuk:13},baju:'#f0ead8',bajuB:'#c9bfa8',garisB:'#6a5e4c',kerah:'kemeja',saku:1,panjang:1,rok:1,celana:'#5f7f6a',celanaB:'#43604e',garisL:'#22362a',motifRok:['kotak','#d9c98a',34]},
+upi:{nama:'Upi',umur:'25 th',peran:'pemuda kota, kreator, pegawai rintisan',gayaRambut:'kota',rambut:'#33241f',rambutT:'#7a5847',garisR:'#160e0b',kulit:'#dca67a',kulitB:'#b37a53',garisK:'#66361f',iris:'#4a2a1b',sandal:'#4b3a30',
+  wajah:{panjang:1.03,wAtas:1.0,wPelipis:.98,wPipi:.97,wRahang:.98,wDagu:.84,mata:{w:12.4,h:11.8,miring:1.2,datar:1,iris:9.2,bulu:4.4,jarak:1.04,y:9},alis:{t:6.4,busur:1.6,l:1.08,miring:-.8,y:7.5},hidung:{tipe:'kecil',w:1.25,y:1},mulut:{w:14,y:45},rona:.24},
+  badanT:{bahu:49,dada:48,pinggang:43,pinggul:45,lengan:1.0,kaki:.92,leher:15.5,tinggi:1.0,kepala:1},baju:'#e9a93c',bajuB:'#bd7d26',garisB:'#5e3a12',kerah:'hoodie',kerahF:'#fff6e0',headphone:'#d9534a',panjang:1,celana:'#3f4f6e',celanaB:'#2c3950',garisL:'#161e2e',sepatu:'#f4f0e6',solF:'#c8553d'},
 ratna:{nama:'Bu Ratna',umur:'41 th',peran:'ibu rumah tangga, penjual kue',gayaRambut:'kerudung',rambut:'#3a2a24',rambutT:'#5a4438',kain:'#5f8fa8',kainB:'#44708a',garisN:'#213c4c',bros:'#f0c84a',kulit:'#dda77a',kulitB:'#b57c54',garisK:'#6a3a26',iris:'#5a3422',irisT:'#b0784a',sandal:'#4b3a30',
   wajah:{panjang:.93,wPipi:1.13,wRahang:1.2,wDagu:1.16,mata:{w:11.8,h:11.2,miring:0,iris:9.2,lentik:1,bulu:4,jarak:1.04},alis:{t:4.4,busur:3.6,l:1.1,miring:-1.4,y:7.5},hidung:{tipe:'bulat',w:.85},mulut:{w:12,tebal:2.8,warna:'#c4604e',y:45},tembem:1,rona:.4},
   badanT:{bahu:46,dada:54,dadaP:1,pinggang:52,pinggul:62,perut:8,lengan:1.14,kaki:1.16,leher:16,tinggi:.93,kepala:1.02},baju:'#e59a86',bajuB:'#bd6d60',garisB:'#6a2e28',panjang:1,tunik:78,motif_:['bunga','#fbe3cf',44],rok:'lebar',celana:'#7a5470',celanaB:'#5a3a54',garisL:'#331c30'},
@@ -37,4 +40,10 @@ dodo:{nama:'Dodo',umur:'9 th',peran:'anak SD',gayaRambut:'cepak',rambut:'#40332e
 nia:{nama:'Nia',umur:'11 th',peran:'anak SD, kakak',gayaRambut:'kepang',rambut:'#3a2620',rambutT:'#7a5644',garisR:'#1c100c',pita:'#e2574c',kulit:'#d39a69',kulitB:'#a97049',garisK:'#5e3320',iris:'#4a2616',irisT:'#a0623a',ronaF:'226,96,76',
   wajah:{anak:1,panjang:1.0,wAtas:1.04,wPipi:1.04,wRahang:.86,wDagu:.7,mata:{w:11.4,h:12.6,miring:.4,iris:9,bulu:4,jarak:1.08,y:9},alis:{t:3.4,busur:2.6,l:.85,miring:-1,y:6},hidung:{tipe:'kecil',w:.9},mulut:{w:9.5,y:39},bintik:1,rona:.42},
   badanT:{bahu:35,dada:36,pinggang:33,pinggul:39,lengan:.78,kaki:.76,leher:11.5,tinggi:.72,kepala:1.32},baju:'#f2c14a',bajuB:'#c8922c',garisB:'#6a4418',motif_:['titik','#fff2c8',26],rok:0,celanaPendek:1,celana:'#4f7fae',celanaB:'#385f88',garisL:'#1c3450',kaus:'#f4f0e6',sepatu:'#d9574c'}});
-const PEMAIN=['damar','jaya','karso','ratna','mira','elsa','rio','hendra','sum','wati','dodo','nia'];
+var PEMAIN=['damar','upi','jaya','karso','ratna','mira','elsa','rio','hendra','sum','wati','dodo','nia'];
+// Ekspresi dan pose siap pakai. Upi: selalu penasaran pada hal baru dan cara kerjanya.
+// psg(c,'upi',X,Z,1.1,{t,yaw:.6,blink:kedip(t),...EKSPRESI.penasaran}); boleh dipakai karakter lain juga
+var EKSPRESI={
+  penasaran:{lebar:.9,alisNaik:-.9,brow:.3,smile:.45,look:[.55,.45],tilt:.09,nod:.5,lean:26,maju:8,binar:.6},
+  paham:{lebar:1,brow:.9,smile:1.25,talk:.55,look:[0,-.1],tilt:-.05,nod:-.5,binar:1,sendiR:[[92,-372],[104,-468]],depanR:1,poseR:'tunjuk',cerminR:-1},
+  mikir:{alisNaik:.8,smile:.1,look:[-.5,-.6],tilt:-.07,lebar:.2}};

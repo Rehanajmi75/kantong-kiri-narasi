@@ -1,8 +1,9 @@
-# Karakter anime Kantong Kiri (STATUS: menunggu Raihan suka wajahnya, jangan dipakai di video dulu)
+# Karakter anime Kantong Kiri 
+STATUS: 12 karakter DISETUJUI Raihan 24 Des 14.25 ("Yg lain sudah oke"), boleh dipakai di video baru. **Upi menunggu dia suka gambarnya.**
 Berlaku hanya untuk video yang belum dibuat. Video jadi dan Pak Kantong tidak berubah.
 
 ## Memuat
-Tambahkan `karakter.js` lalu `pemain.js` SETELAH `gambar.js` dan `alat.js` di daftar file (lihat `lembar.js`), dan folder `karakter` ke daftar folder. File mesin lain tidak diubah; tokoh lama tetap jalan.
+Kode ada di branch `karakter-anime` (turunan `draft-akhir-tahun`): `git merge origin/karakter-anime`. `rakit/lapis.js` di branch itu sudah memuat `karakter.js` dan `pemain.js` sesudah `alat.js`, sebelum `wajah.js`, jadi `v<nomor>.js` langsung bisa memakai semua nama di bawah. Tokoh lama dan video 34, 36 sampai 40 tetap termuat (`node uji_muat.js`).
 
 ## Memanggil
 `psg(c,'jaya',X,Z,1.1,{t,yaw,talk,blink:kedip(t),smile,sendiR:[siku,tangan],...})`, pose sama seperti tokoh lama.
@@ -11,9 +12,18 @@ Tambahkan `karakter.js` lalu `pemain.js` SETELAH `gambar.js` dan `alat.js` di da
 - Ganti baju, wajah tetap: `ganti('jaya','jaya_batik',{baju:'#..',bajuB:'#..',garisB:'#..'})`.
 - Satu wajah hanya untuk satu orang per adegan: panggil `cekWajah(['jaya','mira','dodo'])`; error kalau dobel.
 
+- Duduk: `duduk:1,hip:[-6,-164]`. Tinggi kursi sama untuk semua orang, kaki anak menggantung sendiri.
+- Lengan: siku sekitar 100 sampai 135 dari bahu (bahu di y -467), jadi siku berdiri di y -350 sampai -375. Kalau siku lebih rendah, lengannya kepanjangan.
+- Jalan: contoh `lewat()` di `klip_isi.js`.
+- Ekspresi jadi: `...EKSPRESI.penasaran`, `.mikir`, `.paham` ("Oh, gitu kerjanya!"). Angka lepas: `lebar` (mata melebar), `alisNaik` (satu alis, tanda = sisi), `binar`.
+
+## Sifat Upi (kata Raihan, 24 Des)
+"pemuda kota berumur 25 tahun", "sangat penasaran akan suatu hal baru dan bagaimana suatu hal bekerja". Jadi dia yang bertanya, mendekat dan membungkuk melihat benda, mata lebar, satu alis naik, lalu "Oh, gitu kerjanya!" saat paham.
+
 | nama | orang | cocok jadi |
 |---|---|---|
 | damar | 24 th, gondrong, tahi lalat, jenggot tipis | barista, ojol |
+| upi | 25 th, rambut mengembang ke samping, sisi tipis, hoodie, headphone | pemuda kota yang penasaran |
 | jaya | 48 th, botak, kumis tebal, perut buncit | pedagang, juragan warung |
 | karso | 72 th, peci, jenggot putih, bungkuk | kakek, petani, pensiunan |
 | ratna | 41 th, kerudung, wajah bulat | ibu rumah tangga, penjual kue |
@@ -27,4 +37,4 @@ Tambahkan `karakter.js` lalu `pemain.js` SETELAH `gambar.js` dan `alat.js` di da
 | nia | 11 th, kepang dua, bintik pipi | anak SD, kakak |
 
 Semuanya orang rekaan. Jangan beri label suku.
-Cek gambar: `node lembar.js hasil.jpg resmi|ekspresi|pose|siluet`; adegan uji: `node adegan.js kel.png` lalu `python3 gabung.py latar.png kel.png hasil.jpg`.
+Cek gambar: `node lembar.js hasil.jpg resmi|upi|ekspresi|pose|siluet`; adegan uji: `node adegan.js kel.png` lalu `python3 gabung.py latar.png kel.png hasil.jpg`.
