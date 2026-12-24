@@ -232,7 +232,7 @@ Sudah tayang di Instagram: 25 Reels. Link-nya di [catatan](instagram/status-inst
 
 ## Yang harus dilanjutkan
 
-- **Short 44 dan 45** sudah diizinkan tayang (24 Des) untuk YouTube dan TikTok, tapi unggahannya ke YouTube tertahan batas unggah harian channel (`uploadLimitExceeded`). Jalankan lagi **25 Desember sesudah 15.30 WIB**: `youtube.yml` aksi=jadwal, cabang `video-yt-20261224-0936`, folder `unggah/s44-mesin-atm unggah/s45-kulkas`, hapus_cabang=false. Jamnya sudah tertulis di dalam folder itu. Kalau keduanya sudah ada di tabel YouTube di atas, langkah ini selesai: hapus catatan ini dan dua barisnya di `rencana.txt`.
+- **Short 44 dan 45** sudah diizinkan tayang (24 Des) untuk YouTube dan TikTok, tapi unggahannya ke YouTube tertahan batas unggah harian channel (`uploadLimitExceeded`). Jalankan lagi **25 Desember sesudah 15.30 WIB**: `youtube.yml` aksi=jadwal, cabang `video-yt-r2-atm-kulkas`, folder `unggah/s44-mesin-atm unggah/s45-kulkas`. Videonya diambil dari R2 dan sudah dicek sama dengan yang disetujui. Jamnya sudah tertulis di dalam folder itu. Kalau keduanya sudah ada di tabel YouTube di atas, langkah ini selesai: hapus catatan ini dan dua barisnya di `rencana.txt`.
 - Post TikTok Short 41 sampai 45 sudah ditulis di `tiktok/post/` dan sudah diizinkan. Videonya diambil dari R2, jadi TikTok tidak lagi memakai cabang `video-yt-20261224-0936`; cabang itu tinggal menunggu unggahan YouTube Short 44 dan 45.
 
 ## Cara kerja
