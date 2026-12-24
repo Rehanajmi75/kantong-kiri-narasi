@@ -68,7 +68,7 @@
 .kk-sel{height:14px;border-radius:2px;background:color-mix(in srgb,var(--color-fg) 8%,var(--color-panel));position:relative}
 .kk-sel i{position:absolute;inset:0;border-radius:2px}
 .kk-jamt{grid-column:span 6}
-.kk-legend .kk-tangga{display:inline-grid;grid-template-columns:repeat(5,16px);gap:3px}.kk-legend .kk-tangga .kk-sel{display:block;width:16px}
+.kk-legend .kk-tangga{display:inline-grid;grid-template-columns:repeat(5,16px);gap:3px;flex:none;width:92px}.kk-legend .kk-tangga .kk-sel{display:block;width:16px}
 .kk-r2{margin-top:12px;max-width:420px;min-height:52px;font-size:14px;line-height:1.4}
 .kk-r2 p{margin:0}
 .kk-r2i{height:6px;border-radius:3px;margin:6px 0 4px;background:color-mix(in srgb,var(--color-fg) 12%,var(--color-bg));overflow:hidden}
@@ -303,7 +303,9 @@ dash.draw('r', (el) => { const k = (el.dataset.where || '').split('=')[1], d = d
 dash.draw('bacaan', (el) => {
   const d = dash.data('video'); if (d.status !== 'ok' || !d.data.length) { el.textContent = '—'; return; }
   const w = (s) => tgl(s) + ' jam ' + jamT(s) + ' WIB', a = d.data.map((v) => v.dibaca).sort(), baru = a.at(-1), lama = d.data.filter((v) => v.dibaca < baru).length, k = d.data.map((v) => v.komentar_dibaca).filter(Boolean).sort().at(-1);
-  el.replaceChildren('Dibaca otomatis tiap hari, terakhir ' + w(baru) + '.' + (lama ? ' ' + lama + ' video lama memakai bacaan ' + w(a[lama - 1]) + ', karena angkanya sudah hampir berhenti.' : '') + (k && k < baru ? ' Komentar dibaca ' + w(k) + '.' : ''));
+  const t1 = lama ? a[lama - 1] : '', bag = [[lama ? lama + ' video lama' : '', t1], [k && k < baru ? 'komentar' : '', k]].filter((x) => x[0]);
+  const ket = bag.length === 2 && bag[0][1] === bag[1][1] ? bag[0][0] + ' dan komentar dibaca ' + w(t1) + '.' : bag.map((x) => x[0] + ' dibaca ' + w(x[1])).join(', ') + (bag.length ? '.' : '');
+  el.replaceChildren('Views dan like dibaca otomatis tiap hari, terakhir ' + w(baru) + '.' + (ket ? ' ' + ket[0].toUpperCase() + ket.slice(1) : ''));
   if (Date.now() - epoch(baru) > 36 * 36e5) el.append(mk('span', 'kk-lewat', ' Sudah lebih dari sehari belum diperbarui.'));
 });
 const ANALISA = '2026-12-25 02:41';
