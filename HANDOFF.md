@@ -56,7 +56,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Kam 24 Des 2026 16.20 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Kam 24 Des 2026 16.43 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -77,6 +77,9 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Rab 30 Des 18.00 | Kaleng Khong Guan: Kenapa Ayahnya Nggak Ada? | `JOOn26is0jA` |
 | Kam 31 Des 12.00 | Ternak Lele di Ember 80 Liter, Atasnya Panen Kangkung | `dbc9-CgxLQw` |
 | Kam 31 Des 18.00 | Jualan Jagung Tahun Baru: 1 Ton Habis Sehari, Untungnya? | `y6vQn1w7MjM` |
+| Sab 2 Jan 12.00 | Kenapa Pipa WC Sengaja Dibengkokin? Ini Rahasianya | `BeGLEfROkJ8` |
+| Sel 5 Jan 18.00 | Kenapa Tiang Rumah Panggung Nggak Ditanam? | `sO3-0ojLjEM` |
+| Jum 8 Jan 12.00 | Helm Bekas Jatuh Masih Mulus, Kok Harus Diganti? | `mQiI-R3dYho` |
 
 ### TikTok, sudah masuk Buffer (10 dari 10 tempat)
 
