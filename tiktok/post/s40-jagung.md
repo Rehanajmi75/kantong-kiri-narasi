@@ -1,4 +1,5 @@
-Sumber: 75d39b3da381a893eb2efa7d0739b8169114839e unggah/s40-jagung
+Sumber: r2 4e469faed3101ccb44b98ed1371a3b41e63f7e6a38cb08ec946bf99d56891e12
+YouTube: unggah/s40-jagung
 Jadwal: 2026-12-31 18:00
 Sampul: gambar
 Caption:

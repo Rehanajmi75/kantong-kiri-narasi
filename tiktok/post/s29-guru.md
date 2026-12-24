@@ -1,4 +1,5 @@
-Sumber: b55591259a2f29a0ae3492ded85e088af348e53a unggah/s29-guru
+Sumber: r2 d2f7feacbffac490abf1d0f8ec9f8b8340f03bd5edfb789ddf04ef36722505b9
+YouTube: unggah/s29-guru
 Jadwal: 2026-12-26 18:00
 Sampul: gambar
 Caption:

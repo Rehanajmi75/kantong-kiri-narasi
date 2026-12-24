@@ -1,4 +1,5 @@
-Sumber: dd0e08034a04a830cdd4d3d33c3a17cc9d5522b5 unggah/s19-gorengan
+Sumber: r2 f2a2a7f87cacd6de05fd537131f6e948c5cca40ba432a30854efc0931957369a
+YouTube: unggah/s19-gorengan
 Jadwal: 2027-01-05 21:00
 Caption:
 Satu gerobak gorengan, omzetnya bisa Rp2 juta sehari.

@@ -1,4 +1,4 @@
-Sumber: 2a6b7b492965a00b75d09313bbd20a3f1e756b94 unggah/s45-kulkas
+Sumber: r2 71d0887e5556987059df93c9bed5fffce8f8c9b2dd65d745100b07a18bf78c35
 Jadwal: 2027-01-15 12:00
 Sampul: gambar
 Caption:

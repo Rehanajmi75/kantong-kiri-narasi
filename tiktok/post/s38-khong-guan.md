@@ -1,4 +1,5 @@
-Sumber: 60be9b1824a654ce5a3382a2be13f536c5c4001b unggah/s38-khong-guan
+Sumber: r2 57280962eaa3269cbf2541a56d65333c67c3bcaac88a5affa665f30d02af11bd
+YouTube: unggah/s38-khong-guan
 Jadwal: 2026-12-30 18:00
 Sampul: gambar
 Caption:

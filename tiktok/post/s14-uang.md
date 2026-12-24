@@ -1,4 +1,5 @@
-Sumber: 1e14a8115f8d02493c2c5dcabaa70f39abcd4f4d unggah/s14-uang
+Sumber: r2 5dbc615f3d197a8c2853bed8aab91a5174fd47b57be41d0b16591019c3dd3963
+YouTube: unggah/s14-uang
 Jadwal: 2026-12-28 21:00
 Sampul: gambar
 Caption:

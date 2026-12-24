@@ -65,19 +65,17 @@ jadi begitu id-nya masuk `main`, siapa pun bisa menonton videonya sebelum tayang
 
 ## Video yang belum boleh terlihat
 
-Repo ini publik, jadi video horor tidak ditaruh di sini sebelum tayang. Cara yang dipakai sekarang: titip di R2
-dengan `r2/r2.py kirim`, lalu `Sumber: r2 <sha256>`. Salinannya tidak punya batas 7 hari.
-
-Cara lama lewat Buffer, masih jalan dan dipakai h01:
+Repo ini publik, jadi video, judul, dan caption horor tidak ditaruh di sini sebelum tayang. Contohnya `post/h02.md`:
 
 1. Tempel sampul di 0,1 detik pertama video di komputer sendiri (fungsi `tempel_sampul`).
-2. Tulis `post/<nama>.md` dengan `Sumber: buffer <sha256 video itu>` dan `Sampul: 0.05`.
-3. Enkripsi videonya (`openssl enc -aes-256-cbc -pbkdf2`) jadi `<nama>.enc` dan push ke branch `tertutup-<nama>`.
-4. Jalankan `unggah-tertutup` dengan kuncinya, lalu hapus branch itu. Buffer sekarang memegang salinannya.
-5. Lanjut seperti biasa: `coba`, izin Raihan, lalu `antrean.txt`. Salinan yang belum terjadwal hanya bertahan 7 hari,
-   jadi alat menolaknya sesudah 6 hari dan langkah 3 dan 4 perlu diulang.
+2. Titip video dan captionnya (`.txt`) di R2 dengan `r2/r2.py kirim`, nama berkasnya netral seperti `h02`. Keduanya
+   terkunci selama lewat GitHub, dan branch-nya dihapus sendiri.
+3. Tulis `post/h02.md` dengan `Sumber: r2 <sha256 video>`, `Sampul: 0.05`, dan di bawah `Caption:` hanya
+   `r2 <sha256 caption>`. Captionnya tidak pernah dicetak di log.
+4. Lanjut seperti biasa: `coba`, izin Raihan, lalu `antrean.txt`. Salinan di R2 tidak punya batas hari.
 
-Kuncinya jangan ditulis di repo, catatan, atau log.
+Sandi sekali pakainya jangan ditulis di repo, catatan, atau log. Cara lama lewat Buffer (`Sumber: buffer`,
+`unggah-tertutup`) masih jalan, tapi salinannya hanya bertahan 7 hari.
 
 Kamis 21.00 khusus horor (keputusan Raihan, 23 Des 2026), jadi video lama Kantong Kiri melewati hari Kamis.
 

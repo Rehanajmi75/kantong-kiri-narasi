@@ -1,4 +1,5 @@
-Sumber: bfd19f94d09e30514b06e95d5cacf6318eefc485 unggah/s15b-kompos-3d
+Sumber: r2 cc425da8ab25a83c640077b600a8527ec077b4b226ead68addc874ce9f422e31
+YouTube: unggah/s15b-kompos-3d
 Jadwal: 2026-12-30 21:00
 Sampul: gambar
 Caption:

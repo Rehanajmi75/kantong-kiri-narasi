@@ -1,4 +1,5 @@
-Sumber: b55591259a2f29a0ae3492ded85e088af348e53a unggah/s27-gunting
+Sumber: r2 f9bd90c93d637436a32c1836b6edf27ed59ebdb557404bde20ba2865086324a5
+YouTube: unggah/s27-gunting
 Jadwal: 2026-12-25 18:00
 Sampul: gambar
 Caption:

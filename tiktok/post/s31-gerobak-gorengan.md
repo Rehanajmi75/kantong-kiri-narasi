@@ -1,4 +1,5 @@
-Sumber: 423aa8e981e4b430a2c0005fc9a8b0460b39d02e unggah/s31-gerobak-gorengan
+Sumber: r2 f2924c293eacbce4017d391ec155dc4e6f9227926cd233b881ec9226fca1d4fe
+YouTube: unggah/s31-gerobak-gorengan
 Jadwal: 2027-01-09 21:00
 Caption:
 Rahasia gerobak gorengan biar laris sampai malam.

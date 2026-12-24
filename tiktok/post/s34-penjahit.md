@@ -1,4 +1,5 @@
-Sumber: c92bac8502c772438f215031393d953184d798da unggah/s34-penjahit
+Sumber: r2 cfc1fc22dbd0eb6a5f85af0e477120a772afe9e07d25bea255556863690ed38f
+YouTube: unggah/s34-penjahit
 Jadwal: 2026-12-28 18:00
 Sampul: gambar
 Caption:

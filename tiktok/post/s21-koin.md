@@ -1,4 +1,5 @@
-Sumber: 9ddc97304581e603b2b747f00d042827d76bb70a unggah/s21-koin
+Sumber: r2 088164f0ee6e3f58d57cb6bb2a6f5d9118d1849be7d93e0706195a794f0c2fd2
+YouTube: unggah/s21-koin
 Jadwal: 2027-01-08 21:00
 Caption:
 Koin Rp1.000 kelapa sawit sudah tidak berlaku, tapi uangnya belum hangus!

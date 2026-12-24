@@ -1,4 +1,5 @@
-Sumber: 772235bf0de190d633a88cb9a9a7e20d8e395570 unggah/s25-kipas
+Sumber: r2 d47b58f7e7efb6894579cd4c736a47e0039a90ff11f36daf9a26837fcc4fe2f4
+YouTube: unggah/s25-kipas
 Jadwal: 2026-12-27 12:00
 Sampul: gambar
 Caption:

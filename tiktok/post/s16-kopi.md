@@ -1,4 +1,5 @@
-Sumber: 384f75eb57cf8090fa6ffd748a06f1bfceca0d14 unggah/s16-kopi
+Sumber: r2 fe63240958446d3d27ff6308aa49e049f8782f4fdd91761b646689eb3a4f5ba2
+YouTube: unggah/s16-kopi
 Jadwal: 2027-01-04 21:00
 Caption:
 Kopi susu Rp25 ribu tiap hari kerja, setahun jadi Rp6,6 juta.

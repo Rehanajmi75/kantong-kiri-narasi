@@ -23,7 +23,8 @@
     Sampul: 0.1                     opsional, detik untuk gambar sampul, atau
     Sampul: gambar                  tiktok/sampul/<nama>.jpg ditempel di 0,1 detik pertama video dan dipakai sebagai sampul
     Caption:
-    teks caption, boleh beberapa baris, sampai akhir berkas
+    teks caption, boleh beberapa baris, sampai akhir berkas; atau satu baris "r2 <sha256>" kalau captionnya belum boleh
+    terlihat di repo (teksnya titipan di R2, dan tidak pernah dicetak di log)
 
 Beberapa nama boleh dipisah spasi (satu batch, satu kode). Jamnya lalu diambil dari baris Jadwal: tiap berkas.
 Kode dicetak oleh "coba". Kode berubah kalau video, caption, akun, atau jamnya berubah, jadi "jadwal" hanya
@@ -214,6 +215,11 @@ def baca_post(nama):
     with open(berkas, encoding="utf-8") as f:
         kepala, ada, caption = f.read().partition("\nCaption:")
     caption = caption.strip()
+    rahasia = re.fullmatch(r"r2\s+([0-9a-f]{64})", caption)
+    if rahasia:
+        with tempfile.TemporaryDirectory() as t:
+            with open(r2.ambil(rahasia.group(1), os.path.join(t, "caption.txt")), encoding="utf-8") as f:
+                caption = f.read().strip()
     sumber = re.search(r"^Sumber:\s*([0-9a-f]{40})\s+([\w./-]+?)/?\s*$", kepala, re.M)
     jadwal = re.search(r"^Jadwal:\s*(.+?)\s*$", kepala, re.M)
     sampul = re.search(r"^Sampul:\s*([\d.]+)\s*$", kepala, re.M)
@@ -243,7 +249,7 @@ def baca_post(nama):
     if kena:
         raise yt.Gagal("tagar terlarang: " + ", ".join(kena))
     luar = drive or buffer or titipan
-    return {"nama": nama, "commit": "drive" if drive else "buffer" if buffer else "r2" if titipan else sumber.group(1),
+    return {"nama": nama, "rahasia": bool(rahasia), "commit": "drive" if drive else "buffer" if buffer else "r2" if titipan else sumber.group(1),
             "folder": luar.group(1) if luar else sumber.group(2), "caption": caption,
             "youtube": folder_yt.group(1) if folder_yt else None,
             "jadwal": jadwal.group(1) if jadwal else None,
@@ -347,7 +353,8 @@ def siapkan(nama, jadwal, tujuan):
     print(f"YouTube    : tayang {yt.ke_lokal(yt_jam) + ' WIB' if yt_jam else 'tidak ada di catatan unggahan'}")
     print(f"Akun       : TikTok @{AKUN}, PUBLIK, label AI menyala")
     print(f"Tayang     : {jadwal or '-'} WIB ({post['dueAt'] or 'belum diisi'})")
-    print("Caption    :\n" + "\n".join("  " + b for b in post["caption"].splitlines()))
+    print("Caption    : tersimpan di R2, tidak dicetak" if post["rahasia"] else
+          "Caption    :\n" + "\n".join("  " + b for b in post["caption"].splitlines()))
     print(f"Kode       : {post['kode'] or '- (isi jadwal untuk mendapat kode)'}")
     return post
 
@@ -454,8 +461,9 @@ def cek_akun():
     org, c, batas = cari_akun(cetak=True)
     antre = [p for p in post_di_buffer(org, c["id"]) if p["status"] not in ("sent", "error", "draft")]
     print(f"OK: @{AKUN} tersambung. Post terjadwal {len(antre)} dari maksimal {batas}.")
+    nama = {i: b["nama"] for i, b in keadaan_terakhir().items()}
     for p in sorted(antre, key=lambda p: p["dueAt"] or ""):
-        print(f"  {yt.ke_lokal(p['dueAt'])} WIB  {p['status']}  {p['text'][:60]!r}")
+        print(f"  {yt.ke_lokal(p['dueAt'])} WIB  {p['status']}  {nama.get(p['id'], 'tidak tercatat di repo')}")
 
 
 def siapkan_semua(nama, jadwal, tujuan):

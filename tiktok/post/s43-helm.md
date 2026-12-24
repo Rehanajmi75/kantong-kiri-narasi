@@ -1,4 +1,5 @@
-Sumber: 2a6b7b492965a00b75d09313bbd20a3f1e756b94 unggah/s43-helm
+Sumber: r2 928ce0db14f7edd6b15bd68d15f8633b98f5bd8f9ee7ad38b35db7f02866ec71
+YouTube: unggah/s43-helm
 Jadwal: 2027-01-08 12:00
 Sampul: gambar
 Caption:

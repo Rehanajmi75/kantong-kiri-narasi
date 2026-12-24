@@ -1,4 +1,5 @@
-Sumber: 7f4334ddd6314928870d4f33409734d728dbec4f unggah/s18-warmindo
+Sumber: r2 dd0b3628d9de3e857de261cca913e89d3ecf3b079903d154ec2ff0f6a8d53219
+YouTube: unggah/s18-warmindo
 Jadwal: 2026-12-25 21:00
 Sampul: gambar
 Caption:
