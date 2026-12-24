@@ -1,0 +1,53 @@
+name: Suara kalimat perbaikan (sampel)
+# Hanya di cabang sampel. Membuat beberapa versi satu bagian narasi dengan suara yang sama, hasil ke cabang sementara.
+on:
+  push:
+    branches: [anime-lukis-sampel]
+    paths: [".github/workflows/suara-perbaikan.yml"]
+permissions:
+  contents: write
+jobs:
+  suara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix: {n: [1, 2, 3, 4]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.15.0 torchaudio==2.11.1
+          pip install -q voxcpm==2.0.3 soundfile faster-whisper
+      - env: {N: "${{ matrix.n }}"}
+        run: |
+          mkdir -p /tmp/hasil; python - <<'P'
+          import os, json, subprocess, numpy as np, soundfile as sf, torch
+          from voxcpm import VoxCPM
+          T = "Tapi menurut pemiliknya, setelah dua bulan ada mitra yang laku minimal seratus cup. Kalau itu per hari, uang masuknya lima ratus ribu, sepertiga dari proyeksi."
+          n = int(os.environ["N"]); torch.manual_seed(n * 101)
+          m = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False)
+          for k in range(3):
+              x = m.generate(text=T, reference_wav_path="voice/ref-re-v1.wav"); sf.write("/tmp/x.wav", x, m.tts_model.sample_rate)
+              subprocess.run(f"ffmpeg -v error -y -i /tmp/x.wav -af atempo=0.87 -ar 44100 -b:a 160k /tmp/hasil/p{n}{k}.mp3", shell=True, check=True)
+          del m
+          from faster_whisper import WhisperModel
+          w = WhisperModel("large-v3", device="cpu", compute_type="int8")
+          for k in range(3):
+              r = np.frombuffer(subprocess.run(f"ffmpeg -v error -i /tmp/hasil/p{n}{k}.mp3 -ac 1 -ar 16000 -f f32le -", shell=True, capture_output=True).stdout, np.float32)
+              s, _ = w.transcribe(r, language="id", word_timestamps=True, beam_size=5)
+              q = [[a.word.strip(), round(a.start, 2), round(a.end, 2), round(a.probability, 2)] for z in s for a in z.words]
+              json.dump(q, open(f"/tmp/hasil/p{n}{k}.json", "w")); print("HASIL", n, k, " ".join(a[0] for a in q))
+          P
+      - name: Simpan ke cabang sementara
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin gambar-sementara && git checkout -qf -B gambar-sementara FETCH_HEAD
+            mkdir -p gambar/pentol-suara && cp /tmp/hasil/* gambar/pentol-suara/
+            git add gambar/pentol-suara && git commit -qm "Suara perbaikan pentol ${{ matrix.n }}" && git push origin gambar-sementara && break
+            sleep $((RANDOM % 10 + 5))
+          done
