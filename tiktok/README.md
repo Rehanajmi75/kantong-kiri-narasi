@@ -28,7 +28,7 @@ GitHub > **Actions > TikTok kantongceritaid (lewat Buffer) > Run workflow**, pil
 | `jadwal` | `nama`, `jadwal`, `kode` | **Menjadwalkan post publik.** Ditolak kalau kode tidak cocok, sudah pernah dikirim, atau antrean penuh |
 | `ganti` | `nama`, `kode` | Mengganti video dan sampul post yang **masih terjadwal**. Caption dan jam tetap. Perlu ya dari Raihan. Terbukti jalan 24 Des 2026 |
 | `geser` | `nama`, `jadwal`, `kode` | Memindahkan jam tayang post yang **masih terjadwal**, satu jam untuk semua nama. Jalankan tanpa kode dulu untuk mengecek dan mendapat kodenya |
-| `antrean` | - | **Menjadwalkan post publik** dari `antrean.txt` selama ada tempat kosong, jam tayang terdekat dulu. Jalan sendiri tiap 12.17, 18.17, dan 21.17 WIB |
+| `antrean` | - | **Menjadwalkan post publik** dari `antrean.txt` selama ada tempat kosong, jam tayang terdekat dulu. Post yang baru tayang dan link-nya juga dicatat. Jalan sendiri sekitar 12.17, 18.17, dan 21.17 WIB, diulang 30 menit kemudian; GitHub bisa terlambat |
 | `status` | - | Membaca hasil tayang dan link TikTok dari Buffer, memperbarui catatan, dan membaca ulang label AI serta sampul post terjadwal |
 
 `nama` boleh berisi beberapa nama dipisah spasi. Semua dicek dulu, lalu dikirim dengan satu kode. `jadwal` boleh

@@ -4,7 +4,9 @@ name: TikTok kantongceritaid (lewat Buffer)
 # Keduanya butuh kode dari "coba", jadi yang terkirim persis yang sudah disetujui Raihan.
 on:
   schedule:
-    - cron: "17 5,11,14 * * *"  # 12.17, 18.17, 21.17 WIB: aksi antrean, sesudah jam tayang harian
+    # Aksi antrean sesudah jam tayang harian: 12.17, 18.17, 21.17 WIB, lalu diulang 12.47, 18.47, 21.47.
+    # Jadwal GitHub bisa terlambat atau terlewat; mengulang aman karena post yang sudah dikirim dilewati.
+    - cron: "17,47 5,11,14 * * *"
   workflow_dispatch:
     inputs:
       aksi:

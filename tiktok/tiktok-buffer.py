@@ -489,7 +489,7 @@ def jadwalkan(nama, jadwal, kode):
 
 
 def antrean():
-    """Isi tempat kosong di Buffer dengan post dari antrean.txt, jam tayang terdekat dulu.
+    """Catat post yang baru tayang, lalu isi tempat kosong di Buffer dari antrean.txt, jam tayang terdekat dulu.
 
     Tiap baris: <nama> <kode dari coba>. Kode mengikat baris itu ke video, sampul, caption, dan jam yang disetujui,
     jadi post yang berubah sesudah disetujui ditolak. Post yang sudah pernah dikirim dilewati, juga yang gagal tayang.
@@ -500,12 +500,14 @@ def antrean():
     if any(len(b) != 2 for b in baris) or len({b[0] for b in baris}) != len(baris):
         raise yt.Gagal("antrean.txt: tiap baris harus berisi satu nama dan satu kode, tanpa nama dobel")
     pernah = {b["nama"] for b in keadaan_terakhir().values()}
+    org, c, batas = cari_akun()
+    di_buffer = post_di_buffer(org, c["id"])
+    perbarui_catatan({p["id"]: p for p in di_buffer}, lambda b, beda: beda)  # yang baru tayang langsung tercatat
     tunggu = sorted((baca_post(n)["jadwal"] or "", n, k) for n, k in baris if n not in pernah)
     if not tunggu:
         print("Antrean kosong, semua post sudah dikirim ke Buffer.")
         return
-    org, c, batas = cari_akun()
-    kosong = batas - sum(p["status"] not in ("sent", "error", "draft") for p in post_di_buffer(org, c["id"]))
+    kosong = batas - sum(p["status"] not in ("sent", "error", "draft") for p in di_buffer)
     print(f"Menunggu {len(tunggu)} post, tempat kosong di Buffer {kosong}.")
     gagal = []
     for jam, n, k in tunggu:
@@ -695,21 +697,26 @@ def rincian(org, channel):
                 print(f"   gambar sampul di Buffer tidak terbaca: {type(e).__name__}")
 
 
-def status():
-    lama = keadaan_terakhir()
-    if not lama:
-        print("Belum ada post TikTok yang tercatat.")
-        return
-    org, c, _ = cari_akun()
-    kini = {p["id"]: p for p in post_di_buffer(org, c["id"])}
-    for i, b in lama.items():
+def perbarui_catatan(kini, cetak=lambda b, baru: True):
+    """Cocokkan catatan dengan Buffer. kini = {id: post di Buffer}. Hanya perubahan yang ditulis."""
+    for i, b in keadaan_terakhir().items():
         p = kini.get(i)
         baru = {"status": p["status"], "url": p["externalLink"], "dueAt": p["dueAt"],
                 "galat": (p["error"] or {}).get("message")} if p else {"status": "tidak ada di Buffer"}
-        if any(b.get(k) != v for k, v in baru.items()):
+        beda = any(b.get(k) != v for k, v in baru.items())
+        if beda:
             catat(**{**{k: v for k, v in b.items() if k not in ("waktu", "run")}, **baru, "aksi": "status"})
-        print(f"{b['nama']}: {baru['status']}, {yt.ke_lokal(b.get('dueAt'))} WIB, "
-              f"{baru.get('url') or '-'} {baru.get('galat') or ''}")
+        if cetak(b, beda):
+            print(f"{b['nama']}: {baru['status']}, {yt.ke_lokal(b.get('dueAt'))} WIB, "
+                  f"{baru.get('url') or '-'} {baru.get('galat') or ''}")
+
+
+def status():
+    if not keadaan_terakhir():
+        print("Belum ada post TikTok yang tercatat.")
+        return
+    org, c, _ = cari_akun()
+    perbarui_catatan({p["id"]: p for p in post_di_buffer(org, c["id"])})
     try:
         rincian(org, c["id"])
     except Exception as e:
