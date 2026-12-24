@@ -40,8 +40,10 @@ if "--coba" in sys.argv:
     sys.exit()
 
 lama = [json.loads(l) for l in open(F, encoding="utf-8") if l.strip()] if os.path.exists(F) else []
-if lama and kini - datetime.fromisoformat(max(b["waktu"] for b in lama)) < JEDA:
-    sys.exit("Bacaan terakhir masih baru, tidak dicatat lagi")
+otomatis = [b["waktu"] for b in lama if b["sumber"] == "feed"]
+if otomatis and kini - datetime.fromisoformat(max(otomatis)) < JEDA:
+    print("Bacaan terakhir masih baru, tidak dicatat lagi")
+    sys.exit()
 h = feed("channel_id=UC" + UNGGAHAN)
 if not h:
     sys.exit("Feed kosong, tidak dicatat")
