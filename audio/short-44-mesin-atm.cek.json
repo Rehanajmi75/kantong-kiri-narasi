@@ -1,0 +1,756 @@
+{
+ "audio": "audio/short-44-mesin-atm.mp3",
+ "naskah": "naskah/short-44-mesin-atm.txt",
+ "model": "large-v3",
+ "terdengar": "Satu kotak penuh uang di pinggir jalan. Kamu udah punya bank, tapi kotaknya gak kenal kamu siapa. Tahun 1967, di London, orang masukin cek khusus ke laci mesin. Belum ada kartu. Sekarang ceknya diganti plastik. Ini namanya kartu ATM. Tapi kalau kartunya dicuri, uangmu ikut hilang. Jadi kamu kasih angka rahasia. Ini namanya PIN. PIN. Awalnya mau enam angka, tapi istri pembuatnya cuma kuat ingat empat. Di Indonesia sekarang malah minimal enam. Terus malingnya makin pinter. Data kartunya disalin. Makanya kartunya ditanami keping kecil yang susah ditiru. Ini namanya chip. Maling yang satu lagi gak sabar. Mesinnya langsung dicongkel. Jadi uangnya kamu simpan di kotak baja. Ini namanya berangkas. Pernah ada yang nekat, malah linggisnya yang patah. Selamat, bankmu bisa jaga sendirian sampe pagi. Kamu tim A ambil tunai? Atau tim B bayar pake kris? Jawab di komen. Follow kantong kiri buat rahasia benda lainnya. Terima kasih.",
+ "masalah": [
+  {
+   "naskah": "sampai",
+   "terdengar": "sampe",
+   "detik": 59.34
+  },
+  {
+   "naskah": "pakai",
+   "terdengar": "pake",
+   "detik": 63.84
+  }
+ ],
+ "lolos": false,
+ "kata": [
+  {
+   "kata": "Satu",
+   "mulai": 0.0,
+   "selesai": 0.26
+  },
+  {
+   "kata": "kotak",
+   "mulai": 0.26,
+   "selesai": 0.62
+  },
+  {
+   "kata": "penuh",
+   "mulai": 0.62,
+   "selesai": 0.88
+  },
+  {
+   "kata": "uang",
+   "mulai": 0.88,
+   "selesai": 1.24
+  },
+  {
+   "kata": "di",
+   "mulai": 1.24,
+   "selesai": 1.34
+  },
+  {
+   "kata": "pinggir",
+   "mulai": 1.34,
+   "selesai": 1.66
+  },
+  {
+   "kata": "jalan.",
+   "mulai": 1.66,
+   "selesai": 2.08
+  },
+  {
+   "kata": "Kamu",
+   "mulai": 2.361,
+   "selesai": 2.719
+  },
+  {
+   "kata": "udah",
+   "mulai": 2.719,
+   "selesai": 2.839
+  },
+  {
+   "kata": "punya",
+   "mulai": 2.839,
+   "selesai": 3.099
+  },
+  {
+   "kata": "bank,",
+   "mulai": 3.099,
+   "selesai": 3.419
+  },
+  {
+   "kata": "tapi",
+   "mulai": 3.699,
+   "selesai": 4.37
+  },
+  {
+   "kata": "kotaknya",
+   "mulai": 4.37,
+   "selesai": 5.07
+  },
+  {
+   "kata": "gak",
+   "mulai": 5.07,
+   "selesai": 5.25
+  },
+  {
+   "kata": "kenal",
+   "mulai": 5.25,
+   "selesai": 5.59
+  },
+  {
+   "kata": "kamu",
+   "mulai": 5.59,
+   "selesai": 5.73
+  },
+  {
+   "kata": "siapa.",
+   "mulai": 5.73,
+   "selesai": 6.07
+  },
+  {
+   "kata": "Tahun",
+   "mulai": 6.577,
+   "selesai": 6.902
+  },
+  {
+   "kata": "1967,",
+   "mulai": 6.902,
+   "selesai": 7.662
+  },
+  {
+   "kata": "di",
+   "mulai": 8.682,
+   "selesai": 9.032
+  },
+  {
+   "kata": "London,",
+   "mulai": 9.032,
+   "selesai": 9.452
+  },
+  {
+   "kata": "orang",
+   "mulai": 9.592,
+   "selesai": 10.132
+  },
+  {
+   "kata": "masukin",
+   "mulai": 10.132,
+   "selesai": 10.772
+  },
+  {
+   "kata": "cek",
+   "mulai": 10.772,
+   "selesai": 10.972
+  },
+  {
+   "kata": "khusus",
+   "mulai": 10.972,
+   "selesai": 11.472
+  },
+  {
+   "kata": "ke",
+   "mulai": 11.472,
+   "selesai": 11.572
+  },
+  {
+   "kata": "laci",
+   "mulai": 11.572,
+   "selesai": 11.792
+  },
+  {
+   "kata": "mesin.",
+   "mulai": 11.792,
+   "selesai": 12.152
+  },
+  {
+   "kata": "Belum",
+   "mulai": 12.252,
+   "selesai": 12.65
+  },
+  {
+   "kata": "ada",
+   "mulai": 12.65,
+   "selesai": 12.77
+  },
+  {
+   "kata": "kartu.",
+   "mulai": 12.77,
+   "selesai": 13.31
+  },
+  {
+   "kata": "Sekarang",
+   "mulai": 13.569,
+   "selesai": 14.289
+  },
+  {
+   "kata": "ceknya",
+   "mulai": 14.289,
+   "selesai": 14.749
+  },
+  {
+   "kata": "diganti",
+   "mulai": 14.749,
+   "selesai": 15.129
+  },
+  {
+   "kata": "plastik.",
+   "mulai": 15.129,
+   "selesai": 15.689
+  },
+  {
+   "kata": "Ini",
+   "mulai": 15.744,
+   "selesai": 15.991
+  },
+  {
+   "kata": "namanya",
+   "mulai": 15.991,
+   "selesai": 16.491
+  },
+  {
+   "kata": "kartu",
+   "mulai": 16.491,
+   "selesai": 17.171
+  },
+  {
+   "kata": "ATM.",
+   "mulai": 17.171,
+   "selesai": 17.671
+  },
+  {
+   "kata": "Tapi",
+   "mulai": 18.49,
+   "selesai": 18.85
+  },
+  {
+   "kata": "kalau",
+   "mulai": 18.85,
+   "selesai": 19.17
+  },
+  {
+   "kata": "kartunya",
+   "mulai": 19.17,
+   "selesai": 19.61
+  },
+  {
+   "kata": "dicuri,",
+   "mulai": 19.61,
+   "selesai": 20.13
+  },
+  {
+   "kata": "uangmu",
+   "mulai": 20.29,
+   "selesai": 20.91
+  },
+  {
+   "kata": "ikut",
+   "mulai": 20.91,
+   "selesai": 21.15
+  },
+  {
+   "kata": "hilang.",
+   "mulai": 21.15,
+   "selesai": 21.57
+  },
+  {
+   "kata": "Jadi",
+   "mulai": 21.61,
+   "selesai": 22.304
+  },
+  {
+   "kata": "kamu",
+   "mulai": 22.304,
+   "selesai": 22.664
+  },
+  {
+   "kata": "kasih",
+   "mulai": 22.664,
+   "selesai": 22.944
+  },
+  {
+   "kata": "angka",
+   "mulai": 22.944,
+   "selesai": 23.244
+  },
+  {
+   "kata": "rahasia.",
+   "mulai": 23.244,
+   "selesai": 23.684
+  },
+  {
+   "kata": "Ini",
+   "mulai": 23.744,
+   "selesai": 24.239
+  },
+  {
+   "kata": "namanya",
+   "mulai": 24.239,
+   "selesai": 24.859
+  },
+  {
+   "kata": "PIN.",
+   "mulai": 24.859,
+   "selesai": 25.269
+  },
+  {
+   "kata": "PIN.",
+   "mulai": 25.269,
+   "selesai": 25.329
+  },
+  {
+   "kata": "Awalnya",
+   "mulai": 25.587,
+   "selesai": 26.337
+  },
+  {
+   "kata": "mau",
+   "mulai": 26.337,
+   "selesai": 26.557
+  },
+  {
+   "kata": "enam",
+   "mulai": 26.557,
+   "selesai": 26.757
+  },
+  {
+   "kata": "angka,",
+   "mulai": 26.757,
+   "selesai": 27.277
+  },
+  {
+   "kata": "tapi",
+   "mulai": 27.337,
+   "selesai": 27.753
+  },
+  {
+   "kata": "istri",
+   "mulai": 27.753,
+   "selesai": 28.253
+  },
+  {
+   "kata": "pembuatnya",
+   "mulai": 28.253,
+   "selesai": 28.813
+  },
+  {
+   "kata": "cuma",
+   "mulai": 28.813,
+   "selesai": 29.053
+  },
+  {
+   "kata": "kuat",
+   "mulai": 29.053,
+   "selesai": 29.413
+  },
+  {
+   "kata": "ingat",
+   "mulai": 29.413,
+   "selesai": 29.653
+  },
+  {
+   "kata": "empat.",
+   "mulai": 29.653,
+   "selesai": 30.033
+  },
+  {
+   "kata": "Di",
+   "mulai": 30.161,
+   "selesai": 30.445
+  },
+  {
+   "kata": "Indonesia",
+   "mulai": 30.445,
+   "selesai": 30.925
+  },
+  {
+   "kata": "sekarang",
+   "mulai": 30.925,
+   "selesai": 31.225
+  },
+  {
+   "kata": "malah",
+   "mulai": 31.225,
+   "selesai": 31.805
+  },
+  {
+   "kata": "minimal",
+   "mulai": 31.805,
+   "selesai": 32.045
+  },
+  {
+   "kata": "enam.",
+   "mulai": 32.045,
+   "selesai": 32.385
+  },
+  {
+   "kata": "Terus",
+   "mulai": 32.793,
+   "selesai": 33.224
+  },
+  {
+   "kata": "malingnya",
+   "mulai": 33.224,
+   "selesai": 33.664
+  },
+  {
+   "kata": "makin",
+   "mulai": 33.664,
+   "selesai": 33.964
+  },
+  {
+   "kata": "pinter.",
+   "mulai": 33.964,
+   "selesai": 34.364
+  },
+  {
+   "kata": "Data",
+   "mulai": 34.484,
+   "selesai": 34.863
+  },
+  {
+   "kata": "kartunya",
+   "mulai": 34.863,
+   "selesai": 35.383
+  },
+  {
+   "kata": "disalin.",
+   "mulai": 35.383,
+   "selesai": 35.923
+  },
+  {
+   "kata": "Makanya",
+   "mulai": 36.323,
+   "selesai": 37.069
+  },
+  {
+   "kata": "kartunya",
+   "mulai": 37.069,
+   "selesai": 37.689
+  },
+  {
+   "kata": "ditanami",
+   "mulai": 37.689,
+   "selesai": 38.269
+  },
+  {
+   "kata": "keping",
+   "mulai": 38.269,
+   "selesai": 38.549
+  },
+  {
+   "kata": "kecil",
+   "mulai": 38.549,
+   "selesai": 38.949
+  },
+  {
+   "kata": "yang",
+   "mulai": 38.949,
+   "selesai": 39.129
+  },
+  {
+   "kata": "susah",
+   "mulai": 39.129,
+   "selesai": 39.709
+  },
+  {
+   "kata": "ditiru.",
+   "mulai": 39.709,
+   "selesai": 40.109
+  },
+  {
+   "kata": "Ini",
+   "mulai": 40.189,
+   "selesai": 40.565
+  },
+  {
+   "kata": "namanya",
+   "mulai": 40.565,
+   "selesai": 41.105
+  },
+  {
+   "kata": "chip.",
+   "mulai": 41.105,
+   "selesai": 41.465
+  },
+  {
+   "kata": "Maling",
+   "mulai": 41.836,
+   "selesai": 42.216
+  },
+  {
+   "kata": "yang",
+   "mulai": 42.216,
+   "selesai": 42.336
+  },
+  {
+   "kata": "satu",
+   "mulai": 42.336,
+   "selesai": 42.576
+  },
+  {
+   "kata": "lagi",
+   "mulai": 42.576,
+   "selesai": 42.796
+  },
+  {
+   "kata": "gak",
+   "mulai": 42.796,
+   "selesai": 42.996
+  },
+  {
+   "kata": "sabar.",
+   "mulai": 42.996,
+   "selesai": 43.556
+  },
+  {
+   "kata": "Mesinnya",
+   "mulai": 43.576,
+   "selesai": 44.216
+  },
+  {
+   "kata": "langsung",
+   "mulai": 44.216,
+   "selesai": 44.776
+  },
+  {
+   "kata": "dicongkel.",
+   "mulai": 44.776,
+   "selesai": 45.256
+  },
+  {
+   "kata": "Jadi",
+   "mulai": 45.396,
+   "selesai": 45.836
+  },
+  {
+   "kata": "uangnya",
+   "mulai": 45.836,
+   "selesai": 46.516
+  },
+  {
+   "kata": "kamu",
+   "mulai": 46.516,
+   "selesai": 46.676
+  },
+  {
+   "kata": "simpan",
+   "mulai": 46.676,
+   "selesai": 47.136
+  },
+  {
+   "kata": "di",
+   "mulai": 47.136,
+   "selesai": 47.236
+  },
+  {
+   "kata": "kotak",
+   "mulai": 47.236,
+   "selesai": 47.516
+  },
+  {
+   "kata": "baja.",
+   "mulai": 47.516,
+   "selesai": 47.676
+  },
+  {
+   "kata": "Ini",
+   "mulai": 47.916,
+   "selesai": 48.283
+  },
+  {
+   "kata": "namanya",
+   "mulai": 48.283,
+   "selesai": 48.963
+  },
+  {
+   "kata": "berangkas.",
+   "mulai": 48.963,
+   "selesai": 49.603
+  },
+  {
+   "kata": "Pernah",
+   "mulai": 49.843,
+   "selesai": 50.589
+  },
+  {
+   "kata": "ada",
+   "mulai": 50.589,
+   "selesai": 50.709
+  },
+  {
+   "kata": "yang",
+   "mulai": 50.709,
+   "selesai": 50.889
+  },
+  {
+   "kata": "nekat,",
+   "mulai": 50.889,
+   "selesai": 51.269
+  },
+  {
+   "kata": "malah",
+   "mulai": 51.349,
+   "selesai": 51.744
+  },
+  {
+   "kata": "linggisnya",
+   "mulai": 51.744,
+   "selesai": 52.224
+  },
+  {
+   "kata": "yang",
+   "mulai": 52.224,
+   "selesai": 52.404
+  },
+  {
+   "kata": "patah.",
+   "mulai": 52.404,
+   "selesai": 52.864
+  },
+  {
+   "kata": "Selamat,",
+   "mulai": 53.189,
+   "selesai": 53.789
+  },
+  {
+   "kata": "bankmu",
+   "mulai": 53.829,
+   "selesai": 54.441
+  },
+  {
+   "kata": "bisa",
+   "mulai": 54.441,
+   "selesai": 54.621
+  },
+  {
+   "kata": "jaga",
+   "mulai": 54.621,
+   "selesai": 54.981
+  },
+  {
+   "kata": "sendirian",
+   "mulai": 54.981,
+   "selesai": 55.521
+  },
+  {
+   "kata": "sampe",
+   "mulai": 55.521,
+   "selesai": 55.741
+  },
+  {
+   "kata": "pagi.",
+   "mulai": 55.741,
+   "selesai": 56.141
+  },
+  {
+   "kata": "Kamu",
+   "mulai": 56.304,
+   "selesai": 56.589
+  },
+  {
+   "kata": "tim",
+   "mulai": 56.589,
+   "selesai": 56.709
+  },
+  {
+   "kata": "A",
+   "mulai": 56.709,
+   "selesai": 56.989
+  },
+  {
+   "kata": "ambil",
+   "mulai": 56.989,
+   "selesai": 57.609
+  },
+  {
+   "kata": "tunai?",
+   "mulai": 57.609,
+   "selesai": 57.989
+  },
+  {
+   "kata": "Atau",
+   "mulai": 58.149,
+   "selesai": 58.581
+  },
+  {
+   "kata": "tim",
+   "mulai": 58.581,
+   "selesai": 58.741
+  },
+  {
+   "kata": "B",
+   "mulai": 58.741,
+   "selesai": 58.981
+  },
+  {
+   "kata": "bayar",
+   "mulai": 58.981,
+   "selesai": 59.521
+  },
+  {
+   "kata": "pake",
+   "mulai": 59.521,
+   "selesai": 59.721
+  },
+  {
+   "kata": "kris?",
+   "mulai": 59.721,
+   "selesai": 59.981
+  },
+  {
+   "kata": "Jawab",
+   "mulai": 60.241,
+   "selesai": 60.658
+  },
+  {
+   "kata": "di",
+   "mulai": 60.658,
+   "selesai": 60.738
+  },
+  {
+   "kata": "komen.",
+   "mulai": 60.738,
+   "selesai": 60.958
+  },
+  {
+   "kata": "Follow",
+   "mulai": 61.178,
+   "selesai": 61.496
+  },
+  {
+   "kata": "kantong",
+   "mulai": 61.496,
+   "selesai": 61.916
+  },
+  {
+   "kata": "kiri",
+   "mulai": 61.916,
+   "selesai": 62.176
+  },
+  {
+   "kata": "buat",
+   "mulai": 62.176,
+   "selesai": 62.416
+  },
+  {
+   "kata": "rahasia",
+   "mulai": 62.416,
+   "selesai": 62.956
+  },
+  {
+   "kata": "benda",
+   "mulai": 62.956,
+   "selesai": 63.376
+  },
+  {
+   "kata": "lainnya.",
+   "mulai": 63.376,
+   "selesai": 63.816
+  },
+  {
+   "kata": "Terima",
+   "mulai": 63.956,
+   "selesai": 64.076
+  },
+  {
+   "kata": "kasih.",
+   "mulai": 64.076,
+   "selesai": 64.076
+  }
+ ]
+}
