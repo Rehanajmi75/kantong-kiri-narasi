@@ -13,8 +13,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        nama: [bank99, pabrik, kantor84, studio72] # enam latar pertama sudah jadi
-        ragam: ["55a 0.55 9244", "62a 0.62 9101"]
+        nama: [studio72] # yang lain sudah jadi
+        ragam: ["55a 0.55 9244", "62a 0.62 9101", "58a 0.58 7310"]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,7 +36,7 @@ jobs:
             bank99) ISI="interior of a small Indonesian bank branch in 1999, cream walls, teller counter of polished wood with three glass windows, round wall clock, tall window with garden view, potted plant, checkered cream and pale green tile floor, clean empty floor in the lower half";;
             pabrik) ISI="interior of a small clean food factory in the 1970s, pale green walls, steel roof trusses, three large grid windows with bright sky, copper pipe, steel tank with a gauge, teal machine with round knobs, empty concrete floor in the lower half";;
             kantor84) ISI="director office interior in Jakarta in the 1980s, dark wood panel walls, large window with red curtains and a view of city buildings and trees, tall bookshelf with colorful books, potted plant, empty red carpet floor with a gold line in the lower half";;
-            studio72) ISI="interior of a small painter studio in the 1970s, cream walls, framed landscape paintings, wooden window with garden view, blank canvases leaning on the wall, wooden table with paint jars and brushes, wooden plank floor with small paint drops, warm sunbeam";;
+            studio72) ISI="interior of a small painter studio in the 1970s, cream walls, one framed landscape painting, wooden window with garden view, blank canvases leaning on the wall, wooden table with paint jars and brushes, wooden plank floor with small paint drops, warm sunbeam";;
           esac
           python scripts/lukis_ulang.py "gambar-prompt/acuan-draf/$NAMA.png" "/tmp/hasil/$NAMA-$K.png" "$KUAT" "$SEED" "$ISI"
       - name: Simpan ke cabang gambar sementara
