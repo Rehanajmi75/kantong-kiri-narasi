@@ -25,5 +25,5 @@ jobs:
               s, _ = m.transcribe(np.fromfile("/tmp/s.raw", np.float32), language="id", word_timestamps=True, beam_size=5, initial_prompt=petunjuk)
               k = [w for q in s for w in q.words]
               print("HASIL", petunjuk, "|", "".join(w.word for w in k))
-              print("CUP", [(w.word, round(w.start, 2), round(w.probability, 2)) for w in k if 0.3 < w.start < 0.95 or 10.4 < w.start < 10.8 or 13.5 < w.start < 14.1 or 22.0 < w.start < 22.6 or 28.4 < w.start < 28.95])
+              print('WAKTU', [(w.word, round(w.start + .2, 2)) for w in k])
           P
