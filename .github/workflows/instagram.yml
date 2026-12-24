@@ -1,0 +1,73 @@
+name: Instagram Reels (lewat Buffer)
+
+on:
+  workflow_dispatch:
+    inputs:
+      aksi:
+        description: "coba = cek video, caption, jam (tanpa key). jadwal = tayang PUBLIK"
+        type: choice
+        options: [coba, cek-akun, uji-unggah, jadwal, ganti, geser, antrean, status]
+        default: coba
+      nama:
+        description: "Nama berkas di instagram/post/ tanpa .md, boleh beberapa dipisah spasi"
+        type: string
+        default: ""
+      jadwal:
+        description: 'Opsional, untuk satu nama: "YYYY-MM-DD HH:MM" WIB. Kosong = baris Jadwal: di berkas'
+        type: string
+        default: ""
+      kode:
+        description: "Kode 8 huruf dari hasil coba (wajib untuk jadwal dan ganti)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  instagram:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      AKSI: ${{ inputs.aksi }}
+      NAMA: ${{ inputs.nama }}
+      JADWAL: ${{ inputs.jadwal }}
+      KODE: ${{ inputs.kode }}
+      ZONA_WAKTU: Asia/Jakarta
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pasang ffmpeg untuk sampul
+        if: contains(fromJSON('["uji-unggah","jadwal","ganti","antrean","status"]'), inputs.aksi)
+        run: command -v ffmpeg || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
+      - name: Jalankan
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BUFFER_API_KEY: ${{ inputs.aksi != 'coba' && secrets.BUFFER_API_KEY || '' }}
+          # Hanya dipakai kalau berkas post memakai "Sumber: r2", juga waktu coba.
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          set -o pipefail
+          python -u instagram/instagram-buffer.py "$AKSI" "$NAMA" --jadwal "$JADWAL" --kode "$KODE" 2>&1 | tee hasil.txt
+          { echo '```'; grep -v '^::add-mask::' hasil.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Simpan catatan ke main
+        if: always() && contains(fromJSON('["uji-unggah","jadwal","ganti","antrean","status"]'), inputs.aksi)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          for b in instagram/status-instagram.jsonl instagram/aset-buffer.jsonl; do if [ -f "$b" ]; then git add "$b"; fi; done
+          if git diff --cached --quiet; then echo "Catatan tidak berubah"; exit 0; fi
+          git commit -m "Catatan Reels Instagram"
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done
+          exit 1
