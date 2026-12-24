@@ -54,8 +54,8 @@ render, dan tiap pagi. Dijalankan tangan tanpa mencentang `terapkan`, hasilnya h
 
 ## Video baru, tanpa terlihat di repo publik
 
-**Belum dipakai untuk produksi.** Sesi Claude tidak bisa mengunduh dari R2, jadi render baru tetap `simpan=cabang` supaya videonya bisa
-ditonton dan dikirim ke Raihan. Sesudah final, arsipkan ke R2 dengan cara di bawah bagian ini.
+Dipakai untuk semua render baru sejak 24 Des 2026, atas permintaan Raihan. Sesi Claude tidak bisa mengunduh dari R2, jadi Raihan menonton
+videonya di dashboard Cloudflare, dan Claude hanya mengecek lembar 20 frame dan volumenya.
 
 1. Render: `gh workflow run video-draf.yml -f video=46 -f mode=render -f simpan=r2`. Log-nya mencetak `r2:<sha256>:<byte>`, dan
    lembar 20 frame ada di cabang `cek-sementara-46`.
