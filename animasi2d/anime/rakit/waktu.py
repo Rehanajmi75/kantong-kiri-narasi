@@ -10,8 +10,15 @@ for op,i1,i2,j1,j2 in difflib.SequenceMatcher(None,A,B,autojunk=False).get_opcod
     for n in range(i1,i2):
         if i2-i1==j2-j1:x=den[j1+n-i1];t[n]=[x['mulai'],x['selesai']]
         else:p=(s-m)/(i2-i1);t[n]=[m+p*(n-i1),m+p*(n-i1+1)]
-for i in range(len(t)):
-    if t[i] is None:print('hilang',nas[i]);q=t[i-1][1] if i else 0;t[i]=[q,q+.05]
+i=0
+while i<len(t): # kata yang tidak terdengar Whisper dibagi rata di celahnya
+    if t[i] is None:
+        j=i
+        while j<len(t) and t[j] is None:j+=1
+        a0=t[i-1][1]+.04 if i else 0;b0=t[j][0]-.04 if j<len(t) else a0+.3*(j-i);p=max(.05,(b0-a0)/(j-i));print('hilang',nas[i:j],round(a0,2),round(b0,2))
+        for n in range(i,j):t[n]=[a0+p*(n-i),a0+p*(n-i+1)]
+        i=j
+    i+=1
 dm=[(float(x[1])-float(x[2]),float(x[1])) for x in re.finditer(r'silence_end: ([\d.]+) \| silence_duration: ([\d.]+)',subprocess.run(['ffmpeg','-hide_banner','-i',f'{AU}/{C.NAMA}.mp3','-af','silencedetect=n=-38dB:d=0.12','-f','null','-'],capture_output=True,text=True).stderr)]
 for x in t:
     for p,q in dm:

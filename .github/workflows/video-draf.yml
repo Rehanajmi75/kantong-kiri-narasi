@@ -1,11 +1,11 @@
 name: Video draft akhir tahun
-# Render satu video draft dari kode. Jalan saat animasi2d/anime/rakit/render.txt berubah di cabang draft-akhir-tahun: isi = nomor video. Hasil berupa artefak, bukan berkas repo.
+# Render satu video draft dari kode. Jalan saat animasi2d/anime/rakit/render.txt berubah di cabang draft-akhir-tahun: isi = nomor video. Hasil disimpan di cabang video-sementara-<nomor>, dihapus setelah diambil.
 on:
   push:
     branches: [draft-akhir-tahun]
     paths: ["animasi2d/anime/rakit/render.txt"]
 permissions:
-  contents: read
+  contents: write
 env: {KERJA: /tmp/kerja, NM: /tmp/kerja/node_modules}
 jobs:
   daftar:
@@ -58,5 +58,8 @@ jobs:
           for k in 0 1 2 3 4 5 6 7 8 9; do echo "file /tmp/b/b-$k.mp4"; done > /tmp/d.txt
           ffmpeg -v error -f concat -safe 0 -i /tmp/d.txt -i /tmp/s.wav -map 0:v -map 1:a -c:v copy -af loudnorm=I=-15:TP=-1.5:LRA=9 -ar 48000 -c:a aac -b:a 192k -movflags +faststart -shortest /tmp/video-${{ matrix.v }}.mp4
           ffprobe -v error -show_entries format=duration,size:stream=codec_type,width,height,r_frame_rate -of compact /tmp/video-${{ matrix.v }}.mp4
-      - uses: actions/upload-artifact@v4
-        with: {name: "video-${{ matrix.v }}", path: "/tmp/video-*.mp4", retention-days: 7}
+      - name: Simpan ke cabang sementara (dihapus setelah diambil)
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          B=video-sementara-${{ matrix.v }}; git checkout -q --orphan $B && git rm -rqf --cached . && git clean -qfdx; cp /tmp/video-${{ matrix.v }}.mp4 .
+          git add -f *.mp4 && git commit -qm "Video draft ${{ matrix.v }}" && git push -qf origin $B

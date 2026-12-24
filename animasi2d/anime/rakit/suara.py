@@ -24,8 +24,8 @@ def kertas(d=.3):q=tt(d);return bp(noise(d),1500,7500)*np.exp(-q*9)
 def popf(f=520,d=.13):q=tt(d);return np.sin(2*np.pi*(f*q+f*2.2*q*q))*np.sin(np.pi*q/d)**1.3
 def koin(f=2300,d=.5):q=tt(d);return sum(np.sin(2*np.pi*f*h*q)*np.exp(-q*(8+5*h)) for h in(1,1.5,2.76))*.35
 ramp=lambda a,c,fa=.25,fb=.25:np.clip((t-a)/fa,0,1)*np.clip((c-t)/fb,0,1)
-L=[c[0].rstrip('-') for c in J['cam']];lat=lambda *x:sum((ramp(M[k] if k else -1,M[k+1]) for k in range(NA) if L[k] in x),np.zeros(N))
-sg,sr,kt,ml,pb,dl=lat('pasar'),lat('pasarsore'),lat('kota99'),lat('malam'),lat('pabrik'),lat('dapur72','ruangtamu','bank99','kantor84','studio72')
+L=[c[0].rstrip('-') if c else 'halaman' for c in J['cam']];lat=lambda *x:sum((ramp(M[k] if k else -1,M[k+1]) for k in range(NA) if L[k] in x),np.zeros(N))
+sg,sr,kt,ml,pb,dl=lat('pasar'),lat('pasarsore'),lat('kota99'),lat('malam'),lat('pabrik'),lat('halaman','dapur72','ruangtamu','bank99','kantor84','studio72')
 sfx+=bp(noise(T),200,900)*.013*(sg+kt+sr*.6+dl*.35+ml*.6)+bp(noise(T),60,380)*(.5+.5*np.sin(2*np.pi*.23*t))*.03*(sg*.7+kt)+bp(noise(T),500,1500)*(.5+.5*np.sin(2*np.pi*2.3*t)*np.sin(2*np.pi*.7*t))*.014*sg
 sfx+=np.sin(2*np.pi*4300*t)*(.5+.5*np.sign(np.sin(2*np.pi*14*t)))*(.5+.5*np.sin(2*np.pi*.7*t))*.006*(sr+ml*1.4)+bp(noise(T),50,240)*(.6+.4*np.sign(np.sin(2*np.pi*3.1*t)))*.05*pb
 for a in np.arange(.5,T-1,1.9):
