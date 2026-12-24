@@ -188,6 +188,18 @@ def catat_dari_luar():
         print(f"Tercatat dari luar: {nama or 'TIDAK DIKENAL'} {yt.ke_lokal(p['sentAt'])} WIB {p['externalLink']} {p['text'][:70]!r}")
 
 
+def baca_ulang(org, channel):
+    """Baca ulang Reels yang masih terjadwal: jenis, grid, label AI, lalu video dan sampulnya. Hanya membaca."""
+    d = tb.gql("query($o: OrganizationId!, $c: [ChannelId!]) { posts(first: 50, input: {organizationId: $o, filter: "
+               "{channelIds: $c}}) { edges { node { status dueAt text metadata { ... on InstagramPostMetadata "
+               "{ type shouldShareToFeed isAiGenerated } } } } } }", {"o": org, "c": [channel]})["posts"]["edges"]
+    for p in sorted((e["node"] for e in d if e["node"]["status"] == "scheduled"), key=lambda p: p["dueAt"]):
+        m = p["metadata"] or {}
+        print(f"{yt.ke_lokal(p['dueAt'])} WIB: {m.get('type')}, grid {m.get('shouldShareToFeed')}, "
+              f"label AI {m.get('isAiGenerated')}, {p['text'][:50]!r}")
+    tb.rincian(org, channel)
+
+
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("aksi", choices=["cek-akun", "coba", "uji-unggah", "jadwal", "antrean", "status"])
@@ -202,6 +214,7 @@ def main():
             catat_dari_luar()
             org, c, _ = cari_akun()
             tb.perbarui_catatan({p["id"]: p for p in tb.post_di_buffer(org, c["id"])})
+            baca_ulang(org, c["id"])
         elif a.aksi == "antrean":
             catat_dari_luar()
             tb.cari_akun = lambda: (lambda o, c, batas: (o, c, batas - SISAKAN))(*cari_akun())
