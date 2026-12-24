@@ -13,7 +13,7 @@ const M_='#c8402c',H_='#2f7f78',C_='#8a6a58',N_='#4a2f26';
 function pikir(c,x,y,s,rx,ry,isi,kx=-90,ky=150){if(s<=.01)return;c.save();c.translate(x,y);c.scale(s,s);for(const[u,r]of[[1,13],[.72,20]])el(c,kx*u,ry*.6+ky*u-30,r,r*.85,'#fffaf0','#5b3a2c',5);const b=[];for(let i=0;i<14;i++){const a=i/14*TAU;b.push([Math.cos(a)*rx*.86,Math.sin(a)*ry*.82,(i%2?.3:.36)*ry+rx*.08])}c.strokeStyle='#5b3a2c';c.lineWidth=11;for(const q of b){c.beginPath();c.arc(...q,0,TAU);c.stroke()}c.fillStyle='#fffaf0';for(const q of b){c.beginPath();c.arc(...q,0,TAU);c.fill()}c.beginPath();c.ellipse(0,0,rx*.9,ry*.9,0,0,TAU);c.fill();isi(c);c.restore()}
 // orang lewat dan pembeli
 TG.ibu={...TG.lasmina,baju:'#5f9a8c',bajuB:'#437568',garisB:'#22443c',celana:'#8a5a6a',celanaB:'#6a4252',garisL:'#3a2030',muka:kerudung('#e2b45c','#b88838','#5a3c14')};
-TG.mbak={...KU_,panjang:0,kulit:'#cc9268',rambut:'#2a2024',kuncir:1,baju:'#d9708a',bajuB:'#ab4c68',garisB:'#5a2034',celana:'#4f6f9a',celanaB:'#385274',garisL:'#1e2e46'};
+TG.mbak={...TG.lasmina,baju:'#d9708a',bajuB:'#ab4c68',garisB:'#5a2034',celana:'#4f6f9a',celanaB:'#385274',garisL:'#1e2e46',muka:kerudung('#8fb7d9','#6288ac','#26405a')};
 TG.mas2={...KU_,kulit:'#b9805a',kulitB:'#8f5c40',rambutT:'#54443c',baju:'#e2b04a',bajuB:'#b8842e',garisB:'#5c3f12',celana:'#5a5f6a',celanaB:'#42464f',garisL:'#202329'};
 TG.pak2={...KU_,baju:'#7a8fae',bajuB:'#586c8a',garisB:'#26344a',celana:'#6a5a4a',celanaB:'#4e4236',garisL:'#2a221a',muka:(c,k)=>{topi('#4a4450','#322e38','#18161c')(c,k);kumis(.9)(c,k)}};
 const bck=(c,X,Z,s=1)=>blr(c,X,Z-10,84*s,26,.4);

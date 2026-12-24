@@ -23,7 +23,11 @@ MLM=dict(teduh=[.84,.78,.82],terang=[.86,.88,.98],garis=[],miring=0);MD=dict(ted
 LUAR={'pasar':(842,SIANG,.12),'pasarsore':(840,SORE,.12),'kota99':(836,SIANG,.30),'malam':(836,MLM,.12)}
 # dalam ruang: garis lantai, cahaya, lubang jendela [poligon di koordinat 768x1344], tambahan
 DALAM={'dapur72':(866,KA,[[(417,243),(551,243),(551,565),(417,565)],[(559,243),(694,243),(694,565),(559,565)]]),
- 'ruangtamu':(866,KI,[[(114,184),(198,184),(198,358),(110,358)],[(209,184),(294,184),(302,358),(209,358)],[(108,368),(198,368),(198,544),(98,544)],[(209,368),(304,368),(310,544),(209,544)]])}
+ 'ruangtamu':(866,KI,[[(114,184),(198,184),(198,358),(110,358)],[(209,184),(294,184),(302,358),(209,358)],[(108,368),(198,368),(198,544),(98,544)],[(209,368),(304,368),(310,544),(209,544)]]),
+ 'studio72':(866,KA,[[(416,164),(555,164),(555,330),(416,330)],[(568,164),(707,164),(707,330),(568,330)],[(416,342),(555,342),(555,526),(416,526)],[(568,342),(707,342),(707,526),(568,526)]]),
+ 'kantor84':(866,MD,[[(262,184),(470,184),(470,578),(258,578)],[(483,184),(690,184),(694,578),(483,578)]]),
+ 'bank99':(866,MD,[[(42,167),(129,167),(129,373),(42,373)],[(141,167),(228,167),(228,373),(141,373)],[(42,383),(129,383),(129,581),(42,581)],[(141,383),(228,383),(228,581),(141,581)]]),
+ 'pabrik':(859,MD,[])}
 E2=os.environ.get('JENDELA');DALAM.update({q:(y,dict(KA=KA,KI=KI,MD=MD)[c],w) for q,(y,c,w) in (json.loads(E2) if E2 else {}).items()})
 if n in LUAR:
     yT,C,pl=LUAR[n];M=cv2.imread(f'{md}/{n}.png',-1)[...,3];M=(M>100).astype(np.uint8)
@@ -39,7 +43,7 @@ if n in LUAR:
     simpan('langit',L,satu);simpan('tengah',A,K*(1-np.clip((my-yT-1)/3,0,1)));simpan('tanah',isi(A,((my<yT+6)&(my>yT-70)).astype(np.float32)),G);ayun('tengah',hijau*(K>.5)*(my<yT-10),yT-190,yT-20)
     lap=[dict(file='langit.png',jenis='gambar',par=pl),dict(file='tengah.png',jenis='gambar',par=.36,goyang='tengah-ayun.png',ayun=4,tepi='kosong')]
 else:
-    yT,C,J=DALAM[n];W_=np.maximum.reduce([pol(p) for p in J]);G=np.clip((my-yT+3)/3,0,1);simpan('langit',isi(A,1-cv2.erode(W_,E_(3)))if J else A,satu);simpan('tengah',A,(1-W_)*(1-np.clip((my-yT-1)/3,0,1)))
+    yT,C,J=DALAM[n];W_=np.maximum.reduce([pol(p) for p in J]+[np.zeros((CH,CW),np.float32)]);G=np.clip((my-yT+3)/3,0,1);simpan('langit',isi(A,1-cv2.erode(W_,E_(3)))if J else A,satu);simpan('tengah',A,(1-W_)*(1-np.clip((my-yT-1)/3,0,1)))
     simpan('tanah',isi(A,((my<yT+6)&(my>yT-70)).astype(np.float32)),G);ayun('langit',hijau*W_,560,900)
     lap=[dict(file='langit.png',jenis='gambar',par=.14,goyang='langit-ayun.png',ayun=3),dict(file='tengah.png',jenis='gambar',par=.40,tepi='kosong')]
 lap+=[dict(file='tanah.png',jenis='tanah',par=.36 if n in LUAR else .40,par2=1.2,tepi='kosong'),dict(file='langit.png',jenis='grup',par=1.0,bayang=[],teduh=C['teduh'],terang=C['terang'],uap=[-900,-900])]
