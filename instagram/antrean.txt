@@ -1,6 +1,10 @@
 # Reels yang sudah disetujui Raihan dan menunggu tempat di Buffer. Tiap baris: nama, kode dari "coba".
 # Jangan menambah baris sebelum ada izinnya. Urutan kirim mengikuti jam tayang di berkas post.
 
+# Disetujui 24 Des 2026 20.22 dengan syarat: hanya kalau belum muncul sendiri 30 menit sesudah jam tayang. Tidak ikut antrean,
+# dijalankan satu per satu dengan aksi=jadwal sesudah dicek. Baris berikut dibaca scripts/handoff.py.
+# bersyarat: s26-maggot s27-gunting s28-cucisepatu s29-guru s25-kipas s32-kopikeliling
+
 # Disetujui 24 Des 2026 20.34, jam sama dengan YouTube
 s33-pentol         762e0c99  # 2026-12-28 12:00
 s34-penjahit       9eadfeea  # 2026-12-28 18:00

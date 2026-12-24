@@ -117,4 +117,4 @@ Rincian: [instagram/README.md](../instagram/README.md).
 2. `HANDOFF.md` memperbarui bagian statusnya sendiri lewat `handoff.yml`. Bagian tulisan tangannya perbarui kalau ada aturan atau keadaan yang berubah.
 3. Dashboard: [dashboard/README.md](../dashboard/README.md).
 4. Arsipkan ke R2: `python3 r2/r2.py catat s46-topik.mp4 <commit> unggah/s46-topik/video-46.mp4 video-46.mp4`, push, lalu `r2.yml` aksi=arsip. Rincian: [r2/README.md](../r2/README.md).
-5. Cabang `video-sementara-NN` dan `video-yt-...` jangan dihapus sebelum videonya masuk Buffer, kecuali berkas post TikTok-nya memakai `Sumber: r2` atau commit cabang lain dan video finalnya sudah ada di R2.
+5. Jangan membuat cabang berisi video lagi. Cabang lama yang masih ada dan siapa yang menghapusnya ditulis di `HANDOFF.md`, bagian Cabang.

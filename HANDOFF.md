@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Kamis 24 Desember 2026, 20.40 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Kamis 24 Desember 2026, 22.00 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -37,6 +37,8 @@ Rinciannya di [panduan/genre-dan-gaya.md](panduan/genre-dan-gaya.md) dan [pandua
 - Gambar dulu, baru video, untuk gaya atau tokoh baru. Sekitar 3 latar per video.
 - Suara langsung ElevenLabs, sekali saja setelah naskah final.
 - Video di Cloudflare R2 disimpan paling lama 7 hari sesudah tayang, bahan ringannya tetap. Pemakaian R2 tidak boleh lewat 10 GB. Rinciannya di [r2/README.md](r2/README.md).
+- **Video tidak boleh terlihat publik di GitHub** (Raihan, 24 Des). Render baru selalu memakai `simpan=r2`, dan video tidak pernah ditaruh di cabang.
+- Stok video paling banyak untuk dua minggu ke depan. Sesudah stok itu aman, cukup dua video baru per hari.
 - Sampul berisi hook: benda, angka, pertanyaan. Tanpa pita biru tua.
 - Di genre 6, "selamat" hanya sekali di akhir solusi. Topiknya bergantian.
 - Setiap angka punya sumber yang dibuka sendiri. Omzet bukan untung.
@@ -50,7 +52,7 @@ Rinciannya di [panduan/genre-dan-gaya.md](panduan/genre-dan-gaya.md) dan [pandua
 | Instagram | 12.00 dan 18.00 sama dengan YouTube. 21.00 hanya kalau ada video yang belum tayang di sana |
 | TikTok, Kamis 21.00 | Khusus horor. Video lama melewati hari Kamis |
 
-Horor pertama sudah diizinkan Raihan (24 Des) untuk TikTok **Kamis 31 Desember 21.00**. Jangan isi slot itu dengan video lain. Statusnya muncul di tabel TikTok di bawah setelah masuk Buffer.
+Horor pertama sudah diizinkan Raihan (24 Des) untuk TikTok **Kamis 31 Desember 21.00**. Jangan isi slot itu dengan video lain. Horor kedua (`h02`) juga sudah boleh tayang di TikTok, **Kamis 7 Januari 21.00**. Status keduanya muncul di tabel TikTok di bawah setelah masuk Buffer.
 
 ## Status dan jadwal
 
@@ -58,7 +60,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Kam 24 Des 2026 21.03 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Kam 24 Des 2026 21.53 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -139,7 +141,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 Sudah tayang di Instagram: 25 Reels. Link-nya di [catatan](instagram/status-instagram.jsonl).
 
-**Berkas Reels yang belum diizinkan Raihan:** s26-maggot (Jum 25 Des 12.00), s27-gunting (Jum 25 Des 18.00), s28-cucisepatu (Sab 26 Des 12.00), s29-guru (Sab 26 Des 18.00), s25-kipas (Min 27 Des 12.00), s32-kopikeliling (Min 27 Des 18.00).
+**Reels yang diizinkan dengan syarat:** s26-maggot (Jum 25 Des 12.00), s27-gunting (Jum 25 Des 18.00), s28-cucisepatu (Sab 26 Des 12.00), s29-guru (Sab 26 Des 18.00), s25-kipas (Min 27 Des 12.00), s32-kopikeliling (Min 27 Des 18.00). Cek Instagram 30 menit sesudah jam tayang, dan jadwalkan lewat Buffer hanya kalau belum muncul sendiri.
 
 ### Rencana, belum dijadwalkan
 
@@ -227,11 +229,16 @@ Sudah tayang di Instagram: 25 Reels. Link-nya di [catatan](instagram/status-inst
 |---|---|
 | Sembilan video lama untuk TikTok 1 sampai 10 Januari 21.00 | Berkas post ada, sampul hook dan izinnya belum |
 | Instagram | Reels 28 Des sampai 15 Jan sudah diizinkan dan masuk antrean. Enam Reels 25 sampai 27 Des diizinkan **hanya kalau tidak muncul sendiri** dari jadwal vidIQ lama: cek 30 menit sesudah jam tayang, lalu `instagram.yml` aksi=jadwal kalau belum ada ([instagram/README.md](instagram/README.md)) |
+| Video jadi Short 46 sampai 57 (slot 1 sampai 7 Januari) | Gambarnya sudah disetujui. Videonya dibuat dua per hari mulai 25 Des, sekitar 7 hari sebelum tayang. **Izin tayangnya belum ada**, ditanyakan setelah videonya jadi |
+| Hapus 17 cabang lama yang berisi video | GitHub menolak penghapusan cabang dari sesi Claude, jadi Raihan yang menjalankan perintahnya. Daftarnya di [Cabang](#cabang) |
+| Cara mengecek render baru | Ditanyakan 24 Des, belum dijawab: boleh atau tidak salinan terkunci lewat GitHub. Selama belum ada jawaban, jangan dipakai: Raihan menonton videonya di dashboard Cloudflare |
 | Profil TikTok | Foto, latar, dan bio sudah dipilih, dia pasang sendiri. Berkasnya di [profil-tiktok/](profil-tiktok/) |
 | Channel YouTube untuk horor | Belum diputuskan, dipisah atau digabung |
 
 ## Yang harus dilanjutkan
 
+- **Short 46 sampai 57:** mulai 25 Des buat dua video per hari menurut urutan di tabel rencana (25 Des untuk slot 1 Januari, dan seterusnya), dengan `simpan=r2`. Tunjukkan hasilnya ke Raihan dan tunggu izinnya sebelum dijadwalkan.
+- **Gambar untuk 8 sampai 14 Januari** siap ditunjukkan paling lambat 30 Desember.
 - **Short 44 dan 45** sudah diizinkan tayang (24 Des) untuk YouTube dan TikTok, tapi unggahannya ke YouTube tertahan batas unggah harian channel (`uploadLimitExceeded`). Jalankan lagi **25 Desember sesudah 15.30 WIB**: `youtube.yml` aksi=jadwal, cabang `video-yt-r2-atm-kulkas`, folder `unggah/s44-mesin-atm unggah/s45-kulkas`. Videonya diambil dari R2 dan sudah dicek sama dengan yang disetujui. Jamnya sudah tertulis di dalam folder itu. Kalau keduanya sudah ada di tabel YouTube di atas, langkah ini selesai: hapus catatan ini dan dua barisnya di `rencana.txt`.
 - Post TikTok Short 41 sampai 45 sudah ditulis di `tiktok/post/` dan sudah diizinkan. Videonya diambil dari R2, jadi TikTok tidak lagi memakai cabang `video-yt-20261224-0936`; cabang itu tinggal menunggu unggahan YouTube Short 44 dan 45.
 
@@ -243,11 +250,11 @@ Langkah demi langkah ada di [panduan/produksi.md](panduan/produksi.md): naskah, 
 |---|---|
 | Suara ElevenLabs (memakai kredit) | `narasi.yml` dengan isian `nama` |
 | Cek suara terhadap naskah | `cek-narasi.yml` |
-| Cek frame dan render video baru | `video-draf.yml` |
+| Cek frame dan render video baru | `video-draf.yml`, render selalu dengan `simpan=r2` |
 | Lukis latar anime | `lukis-latar.yml` |
 | Unggah dan jadwalkan YouTube | `youtube.yml` |
 | Simpan video privat di R2, dan rapikan sesuai aturan 7 hari | `r2.yml`, dan `r2-rapikan.yml` yang jalan sendiri |
-| Jadwalkan TikTok | `tiktok.yml`, juga jalan sendiri 12.17, 18.17, 21.17 |
+| Jadwalkan TikTok | `tiktok.yml`, juga jalan sendiri 12.17, 18.17, 21.17, dan diulang 30 menit kemudian |
 | Jadwalkan Reels Instagram | `instagram.yml`, juga jalan sendiri 12.27, 18.27, 21.27 |
 | Memperbarui status di berkas ini | `handoff.yml`, jalan sendiri setelah catatan berubah |
 
@@ -268,25 +275,41 @@ Kalau izin YouTube habis, Raihan menjalankan `python youtube/youtube-izin.py --k
 
 | Apa | Di mana | Kalau hilang |
 |---|---|---|
-| Video final Short 34 sampai 40 | R2 dan arsip privat Raihan. Cabang `video-sementara-34` sampai `45` hanya draf atau salinan, tidak dipakai post mana pun dan boleh dihapus Raihan | Render ulang dengan `video-draf.yml` |
+| Video final Short 34 sampai 40 | R2 dan arsip privat Raihan | Render ulang dengan `video-draf.yml` |
 | Video final Short 41 sampai 45 | R2, dan cabang `video-yt-20261224-0936` sampai Short 44 dan 45 terunggah ke YouTube | Render ulang dengan `video-draf.yml` |
-| Video final Short 1 sampai 33 | R2 dan arsip privat Raihan, lengkap kecuali Short 4 (tidak ditemukan) dan Short 30 (tidak pernah tayang). Commit lama di cabang yang sudah terhapus bisa dibersihkan GitHub kapan saja | Unduh dari YouTube Studio, atau arsipkan ke PC dengan [ARSIP-PC.md](ARSIP-PC.md) |
+| Video final Short 1 sampai 33 | Arsip privat Raihan (sebagian juga di R2, yang sudah tayang di mana-mana dihapus dari sana), lengkap kecuali Short 4 (tidak ditemukan) dan Short 30 (tidak pernah tayang). Commit lama di cabang yang sudah terhapus bisa dibersihkan GitHub kapan saja | Unduh dari YouTube Studio, atau arsipkan ke PC dengan [ARSIP-PC.md](ARSIP-PC.md) |
 | Gambar video gaya anime 1990-an (sebagian Short 11 sampai 32) | Cabang `gambar-sementara` | Buat ulang dengan `gambar-gratis.yml` |
 | Penyusun video gaya anime 1990-an | Tidak ditemukan. Hilang bersama akun lama | Tidak perlu, gaya itu sudah diganti anime 2.5D |
 | Kode 3D kipas, kolam lele, dan kompos | Tidak ditemukan. Hilang bersama akun lama | Tidak perlu, genre itu sekarang Pak Kantong 2.5D |
 | Kalender dan bank draft lama | Sheet di akun Claude lama | Raihan akan mengambilnya nanti |
 | Halaman dashboard | Akun claude.ai Raihan. Kodenya di [dashboard/](dashboard/) | Buat ulang dari folder itu |
-| Rutin harian (papan jadwal, pembaruan handoff) | Akun Claude ini | Pasang lagi di akun baru. TikTok dan status di berkas ini tetap jalan karena ada di GitHub |
+| Rutin harian | Akun Claude ini. Daftarnya di [Rutin harian](#rutin-harian) | Pasang lagi di akun baru. Antrean TikTok dan Instagram, perapian R2, dan status di berkas ini tetap jalan karena ada di GitHub |
 | Semua soal horor | Repo `kantong-horor` | |
+
+## Rutin harian
+
+Dijalankan akun Claude ini, di luar GitHub Actions.
+
+| Jam (WIB) | Rutin |
+|---|---|
+| 09.19 | Membuat dua video untuk tujuh hari ke depan |
+| 09.40 | Mengecek pemakaian R2, memberi peringatan mulai 8 GB |
+| 12.10, 18.10, 21.10 | Memperbarui papan jadwal dan ukuran R2 di dashboard |
+| 12.30, 18.30 (hanya 25 sampai 27 Des) | Mengecek apakah Reels sudah muncul di Instagram, dan menjadwalkannya hanya kalau belum |
+| Sesudah tiap jam tayang, sampai 1 Januari | Mengecek antrean TikTok terisi ke Buffer |
+| 21.51 | Mencocokkan berkas ini dengan keadaan terbaru |
 
 ## Cabang
 
-Kerja di `main`. Tarik dulu sebelum push, jangan force-push.
+Kerja di `main`. Tarik dulu sebelum push, jangan force-push. Sesi Claude tidak bisa menghapus cabang; jangan cari jalan lain, minta Raihan yang menghapus.
 
 | Cabang | Guna |
 |---|---|
-| `video-sementara-NN`, `cek-sementara-NN`, `latar-sementara-...` | Hasil sementara dari workflow |
-| `video-yt-...` | Batch unggah YouTube, terhapus otomatis |
+| `cek-sementara-NN`, `latar-sementara-...` | Lembar frame dan latar dari workflow, tanpa video |
+| `video-sementara-34` sampai `45`, `video-yt-warung-teaser`, `tertutup-h01-palasik`, `tmp-reel-warung`, `tmp-uji-youtube`, `tmp-uji-r2` | 17 cabang lama, tidak dipakai post mana pun. **Menunggu Raihan hapus.** Jangan membuat cabang `video-sementara-NN` baru |
+| `video-sementara`, `video-yt-20261224-0936` | Berisi video. Dihapus Raihan sesudah Short 44 dan 45 naik ke YouTube |
+| `video-yt-r2-atm-kulkas` | Paket unggah Short 44 dan 45, videonya diambil dari R2 |
+| `video-yt-...` lainnya | Batch unggah YouTube, terhapus otomatis |
 | `gambar-sementara` | Semua gambar AI lama, sekitar 600 MB. Jangan diklon kalau tidak perlu |
 | `anime-lukis-sampel`, `draft-akhir-tahun`, `karakter-anime`, `benda-sehari-hari` | Sudah digabung ke `main` |
 

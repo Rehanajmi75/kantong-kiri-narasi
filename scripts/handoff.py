@@ -73,6 +73,11 @@ def buffer(p):
     return akhir, sorted(antre, key=kunci), sorted(belum, key=kunci)
 
 
+def bersyarat(p):
+    """Post yang diizinkan hanya kalau belum muncul sendiri: baris "# bersyarat: nama nama" di antrean.txt."""
+    return {n for x in re.findall(r"^# bersyarat:(.*)$", (AKAR / p / "antrean.txt").read_text(encoding="utf-8"), re.M) for n in x.split()}
+
+
 def rencana():
     r = []
     for x in (AKAR / "rencana.txt").read_text(encoding="utf-8").splitlines():
@@ -92,6 +97,9 @@ def susun(kini):
     yt = youtube()
     akhir, antre, belum = buffer("tiktok")
     ig, ig_antre, ig_belum = buffer("instagram")
+    syarat = bersyarat("instagram")
+    ig_syarat = [x for x in ig_belum if x[1] in syarat]
+    ig_belum = [x for x in ig_belum if x[1] not in syarat]
     ren = rencana()
     lewat = sorted(((w, j, i) for i, (j, w) in yt.items() if w <= kini), reverse=True)
     nanti = sorted((w, j, i) for i, (j, w) in yt.items() if w > kini)
@@ -110,6 +118,8 @@ def susun(kini):
     o += ["", "### Instagram, sudah diizinkan", "", "| Tayang (WIB) | Reel | Keadaan |", "|---|---|---|"]
     o += [f"| {jam(w)} | [{n}](instagram/post/{n}.md) | {k} |" for w, n, k in ig_nanti] or ["| - | Tidak ada | |"]
     o += ["", f"Sudah tayang di Instagram: {sum(b['status'] == 'sent' for b in ig.values())} Reels. Link-nya di [catatan](instagram/status-instagram.jsonl)."]
+    if ig_syarat:
+        o += ["", "**Reels yang diizinkan dengan syarat:** " + ", ".join(f"{n} ({jam(w)})" if w else n for w, n in ig_syarat) + ". Cek Instagram 30 menit sesudah jam tayang, dan jadwalkan lewat Buffer hanya kalau belum muncul sendiri."]
     if ig_belum:
         o += ["", "**Berkas Reels yang belum diizinkan Raihan:** " + ", ".join(f"{n} ({jam(w)})" if w else n for w, n in ig_belum) + "."]
     if ig_salah:
