@@ -1,54 +1,81 @@
 # Video Kantong di Cloudflare R2
 
-Bucket `kantong-cerita`, privat. Raihan membuka dan mengunduhnya dari dashboard Cloudflare, di R2.
-Alatnya dijalankan lewat GitHub **Actions > R2 (arsip dan titipan video)**.
+Bucket `kantong-cerita`, privat. Raihan membuka dan mengunduhnya dari dashboard Cloudflare, menu R2.
+Alatnya hanya jalan di GitHub Actions, karena kuncinya ada di sana. Sesi Claude tidak memegang kunci R2.
+
+## Aturan simpan (keputusan Raihan, 24 Des 2026)
+
+- **Video disimpan paling lama 7 hari sesudah tayang.** Dihitung dari yang paling akhir: YouTube, TikTok, dan Instagram kalau ada post-nya di sana.
+- **Bahan ringannya tetap ada:** naskah, suara, judul dan deskripsi, sampul, adegan, latar, dan cara membuat ulang.
+- **Video yang tidak bisa dibuat ulang tidak pernah dihapus.** Daftarnya di `bahan-video.tsv`, ditambah semua video di bawah Short 34 yang tidak tercatat di sana.
+- **Jalur gratis dulu.** Jatahnya 10 GB, dan setiap unggahan ditolak kalau hasilnya lewat 9 GB.
 
 ## Susunan
 
-`kantong-kiri` dan `kantong-horor` dibuat Raihan, namanya jangan diubah. Isi keduanya sama:
+`kantong-kiri` dan `kantong-horor` dibuat Raihan, namanya jangan diubah.
 
-| Folder | Isi |
+| Folder di `kantong-kiri/` | Isi |
 |---|---|
-| `video-jadi/` | Video final yang sudah tayang atau terjadwal di YouTube. Video panjang di `panjang/` |
-| `menunggu-tayang/` | Titipan yang belum tayang dan belum boleh terlihat. Pindah ke `video-jadi/` sesudah tayang |
-| `bahan/` | `suara/`, `latar/`, `karakter/`, `sampul/` |
+| `menunggu-tayang/` | Video final yang belum tayang di semua tempatnya. Namanya diberi awal sha256 |
+| `video-jadi/` | Sudah tayang: menunggu 7 hari, atau disimpan karena tidak bisa dibuat ulang |
+| `hasil-render/` | Hasil render sementara. Hanya versi terbaru tiap nomor, paling lama 14 hari |
+| `bahan/<video>/` | Bahan ringan tiap video, termasuk `cara-membuat-ulang.txt` |
+| `bahan/latar/`, `bahan/karakter-dan-gaya/` | Bahan bersama |
 
-R2 tidak menyimpan folder kosong, jadi sebuah folder baru muncul setelah ada isinya.
+`kantong-horor/` memakai nama folder yang sama. Aturan 7 hari belum berlaku di sana: pindahkan dengan aksi `selesai`, dan
+jangan menghapus tanpa izin Raihan. R2 tidak menyimpan folder kosong, jadi sebuah folder muncul setelah ada isinya.
 
-## Aksi
+## Berkas
+
+| Berkas | Isi |
+|---|---|
+| `arsip.tsv` | Daftar video final: nama, asal, ukuran, sha256. `-` berarti asalnya hasil render di R2 |
+| `bahan-video.tsv` | Video yang tidak memakai `animasi2d/anime/rakit/`: berkas yang wajib ada, atau `-` kalau bahannya hilang |
+| `bahan.tsv` | Bahan bersama yang disalin dari `main` |
+| `rapikan.py` | Aturan simpan di atas, dibaca dari catatan tayang di repo |
+| `pemakaian.json` | Pemakaian terakhir dalam byte, per folder, tanpa nama berkas. Ditulis sesudah tiap unggahan dan tiap hari |
+
+## Workflow
+
+**`r2-rapikan.yml`** menyalin bahan, memindahkan, dan menghapus sesuai aturan. Jalan sesudah workflow YouTube, TikTok, dan
+render, dan tiap pagi. Dijalankan tangan tanpa mencentang `terapkan`, hasilnya hanya daftar. Paling banyak 6 video dihapus per run.
+
+**`r2.yml`**, satu run pada satu waktu:
 
 | aksi | Isian | Arti |
 |---|---|---|
-| `cek` | - | Kunci, izin, isi tiap folder, dan pemakaian dari jatah gratis 10 GB |
-| `arsip` | - | Menyalin video di `arsip.tsv` dan bahan di `bahan.tsv` yang belum ada, lalu membaca ulang dan mencocokkannya. Aman diulang |
-| `periksa` | - | Mengunduh ulang semua video arsip dan mencocokkan sha256-nya |
-| `titip` | `nama`, `kunci` | Dijalankan sendiri oleh `kirim`, lihat di bawah |
-| `selesai` | `nama` = sha256 | Sesudah tayang: memindahkan titipan ke `video-jadi/` |
+| `cek` | - | Kunci, izin, dan pemakaian |
+| `arsip` | - | Menyalin video di `arsip.tsv` yang belum ada, dibaca ulang dan dicocokkan. Yang sudah waktunya dihapus dilewati |
+| `periksa` | - | Mengunduh ulang semua video dan mencocokkan sha256-nya |
+| `selesai` | `nama` = sha256 | Memindahkan titipan horor yang sudah tayang ke `video-jadi/` |
+| `titip` | `nama`, `kunci` | Dijalankan oleh `r2.py kirim` |
 
-Video tidak pernah ditimpa dengan isi lain, dan alat ini berhenti sebelum jatah gratis habis.
-Jangan menjalankan beberapa run sekaligus: GitHub hanya menyimpan satu yang menunggu.
+## Video baru, tanpa terlihat di repo publik
 
-## Menambah video final Kantong Kiri
+1. Render: `gh workflow run video-draf.yml -f video=46 -f mode=render -f simpan=r2`. Log-nya mencetak `r2:<sha256>:<byte>`, dan
+   lembar 20 frame ada di cabang `cek-sementara-46`.
+2. Catat: `python3 r2/r2.py catat s46-topik.mp4 r2 <sha256> <byte>`, lalu push. Sesudah itu videonya pindah sendiri ke `menunggu-tayang/`.
+3. YouTube: `kirim_batch.py --item s46-topik r2:<sha256>:<byte> paket.md "2027-01-01 12:00"`. Branch-nya hanya berisi
+   judul, deskripsi, dan jadwal. Persetujuan di environment `youtube-unggah` tetap ada.
+4. TikTok dan Instagram: di berkas post tulis `Sumber: r2 <sha256>` dan `YouTube: unggah/s46-topik`.
 
-Sesudah videonya terunggah ke YouTube, dengan commit dari branch `video-yt-...` yang masih ada:
+Video final yang masih lewat branch publik dicatat dengan commit-nya, lalu `r2.yml` aksi=arsip:
 
 ```
 python3 r2/r2.py catat s46-topik.mp4 <commit> unggah/s46-topik/video-46.mp4 video-46.mp4
 ```
 
-Push `arsip.tsv`, lalu jalankan aksi `arsip`.
+## Membaca video R2 dari alat lain di Actions
 
-## Menitipkan video yang belum boleh terlihat
+Beri step-nya tiga secret di bawah, lalu:
 
-Dari sesi Claude yang memegang videonya:
+- Shell: `python3 r2/r2.py ambil <sha256> keluar.mp4`
+- Python: `sys.path.insert(0, "r2"); import r2; r2.ambil(sha256, "keluar.mp4")`
 
-```
-python3 r2/r2.py kirim video.mp4 kantong-horor/menunggu-tayang/ep03.mp4
-```
+Letaknya dicari sendiri di `video-jadi`, `menunggu-tayang`, dan `hasil-render`, dan sha256-nya dicocokkan. Galatnya `yt_umum.Gagal`.
 
-Videonya dienkripsi, dikirim lewat branch sementara, dibuka oleh workflow, disimpan di R2, lalu branch-nya dihapus.
-Kunci enkripsinya hanya dipakai sekali dan tidak ditulis di mana pun. sha256 yang tercetak dipakai di berkas post
-TikTok: `Sumber: r2 <sha256>`. Tunggu run-nya selesai sebelum mengirim yang berikutnya.
+Supaya aturan 7 hari menunggu sebuah post Instagram, catatannya ada di `instagram/status-*.jsonl` (kolom `id`, `nama`, `status`, `dueAt`,
+`url`) atau namanya ada di `instagram/antrean.txt`. `nama` harus sama dengan nama video di `arsip.tsv` tanpa `.mp4`.
 
 ## Kunci
 

@@ -221,6 +221,9 @@ def rencana(kini=None):
     for n, v in terbaru.items():
         for w, k, s in sorted(v)[:-1]:
             hasil.append(("hapus render", n, s, k, "", "diganti render yang lebih baru"))
+        w, k, s = max(v)
+        if jam(w) < kini - timedelta(days=14):
+            hasil.append(("hapus render", n, s, k, "", "14 hari tidak dicatat di arsip.tsv"))
     return hasil
 
 
