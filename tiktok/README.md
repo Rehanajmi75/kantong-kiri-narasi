@@ -51,6 +51,13 @@ kosong. Dengan `Sampul: gambar`, alat menempelkan `sampul/<nama>.jpg` di 0,1 det
 sampul. Gaya sampul (keputusan Raihan, 24 Des 2026): gambar utuh, judul pendek bergaris tepi tebal, tanpa pita biru tua.
 Sampul post yang sudah tayang tidak bisa diganti dari Buffer.
 
+## Video dari R2
+
+`Sumber: r2 <sha256>` mengambil video dari bucket privat di Cloudflare R2, jadi branch videonya boleh dihapus dan
+salinannya tidak kedaluwarsa. Berlaku untuk video di `r2/arsip.tsv` dan titipan di `menunggu-tayang`.
+Tambahkan `YouTube: unggah/<folder>` kalau videonya juga tayang di YouTube, supaya TikTok tidak mendahului.
+Setelah itu alurnya sama: `coba`, izin Raihan, `antrean.txt`. Lihat [r2/README.md](../r2/README.md).
+
 ## Video dari Google Drive
 
 `Sumber: drive <id berkas>` mengambil video dari Drive kalau aksesnya "siapa saja yang punya link". Repo ini publik,
@@ -58,7 +65,10 @@ jadi begitu id-nya masuk `main`, siapa pun bisa menonton videonya sebelum tayang
 
 ## Video yang belum boleh terlihat
 
-Repo ini publik, jadi video horor tidak ditaruh di sini sebelum tayang. Caranya:
+Repo ini publik, jadi video horor tidak ditaruh di sini sebelum tayang. Cara yang dipakai sekarang: titip di R2
+dengan `r2/r2.py kirim`, lalu `Sumber: r2 <sha256>`. Salinannya tidak punya batas 7 hari.
+
+Cara lama lewat Buffer, masih jalan dan dipakai h01:
 
 1. Tempel sampul di 0,1 detik pertama video di komputer sendiri (fungsi `tempel_sampul`).
 2. Tulis `post/<nama>.md` dengan `Sumber: buffer <sha256 video itu>` dan `Sampul: 0.05`.

@@ -10,7 +10,8 @@ Dijalankan oleh .github/workflows/r2.yml:
 
 Dijalankan oleh sesi Claude, tanpa kunci R2:
 
-    python r2/r2.py kirim <berkas> <kunci tujuan>
+    python r2/r2.py kirim <berkas> <kunci tujuan>                       # kirim video rahasia lewat jalur terenkripsi
+    python r2/r2.py catat <nama.mp4> <commit> <jalur> <berkas lokal>    # tambah satu video final ke arsip.tsv
 
 Kuncinya dibaca dari R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY dan tidak pernah dicetak.
 Repo dan log Actions PUBLIK: skrip ini tidak mencetak link, dan untuk titipan dan isi kantong-horor hanya
@@ -238,9 +239,11 @@ def cari_titipan(sha):
 
 
 def ambil(sha, berkas):
-    """Dipakai tiktok-buffer.py: unduh titipan dan pastikan isinya."""
-    if minta("GET", cari_titipan(sha), simpan=berkas)[1] != sha:
-        raise Gagal("isi titipan di R2 berbeda dari sha256-nya")
+    """Dipakai tiktok-buffer.py: unduh video arsip (tercatat di arsip.tsv) atau titipan, dan pastikan isinya."""
+    arsip_ = [b[0] for b in baca_tsv("arsip.tsv", 5) if b[4] == sha]
+    kunci = "kantong-kiri/video-jadi/" + arsip_[0] if arsip_ else cari_titipan(sha)
+    if minta("GET", kunci, simpan=berkas)[1] != sha:
+        raise Gagal("isi video di R2 berbeda dari sha256-nya")
     return berkas
 
 
@@ -456,8 +459,20 @@ def kirim(berkas, kunci):
     print(f"Terkirim: branch {cabang}, aksi titip dijalankan. Cek run terbaru r2.yml.\nsha256 {sha}")
 
 
+def catat(nama, commit, jalur, berkas):
+    """Tambah satu baris arsip.tsv. jalur = berkas mp4 di commit itu, tanpa .part-000."""
+    if not re.fullmatch(r"(panjang/)?[a-z0-9][a-z0-9-]*\.mp4", nama) or not re.fullmatch(r"[0-9a-f]{40}", commit):
+        raise Gagal("nama harus seperti s46-topik.mp4, dan commit harus 40 huruf")
+    if nama in [b[0] for b in baca_tsv("arsip.tsv", 5)]:
+        raise Gagal(f"{nama} sudah ada di arsip.tsv")
+    sha = sha_berkas(berkas)
+    with open(os.path.join(AKAR, "r2", "arsip.tsv"), "a", encoding="utf-8") as f:
+        f.write("\t".join([nama, commit, jalur, str(os.path.getsize(berkas)), sha]) + "\n")
+    print(f"{nama} tercatat. Push, lalu jalankan r2.yml aksi=arsip.\nsha256 {sha}")
+
+
 def main():
-    aksi = {"cek": cek, "arsip": arsip, "periksa": periksa, "titip": titip, "selesai": selesai, "kirim": kirim}
+    aksi = {"cek": cek, "arsip": arsip, "periksa": periksa, "titip": titip, "selesai": selesai, "kirim": kirim, "catat": catat}
     arg = [a for a in sys.argv[1:] if a]
     if not arg or arg[0] not in aksi:
         berhenti("aksi: " + ", ".join(aksi))

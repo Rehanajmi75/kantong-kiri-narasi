@@ -96,6 +96,7 @@ Rincian: [youtube/README.md](../youtube/README.md).
 
 ### TikTok (@kantongceritaid, lewat Buffer)
 1. Tulis `tiktok/post/s46-topik.md`: `Sumber: <commit> unggah/s46-topik`, `Jadwal:`, `Sampul: gambar`, `Caption:`. Commit-nya adalah commit cabang `video-yt-...` yang dibuat `kirim_batch.py`. Catat sebelum cabangnya terhapus.
+   Kalau videonya sudah di arsip R2 (langkah 7), boleh `Sumber: r2 <sha256>` ditambah baris `YouTube: unggah/s46-topik`.
 2. `gh workflow run tiktok.yml -f aksi=coba -f nama=s46-topik` mencetak kode 8 huruf.
 3. Setelah "ya", tambahkan nama dan kodenya ke `tiktok/antrean.txt`. Workflow mengisi tempat kosong di Buffer sendiri pada 12.17, 18.17, dan 21.17 WIB.
 4. Sesudah tayang, jalankan `aksi=status` dan pastikan ada link-nya.
@@ -109,4 +110,5 @@ Tidak ada alatnya di repo. Raihan mengunggah sendiri, dengan caption IG dari pak
 1. Hapus barisnya dari `rencana.txt`.
 2. `HANDOFF.md` memperbarui bagian statusnya sendiri lewat `handoff.yml`. Bagian tulisan tangannya perbarui kalau ada aturan atau keadaan yang berubah.
 3. Dashboard: [dashboard/README.md](../dashboard/README.md).
-4. Cabang `video-sementara-NN` dan `video-yt-...` jangan dihapus sebelum videonya masuk Buffer.
+4. Arsipkan ke R2: `python3 r2/r2.py catat s46-topik.mp4 <commit> unggah/s46-topik/video-46.mp4 video-46.mp4`, push, lalu `r2.yml` aksi=arsip. Rincian: [r2/README.md](../r2/README.md).
+5. Cabang `video-sementara-NN` dan `video-yt-...` jangan dihapus sebelum videonya masuk Buffer, kecuali berkas post TikTok-nya memakai `Sumber: r2`.

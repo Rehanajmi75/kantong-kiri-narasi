@@ -17,7 +17,7 @@
                                     atau langsung alamat berkas .mp4-nya
     Sumber: drive <id berkas>       video di Google Drive yang aksesnya "siapa saja yang punya link"
     Sumber: buffer <sha256>         video yang belum boleh terlihat di repo; salinannya sudah diunggah ke Buffer
-    Sumber: r2 <sha256>             video titipan di R2 (privat), dari folder menunggu-tayang. Lihat r2/README.md
+    Sumber: r2 <sha256>             video di R2 (privat): titipan, atau arsip yang ada di r2/arsip.tsv. Lihat r2/README.md
     YouTube: <folder>               opsional, untuk Sumber: r2: folder unggahan YouTube-nya, supaya TikTok tidak mendahului
     Jadwal: YYYY-MM-DD HH:MM        opsional, WIB, dipakai kalau --jadwal kosong
     Sampul: 0.1                     opsional, detik untuk gambar sampul, atau
