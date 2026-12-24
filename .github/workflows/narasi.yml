@@ -7,7 +7,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: narasi
+  group: narasi-34
   cancel-in-progress: false
 
 jobs:
@@ -29,5 +29,4 @@ jobs:
           git add audio/ 2>/dev/null || true
           if git diff --cached --quiet; then echo "Tidak ada MP3 baru"; exit 0; fi
           git commit -m "Narasi baru dari ElevenLabs"
-          git pull --rebase origin main
-          git push
+          git push origin HEAD:suara-34
