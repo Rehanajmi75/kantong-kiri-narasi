@@ -2,15 +2,15 @@
 # Format: tanggal jam (WIB) | nama naskah | keadaan sekarang. Hapus barisnya kalau sudah ada di catatan unggahan.
 2027-01-12 18:00 | short-44-mesin-atm | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube)
 2027-01-15 12:00 | short-45-kulkas | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube)
-2027-01-01 12:00 | short-46-gaji-pasukan-oranye | naskah dan gambar kunci jadi, menunggu gambar disetujui
-2027-01-01 18:00 | short-47-celengan-majapahit | naskah dan gambar kunci jadi, menunggu gambar disetujui
-2027-01-02 18:00 | short-48-aqua-lebih-mahal-dari-bensin | naskah dan gambar kunci jadi, menunggu gambar disetujui
-2027-01-03 12:00 | short-49-jebakan-nyamuk | naskah dan gambar kunci jadi, menunggu gambar disetujui
-2027-01-03 18:00 | short-50-ojek-payung | naskah dan gambar kunci jadi, menunggu gambar disetujui
-2027-01-04 12:00 | short-51-sepatu-bata | naskah dan gambar kunci jadi, menunggu gambar disetujui
-2027-01-04 18:00 | short-52-uang-kebon-deli | naskah dan gambar kunci jadi, menunggu gambar disetujui
-2027-01-05 12:00 | short-53-tukang-cukur-garut | naskah dan gambar kunci jadi, menunggu gambar disetujui
-2027-01-06 12:00 | short-54-harga-bensin-dulu | naskah dan gambar kunci jadi, menunggu gambar disetujui
-2027-01-06 18:00 | short-55-bikin-tempe | naskah dan gambar kunci jadi, menunggu gambar disetujui
-2027-01-07 12:00 | short-56-uang-kain-buton | naskah dan gambar kunci jadi, menunggu gambar disetujui
-2027-01-07 18:00 | short-57-konter-pulsa | naskah dan gambar kunci jadi, menunggu gambar disetujui
+2027-01-01 12:00 | short-46-gaji-pasukan-oranye | gambar disetujui, video dibuat 2 per hari mulai 25 Des
+2027-01-01 18:00 | short-47-celengan-majapahit | gambar disetujui, video dibuat 2 per hari mulai 25 Des
+2027-01-02 18:00 | short-48-aqua-lebih-mahal-dari-bensin | gambar disetujui, video dibuat 2 per hari mulai 25 Des
+2027-01-03 12:00 | short-49-jebakan-nyamuk | gambar disetujui, video dibuat 2 per hari mulai 25 Des
+2027-01-03 18:00 | short-50-ojek-payung | gambar disetujui, video dibuat 2 per hari mulai 25 Des
+2027-01-04 12:00 | short-51-sepatu-bata | gambar disetujui, video dibuat 2 per hari mulai 25 Des
+2027-01-04 18:00 | short-52-uang-kebon-deli | gambar disetujui, video dibuat 2 per hari mulai 25 Des
+2027-01-05 12:00 | short-53-tukang-cukur-garut | gambar disetujui, video dibuat 2 per hari mulai 25 Des
+2027-01-06 12:00 | short-54-harga-bensin-dulu | gambar disetujui, video dibuat 2 per hari mulai 25 Des
+2027-01-06 18:00 | short-55-bikin-tempe | gambar disetujui, video dibuat 2 per hari mulai 25 Des
+2027-01-07 12:00 | short-56-uang-kain-buton | gambar disetujui, video dibuat 2 per hari mulai 25 Des
+2027-01-07 18:00 | short-57-konter-pulsa | gambar disetujui, video dibuat 2 per hari mulai 25 Des
