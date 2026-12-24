@@ -56,13 +56,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Kam 24 Des 2026 16.47 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Kam 24 Des 2026 18.32 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
-| Kam 24 Des 18.00 | Penghasilan Tukang Parkir Minimarket Sehari, Rp2.000 x 100 Motor | `o9oErzJ_T6w` |
 | Jum 25 Des 12.00 | 1 Kilo Maggot Habiskan Sampai 10 Kilo Sampah Sehari | `AUj5_l7JZRk` |
 | Jum 25 Des 18.00 | Uang Digunting Jadi Dua, Kisah Gunting Syafruddin 1950 | `bAmySctZ2Yc` |
 | Sab 26 Des 12.00 | Untung Jasa Cuci Sepatu per Pasang, Modal Rp2 Juta | `0iQHYiMW7xs` |
@@ -85,10 +84,10 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Kam 24 Des 18.00 | [s24-parkir](tiktok/post/s24-parkir.md) |
 | Kam 24 Des 21.00 | [s12-esteh](tiktok/post/s12-esteh.md) |
 | Jum 25 Des 12.00 | [s26-maggot](tiktok/post/s26-maggot.md) |
 | Jum 25 Des 18.00 | [s27-gunting](tiktok/post/s27-gunting.md) |
+| Jum 25 Des 21.00 | [s18-warmindo](tiktok/post/s18-warmindo.md) |
 | Sab 26 Des 12.00 | [s28-cucisepatu](tiktok/post/s28-cucisepatu.md) |
 | Sab 26 Des 18.00 | [s29-guru](tiktok/post/s29-guru.md) |
 | Min 27 Des 12.00 | [s25-kipas](tiktok/post/s25-kipas.md) |
@@ -100,7 +99,6 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Jum 25 Des 21.00 | [s18-warmindo](tiktok/post/s18-warmindo.md) |
 | Sab 26 Des 21.00 | [s10-sayur-cepat](tiktok/post/s10-sayur-cepat.md) |
 | Min 27 Des 21.00 | [s08-sanering](tiktok/post/s08-sanering.md) |
 | Sen 28 Des 21.00 | [s14-uang](tiktok/post/s14-uang.md) |
@@ -123,6 +121,18 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
 |---|---|---|---|---|---|---|
+| Jum 1 Jan 12.00 | short-46-gaji-pasukan-oranye | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
+| Jum 1 Jan 18.00 | short-47-celengan-majapahit | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
+| Sab 2 Jan 18.00 | short-48-aqua-lebih-mahal-dari-bensin | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
+| Min 3 Jan 12.00 | short-49-jebakan-nyamuk | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
+| Min 3 Jan 18.00 | short-50-ojek-payung | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
+| Sen 4 Jan 12.00 | short-51-sepatu-bata | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
+| Sen 4 Jan 18.00 | short-52-uang-kebon-deli | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
+| Sel 5 Jan 12.00 | short-53-tukang-cukur-garut | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
+| Rab 6 Jan 12.00 | short-54-harga-bensin-dulu | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
+| Rab 6 Jan 18.00 | short-55-bikin-tempe | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
+| Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
+| Kam 7 Jan 18.00 | short-57-konter-pulsa | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
 | Sel 12 Jan 18.00 | short-44-mesin-atm | ada | ada | ada | ada | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube) |
 | Jum 15 Jan 12.00 | short-45-kulkas | ada | ada | ada | ada | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube) |
 
@@ -132,19 +142,15 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tanggal | YouTube | TikTok |
 |---|---|---|
-| Jum 1 Jan | 12.00, 18.00 | 12.00, 18.00 |
-| Sab 2 Jan | 18.00 | 18.00 |
-| Min 3 Jan | 12.00, 18.00 | 12.00, 18.00 |
-| Sen 4 Jan | 12.00, 18.00 | 12.00, 18.00 |
-| Sel 5 Jan | 12.00 | 12.00 |
-| Rab 6 Jan | 12.00, 18.00 | 12.00, 18.00 |
+| - | penuh | penuh |
 
 ### Sudah tayang
 
-<details><summary>YouTube, 25 video (menurut jam jadwal di catatan)</summary>
+<details><summary>YouTube, 26 video (menurut jam jadwal di catatan)</summary>
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
+| Kam 24 Des 18.00 | Penghasilan Tukang Parkir Minimarket Sehari, Rp2.000 x 100 Motor | `o9oErzJ_T6w` |
 | Kam 24 Des 12.00 | Pisang Keju Rp10 Ribu Laku 700 Porsi Sehari, Dulu Kuli Bata | `sNFJKZVRZ0M` |
 | Rab 23 Des 18.00 | Kurir Paket Dibayar Segini per Paket, Cuma Rp2.000? | `skCXQgsA3k0` |
 | Rab 23 Des 15.00 | Rahasia Gerobak Gorengan Biar Laris Sampai Malam | `whwBxFZjqTE` |
@@ -173,10 +179,11 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 </details>
 
-<details><summary>TikTok, 7 video (menurut Buffer)</summary>
+<details><summary>TikTok, 8 video (menurut Buffer)</summary>
 
 | Tayang (WIB) | Post | Link |
 |---|---|---|
+| Kam 24 Des 18.00 | s24-parkir | https://tiktok.com/@kantongceritaid/video/7722824044197793042 |
 | Kam 24 Des 15.00 | s11-bakso | https://tiktok.com/@kantongceritaid/video/7722777439616634113 |
 | Kam 24 Des 15.00 | s09-paralon | https://tiktok.com/@kantongceritaid/video/7722777410982120756 |
 | Kam 24 Des 15.00 | s06-penjaga-warung | https://tiktok.com/@kantongceritaid/video/7722777430330494260 |
