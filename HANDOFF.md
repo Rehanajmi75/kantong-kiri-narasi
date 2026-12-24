@@ -267,7 +267,7 @@ Kalau izin YouTube habis, Raihan menjalankan `python youtube/youtube-izin.py --k
 
 | Apa | Di mana | Kalau hilang |
 |---|---|---|
-| Video final Short 34 sampai 40 | R2, arsip privat Raihan, dan cabang `video-sementara-34` sampai `40`. Cabangnya jangan dihapus sebelum semuanya masuk Buffer | Render ulang dengan `video-draf.yml` |
+| Video final Short 34 sampai 40 | R2 dan arsip privat Raihan. Cabang `video-sementara-34` sampai `45` hanya draf atau salinan, tidak dipakai post mana pun dan boleh dihapus Raihan | Render ulang dengan `video-draf.yml` |
 | Video final Short 41 sampai 45 | R2, dan cabang `video-yt-20261224-0936`, sampai semuanya masuk Buffer | Render ulang dengan `video-draf.yml` |
 | Video final Short 1 sampai 33 | R2 dan arsip privat Raihan, lengkap kecuali Short 4 (tidak ditemukan) dan Short 30 (tidak pernah tayang). Commit lama di cabang yang sudah terhapus bisa dibersihkan GitHub kapan saja | Unduh dari YouTube Studio, atau arsipkan ke PC dengan [ARSIP-PC.md](ARSIP-PC.md) |
 | Gambar video gaya anime 1990-an (sebagian Short 11 sampai 32) | Cabang `gambar-sementara` | Buat ulang dengan `gambar-gratis.yml` |
