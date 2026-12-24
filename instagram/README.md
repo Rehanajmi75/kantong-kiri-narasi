@@ -27,7 +27,7 @@ Mengubah atau membatalkan Reel yang sudah terjadwal: dari buffer.com.
 ## Yang perlu diketahui
 
 - Reel tidak bisa tayang sebelum jam YouTube-nya. Semua diberi label konten AI dan masuk grid profil.
-- Batas: 10 Reels terjadwal, 5 tagar, 25 Mbps, 300 MB, dan 1.000 permintaan API Buffer sebulan per channel.
+- Batas: 10 Reels terjadwal (aksi `antrean` hanya mengisi 9, satu tempat disisakan untuk `jadwal`), 5 tagar, 25 Mbps, 300 MB, dan 1.000 permintaan API Buffer sebulan per channel.
 - **Jangan tayang dua kali.** Reels sampai 24 Des 2026 tayang lewat vidIQ dari akun Claude lama, dan jadwal vidIQ untuk
   25 sampai 27 Des mungkin masih ada. Alat ini menolak caption yang mirip dengan yang sudah terlihat di Buffer, tapi belum
   diketahui secepat apa Buffer melihat post dari luar. Halaman profil Instagram tidak bisa dibuka tanpa login.

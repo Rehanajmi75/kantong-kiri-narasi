@@ -33,6 +33,7 @@ _spek.loader.exec_module(tb)
 yt = tb.yt
 
 AKUN = "kantongkiriid"
+SISAKAN = 1  # tempat di Buffer yang tidak diisi aksi antrean, supaya aksi jadwal selalu bisa menyusulkan satu Reel
 MAKS_MBPS = 25  # batas bitrate video Reels lewat API Instagram
 baca_post_tiktok, tempel_sampul_tiktok = tb.baca_post, tb.tempel_sampul
 
@@ -203,6 +204,7 @@ def main():
             tb.perbarui_catatan({p["id"]: p for p in tb.post_di_buffer(org, c["id"])})
         elif a.aksi == "antrean":
             catat_dari_luar()
+            tb.cari_akun = lambda: (lambda o, c, batas: (o, c, batas - SISAKAN))(*cari_akun())
             tb.antrean()
         elif a.aksi == "jadwal":
             tb.jadwalkan(a.nama, a.jadwal, a.kode)
