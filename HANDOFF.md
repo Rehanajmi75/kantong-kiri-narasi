@@ -56,7 +56,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Kam 24 Des 2026 16.10 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Kam 24 Des 2026 16.20 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -109,6 +109,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Rab 30 Des 21.00 | [s15b-kompos-3d](tiktok/post/s15b-kompos-3d.md) |
 | Kam 31 Des 12.00 | [s39-lele-ember](tiktok/post/s39-lele-ember.md) |
 | Kam 31 Des 18.00 | [s40-jagung](tiktok/post/s40-jagung.md) |
+| Kam 31 Des 21.00 | [h01-palasik](tiktok/post/h01-palasik.md) |
 
 ### Rencana, belum dijadwalkan
 
@@ -126,7 +127,6 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tanggal | YouTube | TikTok |
 |---|---|---|
-| Kam 31 Des | penuh | 21.00 (khusus horor) |
 | Jum 1 Jan | 12.00, 18.00 | 12.00, 18.00 |
 | Sab 2 Jan | 18.00 | 18.00 |
 | Min 3 Jan | 12.00, 18.00 | 12.00, 18.00 |
