@@ -43,3 +43,7 @@ jobs:
       - name: Catat pemakaian
         if: always()
         run: bash r2/catat-pakai.sh
+      - name: Hapus salinan render terkunci yang lebih tua dari 1 hari
+        if: always()
+        env: {GITHUB_TOKEN: "${{ github.token }}"}
+        run: python -u r2/render.py sapu
