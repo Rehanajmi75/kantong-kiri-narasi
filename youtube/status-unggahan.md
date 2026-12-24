@@ -45,3 +45,6 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-24 14:09 | unggah-jadwal | Penghasilan Tukang Jahit Keliling: Rp50 Ribu Sehari, Kadang Nol #shorts | Zjed67f2qtY | https://youtube.com/shorts/Zjed67f2qtY | private | 2026-12-28 18:00 | processed |
 | 2026-12-24 14:25 | unggah-jadwal | Jualan Jagung Tahun Baru: 1 Ton Habis Sehari, Untungnya? #shorts | y6vQn1w7MjM | https://youtube.com/shorts/y6vQn1w7MjM | private | 2026-12-31 18:00 | processed |
 | 2026-12-24 14:35 | unggah-jadwal | Halaman Becek Tiap Hujan? Bikin Lubang Biopori 1 Meter #shorts | 0M7xYnRxqVE | https://youtube.com/shorts/0M7xYnRxqVE | private | 2026-12-29 12:00 | processed |
+| 2026-12-24 15:18 | unggah-jadwal | Uang Plastik Rp100 Ribu 1999, Kenapa Balik ke Kertas? #shorts | fjCXdnfq5Qs | https://youtube.com/shorts/fjCXdnfq5Qs | private | 2026-12-29 18:00 | processed |
+| 2026-12-24 15:18 | unggah-jadwal | Indomie Awalnya Bukan Buatan Indofood, Ini Pembuatnya #shorts | StMr0M40lpU | https://youtube.com/shorts/StMr0M40lpU | private | 2026-12-30 12:00 | processed |
+| 2026-12-24 15:19 | unggah-jadwal | Ternak Lele di Ember 80 Liter, Atasnya Panen Kangkung #shorts | dbc9-CgxLQw | https://youtube.com/shorts/dbc9-CgxLQw | private | 2026-12-31 12:00 | processed |
