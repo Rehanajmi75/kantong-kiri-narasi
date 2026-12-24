@@ -1,5 +1,6 @@
 Sumber: 7614cff3c8eb79383607b4a22652b4cb912e17fb unggah/s33-pentol
 Jadwal: 2026-12-28 12:00
+Sampul: gambar
 Caption:
 Jualan pentol modal Rp3,5 juta, benar laku 300 cup sehari?
 
