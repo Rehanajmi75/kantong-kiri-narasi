@@ -5,6 +5,8 @@
     python tiktok/tiktok-buffer.py uji-unggah <nama>                # unggah file ke Buffer saja, tidak dijadwalkan
     python tiktok/tiktok-buffer.py jadwal <nama> --jadwal "..." --kode XXXXXXXX     # tayang otomatis, PUBLIK
     python tiktok/tiktok-buffer.py ganti <nama> --kode XXXXXXXX     # ganti video dan sampul post yang masih terjadwal
+    python tiktok/tiktok-buffer.py geser "<nama> <nama>" --jadwal "..."              # tanpa kode: cek dan cetak kode
+    python tiktok/tiktok-buffer.py geser "<nama> <nama>" --jadwal "..." --kode XXXXXXXX   # pindahkan jam tayangnya
     python tiktok/tiktok-buffer.py status                           # baca hasil tayang dari Buffer, perbarui catatan
 
 <nama> = berkas tiktok/post/<nama>.md:
@@ -471,6 +473,53 @@ def ganti(nama, kode):
                   f"caption {'sama' if p['text'].strip() == post['caption'] else 'BERUBAH'}")
 
 
+def geser(nama, jadwal, kode):
+    """Pindahkan jam tayang post yang masih terjadwal, satu jam untuk semua nama. Video, sampul, dan caption tetap."""
+    daftar = nama.split()
+    if not daftar or len(set(daftar)) != len(daftar) or not jadwal:
+        raise yt.Gagal("geser butuh nama (tanpa dobel) dan jadwal baru")
+    baru = jam_utc(jadwal)
+    catatan = {b["nama"]: b for b in keadaan_terakhir().values()}
+    semua = []
+    for n in daftar:
+        post, b = baca_post(n), catatan.get(n)
+        if not b:
+            raise yt.Gagal(f"{n} belum pernah dijadwalkan")
+        yt_jam = tayang_youtube(post["folder"])
+        if yt_jam and baru < yt_jam:
+            raise yt.Gagal(f"{n} baru tayang di YouTube {yt.ke_lokal(yt_jam)} WIB, TikTok tidak boleh lebih dulu")
+        semua.append((post, b))
+    bahan = [AKUN, baru, [[p["nama"], b["id"], p["caption"]] for p, b in semua]]
+    benar = hashlib.sha256(json.dumps(bahan).encode()).hexdigest()[:8]
+    org, c, _ = cari_akun()
+    kini = {p["id"]: p for p in post_di_buffer(org, c["id"])}
+    for post, b in semua:
+        p = kini.get(b["id"])
+        if not p or p["status"] != "scheduled" or p["text"].strip() != post["caption"]:
+            raise yt.Gagal(f"{post['nama']} tidak terjadwal di Buffer atau captionnya berbeda ({p and p['status']})")
+        print(f"{post['nama']}: {yt.ke_lokal(p['dueAt'])} -> {yt.ke_lokal(baru)} WIB")
+    print(f"Kode       : {benar}")
+    if not kode:
+        d = gql('{ __type(name: "EditPostInput") { inputFields { name description type { kind name ofType { name } } } } }')
+        for f in (d["__type"] or {}).get("inputFields") or []:
+            print("  ", f["name"], (f["type"]["name"] or (f["type"]["ofType"] or {}).get("name")), "-", (f["description"] or "")[:160])
+        print("\nBelum ada yang dipindah. Jalankan lagi dengan kode ini sesudah disetujui.")
+        return
+    if kode.strip().lower() != benar:
+        raise yt.Gagal("kode tidak cocok")
+    for post, b in semua:
+        r = gql("mutation($i: EditPostInput!) { editPost(input: $i) { __typename ... on PostActionSuccess { post "
+                "{ id status dueAt schedulingType text } } ... on MutationError { message } } }",
+                {"i": {"id": b["id"], "mode": "customScheduled", "dueAt": baru}})["editPost"]
+        if not r.get("post"):
+            raise yt.Gagal(f"Buffer menolak {post['nama']} ({r['__typename']}): {r.get('message')}")
+        p = r["post"]
+        catat(aksi="geser", nama=post["nama"], folder=post["folder"], id=p["id"], status=p["status"],
+              dueAt=p["dueAt"], url=None, galat=None, kode=benar)
+        print(f"Dipindah di Buffer: {post['nama']} {yt.ke_lokal(p['dueAt'])} WIB, {p['status']}, {p['schedulingType']}, "
+              f"caption {'sama' if p['text'].strip() == post['caption'] else 'BERUBAH'}")
+
+
 def buat_post(org, channel, post):
     aset = aset_video(org, post)
     r = gql("mutation($i: CreatePostInput!) { createPost(input: $i) { __typename ... on PostActionSuccess { post "
@@ -578,7 +627,7 @@ def status():
 
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    a.add_argument("aksi", choices=["cek-akun", "coba", "uji-unggah", "jadwal", "ganti", "status"])
+    a.add_argument("aksi", choices=["cek-akun", "coba", "uji-unggah", "jadwal", "ganti", "geser", "status"])
     a.add_argument("nama", nargs="?", default="")
     a.add_argument("--jadwal", default="", metavar='"YYYY-MM-DD HH:MM"')
     a.add_argument("--kode", default="")
@@ -590,6 +639,8 @@ def main():
             status()
         elif a.aksi == "jadwal":
             jadwalkan(a.nama, a.jadwal, a.kode)
+        elif a.aksi == "geser":
+            geser(a.nama, a.jadwal, a.kode)
         elif a.aksi == "ganti":
             ganti(a.nama, a.kode)
         else:

@@ -8,7 +8,7 @@ on:
       aksi:
         description: "coba = cek video, caption, jam (tanpa key). jadwal = tayang PUBLIK"
         type: choice
-        options: [coba, cek-akun, uji-unggah, jadwal, ganti, status]
+        options: [coba, cek-akun, uji-unggah, jadwal, ganti, geser, status]
         default: coba
       nama:
         description: "Nama berkas di tiktok/post/ tanpa .md, boleh beberapa dipisah spasi"
