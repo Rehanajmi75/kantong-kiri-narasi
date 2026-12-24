@@ -175,5 +175,5 @@ function orangT(c,G,p){const B={...BD0,...G.badanT},S0=rangkaT(p,B),T=S0.T,by=S0
   if(p.depanL||p.lenganBelakang==='R'){lr(-1);jatuh(S0.bL)}if(p.depanR){lr(1);jatuh(S0.bR)}c.restore();return{...S0,T:(x,y)=>T(x,y).map(v=>v*tg),tinggi:tg,kepala:[hx*tg,hy*tg]}}
 // salin karakter dengan baju lain, wajah tetap: ganti('jaya','jaya_batik',{baju:'#..',...})
 function ganti(dari,nama,o){TG[nama]={...TG[dari],...o};return nama}
-// jaga: tidak ada dua orang berwajah sama dalam satu adegan. cekWajah(['jaya','sinta',...])
+// jaga: tidak ada dua orang berwajah sama dalam satu adegan. cekWajah(['jaya','mira',...])
 function cekWajah(L){const s=new Set();for(const n of L){const w=TG[n].wajah;if(!w)throw Error(n+' masih wajah lama');if(s.has(w))throw Error('wajah '+n+' dobel di satu adegan');s.add(w)}}

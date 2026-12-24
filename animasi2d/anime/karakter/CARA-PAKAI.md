@@ -9,7 +9,7 @@ Tambahkan `karakter.js` lalu `pemain.js` SETELAH `gambar.js` dan `alat.js` di da
 - Angka pose selalu ukuran orang dewasa. Tinggi badan diskala sendiri, jadi pose bisa dipindah antar karakter. Skala `s` di `psg` dipakai sama untuk semua orang supaya beda tingginya benar.
 - Benda di tangan (`atasL/R`, `bawahL/R`) tetap ukuran asli walau dipegang anak.
 - Ganti baju, wajah tetap: `ganti('jaya','jaya_batik',{baju:'#..',bajuB:'#..',garisB:'#..'})`.
-- Satu wajah hanya untuk satu orang per adegan: panggil `cekWajah(['jaya','sinta','dodo'])`; error kalau dobel.
+- Satu wajah hanya untuk satu orang per adegan: panggil `cekWajah(['jaya','mira','dodo'])`; error kalau dobel.
 
 | nama | orang | cocok jadi |
 |---|---|---|
@@ -17,7 +17,7 @@ Tambahkan `karakter.js` lalu `pemain.js` SETELAH `gambar.js` dan `alat.js` di da
 | jaya | 48 th, botak, kumis tebal, perut buncit | pedagang, juragan warung |
 | karso | 72 th, peci, jenggot putih, bungkuk | kakek, petani, pensiunan |
 | ratna | 41 th, kerudung, wajah bulat | ibu rumah tangga, penjual kue |
-| sinta | 26 th, bob, kacamata bulat | pegawai, kasir |
+| mira | 26 th, bob, kacamata bulat | pegawai, kasir |
 | elsa | 31 th, ikal besar, bando | dokter, guru, pegawai bank |
 | rio | 35 th, jabrik, rahang kotak, kekar | montir, sopir, pelatih |
 | hendra | 56 th, beruban, kacamata kotak, tirus | guru, pegawai, apoteker |
