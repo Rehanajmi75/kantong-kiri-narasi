@@ -506,6 +506,21 @@ def pilihan(tipe, dalam=2):
     return " ".join(keluar)
 
 
+def beda_sampul(alamat, gambar):
+    """Selisih rata-rata (0-255) antara gambar kecil di Buffer dan berkas sampul di repo. Di bawah 10 berarti sama."""
+    def abu(sumber):
+        r = subprocess.run(["ffmpeg", "-v", "error", "-i", sumber, "-frames:v", "1", "-vf", "scale=54:96,format=gray",
+                            "-f", "rawvideo", "-"], capture_output=True)
+        return r.stdout if len(r.stdout) == 54 * 96 else None
+    with tempfile.TemporaryDirectory() as t:
+        kecil = os.path.join(t, "kecil")
+        with urllib.request.urlopen(urllib.request.Request(alamat, headers={"User-Agent": UA}), timeout=60) as r, \
+                open(kecil, "wb") as f:
+            f.write(r.read())
+        a, b = abu(kecil), abu(gambar)
+    return round(sum(abs(x - y) for x, y in zip(a, b)) / len(a), 1) if a and b else None
+
+
 def rincian(org, channel):
     """Baca ulang isi post yang masih terjadwal: caption, label AI, video, dan sampulnya. Hanya membaca."""
     tanya = ("query($o: OrganizationId!, $c: [ChannelId!]) { posts(first: 50, input: {organizationId: $o, filter: "
@@ -532,6 +547,12 @@ def rincian(org, channel):
         print(f"   label AI {m.get('isAiGenerated')}, iklan {m.get('isBrandedContent')}; " + "; ".join(
             f"video {a['id']} {a.get('status')} {x.get('width')}x{x.get('height')} {(x.get('durationMs') or 0) / 1000} detik "
             f"{x.get('fileSize')} byte, sampul di {x.get('thumbnailOffset')} ms" for x, a in v))
+        g = os.path.join(AKAR, "tiktok", "sampul", f"{b}.jpg")
+        if b and os.path.exists(g) and v and v[0][1].get("thumbnail"):
+            try:
+                print(f"   selisih gambar sampul di Buffer dengan {b}.jpg: {beda_sampul(v[0][1]['thumbnail'], g)}")
+            except Exception as e:
+                print(f"   gambar sampul di Buffer tidak terbaca: {type(e).__name__}")
 
 
 def status():
