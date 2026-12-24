@@ -13,7 +13,7 @@ Langkahnya:
     Perintah itu baru boleh dijalankan sesudah Raihan bilang ya untuk batch ini dengan judul tiap video
     disebut. Skrip ini tidak pernah mengunggah ke YouTube.
 
-Video privat: isi VIDEO_MP4 dengan "r2:<sha256>:<byte>", persis seperti yang dicetak video-draf.yml dengan simpan=r2.
+Video privat: isi VIDEO_MP4 dengan "r2:<sha256>:<byte>", persis seperti yang dicetak r2/render.py ambil.
 Branch-nya lalu tidak berisi video. Judul, deskripsi, dan jadwalnya tetap terlihat di branch itu.
 
 Video panjang: tambah --bukan-shorts. Berkas di atas 90 MB dipotong jadi NAMA.mp4.part-000 dst

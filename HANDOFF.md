@@ -37,7 +37,7 @@ Rinciannya di [panduan/genre-dan-gaya.md](panduan/genre-dan-gaya.md) dan [pandua
 - Gambar dulu, baru video, untuk gaya atau tokoh baru. Sekitar 3 latar per video.
 - Suara langsung ElevenLabs, sekali saja setelah naskah final.
 - Video di Cloudflare R2 disimpan paling lama 7 hari sesudah tayang, bahan ringannya tetap. Pemakaian R2 tidak boleh lewat 10 GB. Rinciannya di [r2/README.md](r2/README.md).
-- **Video tidak boleh terlihat publik di GitHub** (Raihan, 24 Des). Render baru selalu memakai `simpan=r2`, dan video tidak pernah ditaruh di cabang.
+- **Video tidak boleh terlihat publik di GitHub** (Raihan, 24 Des). Render baru selalu lewat `r2/render.py`: videonya privat di R2, dan yang lewat GitHub hanya salinan terkunci yang terhapus setelah sehari. Video tidak pernah ditaruh terbuka di cabang.
 - Stok video paling banyak untuk dua minggu ke depan. Sesudah stok itu aman, cukup dua video baru per hari.
 - Sampul berisi hook: benda, angka, pertanyaan. Tanpa pita biru tua.
 - Di genre 6, "selamat" hanya sekali di akhir solusi. Topiknya bergantian.
@@ -237,7 +237,7 @@ Sudah tayang di Instagram: 25 Reels. Link-nya di [catatan](instagram/status-inst
 
 ## Yang harus dilanjutkan
 
-- **Short 46 sampai 57:** mulai 25 Des buat dua video per hari menurut urutan di tabel rencana (25 Des untuk slot 1 Januari, dan seterusnya), dengan `simpan=r2`. Tunjukkan hasilnya ke Raihan dan tunggu izinnya sebelum dijadwalkan.
+- **Short 46 sampai 57:** mulai 25 Des buat dua video per hari menurut urutan di tabel rencana (25 Des untuk slot 1 Januari, dan seterusnya), dengan `r2/render.py`. Tunjukkan hasilnya ke Raihan dan tunggu izinnya sebelum dijadwalkan.
 - **Gambar untuk 8 sampai 14 Januari** siap ditunjukkan paling lambat 30 Desember.
 - **Short 44 dan 45** sudah diizinkan tayang (24 Des) untuk YouTube dan TikTok, tapi unggahannya ke YouTube tertahan batas unggah harian channel (`uploadLimitExceeded`). Jalankan lagi **25 Desember sesudah 15.30 WIB**: `youtube.yml` aksi=jadwal, cabang `video-yt-r2-atm-kulkas`, folder `unggah/s44-mesin-atm unggah/s45-kulkas`. Videonya diambil dari R2 dan sudah dicek sama dengan yang disetujui. Jamnya sudah tertulis di dalam folder itu. Kalau keduanya sudah ada di tabel YouTube di atas, langkah ini selesai: hapus catatan ini dan dua barisnya di `rencana.txt`.
 - Post TikTok Short 41 sampai 45 sudah ditulis di `tiktok/post/` dan sudah diizinkan. Videonya diambil dari R2, jadi TikTok tidak lagi memakai cabang `video-yt-20261224-0936`; cabang itu tinggal menunggu unggahan YouTube Short 44 dan 45.
@@ -250,7 +250,7 @@ Langkah demi langkah ada di [panduan/produksi.md](panduan/produksi.md): naskah, 
 |---|---|
 | Suara ElevenLabs (memakai kredit) | `narasi.yml` dengan isian `nama` |
 | Cek suara terhadap naskah | `cek-narasi.yml` |
-| Cek frame dan render video baru | `video-draf.yml`, render selalu dengan `simpan=r2` |
+| Cek frame dan render video baru | `video-draf.yml`. Render dijalankan lewat `r2/render.py`, hasilnya selalu privat |
 | Lukis latar anime | `lukis-latar.yml` |
 | Unggah dan jadwalkan YouTube | `youtube.yml` |
 | Simpan video privat di R2, dan rapikan sesuai aturan 7 hari | `r2.yml`, dan `r2-rapikan.yml` yang jalan sendiri |

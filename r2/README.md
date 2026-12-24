@@ -54,11 +54,13 @@ render, dan tiap pagi. Dijalankan tangan tanpa mencentang `terapkan`, hasilnya h
 
 ## Video baru, tanpa terlihat di repo publik
 
-Dipakai untuk semua render baru sejak 24 Des 2026, atas permintaan Raihan. Sesi Claude tidak bisa mengunduh dari R2, jadi Raihan menonton
-videonya di dashboard Cloudflare, dan Claude hanya mengecek lembar 20 frame dan volumenya.
+Dipakai untuk semua render baru sejak 24 Des 2026, atas permintaan Raihan. Sesi Claude tidak bisa mengunduh dari R2, jadi sesi
+mengambil hasil rendernya sebagai salinan terkunci lewat branch `tertutup-render-46` (diizinkan Raihan, 24 Des 2026).
 
-1. Render: `gh workflow run video-draf.yml -f video=46 -f mode=render -f simpan=r2`. Log-nya mencetak `r2:<sha256>:<byte>`, dan
-   lembar 20 frame ada di cabang `cek-sementara-46`.
+1. Render: `python3 r2/render.py mulai 46`, lalu di sesi yang sama `python3 r2/render.py ambil 46`. Keluarannya `video-46.mp4` dan
+   `r2:<sha256>:<byte>`. Lembar 20 frame ada di cabang `cek-sementara-46`.
+   - Kuncinya dibuat di mesin sesi (`~/.kantong-render/`), dan hanya bagian publiknya yang dikirim ke workflow. Jangan menyalin isi folder itu ke mana pun.
+   - `r2-rapikan.yml` menghapus branch `tertutup-render-<nomor>` yang lebih tua dari 1 hari. Branch lain tidak disentuhnya.
 2. Catat: `python3 r2/r2.py catat s46-topik.mp4 r2 <sha256> <byte>`, lalu push. Sesudah itu videonya pindah sendiri ke `menunggu-tayang/`.
 3. YouTube: `kirim_batch.py --item s46-topik r2:<sha256>:<byte> paket.md "2027-01-01 12:00"`. Branch-nya hanya berisi
    judul, deskripsi, dan jadwal. Persetujuan di environment `youtube-unggah` tetap ada.

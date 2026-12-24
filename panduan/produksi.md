@@ -70,9 +70,17 @@ git fetch origin cek-sementara-46 && git show FETCH_HEAD:cek-46.jpg > cek-46.jpg
 ```
 
 2. Lihat satu per satu: benda melayang atau terpotong, wajah tertutup, teks bertabrakan, tangan tidak menempel. Perbaiki sampai bersih. Cek biasanya selesai dalam 2 menit. Kalau satu pekerjaan macet lebih dari 5 menit, batalkan dan jalankan lagi.
-3. `gh workflow run video-draf.yml -f video=46 -f mode=render -f simpan=r2`. **Selalu pakai `simpan=r2`:** Raihan minta video tidak terlihat publik di GitHub (24 Des 2026).
-   Videonya tersimpan privat di R2, `kantong-kiri/hasil-render/`, dan Raihan membukanya dari dashboard Cloudflare. Langkah berikutnya di [r2/README.md](../r2/README.md).
-   Sesi Claude belum bisa mengunduh dari R2, jadi dari sesi yang bisa dicek hanya lembar 20 frame di `cek-sementara-46` dan volumenya di log. Katakan itu ke Raihan.
+3. Render dan ambil videonya, dari sesi yang sama:
+
+```
+python3 r2/render.py mulai 46 47
+python3 r2/render.py ambil 46
+```
+
+   `mulai` menjalankan `video-draf.yml`. `ambil` menunggu paling lama 9 menit, jadi jalankan lagi kalau rendernya belum selesai. Hasilnya `video-46.mp4`
+   dan baris `r2:<sha256>:<byte>` untuk langkah 6. Videonya privat di R2 dan **tidak pernah terlihat di repo** (permintaan Raihan, 24 Des 2026).
+   Yang lewat GitHub hanya salinan terkunci di `tertutup-render-46`, terhapus sendiri setelah sehari. Kuncinya hanya ada di mesin sesi itu,
+   jadi kalau sesinya diganti sebelum `ambil`, ulangi `mulai`. Jangan push berkas mp4 ke repo.
 4. Cek videonya: 1080x1920, 60 fps, ada suara, sekitar -14 sampai -16 LUFS, di bawah 100 MB. Tonton dari awal sampai akhir.
 5. Buat sampul: [sampul.md](sampul.md).
 
@@ -82,12 +90,13 @@ git fetch origin cek-sementara-46 && git show FETCH_HEAD:cek-46.jpg > cek-46.jpg
 Kirim ke Raihan: videonya, sampulnya, judul, tanggal dan jam, dan platformnya. Satu pertanyaan untuk semuanya, misalnya "Visualnya sudah oke, dan boleh tayang publik Sabtu 2 Januari 12.00 di YouTube, TikTok, dan Instagram?". **Tanpa "ya" darinya, berhenti di sini.**
 
 ## 6. Tayang
+Sesudah videonya final, catat dulu supaya tidak ikut terhapus dari `hasil-render/`: `python3 r2/r2.py catat s46-topik.mp4 r2 <sha256> <byte>`, lalu push.
 
 ### YouTube
 1. Siapkan batch. Ini belum mengunggah apa pun:
 
 ```
-python3 youtube/kirim_batch.py --item s46-topik video-46.mp4 paket-unggah/short-46-topik/upload.md "2027-01-02 12:00" --thumbnail s46-topik tiktok/sampul/s46-topik.jpg
+python3 youtube/kirim_batch.py --item s46-topik r2:<sha256>:<byte> paket-unggah/short-46-topik/upload.md "2027-01-02 12:00" --thumbnail s46-topik tiktok/sampul/s46-topik.jpg
 ```
 
 2. Setelah "ya", jalankan perintah `aksi=jadwal` yang dicetak skrip itu.
@@ -97,8 +106,7 @@ python3 youtube/kirim_batch.py --item s46-topik video-46.mp4 paket-unggah/short-
 Rincian: [youtube/README.md](../youtube/README.md).
 
 ### TikTok (@kantongceritaid, lewat Buffer)
-1. Tulis `tiktok/post/s46-topik.md`: `Sumber: <commit> unggah/s46-topik`, `Jadwal:`, `Sampul: gambar`, `Caption:`. Commit-nya adalah commit cabang `video-yt-...` yang dibuat `kirim_batch.py`. Catat sebelum cabangnya terhapus.
-   Kalau videonya sudah di arsip R2 (langkah 7), boleh `Sumber: r2 <sha256>` ditambah baris `YouTube: unggah/s46-topik`.
+1. Sesudah videonya terunggah ke YouTube, tulis `tiktok/post/s46-topik.md`: `Sumber: r2 <sha256>`, `YouTube: unggah/s46-topik`, `Jadwal:`, `Sampul: gambar`, `Caption:`.
 2. `gh workflow run tiktok.yml -f aksi=coba -f nama=s46-topik` mencetak kode 8 huruf.
 3. Setelah "ya", tambahkan nama dan kodenya ke `tiktok/antrean.txt`. Workflow mengisi tempat kosong di Buffer sendiri pada 12.17, 18.17, dan 21.17 WIB.
 4. Sesudah tayang, jalankan `aksi=status` dan pastikan ada link-nya.
@@ -116,5 +124,5 @@ Rincian: [instagram/README.md](../instagram/README.md).
 1. Hapus barisnya dari `rencana.txt`.
 2. `HANDOFF.md` memperbarui bagian statusnya sendiri lewat `handoff.yml`. Bagian tulisan tangannya perbarui kalau ada aturan atau keadaan yang berubah.
 3. Dashboard: [dashboard/README.md](../dashboard/README.md).
-4. Arsipkan ke R2: `python3 r2/r2.py catat s46-topik.mp4 <commit> unggah/s46-topik/video-46.mp4 video-46.mp4`, push, lalu `r2.yml` aksi=arsip. Rincian: [r2/README.md](../r2/README.md).
+4. Videonya sudah di R2 sejak dirender dan terhapus sendiri 7 hari sesudah tayang. Rincian: [r2/README.md](../r2/README.md).
 5. Jangan membuat cabang berisi video lagi. Cabang lama yang masih ada dan siapa yang menghapusnya ditulis di `HANDOFF.md`, bagian Cabang.
