@@ -216,7 +216,7 @@ for l in open(os.path.join(repo, "rencana.txt"), encoding="utf-8"):
     v, g = nama(f"s{no}-{topik}")
     if v == f"s{no}-{topik}":
         v = topik.replace("-", " ").capitalize()
-    st = "Siap" if keadaan.startswith("video jadi") else "Produksi" if re.search(r"gambar (sudah )?disetujui|video sedang", keadaan) and "menunggu gambar" not in keadaan else "Draft"
+    st = "Siap" if keadaan.startswith("video jadi") else "Produksi" if "video sedang" in keadaan else "Draft"  # gambar disetujui saja masih Draft (Raihan, 24 Des)
     for p in ("YouTube", "TikTok"):
         if (p, v) not in sudah:
             ct = keadaan[0].upper() + keadaan[1:]
