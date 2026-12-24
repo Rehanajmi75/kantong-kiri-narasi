@@ -1,5 +1,5 @@
 Sumber: 423aa8e981e4b430a2c0005fc9a8b0460b39d02e unggah/s31-gerobak-gorengan
-Jadwal: 2027-01-13 21:00
+Jadwal: 2027-01-09 21:00
 Caption:
 Rahasia gerobak gorengan biar laris sampai malam.
 

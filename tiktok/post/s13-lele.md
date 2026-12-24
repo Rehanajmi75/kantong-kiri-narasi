@@ -1,5 +1,5 @@
 Sumber: 7f4334ddd6314928870d4f33409734d728dbec4f unggah/s13-lele
-Jadwal: 2027-01-06 21:00
+Jadwal: 2027-01-02 21:00
 Caption:
 Mau ternak lele di rumah? Jangan lewatkan yang satu ini.
 

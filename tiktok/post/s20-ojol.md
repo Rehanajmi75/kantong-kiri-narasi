@@ -1,5 +1,5 @@
 Sumber: dd0e08034a04a830cdd4d3d33c3a17cc9d5522b5 unggah/s20-ojol
-Jadwal: 2027-01-11 21:00
+Jadwal: 2027-01-06 21:00
 Caption:
 Penghasilan ojol sehari ternyata segini.
 

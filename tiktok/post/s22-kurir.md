@@ -1,5 +1,5 @@
 Sumber: 9ddc97304581e603b2b747f00d042827d76bb70a unggah/s22-kurir
-Jadwal: 2027-01-15 21:00
+Jadwal: 2027-01-10 21:00
 Caption:
 Kurir paket dibayar segini per paket.
 

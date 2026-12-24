@@ -1,5 +1,6 @@
 Sumber: 1e14a8115f8d02493c2c5dcabaa70f39abcd4f4d unggah/s14-uang
-Jadwal: 2027-01-03 21:00
+Jadwal: 2026-12-30 21:00
+Sampul: gambar
 Caption:
 Tahun 1946, pegang uang yang salah bisa bikin kamu dituduh mata-mata.
 
