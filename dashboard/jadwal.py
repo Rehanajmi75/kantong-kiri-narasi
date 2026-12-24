@@ -291,7 +291,15 @@ for h in hasil:
         h.update(waktu=w or h["waktu"], catatan="Menunggu antrean Instagram" if izin else "Menunggu izinmu")
 URUT = {"YouTube": 0, "TikTok": 1, "Instagram": 2}
 hasil.sort(key=lambda h: (h["waktu"] or "9", URUT[h["platform"]]))
+# Pemakaian R2, ditulis workflow R2 di r2/pemakaian.json. Ditaruh di tiap baris supaya ikut pembaruan papan yang sama.
+try:
+    r2 = json.load(open(os.path.join(repo, "r2/pemakaian.json"), encoding="utf-8"))
+    r2 = {"r2_byte": int(r2["total_byte"]), "r2_waktu": datetime.fromisoformat(r2["waktu"]).astimezone(timezone(timedelta(hours=7))).strftime("%Y-%m-%d %H:%M")}
+except (OSError, ValueError, KeyError, TypeError) as e:
+    print("LEWATI pemakaian R2, tidak terbaca:", e)
+    r2 = {"r2_byte": 0, "r2_waktu": ""}
 for h in hasil:
+    h.update(r2)
     h["kunci"] = f'{h["platform"]} {h["waktu"]} {h["video"]}'
     h["gambar"] = SAMPUL.get(h["video"], {}).get("url", "")
     h["dibaca"] = {"YouTube": dibaca_yt, "TikTok": dibaca_tt, "Instagram": dibaca_ig}[h["platform"]]
@@ -300,6 +308,7 @@ json.dump({"rows": hasil, "meta": [
     {"label": "Sumber YouTube", "value": ("Catatan unggahan di repo dan cek publik ke YouTube" if log == "-" else "Daftar video dari YouTube") + f", dibaca {dibaca_yt} WIB"},
     {"label": "Sumber TikTok", "value": f"Catatan Buffer di repo, dibaca {dibaca_tt} WIB"},
     {"label": "Sumber Instagram", "value": f"Catatan Buffer di repo, dibaca {dibaca_ig} WIB"},
+    {"label": "Sumber penyimpanan R2", "value": f"r2/pemakaian.json di repo, dibaca {r2['r2_waktu'] or '-'} WIB"},
     {"label": "jadwal.py", "value": open(os.path.abspath(__file__), encoding="utf-8").read(), "type": "code", "lang": "python"}]},
     open(keluar, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 from collections import Counter

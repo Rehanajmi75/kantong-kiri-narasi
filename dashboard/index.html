@@ -62,6 +62,11 @@
 .kk-plat[aria-pressed=true]{background:var(--color-fg);color:var(--color-bg);font-weight:var(--cds-font-weight-medium)}
 .kk button:focus-visible,.kk-papan:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}
 .kk-lompat{display:none}
+.kk-r2{margin-top:12px;max-width:420px;min-height:52px;font-size:14px;line-height:1.4}
+.kk-r2 p{margin:0}
+.kk-r2i{height:6px;border-radius:3px;margin:6px 0 4px;background:color-mix(in srgb,var(--color-fg) 12%,var(--color-bg));overflow:hidden}
+.kk-r2i i{display:block;height:100%;border-radius:3px;background:var(--color-fg)}
+.kk-r2w{color:var(--color-fg-muted);font-size:13px}
 .kk-papan{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:start}
 .kk-kol{background:color-mix(in srgb,var(--color-fg) 5%,var(--color-bg));border-radius:var(--cds-radius);padding:12px 10px}
 .kk h2.kk-kolh{display:flex;align-items:center;gap:8px;font-size:16px;margin:0 4px}
@@ -104,6 +109,7 @@ a.kk-jdl{text-underline-offset:3px}
 <section>
   <p class="kk-lead">Berikutnya tayang: <b data-draw="berikut" data-source="jadwal">—</b>.</p>
   <p class="kk-sub" style="margin-top:8px">YouTube dibaca <span data-draw="baca-YouTube" data-source="jadwal">—</span>, TikTok <span data-draw="baca-TikTok" data-source="jadwal">—</span>, Instagram <span data-draw="baca-Instagram" data-source="jadwal">—</span>.</p>
+  <div class="kk-r2" data-draw="r2" data-source="jadwal"></div>
 </section>
 <section id="papan">
   <div class="kk-seg" role="group" aria-label="Platform">
@@ -295,6 +301,17 @@ dash.draw('hari', (el) => {
 
 const epoch = (s) => Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10), +s.slice(11, 13) - 7, +s.slice(14, 16));
 const hariWib = (n = 0) => new Date(Date.now() + 7 * 36e5 + n * 864e5).toISOString().slice(0, 10);
+dash.draw('r2', (el) => {
+  const d = dash.data('jadwal'), r = d.status === 'ok' && d.data[0];
+  if (!r || !(r.r2_byte > 0)) { el.replaceChildren(...(r ? [mk('p', 'kk-r2w', 'Pemakaian penyimpanan R2 belum terbaca.')] : [])); return; }
+  const gb = r.r2_byte / 1e9, p = mk('p', '', 'Penyimpanan R2: '), bar = mk('div', 'kk-r2i'), isi = mk('i');
+  p.append(mk('b', '', nf.format(gb) + ' GB'), ' dari 10 GB gratis');
+  if (gb >= 8) p.append(mk('span', 'kk-lewat', gb >= 9 ? ', unggahan baru berhenti' : ', mulai penuh'));
+  isi.style.width = Math.min(100, gb * 10) + '%';
+  if (gb >= 8) isi.style.background = 'var(--color-bad)';
+  bar.setAttribute('aria-hidden', 'true'); bar.append(isi);
+  el.replaceChildren(p, bar, mk('p', 'kk-r2w', 'Dibaca ' + tgl(r.r2_waktu) + ' jam ' + jamT(r.r2_waktu) + ' WIB'));
+});
 for (const p of ['YouTube', 'TikTok', 'Instagram']) dash.draw('baca-' + p, (el) => { const d = dash.data('jadwal'), r = d.status === 'ok' && d.data.find((x) => x.platform === p); el.textContent = r ? tgl(r.dibaca) + ' jam ' + jamT(r.dibaca) + ' WIB' : '—'; });
 dash.draw('berikut', (el) => {
   const d = dash.data('jadwal'); if (d.status !== 'ok') { el.textContent = '—'; return; }
