@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Kamis 24 Desember 2026, 16.32 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Kamis 24 Desember 2026, 16.50 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -118,13 +118,10 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
 |---|---|---|---|---|---|---|
-| Sab 2 Jan 12.00 | short-41-wc-rumah | ada | ada | ada | ada | video sedang dibuat, belum ada izin tayang |
-| Sel 5 Jan 18.00 | short-42-rumah-panggung | ada | ada | ada | ada | video sedang dibuat, belum ada izin tayang |
-| Jum 8 Jan 12.00 | short-43-helm | ada | ada | ada | ada | video sedang dibuat, belum ada izin tayang |
-| Sel 12 Jan 18.00 | short-44-mesin-atm | ada | ada | ada | ada | video sedang dibuat, belum ada izin tayang |
-| Jum 15 Jan 12.00 | short-45-kulkas | ada | ada | ada | ada | video sedang dibuat, belum ada izin tayang |
+| Sel 12 Jan 18.00 | short-44-mesin-atm | ada | ada | ada | ada | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube) |
+| Jum 15 Jan 12.00 | short-45-kulkas | ada | ada | ada | ada | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube) |
 
-**Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s16-kopi (Sen 4 Jan 21.00), s19-gorengan (Sel 5 Jan 21.00), s20-ojol (Rab 6 Jan 21.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00).
+**Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s41-wc-rumah (Sab 2 Jan 12.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s16-kopi (Sen 4 Jan 21.00), s42-rumah-panggung (Sel 5 Jan 18.00), s19-gorengan (Sel 5 Jan 21.00), s20-ojol (Rab 6 Jan 21.00), s43-helm (Jum 8 Jan 12.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00), s44-mesin-atm (Sel 12 Jan 18.00), s45-kulkas (Jum 15 Jan 12.00).
 
 ### Slot kosong, 14 hari ke depan
 
@@ -191,11 +188,15 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Hal | Keadaan |
 |---|---|
-| Lima video benda sehari-hari (Short 41 sampai 45) | Sedang dibuat. Setelah jadi, minta penilaian visual dan izin tayangnya |
 | Sembilan video lama untuk TikTok 1 sampai 10 Januari 21.00 | Berkas post ada, sampul hook dan izinnya belum |
 | Instagram | Diunggah sendiri oleh Raihan |
 | Profil TikTok | Foto, latar, dan bio sudah dipilih, dia pasang sendiri. Berkasnya di [profil-tiktok/](profil-tiktok/) |
 | Channel YouTube untuk horor | Belum diputuskan, dipisah atau digabung |
+
+## Yang harus dilanjutkan
+
+- **Short 44 dan 45** sudah diizinkan tayang (24 Des) untuk YouTube dan TikTok, tapi unggahannya ke YouTube tertahan batas unggah harian channel (`uploadLimitExceeded`). Jalankan lagi **25 Desember sesudah 15.30 WIB**: `youtube.yml` aksi=jadwal, cabang `video-yt-20261224-0936`, folder `unggah/s44-mesin-atm unggah/s45-kulkas`, hapus_cabang=false. Jamnya sudah tertulis di dalam folder itu. Kalau keduanya sudah ada di tabel YouTube di atas, langkah ini selesai: hapus catatan ini dan dua barisnya di `rencana.txt`.
+- Post TikTok Short 41 sampai 45 sudah ditulis di `tiktok/post/` dan sudah diizinkan. Cabang `video-yt-20261224-0936` jangan dihapus sebelum kelimanya masuk Buffer.
 
 ## Cara kerja
 
@@ -228,6 +229,7 @@ Kalau izin YouTube habis, Raihan menjalankan `python youtube/youtube-izin.py --k
 | Apa | Di mana | Kalau hilang |
 |---|---|---|
 | Video final Short 34 sampai 40 | Arsip privat Raihan, dan cabang `video-sementara-34` sampai `40`. Cabangnya jangan dihapus sebelum semuanya masuk Buffer | Render ulang dengan `video-draf.yml` |
+| Video final Short 41 sampai 45 | Cabang `video-yt-20261224-0936`, sampai semuanya masuk Buffer | Render ulang dengan `video-draf.yml` |
 | Video final Short 1 sampai 33 | Arsip privat Raihan, lengkap kecuali Short 4 (tidak ditemukan) dan Short 30 (tidak pernah tayang). Commit lama di cabang yang sudah terhapus bisa dibersihkan GitHub kapan saja | Unduh dari YouTube Studio, atau arsipkan ke PC dengan [ARSIP-PC.md](ARSIP-PC.md) |
 | Gambar video gaya anime 1990-an (sebagian Short 11 sampai 32) | Cabang `gambar-sementara` | Buat ulang dengan `gambar-gratis.yml` |
 | Penyusun video gaya anime 1990-an | Tidak ditemukan. Hilang bersama akun lama | Tidak perlu, gaya itu sudah diganti anime 2.5D |
@@ -243,11 +245,10 @@ Kerja di `main`. Tarik dulu sebelum push, jangan force-push.
 
 | Cabang | Guna |
 |---|---|
-| `benda-sehari-hari` | Short 41 sampai 45, sedang dikerjakan. Isinya digabung ke `main` berkala |
 | `video-sementara-NN`, `cek-sementara-NN`, `latar-sementara-...` | Hasil sementara dari workflow |
 | `video-yt-...` | Batch unggah YouTube, terhapus otomatis |
 | `gambar-sementara` | Semua gambar AI lama, sekitar 600 MB. Jangan diklon kalau tidak perlu |
-| `anime-lukis-sampel`, `draft-akhir-tahun`, `karakter-anime` | Sudah digabung ke `main` |
+| `anime-lukis-sampel`, `draft-akhir-tahun`, `karakter-anime`, `benda-sehari-hari` | Sudah digabung ke `main` |
 
 ## Memperbarui berkas ini
 

@@ -1,7 +1,4 @@
 # Rencana video yang BELUM dijadwalkan. Diisi tangan. Dibaca scripts/handoff.py untuk mengisi HANDOFF.md.
 # Format: tanggal jam (WIB) | nama naskah | keadaan sekarang. Hapus barisnya kalau sudah ada di catatan unggahan.
-2027-01-02 12:00 | short-41-wc-rumah | video sedang dibuat, belum ada izin tayang
-2027-01-05 18:00 | short-42-rumah-panggung | video sedang dibuat, belum ada izin tayang
-2027-01-08 12:00 | short-43-helm | video sedang dibuat, belum ada izin tayang
-2027-01-12 18:00 | short-44-mesin-atm | video sedang dibuat, belum ada izin tayang
-2027-01-15 12:00 | short-45-kulkas | video sedang dibuat, belum ada izin tayang
+2027-01-12 18:00 | short-44-mesin-atm | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube)
+2027-01-15 12:00 | short-45-kulkas | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube)
