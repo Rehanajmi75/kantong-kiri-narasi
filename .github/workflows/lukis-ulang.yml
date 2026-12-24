@@ -1,0 +1,41 @@
+name: Lukis ulang acuan (sampel gaya anime lukis)
+# Hanya jalan di cabang sampel, saat acuan atau workflow ini berubah.
+on:
+  push:
+    branches: [anime-lukis-sampel]
+    paths: ["gambar-prompt/acuan/**", ".github/workflows/lukis-ulang.yml"]
+permissions:
+  contents: write
+jobs:
+  lukis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {nama: t55a, acuan: pentol-teras, kuat: 0.55, seed: 9244, isi: "shaded terrace of a simple village house, pale green plaster wall with teal wooden window shutters on the left, dark wooden plank wall below, round wooden post, wooden ceiling beam on top, view of a sunny tropical garden with banana plants, hibiscus flowers and grass on the right, blue volcano far away, towering white cumulus clouds in a blue morning sky, terracotta floor"}
+          - {nama: t62a, acuan: pentol-teras, kuat: 0.62, seed: 9101, isi: "shaded terrace of a simple village house, pale green plaster wall with teal wooden window shutters on the left, dark wooden plank wall below, round wooden post, wooden ceiling beam on top, view of a sunny tropical garden with banana plants, hibiscus flowers and grass on the right, blue volcano far away, towering white cumulus clouds in a blue morning sky, terracotta floor"}
+          - {nama: s55a, acuan: pentol-sepi, kuat: 0.55, seed: 9244, isi: "quiet Javanese village roadside at late golden afternoon, small one-storey houses with orange clay tile roofs, one tall coconut palm, banana plants, low bamboo fence, wooden utility pole with sagging wires, hazy volcano far away, huge peach and apricot cumulus clouds, warm low sunlight, wide empty dirt ground with long soft violet shadows in the lower half"}
+          - {nama: s62a, acuan: pentol-sepi, kuat: 0.62, seed: 9101, isi: "quiet Javanese village roadside at late golden afternoon, small one-storey houses with orange clay tile roofs, one tall coconut palm, banana plants, low bamboo fence, wooden utility pole with sagging wires, hazy volcano far away, huge peach and apricot cumulus clouds, warm low sunlight, wide empty dirt ground with long soft violet shadows in the lower half"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo fallocate -l 10G /swap-ekstra && sudo chmod 600 /swap-ekstra && sudo mkswap /swap-ekstra && sudo swapon /swap-ekstra
+      - run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install diffusers transformers accelerate safetensors
+      - run: |
+          python scripts/lukis_ulang.py "gambar-prompt/acuan/$ACUAN.png" "/tmp/hasil/$NAMA.png" "$KUAT" "$SEED" "$ISI"
+        env: {ACUAN: "${{ matrix.acuan }}", NAMA: "${{ matrix.nama }}", KUAT: "${{ matrix.kuat }}", SEED: "${{ matrix.seed }}", ISI: "${{ matrix.isi }}"}
+      - name: Simpan ke cabang gambar sementara
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin gambar-sementara && git checkout -qf -B gambar-sementara FETCH_HEAD
+            mkdir -p gambar/pentol-lukis-ulang && cp /tmp/hasil/*.png gambar/pentol-lukis-ulang/
+            git add gambar/pentol-lukis-ulang && git commit -qm "Lukis ulang ${{ matrix.nama }}" && git push origin gambar-sementara && break
+            sleep $((RANDOM % 10 + 5))
+          done

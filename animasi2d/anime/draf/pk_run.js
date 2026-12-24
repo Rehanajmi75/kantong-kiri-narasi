@@ -1,0 +1,3 @@
+const fs=require('fs'),path=require('path');const X=path.join(__dirname,'..'),D=path.join(X,'..');const M=process.env.NM||'/tmp/kerja/node_modules';const {GlobalFonts}=require(M+'/@napi-rs/canvas');GlobalFonts.registerFromPath(process.env.FONT||'/tmp/kerja/baloo.ttf','Baloo');
+const j=require('./jalan.js')([D,__dirname],['lib.js','art.js','film.js','world25.js','gorengan25.js','pk.js']);const o=process.argv[2];fs.mkdirSync(o,{recursive:true});
+(async()=>{await j.ev('init25()');for(const n of process.argv.slice(3)){j.ev(`MAIN.width=W;MAIN.height=H;KP.${n}(MAIN.getContext('2d'),1.2)`);fs.writeFileSync(`${o}/${n}.png`,j.main.toBuffer('image/png'));console.log(n)}})().catch(e=>{console.log(String(e.stack).slice(0,900));process.exit(1)});

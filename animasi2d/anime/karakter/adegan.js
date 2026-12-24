@@ -1,0 +1,4 @@
+// node adegan.js <keluar.png>   adegan uji: lima pemain di satu gambar (transparan, 1,5x)
+const fs=require('fs'),path=require('path');const X=path.join(__dirname,'..'),D=path.join(X,'..'),K=process.env.KERJA||'/tmp/kerja',M=process.env.NM||K+'/node_modules';const {GlobalFonts}=require(M+'/@napi-rs/canvas');GlobalFonts.registerFromPath(K+'/baloo.ttf','Baloo');
+const j=require('../draf/jalan.js')([D,X,path.join(X,'draf'),path.join(X,'rakit'),__dirname],['lib.js','world25.js','tokoh.js','dunia.js','pentol.js','lukis.js','dua.js','pentol33.js','gambar.js','alat.js','karakter.js','pemain.js','adegan_isi.js']);const S=1.5;
+j.ev(`MAIN.width=${1080*S};MAIN.height=${1920*S};{const c=MAIN.getContext('2d');c.setTransform(${S},0,0,${S},0,0);c.imageSmoothingQuality='high';UJI(c,${process.argv[3]||1.2})}`);fs.writeFileSync(process.argv[2],j.main.toBuffer('image/png'));

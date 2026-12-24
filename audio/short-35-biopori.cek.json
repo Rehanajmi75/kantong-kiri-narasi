@@ -1,736 +1,736 @@
 {
  "audio": "audio/short-35-biopori.mp3",
  "naskah": "naskah/short-35-biopori.txt",
- "model": "medium",
- "terdengar": "Halaman becek tiap hujan. Tusuk tanahnya. Bikin satu lubang kecil. Dalamnya sekitar 1 meter. Ini namanya lubang biopori. Pertama, pilih tempat air hujan biasa ngumpul. Siram dulu biar tanahnya empuk. Lalu putar bor tanah. Lebarnya sekitar 10 cm. Tiap 15 cm, angkat bornya. Buang tanahnya. Ulangi sampai kira-kira 1 meter. Ketemu batu, berhenti di situ. Jangan juga digali sampai kena air tanah. Terus, kasih semen tipis di mulut lubangnya. Biar nggak longsor. Sekarang isinya. Bukan batu, tapi sampah dapur dan daun kering. Cacing datang makan. Lalu bikin terowongan kecil di dalam tanah. Lewat situ, air hujan lebih gampang meresap. Sampahnya pelan-pelan jadi kompos. Kalau isinya menyusut, tambah lagi. Tapi jangan dipadatkan. Mau bikin beberapa. Kasih jarak 50-100 cm. Di rumahmu air hujan lari ke mana? A. Selokan atau B. Ngumpul di halaman. Jawab di komen. Follow kantong kiri buat bikin sendiri lainnya.",
- "masalah": [],
- "lolos": true,
+ "model": "large-v3",
+ "terdengar": "Halaman becek tiap hujan, tusuk tanahnya. Bikin satu lubang kecil, dalemnya sekitar 1 meter. Ini namanya lubang biopori. Pertama, pilih tempat air hujan biasa ngumpul. Siram dulu biar tanahnya empuk. Lalu putar bor tanah, lebarnya sekitar 10 cm. Tiap 15 cm, angkat bornya, buang tanahnya. Ulangi sampai kira-kira 1 meter. Ketemu batu? Berhenti di situ. Jangan juga digali sampai kena air tanah. Terus, kasih semen tipis di mulut lubangnya, biar nggak longsor. Sekarang isinya. Bukan batu, tapi sampah dapur dan daun kering. Cacing datang makan, lalu bikin terowongan kecil di dalam tanah. Lewat situ, air hujan lebih gampang meresap. Sampahnya pelan-pelan jadi kompos. Kalau isinya menyusut, tambah lagi. Tapi jangan dipadatkan. Mau bikin beberapa? Kasih jarak 50 sampai 70. Di rumahmu, air hujan lari kemana? A. Selokan, atau B. Ngumpul di halaman? Jawab di komen. Follow kantong kiri buat bikin sendiri lainnya.",
+ "masalah": [
+  {
+   "naskah": "seratus senti",
+   "terdengar": "tujuh puluh",
+   "detik": 57.38
+  }
+ ],
+ "lolos": false,
  "kata": [
   {
    "kata": "Halaman",
    "mulai": 0.0,
-   "selesai": 0.5
+   "selesai": 0.36
   },
   {
    "kata": "becek",
-   "mulai": 0.5,
-   "selesai": 0.86
+   "mulai": 0.36,
+   "selesai": 0.72
   },
   {
    "kata": "tiap",
-   "mulai": 0.86,
-   "selesai": 1.14
+   "mulai": 0.72,
+   "selesai": 0.98
   },
   {
-   "kata": "hujan.",
-   "mulai": 1.14,
-   "selesai": 1.52
+   "kata": "hujan,",
+   "mulai": 0.98,
+   "selesai": 1.34
   },
   {
-   "kata": "Tusuk",
-   "mulai": 1.68,
-   "selesai": 1.92
+   "kata": "tusuk",
+   "mulai": 1.46,
+   "selesai": 1.974
   },
   {
    "kata": "tanahnya.",
-   "mulai": 1.92,
-   "selesai": 2.44
+   "mulai": 1.974,
+   "selesai": 2.434
   },
   {
    "kata": "Bikin",
-   "mulai": 2.84,
-   "selesai": 3.0
+   "mulai": 2.534,
+   "selesai": 3.169
   },
   {
    "kata": "satu",
-   "mulai": 3.0,
-   "selesai": 3.22
+   "mulai": 3.169,
+   "selesai": 3.349
   },
   {
    "kata": "lubang",
-   "mulai": 3.22,
-   "selesai": 3.5
+   "mulai": 3.349,
+   "selesai": 3.709
   },
   {
-   "kata": "kecil.",
-   "mulai": 3.5,
-   "selesai": 4.0
+   "kata": "kecil,",
+   "mulai": 3.709,
+   "selesai": 4.169
   },
   {
-   "kata": "Dalamnya",
-   "mulai": 4.2,
-   "selesai": 4.56
+   "kata": "dalemnya",
+   "mulai": 4.229,
+   "selesai": 4.869
   },
   {
    "kata": "sekitar",
-   "mulai": 4.56,
-   "selesai": 4.9
+   "mulai": 4.869,
+   "selesai": 5.449
   },
   {
    "kata": "1",
-   "mulai": 4.9,
-   "selesai": 5.22
+   "mulai": 5.449,
+   "selesai": 5.669
   },
   {
    "kata": "meter.",
-   "mulai": 5.22,
-   "selesai": 5.58
+   "mulai": 5.669,
+   "selesai": 6.029
   },
   {
    "kata": "Ini",
-   "mulai": 5.82,
-   "selesai": 5.94
+   "mulai": 6.189,
+   "selesai": 6.682
   },
   {
    "kata": "namanya",
-   "mulai": 5.94,
-   "selesai": 6.3
+   "mulai": 6.682,
+   "selesai": 7.202
   },
   {
    "kata": "lubang",
-   "mulai": 6.3,
-   "selesai": 6.64
+   "mulai": 7.202,
+   "selesai": 7.922
   },
   {
    "kata": "biopori.",
-   "mulai": 6.64,
-   "selesai": 7.24
+   "mulai": 7.922,
+   "selesai": 8.442
   },
   {
    "kata": "Pertama,",
-   "mulai": 7.44,
-   "selesai": 7.92
+   "mulai": 8.772,
+   "selesai": 9.315
   },
   {
    "kata": "pilih",
-   "mulai": 8.14,
-   "selesai": 8.24
+   "mulai": 9.355,
+   "selesai": 9.915
   },
   {
    "kata": "tempat",
-   "mulai": 8.24,
-   "selesai": 8.62
+   "mulai": 9.915,
+   "selesai": 10.215
   },
   {
    "kata": "air",
-   "mulai": 8.62,
-   "selesai": 8.8
+   "mulai": 10.215,
+   "selesai": 10.415
   },
   {
    "kata": "hujan",
-   "mulai": 8.8,
-   "selesai": 9.12
+   "mulai": 10.415,
+   "selesai": 10.795
   },
   {
    "kata": "biasa",
-   "mulai": 9.12,
-   "selesai": 9.42
+   "mulai": 10.795,
+   "selesai": 11.095
   },
   {
    "kata": "ngumpul.",
-   "mulai": 9.42,
-   "selesai": 9.98
+   "mulai": 11.095,
+   "selesai": 11.655
   },
   {
    "kata": "Siram",
-   "mulai": 10.16,
-   "selesai": 10.44
+   "mulai": 11.715,
+   "selesai": 12.265
   },
   {
    "kata": "dulu",
-   "mulai": 10.44,
-   "selesai": 10.68
+   "mulai": 12.265,
+   "selesai": 12.425
   },
   {
    "kata": "biar",
-   "mulai": 10.68,
-   "selesai": 10.96
+   "mulai": 12.425,
+   "selesai": 12.905
   },
   {
    "kata": "tanahnya",
-   "mulai": 10.96,
-   "selesai": 11.4
+   "mulai": 12.905,
+   "selesai": 13.245
   },
   {
    "kata": "empuk.",
-   "mulai": 11.4,
-   "selesai": 11.78
+   "mulai": 13.245,
+   "selesai": 13.625
   },
   {
    "kata": "Lalu",
-   "mulai": 11.9,
-   "selesai": 12.1
+   "mulai": 13.77,
+   "selesai": 14.232
   },
   {
    "kata": "putar",
-   "mulai": 12.1,
-   "selesai": 12.48
+   "mulai": 14.232,
+   "selesai": 14.852
   },
   {
    "kata": "bor",
-   "mulai": 12.48,
-   "selesai": 12.64
+   "mulai": 14.852,
+   "selesai": 14.992
   },
   {
-   "kata": "tanah.",
-   "mulai": 12.64,
-   "selesai": 13.16
+   "kata": "tanah,",
+   "mulai": 14.992,
+   "selesai": 15.532
   },
   {
-   "kata": "Lebarnya",
-   "mulai": 13.28,
-   "selesai": 13.66
+   "kata": "lebarnya",
+   "mulai": 15.552,
+   "selesai": 16.18
   },
   {
    "kata": "sekitar",
-   "mulai": 13.66,
-   "selesai": 14.06
+   "mulai": 16.18,
+   "selesai": 16.78
   },
   {
    "kata": "10",
-   "mulai": 14.06,
-   "selesai": 14.46
+   "mulai": 16.78,
+   "selesai": 17.06
   },
   {
    "kata": "cm.",
-   "mulai": 14.46,
-   "selesai": 14.88
+   "mulai": 17.06,
+   "selesai": 17.3
   },
   {
    "kata": "Tiap",
-   "mulai": 15.0,
-   "selesai": 15.24
+   "mulai": 17.774,
+   "selesai": 18.313
   },
   {
    "kata": "15",
-   "mulai": 15.24,
-   "selesai": 15.64
+   "mulai": 18.313,
+   "selesai": 18.653
   },
   {
    "kata": "cm,",
-   "mulai": 15.64,
-   "selesai": 16.06
+   "mulai": 18.653,
+   "selesai": 18.953
   },
   {
    "kata": "angkat",
-   "mulai": 16.26,
-   "selesai": 16.44
+   "mulai": 19.273,
+   "selesai": 19.873
   },
   {
-   "kata": "bornya.",
-   "mulai": 16.44,
-   "selesai": 16.94
+   "kata": "bornya,",
+   "mulai": 19.873,
+   "selesai": 20.273
   },
   {
-   "kata": "Buang",
-   "mulai": 17.08,
-   "selesai": 17.26
+   "kata": "buang",
+   "mulai": 20.393,
+   "selesai": 21.013
   },
   {
    "kata": "tanahnya.",
-   "mulai": 17.26,
-   "selesai": 17.86
+   "mulai": 21.013,
+   "selesai": 21.473
   },
   {
    "kata": "Ulangi",
-   "mulai": 18.0,
-   "selesai": 18.34
+   "mulai": 21.673,
+   "selesai": 22.18
   },
   {
    "kata": "sampai",
-   "mulai": 18.34,
-   "selesai": 18.68
+   "mulai": 22.18,
+   "selesai": 22.42
   },
   {
    "kata": "kira",
-   "mulai": 18.68,
-   "selesai": 19.02
+   "mulai": 22.42,
+   "selesai": 22.94
   },
   {
    "kata": "-kira",
-   "mulai": 19.02,
-   "selesai": 19.2
+   "mulai": 22.94,
+   "selesai": 23.2
   },
   {
    "kata": "1",
-   "mulai": 19.2,
-   "selesai": 19.54
+   "mulai": 23.2,
+   "selesai": 23.32
   },
   {
    "kata": "meter.",
-   "mulai": 19.54,
-   "selesai": 19.9
+   "mulai": 23.32,
+   "selesai": 23.7
   },
   {
    "kata": "Ketemu",
-   "mulai": 20.18,
-   "selesai": 20.52
+   "mulai": 24.054,
+   "selesai": 24.395
   },
   {
-   "kata": "batu,",
-   "mulai": 20.52,
-   "selesai": 21.06
+   "kata": "batu?",
+   "mulai": 24.395,
+   "selesai": 24.795
   },
   {
-   "kata": "berhenti",
-   "mulai": 21.18,
-   "selesai": 21.46
+   "kata": "Berhenti",
+   "mulai": 24.835,
+   "selesai": 25.427
   },
   {
    "kata": "di",
-   "mulai": 21.46,
-   "selesai": 21.66
+   "mulai": 25.427,
+   "selesai": 25.547
   },
   {
    "kata": "situ.",
-   "mulai": 21.66,
-   "selesai": 21.92
+   "mulai": 25.547,
+   "selesai": 25.727
   },
   {
    "kata": "Jangan",
-   "mulai": 22.2,
-   "selesai": 22.48
+   "mulai": 25.727,
+   "selesai": 26.398
   },
   {
    "kata": "juga",
-   "mulai": 22.48,
-   "selesai": 22.76
+   "mulai": 26.398,
+   "selesai": 26.638
   },
   {
    "kata": "digali",
-   "mulai": 22.76,
-   "selesai": 23.1
+   "mulai": 26.638,
+   "selesai": 27.198
   },
   {
    "kata": "sampai",
-   "mulai": 23.1,
-   "selesai": 23.44
+   "mulai": 27.198,
+   "selesai": 27.418
   },
   {
    "kata": "kena",
-   "mulai": 23.44,
-   "selesai": 23.66
+   "mulai": 27.418,
+   "selesai": 27.798
   },
   {
    "kata": "air",
-   "mulai": 23.66,
-   "selesai": 23.92
+   "mulai": 27.798,
+   "selesai": 27.918
   },
   {
    "kata": "tanah.",
-   "mulai": 23.92,
-   "selesai": 24.34
+   "mulai": 27.918,
+   "selesai": 28.418
   },
   {
    "kata": "Terus,",
-   "mulai": 24.38,
-   "selesai": 24.94
+   "mulai": 28.607,
+   "selesai": 29.115
   },
   {
    "kata": "kasih",
-   "mulai": 25.16,
-   "selesai": 25.28
+   "mulai": 29.115,
+   "selesai": 29.602
   },
   {
    "kata": "semen",
-   "mulai": 25.28,
-   "selesai": 25.6
+   "mulai": 29.602,
+   "selesai": 30.002
   },
   {
    "kata": "tipis",
-   "mulai": 25.6,
-   "selesai": 25.96
+   "mulai": 30.002,
+   "selesai": 30.442
   },
   {
    "kata": "di",
-   "mulai": 25.96,
-   "selesai": 26.16
+   "mulai": 30.442,
+   "selesai": 30.582
   },
   {
    "kata": "mulut",
-   "mulai": 26.16,
-   "selesai": 26.38
+   "mulai": 30.582,
+   "selesai": 30.882
   },
   {
-   "kata": "lubangnya.",
-   "mulai": 26.38,
-   "selesai": 26.96
+   "kata": "lubangnya,",
+   "mulai": 30.882,
+   "selesai": 31.342
   },
   {
-   "kata": "Biar",
-   "mulai": 27.04,
-   "selesai": 27.26
+   "kata": "biar",
+   "mulai": 31.442,
+   "selesai": 31.842
   },
   {
    "kata": "nggak",
-   "mulai": 27.26,
-   "selesai": 27.46
+   "mulai": 31.842,
+   "selesai": 31.962
   },
   {
    "kata": "longsor.",
-   "mulai": 27.46,
-   "selesai": 27.92
+   "mulai": 31.962,
+   "selesai": 32.462
   },
   {
    "kata": "Sekarang",
-   "mulai": 28.1,
-   "selesai": 28.44
+   "mulai": 32.716,
+   "selesai": 33.305
   },
   {
    "kata": "isinya.",
-   "mulai": 28.44,
-   "selesai": 28.88
+   "mulai": 33.305,
+   "selesai": 33.765
   },
   {
    "kata": "Bukan",
-   "mulai": 28.88,
-   "selesai": 29.36
+   "mulai": 33.965,
+   "selesai": 34.517
   },
   {
    "kata": "batu,",
-   "mulai": 29.36,
-   "selesai": 29.8
+   "mulai": 34.517,
+   "selesai": 34.977
   },
   {
    "kata": "tapi",
-   "mulai": 29.9,
-   "selesai": 30.1
+   "mulai": 34.977,
+   "selesai": 35.457
   },
   {
    "kata": "sampah",
-   "mulai": 30.1,
-   "selesai": 30.48
+   "mulai": 35.457,
+   "selesai": 35.957
   },
   {
    "kata": "dapur",
-   "mulai": 30.48,
-   "selesai": 30.82
+   "mulai": 35.957,
+   "selesai": 36.437
   },
   {
    "kata": "dan",
-   "mulai": 30.82,
-   "selesai": 31.02
+   "mulai": 36.437,
+   "selesai": 36.597
   },
   {
    "kata": "daun",
-   "mulai": 31.02,
-   "selesai": 31.26
+   "mulai": 36.597,
+   "selesai": 36.877
   },
   {
    "kata": "kering.",
-   "mulai": 31.26,
-   "selesai": 31.54
+   "mulai": 36.877,
+   "selesai": 37.197
   },
   {
    "kata": "Cacing",
-   "mulai": 31.74,
-   "selesai": 31.94
+   "mulai": 37.437,
+   "selesai": 38.197
   },
   {
    "kata": "datang",
-   "mulai": 31.94,
-   "selesai": 32.32
+   "mulai": 38.197,
+   "selesai": 38.577
   },
   {
-   "kata": "makan.",
-   "mulai": 32.32,
-   "selesai": 32.72
+   "kata": "makan,",
+   "mulai": 38.577,
+   "selesai": 38.877
   },
   {
-   "kata": "Lalu",
-   "mulai": 32.96,
-   "selesai": 33.12
+   "kata": "lalu",
+   "mulai": 39.017,
+   "selesai": 39.477
   },
   {
    "kata": "bikin",
-   "mulai": 33.12,
-   "selesai": 33.44
+   "mulai": 39.477,
+   "selesai": 39.797
   },
   {
    "kata": "terowongan",
-   "mulai": 33.44,
-   "selesai": 34.0
+   "mulai": 39.797,
+   "selesai": 40.217
   },
   {
    "kata": "kecil",
-   "mulai": 34.0,
-   "selesai": 34.26
+   "mulai": 40.217,
+   "selesai": 40.617
   },
   {
    "kata": "di",
-   "mulai": 34.26,
-   "selesai": 34.46
+   "mulai": 40.617,
+   "selesai": 40.717
   },
   {
    "kata": "dalam",
-   "mulai": 34.46,
-   "selesai": 34.72
+   "mulai": 40.717,
+   "selesai": 40.917
   },
   {
    "kata": "tanah.",
-   "mulai": 34.72,
-   "selesai": 35.08
+   "mulai": 40.917,
+   "selesai": 41.397
   },
   {
    "kata": "Lewat",
-   "mulai": 35.22,
-   "selesai": 35.44
+   "mulai": 41.437,
+   "selesai": 41.895
   },
   {
    "kata": "situ,",
-   "mulai": 35.44,
-   "selesai": 35.72
+   "mulai": 41.895,
+   "selesai": 42.035
   },
   {
    "kata": "air",
-   "mulai": 35.86,
-   "selesai": 35.98
+   "mulai": 42.295,
+   "selesai": 42.695
   },
   {
    "kata": "hujan",
-   "mulai": 35.98,
-   "selesai": 36.24
+   "mulai": 42.695,
+   "selesai": 43.055
   },
   {
    "kata": "lebih",
-   "mulai": 36.24,
-   "selesai": 36.54
+   "mulai": 43.055,
+   "selesai": 43.255
   },
   {
    "kata": "gampang",
-   "mulai": 36.54,
-   "selesai": 36.92
+   "mulai": 43.255,
+   "selesai": 43.815
   },
   {
    "kata": "meresap.",
-   "mulai": 36.92,
-   "selesai": 37.38
+   "mulai": 43.815,
+   "selesai": 44.195
   },
   {
    "kata": "Sampahnya",
-   "mulai": 37.52,
-   "selesai": 38.04
+   "mulai": 44.369,
+   "selesai": 45.017
   },
   {
    "kata": "pelan",
-   "mulai": 38.04,
-   "selesai": 38.3
+   "mulai": 45.017,
+   "selesai": 45.477
   },
   {
    "kata": "-pelan",
-   "mulai": 38.3,
-   "selesai": 38.52
+   "mulai": 45.477,
+   "selesai": 45.857
   },
   {
    "kata": "jadi",
-   "mulai": 38.52,
-   "selesai": 38.74
+   "mulai": 45.857,
+   "selesai": 45.977
   },
   {
    "kata": "kompos.",
-   "mulai": 38.74,
-   "selesai": 39.28
+   "mulai": 45.977,
+   "selesai": 46.517
   },
   {
    "kata": "Kalau",
-   "mulai": 39.58,
-   "selesai": 39.76
+   "mulai": 46.853,
+   "selesai": 47.091
   },
   {
    "kata": "isinya",
-   "mulai": 39.76,
-   "selesai": 40.14
+   "mulai": 47.091,
+   "selesai": 47.451
   },
   {
    "kata": "menyusut,",
-   "mulai": 40.14,
-   "selesai": 40.6
+   "mulai": 47.451,
+   "selesai": 48.011
   },
   {
    "kata": "tambah",
-   "mulai": 40.64,
-   "selesai": 41.02
+   "mulai": 48.051,
+   "selesai": 48.511
   },
   {
    "kata": "lagi.",
-   "mulai": 41.02,
-   "selesai": 41.26
+   "mulai": 48.511,
+   "selesai": 48.671
   },
   {
    "kata": "Tapi",
-   "mulai": 41.42,
-   "selesai": 41.6
+   "mulai": 48.871,
+   "selesai": 49.353
   },
   {
    "kata": "jangan",
-   "mulai": 41.6,
-   "selesai": 41.88
+   "mulai": 49.353,
+   "selesai": 49.733
   },
   {
    "kata": "dipadatkan.",
-   "mulai": 41.88,
-   "selesai": 42.56
+   "mulai": 49.733,
+   "selesai": 50.493
   },
   {
    "kata": "Mau",
-   "mulai": 42.76,
-   "selesai": 42.88
+   "mulai": 50.773,
+   "selesai": 51.011
   },
   {
    "kata": "bikin",
-   "mulai": 42.88,
-   "selesai": 43.28
+   "mulai": 51.011,
+   "selesai": 51.271
   },
   {
-   "kata": "beberapa.",
-   "mulai": 43.28,
-   "selesai": 43.82
+   "kata": "beberapa?",
+   "mulai": 51.271,
+   "selesai": 51.651
   },
   {
    "kata": "Kasih",
-   "mulai": 44.0,
-   "selesai": 44.24
+   "mulai": 51.831,
+   "selesai": 52.304
   },
   {
    "kata": "jarak",
-   "mulai": 44.24,
-   "selesai": 44.56
+   "mulai": 52.304,
+   "selesai": 52.684
   },
   {
    "kata": "50",
-   "mulai": 44.56,
-   "selesai": 45.04
+   "mulai": 52.684,
+   "selesai": 52.924
   },
   {
-   "kata": "-100",
-   "mulai": 45.04,
-   "selesai": 45.76
+   "kata": "sampai",
+   "mulai": 52.924,
+   "selesai": 53.684
   },
   {
-   "kata": "cm.",
-   "mulai": 45.76,
-   "selesai": 46.18
+   "kata": "70.",
+   "mulai": 53.684,
+   "selesai": 53.864
   },
   {
    "kata": "Di",
-   "mulai": 46.4,
-   "selesai": 46.5
+   "mulai": 54.644,
+   "selesai": 54.915
   },
   {
-   "kata": "rumahmu",
-   "mulai": 46.5,
-   "selesai": 46.9
+   "kata": "rumahmu,",
+   "mulai": 54.915,
+   "selesai": 55.435
   },
   {
    "kata": "air",
-   "mulai": 46.9,
-   "selesai": 47.08
+   "mulai": 55.455,
+   "selesai": 55.735
   },
   {
    "kata": "hujan",
-   "mulai": 47.08,
-   "selesai": 47.38
+   "mulai": 55.735,
+   "selesai": 56.135
   },
   {
    "kata": "lari",
-   "mulai": 47.38,
-   "selesai": 47.68
+   "mulai": 56.135,
+   "selesai": 56.375
   },
   {
-   "kata": "ke",
-   "mulai": 47.68,
-   "selesai": 47.82
-  },
-  {
-   "kata": "mana?",
-   "mulai": 47.82,
-   "selesai": 48.04
+   "kata": "kemana?",
+   "mulai": 56.375,
+   "selesai": 56.715
   },
   {
    "kata": "A.",
-   "mulai": 48.28,
-   "selesai": 48.44
+   "mulai": 56.915,
+   "selesai": 57.253
   },
   {
-   "kata": "Selokan",
-   "mulai": 48.62,
-   "selesai": 49.08
+   "kata": "Selokan,",
+   "mulai": 57.753,
+   "selesai": 58.273
   },
   {
    "kata": "atau",
-   "mulai": 49.08,
-   "selesai": 49.34
+   "mulai": 58.293,
+   "selesai": 58.741
   },
   {
    "kata": "B.",
-   "mulai": 49.34,
-   "selesai": 49.62
+   "mulai": 58.741,
+   "selesai": 59.001
   },
   {
    "kata": "Ngumpul",
-   "mulai": 49.74,
-   "selesai": 50.12
+   "mulai": 59.341,
+   "selesai": 59.861
   },
   {
    "kata": "di",
-   "mulai": 50.12,
-   "selesai": 50.3
+   "mulai": 59.861,
+   "selesai": 59.961
   },
   {
-   "kata": "halaman.",
-   "mulai": 50.3,
-   "selesai": 50.7
+   "kata": "halaman?",
+   "mulai": 59.961,
+   "selesai": 60.361
   },
   {
    "kata": "Jawab",
-   "mulai": 50.92,
-   "selesai": 51.18
+   "mulai": 60.609,
+   "selesai": 60.994
   },
   {
    "kata": "di",
-   "mulai": 51.18,
-   "selesai": 51.36
+   "mulai": 60.994,
+   "selesai": 61.074
   },
   {
    "kata": "komen.",
-   "mulai": 51.36,
-   "selesai": 51.62
+   "mulai": 61.074,
+   "selesai": 61.294
   },
   {
    "kata": "Follow",
-   "mulai": 51.9,
-   "selesai": 52.12
+   "mulai": 61.574,
+   "selesai": 62.094
   },
   {
    "kata": "kantong",
-   "mulai": 52.12,
-   "selesai": 52.54
+   "mulai": 62.094,
+   "selesai": 62.514
   },
   {
    "kata": "kiri",
-   "mulai": 52.54,
-   "selesai": 52.8
+   "mulai": 62.514,
+   "selesai": 62.774
   },
   {
    "kata": "buat",
-   "mulai": 52.8,
-   "selesai": 53.06
+   "mulai": 62.774,
+   "selesai": 63.034
   },
   {
    "kata": "bikin",
-   "mulai": 53.06,
-   "selesai": 53.44
+   "mulai": 63.034,
+   "selesai": 63.474
   },
   {
    "kata": "sendiri",
-   "mulai": 53.44,
-   "selesai": 53.76
+   "mulai": 63.474,
+   "selesai": 63.674
   },
   {
    "kata": "lainnya.",
-   "mulai": 53.76,
-   "selesai": 54.16
+   "mulai": 63.674,
+   "selesai": 64.134
   }
- ],
- "percobaan": 1
+ ]
 }

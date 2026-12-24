@@ -1,0 +1,4 @@
+// node lembar.js <keluar.png> <wajah|badan|siluet|ekspresi> [nama,...]
+const fs=require('fs'),path=require('path');const X=path.join(__dirname,'..'),D=path.join(X,'..'),K=process.env.KERJA||'/tmp/kerja',M=process.env.NM||K+'/node_modules';const {GlobalFonts}=require(M+'/@napi-rs/canvas');GlobalFonts.registerFromPath(K+'/baloo.ttf','Baloo');
+const j=require('../draf/jalan.js')([D,X,path.join(X,'draf'),path.join(X,'rakit'),__dirname],['lib.js','world25.js','tokoh.js','dunia.js','pentol.js','lukis.js','dua.js','pentol33.js','gambar.js','alat.js','karakter.js','pemain.js','lembar_isi.js']);
+j.ev(`LEMBAR.${process.argv[3]}(MAIN,${JSON.stringify((process.argv[4]||'').split(',').filter(Boolean))})`);fs.writeFileSync(process.argv[2],process.argv[2].endsWith('png')?j.main.toBuffer('image/png'):j.main.toBuffer('image/jpeg',95));

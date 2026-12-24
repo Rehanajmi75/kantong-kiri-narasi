@@ -1,0 +1,9 @@
+NAMA='short-36-uang-plastik-1999'
+ADEGAN=[('Uang seratus','kota99',-14,16,0,.05,0,0),('Soalnya bahannya','kota99',18,-14,.04,.12,0,20),('Tahun seribu','bank99',-28,20,0,.05,0,0),('Gambarnya Soekarno','pabrik',26,-18,.0,.06,0,0),('Waktu itu','bank99-',-20,20,.02,.09,0,0),('BI bersiap','bank99',-24,24,0,.06,0,0),
+ ('Plastik dianggap','kota99',20,-16,.0,.06,0,0),('Kenyataannya beda','bank99-',-20,16,.0,.05,0,0),('dan bisa','bank99-',14,-14,.05,.11,0,0),('Memalsukannya juga','kota99',-16,18,.02,.08,0,0),('Akhirnya seratus','pabrik',-26,20,0,.05,0,0),('Yang plastik','bank99',18,-18,.02,.07,0,0),('Sekarang tinggal','kota99',-14,14,.0,.05,0,0),('Kamu tim','kota99',18,-14,.0,.05,0,0),('Jawab di','kota99',-14,14,.02,.07,0,0)]
+GANTI={'seratus ribu':'Rp100 ribu','seribu sembilan ratus sembilan puluh sembilan':'1999','tahun dua ribu':'tahun 2000','dua setengah kali':'2,5 kali','delapan tahun':'8 tahun'}
+KUNCI={'mengerut','plastik','plastiknya','polimer','soekarno','hatta','australia','komputer','kacau','tunai','bersih','awet','kuat','beda','rusak','lengket','atm','memalsukannya','mudah','kertas','koleksi','lewat','berlaku','komen'}
+TEMPO=104
+MURUNG={7,8}
+SFX=[(0,'mengerut','kertas'),(1,'plastik','pop'),(2,'Bank','pop'),(2,'polimer','thud'),(3,'Gambarnya','pop'),(3,'dicetaknya','mesinjahit',1.2),(3,'Australia','pop'),(3,'Kenapa','pop'),(4,'komputer','tik',.9),(4,'kacau','error'),(5,'orang','geser'),(5,'tunai','koin'),(6,'bersih','pop'),(6,'awet','pop'),(6,'dua','naik'),
+ (7,'beda','thud'),(7,'rusak','kertas'),(7,'mengerut','desis',.8),(8,'lengket','error'),(8,'ATM','bel'),(9,'Memalsukannya','geser'),(9,'mudah','pop'),(10,'kembali','geser'),(10,'kertas','kertas'),(11,'nggak','thud'),(11,'batas','kertas'),(11,'lewat','turun'),(12,'koleksi','pop'),(13,'tim A','pop'),(13,'tim B','pop')]

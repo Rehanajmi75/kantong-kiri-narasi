@@ -1,0 +1,6 @@
+// node klip.js <dir> <mulai> <langkah> [frame,...]   300 frame, 30 fps, transparan 1,5x
+const fs=require('fs'),path=require('path');const X=path.join(__dirname,'..'),D=path.join(X,'..'),K=process.env.KERJA||'/tmp/kerja',M=process.env.NM||K+'/node_modules';const {GlobalFonts}=require(M+'/@napi-rs/canvas');GlobalFonts.registerFromPath(K+'/baloo.ttf','Baloo');
+const j=require('../draf/jalan.js')([D,X,path.join(X,'draf'),path.join(X,'rakit'),__dirname],['lib.js','world25.js','tokoh.js','dunia.js','pentol.js','lukis.js','dua.js','pentol33.js','gambar.js','alat.js','karakter.js','pemain.js','klip_isi.js']);const S=1.5;
+const o=process.argv[2];fs.mkdirSync(o,{recursive:true});j.ev(`cekWajah(['jaya','hendra','elsa','ratna','dodo']);cekWajah(['damar','wati','karso','sum','nia','rio','mira']);buatGerobak();MAIN.width=${1080*S};MAIN.height=${1920*S}`);
+const L=process.argv[5]?process.argv[5].split(',').map(Number):Array.from({length:300},(_,i)=>i).filter(i=>i%+process.argv[4]==+process.argv[3]);
+for(const i of L){j.ev(`{const c=MAIN.getContext('2d');c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,${1080*S},${1920*S});c.setTransform(${S},0,0,${S},0,0);c.imageSmoothingQuality='high';KLIP(c,${i/30})}`);fs.writeFileSync(`${o}/${String(i).padStart(3,'0')}.png`,j.main.toBuffer('image/png'))}
