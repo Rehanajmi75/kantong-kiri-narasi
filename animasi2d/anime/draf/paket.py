@@ -65,11 +65,12 @@ V=[
 "#tahunbaru #jualanjagung #jagungbakar #kantongkiri","jualan jagung tahun baru, jagung bakar, omzet jualan jagung, malam tahun baru, ide jualan, usaha musiman, kantong kiri",
 "Satu ton jagung habis dalam sehari, uang masuknya Rp10 juta. Tapi itu omzet. Untungnya tergantung dua hal: habis, dan nggak hujan.","#tahunbaru #jagungbakar #idejualan #malamtahunbaru #kantongkiri","#tahunbaru #jagungbakar #idejualan #kantongceritaid"),
 ]
+SAMPUL={'34': 'TUKANG JAHIT / 50 RIBU SEHARI / SEBULAN ?', '35': 'HALAMAN BECEK / LUBANG 1 METER / ISINYA ?', '36': '100 RIBU / DARI PLASTIK / KOK HILANG ?', '37': 'INDOMIE / TAHUN 1972 / PUNYA SIAPA ?', '38': 'KHONG GUAN / IBU + 2 ANAK / AYAHNYA ?', '39': 'LELE DI EMBER / 60 EKOR / MUAT ?', '40': 'JAGUNG / 1 TON SEHARI / UNTUNG ?'}
 if __name__=='__main__':
     for no,slug,slot,genre,gaya,nas,hook,d0,bayar,jud,des,tanya,sumber,foll,tg,tag,cap,tig,ttt in V:
         p=f'{D}short-{no}-{slug}';os.makedirs(p,exist_ok=True)
         open(p+f'/naskah.txt','w').write(nas+'\n')
         assert len(jud)<=100 and nas.startswith(hook[0][0][:12]),slug
-        open(p+f'/short-{no}-upload.md','w').write(f"Judul: {jud}\nDeskripsi:\n{des}\n\n{tanya} Jawab di komen.\n\nSumber: {sumber}\n\nFollow Kantong Kiri buat {foll}.\n\n{tg}\nTag: {tag}\nKategori: Education (27)\n\nCaption IG:\n{cap}\n\n{tanya} Jawab di komen.\n\nSumber: {sumber}\n\n{tig}\n\nCaption TikTok:\n{cap}\n\n{tanya} Jawab di komen.\n\n{ttt}\n")
+        open(p+f'/short-{no}-upload.md','w').write(f"Judul: {jud}\nDeskripsi:\n{des}\n\n{tanya} Jawab di komen.\n\nSumber: {sumber}\n\nFollow Kantong Kiri buat {foll}.\n\n{tg}\nTag: {tag}\nKategori: Education (27)\n\nTeks sampul (usulan): {SAMPUL[str(no)]}\n\nCaption IG:\n{cap}\n\n{tanya} Jawab di komen.\n\nSumber: {sumber}\n\n{tig}\n\nCaption TikTok:\n{cap}\n\n{tanya} Jawab di komen.\n\n{ttt}\n")
         open(p+'/hook.md','w').write(f"Slot: {slot}\nGenre: {genre} ({gaya})\n\nKandidat hook (nilai dari 12):\n"+'\n'.join(f"- {h}: {n}" for h,n in hook)+f"\n\nDetik 0: {d0}\nJanji dibayar: {bayar}\n")
         print(no,slug,len(nas.split()),'kata',len(jud))
