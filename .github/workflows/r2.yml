@@ -7,14 +7,14 @@ on:
       aksi:
         description: "cek = sambungan. arsip = salin yang belum ada. periksa = cocokkan ulang semua video"
         type: choice
-        options: [cek, arsip, periksa, titip, selesai]
+        options: [cek, arsip, periksa, titip, selesai, tiket]
         default: cek
       nama:
-        description: "titip: nama branch terenkripsi. selesai: sha256 titipan. Lainnya: kosong"
+        description: "titip dan tiket: diisi oleh r2.py. selesai: sha256 titipan. Lainnya: kosong"
         type: string
         default: ""
       kunci:
-        description: "Hanya untuk titip: kunci berkas terenkripsi"
+        description: "Hanya untuk titip dan tiket: sandi sekali pakai, diisi oleh r2.py"
         type: string
         default: ""
 

@@ -47,6 +47,7 @@ UA = "kantong-kiri-r2/1.0"
 KOSONG = hashlib.sha256(b"").hexdigest()
 BAGIAN = 90 * 1024 * 1024  # GitHub menolak berkas di atas 100 MB
 BATAS_GRATIS = 10e9
+REM = 9e9  # unggahan ditolak kalau hasilnya lewat ini
 POLA_KUNCI = re.compile(r"(kantong-kiri|kantong-horor)/(video-jadi|menunggu-tayang|bahan)(/[A-Za-z0-9][A-Za-z0-9._-]*){1,4}")
 TIPE = {".mp4": "video/mp4", ".mp3": "audio/mpeg", ".wav": "audio/wav", ".jpg": "image/jpeg", ".png": "image/png",
         ".txt": "text/plain; charset=utf-8", ".md": "text/markdown; charset=utf-8"}
@@ -81,6 +82,30 @@ def endpoint():
     return f"https://{akses()[0]}.r2.cloudflarestorage.com"
 
 
+def kunci_ttd(rahasia, hari):
+    k = ("AWS4" + rahasia).encode()
+    for b in (hari, "auto", "s3", "aws4_request"):
+        k = hmac.new(k, b.encode(), hashlib.sha256).digest()
+    return k
+
+
+def link_sementara(metode, kunci, detik, kepala=None):
+    """Link bertanda tangan yang berlaku sebentar. RAHASIA: jangan pernah dicetak tanpa enkripsi."""
+    dasar = endpoint()
+    _, id_kunci, rahasia = akses()
+    waktu = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    h = {"host": urllib.parse.urlsplit(dasar).netloc, **(kepala or {})}
+    nama, lingkup = ";".join(sorted(h)), f"{waktu[:8]}/auto/s3/aws4_request"
+    jalur = f"/{BUCKET}/" + urllib.parse.quote(kunci, safe="/-_.~")
+    q = {"X-Amz-Algorithm": "AWS4-HMAC-SHA256", "X-Amz-Credential": f"{id_kunci}/{lingkup}", "X-Amz-Date": waktu,
+         "X-Amz-Expires": str(detik), "X-Amz-SignedHeaders": nama}
+    q = "&".join(f"{k}={urllib.parse.quote(v, safe='-_.~')}" for k, v in sorted(q.items()))
+    kanonik = "\n".join([metode, jalur, q, "".join(f"{k}:{h[k]}\n" for k in sorted(h)), nama, "UNSIGNED-PAYLOAD"])
+    teks = "\n".join(["AWS4-HMAC-SHA256", waktu, lingkup, hashlib.sha256(kanonik.encode()).hexdigest()])
+    ttd = hmac.new(kunci_ttd(rahasia, waktu[:8]), teks.encode(), hashlib.sha256).hexdigest()
+    return f"{dasar}{jalur}?{q}&X-Amz-Signature={ttd}"
+
+
 def tanda_tangan(metode, host, jalur, kueri, kepala, sidik, waktu):
     """AWS Signature V4 untuk satu permintaan. Kembalikan semua header yang harus dikirim."""
     _, id_kunci, rahasia = akses()
@@ -91,10 +116,7 @@ def tanda_tangan(metode, host, jalur, kueri, kepala, sidik, waktu):
     kanonik = "\n".join([metode, jalur, kueri, "".join(f"{k}:{h[k]}\n" for k in sorted(h)), nama, sidik])
     lingkup = f"{hari}/auto/s3/aws4_request"
     teks = "\n".join(["AWS4-HMAC-SHA256", waktu, lingkup, hashlib.sha256(kanonik.encode()).hexdigest()])
-    k = ("AWS4" + rahasia).encode()
-    for b in (hari, "auto", "s3", "aws4_request"):
-        k = hmac.new(k, b.encode(), hashlib.sha256).digest()
-    ttd = hmac.new(k, teks.encode(), hashlib.sha256).hexdigest()
+    ttd = hmac.new(kunci_ttd(rahasia, hari), teks.encode(), hashlib.sha256).hexdigest()
     del h["host"]  # diisi sendiri oleh urllib, dengan nilai yang sama
     h["authorization"] = f"AWS4-HMAC-SHA256 Credential={id_kunci}/{lingkup}, SignedHeaders={nama}, Signature={ttd}"
     return h
@@ -238,11 +260,15 @@ def cari_titipan(sha):
     return cocok[0]
 
 
+def cari(sha):
+    """Kunci video dengan sha256 ini: arsip yang tercatat di arsip.tsv, atau titipan."""
+    arsip_ = ["kantong-kiri/video-jadi/" + b[0] for b in baca_tsv("arsip.tsv", 5) if b[4] == sha]
+    return arsip_[0] if arsip_ and lihat(arsip_[0]) is not None else cari_titipan(sha)
+
+
 def ambil(sha, berkas):
-    """Dipakai tiktok-buffer.py: unduh video arsip (tercatat di arsip.tsv) atau titipan, dan pastikan isinya."""
-    arsip_ = [b[0] for b in baca_tsv("arsip.tsv", 5) if b[4] == sha]
-    kunci = "kantong-kiri/video-jadi/" + arsip_[0] if arsip_ else cari_titipan(sha)
-    if minta("GET", kunci, simpan=berkas)[1] != sha:
+    """Dipakai alat lain di Actions: unduh video dan pastikan isinya."""
+    if minta("GET", cari(sha), simpan=berkas)[1] != sha:
         raise Gagal("isi video di R2 berbeda dari sha256-nya")
     return berkas
 
@@ -313,9 +339,9 @@ def cek():
 
 def cukup(tambahan):
     pakai = sum(n for _, n in daftar())
-    if pakai + tambahan > BATAS_GRATIS * 0.95:
-        raise Gagal(f"jatah gratis hampir habis: terpakai {pakai / 1e9:.2f} GB, mau menambah {tambahan / 1e9:.2f} GB. "
-                    "Tanya Raihan dulu")
+    if pakai + tambahan > REM:
+        raise Gagal(f"rem pemakaian: terpakai {pakai / 1e9:.2f} GB, tambahan {tambahan / 1e9:.2f} GB, "
+                    f"padahal batasnya {REM / 1e9:.0f} GB")
 
 
 def arsip():
@@ -371,15 +397,50 @@ def periksa():
     print(f"Semua {len(baris)} video cocok.")
 
 
-def titip(cabang):
-    if not re.fullmatch(r"tertutup-r2-[0-9a-f]{12}", cabang or ""):
-        raise Gagal("branch harus bernama tertutup-r2-<12 huruf>")
-    # Kunci hanya ada di isian workflow, dibaca dari berkas event supaya tidak ikut tercetak di log.
+def sandi_isian():
+    """Sandi sekali pakai dari isian workflow, dibaca dari berkas event supaya tidak ikut tercetak di log."""
     with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as f:
         sandi = ((json.load(f).get("inputs") or {}).get("kunci") or "").strip()
     if len(sandi) < 32:
         raise Gagal("isian kunci kosong atau terlalu pendek")
     sembunyikan(sandi)
+    return sandi
+
+
+def sandikan(isi, sandi, buka=False):
+    r = subprocess.run(["openssl", "enc", "-aes-256-cbc", "-pbkdf2", "-a", "-A", *(["-d"] if buka else ["-salt"]),
+                        "-pass", "env:SANDI"], input=isi, capture_output=True, env={**os.environ, "SANDI": sandi})
+    if r.returncode:
+        raise Gagal("tidak bisa dibuka, sandinya salah" if buka else "openssl gagal")
+    return r.stdout
+
+
+def tiket(permintaan):
+    """Buat link sementara untuk sesi Claude. Permintaan dan jawabannya terenkripsi, karena log ini publik."""
+    sandi = sandi_isian()
+    m = json.loads(sandikan(permintaan.encode(), sandi, buka=True))
+    if m["metode"] == "GET":
+        kunci = cari(m["sha256"]) if m.get("sha256") else m["kunci"]
+        h = lihat(kunci) if kunci.startswith(tuple(u + "/" for u in UTAMA)) else None
+        if h is None:
+            raise Gagal("yang diminta tidak ada di R2")
+        jawab = {"link": link_sementara("GET", kunci, 1800), "sha256": h.get("x-amz-meta-sha256"), "kunci": kunci}
+    elif m["metode"] == "PUT":
+        if not POLA_KUNCI.fullmatch(m["kunci"]) or not re.fullmatch(r"[0-9a-f]{64}", m["sha256"]):
+            raise Gagal("tujuan di luar susunan folder")
+        cukup(int(m["ukuran"]))
+        kepala = {"content-length": str(int(m["ukuran"])), "if-none-match": "*", "x-amz-meta-sha256": m["sha256"],
+                  "content-type": TIPE.get(os.path.splitext(m["kunci"])[1], "application/octet-stream")}
+        jawab = {"link": link_sementara("PUT", m["kunci"], 1800, kepala), "kepala": kepala}
+    else:
+        raise Gagal("permintaan tidak dikenali")
+    print("TIKET " + sandikan(json.dumps(jawab).encode(), sandi).decode())
+
+
+def titip(cabang):
+    if not re.fullmatch(r"tertutup-r2-[0-9a-f]{12}", cabang or ""):
+        raise Gagal("branch harus bernama tertutup-r2-<12 huruf>")
+    sandi = sandi_isian()
     with tempfile.TemporaryDirectory() as t:
         enc, buka, video = (os.path.join(t, n) for n in ("isi.enc", "isi", "video"))
         ambil_git(cabang, "isi.enc", enc)
@@ -459,6 +520,46 @@ def kirim(berkas, kunci):
     print(f"Terkirim: branch {cabang}, aksi titip dijalankan. Cek run terbaru r2.yml.\nsha256 {sha}")
 
 
+def jalankan_aksi(aksi, nama, sandi):
+    """Jalankan r2.yml dari sesi Claude, tunggu selesai, kembalikan log-nya."""
+    awal = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    gh = lambda *a, **k: subprocess.run(["gh", "api", *a], check=True, capture_output=True, **k).stdout
+    gh("-X", "POST", f"repos/{REPO}/actions/workflows/r2.yml/dispatches", "--input", "-",
+       input=json.dumps({"ref": "main", "inputs": {"aksi": aksi, "nama": nama, "kunci": sandi}}).encode())
+    for _ in range(90):
+        time.sleep(5)
+        for r in json.loads(gh(f"repos/{REPO}/actions/workflows/r2.yml/runs?per_page=5&created=%3E%3D{awal}"))["workflow_runs"]:
+            j = json.loads(gh(f"repos/{REPO}/actions/runs/{r['id']}/jobs"))["jobs"] if r["status"] == "completed" else []
+            if j:
+                log = gh(f"repos/{REPO}/actions/jobs/{j[0]['id']}/logs").decode("utf-8", "replace")
+                if nama in log:
+                    if r["conclusion"] != "success":
+                        raise Gagal("run gagal: " + (re.findall(r"BERHENTI: (.+)", log) or [r["conclusion"]])[-1])
+                    return log
+    raise Gagal("run tidak selesai dalam 8 menit")
+
+
+def minta_tiket(**m):
+    sandi = secrets.token_hex(32)
+    log = jalankan_aksi("tiket", sandikan(json.dumps(m).encode(), sandi).decode(), sandi)
+    return json.loads(sandikan(re.search(r"TIKET (\S+)", log).group(1).encode(), sandi, buka=True))
+
+
+def unduh(apa, berkas):
+    """Dari sesi Claude: ambil video dari R2. apa = sha256 atau kunci lengkapnya."""
+    t = minta_tiket(metode="GET", **({"sha256": apa} if re.fullmatch(r"[0-9a-f]{64}", apa) else {"kunci": apa}))
+    try:
+        with urllib.request.urlopen(t["link"], timeout=300) as r, open(berkas, "wb") as f:
+            shutil.copyfileobj(r, f, 1 << 20)
+    except urllib.error.HTTPError as e:
+        raise Gagal(f"R2 menjawab HTTP {e.code}")
+    except (http.client.HTTPException, OSError) as e:
+        raise Gagal(f"R2 tidak terjangkau dari sini ({getattr(e, 'reason', type(e).__name__)})")
+    if t["sha256"] and sha_berkas(berkas) != t["sha256"]:
+        raise Gagal("isi yang terunduh berbeda")
+    print(f"Terunduh: {berkas}, {os.path.getsize(berkas) / 1e6:.1f} MB, sha256 {sha_berkas(berkas)}")
+
+
 def catat(nama, commit, jalur, berkas):
     """Tambah satu baris arsip.tsv. jalur = berkas mp4 di commit itu, tanpa .part-000."""
     if not re.fullmatch(r"(panjang/)?[a-z0-9][a-z0-9-]*\.mp4", nama) or not re.fullmatch(r"[0-9a-f]{40}", commit):
@@ -472,7 +573,8 @@ def catat(nama, commit, jalur, berkas):
 
 
 def main():
-    aksi = {"cek": cek, "arsip": arsip, "periksa": periksa, "titip": titip, "selesai": selesai, "kirim": kirim, "catat": catat}
+    aksi = {"cek": cek, "arsip": arsip, "periksa": periksa, "titip": titip, "selesai": selesai, "kirim": kirim, "catat": catat, "tiket": tiket,
+            "unduh": unduh}
     arg = [a for a in sys.argv[1:] if a]
     if not arg or arg[0] not in aksi:
         berhenti("aksi: " + ", ".join(aksi))
@@ -480,6 +582,8 @@ def main():
         aksi[arg[0]](*arg[1:])
     except TypeError:
         berhenti(f"isian untuk {arg[0]} kurang atau berlebih")
+    except (ValueError, KeyError):
+        berhenti("isian tidak dikenali")
     except Gagal as e:
         berhenti(str(e))
 
