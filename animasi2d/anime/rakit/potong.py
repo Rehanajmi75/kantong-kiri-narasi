@@ -10,7 +10,7 @@ a=cv2.imread(f)
 SALIN={'bank99':[(462,118,590,242,130,9999)],'ruangtamu':[(500,126,626,364,122,318)]}
 for x0,y0,x1,y1,dx,yc in SALIN.get(n,[]):
     m=np.zeros(a.shape[:2],np.uint8);m[y0:y1,x0:x1]=1;b,g_,r=[a[...,i].astype(int) for i in range(3)];ck=((r>g_+24)&(g_<150)).astype(np.uint8);ck=cv2.dilate(ck,np.ones((5,5),np.uint8));m[yc:]&=ck[yc:];w=cv2.GaussianBlur(m.astype(np.float32),(0,0),2.2)[...,None];q=np.roll(a,-dx,1);q[:, -dx:]=a[:, -dx:][:, ::-1];a=(a*(1-w)+q*w).astype(np.uint8)
-t=cv2.resize(a.astype(np.float32)/255,(CW,round(1344*k)),interpolation=cv2.INTER_LANCZOS4);A=np.clip(cv2.copyMakeBorder(t,py,CH-t.shape[0]-py,0,0,cv2.BORDER_REPLICATE),0,1)
+LB=a.copy();t=cv2.resize(a.astype(np.float32)/255,(CW,round(1344*k)),interpolation=cv2.INTER_LANCZOS4);A=np.clip(cv2.copyMakeBorder(t,py,CH-t.shape[0]-py,0,0,cv2.BORDER_REPLICATE),0,1)
 A=kuwahara(A,4)*.45+A*.55;A=np.clip(A+(A-cv2.GaussianBlur(A,(0,0),1.5))*.55,0,1);A=np.clip(A*(1+gur*.025)*(1+pig*.12),0,1).astype(np.float32)
 E_=lambda r:cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(2*r+1,2*r+1))
 yy,xx=np.mgrid[0:CH,0:CW].astype(np.float32);my=(yy-py)/k;mx=xx/k;satu=np.ones((CH,CW),np.float32)
