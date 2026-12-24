@@ -232,7 +232,7 @@ Sudah tayang di Instagram: 25 Reels. Link-nya di [catatan](instagram/status-inst
 ## Yang harus dilanjutkan
 
 - **Short 44 dan 45** sudah diizinkan tayang (24 Des) untuk YouTube dan TikTok, tapi unggahannya ke YouTube tertahan batas unggah harian channel (`uploadLimitExceeded`). Jalankan lagi **25 Desember sesudah 15.30 WIB**: `youtube.yml` aksi=jadwal, cabang `video-yt-20261224-0936`, folder `unggah/s44-mesin-atm unggah/s45-kulkas`, hapus_cabang=false. Jamnya sudah tertulis di dalam folder itu. Kalau keduanya sudah ada di tabel YouTube di atas, langkah ini selesai: hapus catatan ini dan dua barisnya di `rencana.txt`.
-- Post TikTok Short 41 sampai 45 sudah ditulis di `tiktok/post/` dan sudah diizinkan. Cabang `video-yt-20261224-0936` jangan dihapus sebelum kelimanya masuk Buffer.
+- Post TikTok Short 41 sampai 45 sudah ditulis di `tiktok/post/` dan sudah diizinkan. Videonya diambil dari R2, jadi TikTok tidak lagi memakai cabang `video-yt-20261224-0936`; cabang itu tinggal menunggu unggahan YouTube Short 44 dan 45.
 
 ## Cara kerja
 
@@ -268,7 +268,7 @@ Kalau izin YouTube habis, Raihan menjalankan `python youtube/youtube-izin.py --k
 | Apa | Di mana | Kalau hilang |
 |---|---|---|
 | Video final Short 34 sampai 40 | R2 dan arsip privat Raihan. Cabang `video-sementara-34` sampai `45` hanya draf atau salinan, tidak dipakai post mana pun dan boleh dihapus Raihan | Render ulang dengan `video-draf.yml` |
-| Video final Short 41 sampai 45 | R2, dan cabang `video-yt-20261224-0936`, sampai semuanya masuk Buffer | Render ulang dengan `video-draf.yml` |
+| Video final Short 41 sampai 45 | R2, dan cabang `video-yt-20261224-0936` sampai Short 44 dan 45 terunggah ke YouTube | Render ulang dengan `video-draf.yml` |
 | Video final Short 1 sampai 33 | R2 dan arsip privat Raihan, lengkap kecuali Short 4 (tidak ditemukan) dan Short 30 (tidak pernah tayang). Commit lama di cabang yang sudah terhapus bisa dibersihkan GitHub kapan saja | Unduh dari YouTube Studio, atau arsipkan ke PC dengan [ARSIP-PC.md](ARSIP-PC.md) |
 | Gambar video gaya anime 1990-an (sebagian Short 11 sampai 32) | Cabang `gambar-sementara` | Buat ulang dengan `gambar-gratis.yml` |
 | Penyusun video gaya anime 1990-an | Tidak ditemukan. Hilang bersama akun lama | Tidak perlu, gaya itu sudah diganti anime 2.5D |

@@ -1,4 +1,5 @@
 Sumber: r2 71d0887e5556987059df93c9bed5fffce8f8c9b2dd65d745100b07a18bf78c35
+YouTube: unggah/s45-kulkas
 Jadwal: 2027-01-15 12:00
 Sampul: gambar
 Caption:

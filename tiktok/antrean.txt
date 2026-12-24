@@ -20,7 +20,10 @@ s38-khong-guan    e4046647  # 30 Des 18.00
 s39-lele-ember    49906cf2  # 31 Des 12.00
 
 # Disetujui 24 Des 2026 16.15 ("Oke"). Videonya tidak ada di repo, lihat README bagian "Video yang belum boleh terlihat"
-h01-palasik       7b037582  # 31 Des 21.00, khusus horor
+h01-palasik       7a8e3e08  # 31 Des 21.00, khusus horor. Kode awalnya 7b037582; gambar dan suaranya sama, hanya bungkus berkasnya beda
+
+# Disetujui 24 Des 2026 20.41. Judul dan captionnya sengaja tidak ada di repo sebelum tayang
+h02               8dbbef2c  # 7 Jan 21.00, khusus horor
 
 # Disetujui 24 Des 2026 16.35 ("Oke")
 s41-wc-rumah       8d802b11  # 2 Jan 12.00
