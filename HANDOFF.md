@@ -187,7 +187,6 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Hal | Keadaan |
 |---|---|
 | Lima video benda sehari-hari (Short 41 sampai 45) | Sedang dibuat. Setelah jadi, minta penilaian visual dan izin tayangnya |
-| Horor pertama, TikTok Kamis 31 Des 21.00 | Tanggalnya sudah dia pilih. Videonya sedang dicek, izin tayangnya belum ada |
 | Sembilan video lama untuk TikTok 1 sampai 10 Januari 21.00 | Berkas post ada, sampul hook dan izinnya belum |
 | Instagram | Diunggah sendiri oleh Raihan |
 | Profil TikTok | Foto, latar, dan bio sudah dipilih, dia pasang sendiri. Berkasnya di [profil-tiktok/](profil-tiktok/) |

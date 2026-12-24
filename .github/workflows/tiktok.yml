@@ -10,7 +10,7 @@ on:
       aksi:
         description: "coba = cek video, caption, jam (tanpa key). jadwal = tayang PUBLIK"
         type: choice
-        options: [coba, cek-akun, uji-unggah, jadwal, ganti, geser, antrean, status]
+        options: [coba, cek-akun, uji-unggah, unggah-tertutup, jadwal, ganti, geser, antrean, status]
         default: coba
       nama:
         description: "Nama berkas di tiktok/post/ tanpa .md, boleh beberapa dipisah spasi"
@@ -22,6 +22,10 @@ on:
         default: ""
       kode:
         description: "Kode 8 huruf dari hasil coba (wajib untuk jadwal dan ganti)"
+        type: string
+        default: ""
+      kunci:
+        description: "Hanya untuk unggah-tertutup: kunci berkas terenkripsi"
         type: string
         default: ""
 
@@ -62,7 +66,7 @@ jobs:
           python -u tiktok/tiktok-buffer.py "$AKSI" "$NAMA" --jadwal "$JADWAL" --kode "$KODE" 2>&1 | tee hasil.txt
           { echo '```'; grep -v '^::add-mask::' hasil.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Simpan catatan ke main
-        if: always() && contains(fromJSON('["uji-unggah","jadwal","ganti","antrean","status"]'), inputs.aksi || 'antrean')
+        if: always() && contains(fromJSON('["uji-unggah","unggah-tertutup","jadwal","ganti","antrean","status"]'), inputs.aksi || 'antrean')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"

@@ -3,6 +3,7 @@
     python tiktok/tiktok-buffer.py cek-akun                         # hanya membaca: key, channel, kuota
     python tiktok/tiktok-buffer.py coba <nama> [--jadwal "YYYY-MM-DD HH:MM"]        # tanpa key, tanpa posting
     python tiktok/tiktok-buffer.py uji-unggah <nama>                # unggah file ke Buffer saja, tidak dijadwalkan
+    python tiktok/tiktok-buffer.py unggah-tertutup <nama>           # sama, tapi dari berkas terenkripsi (lihat README)
     python tiktok/tiktok-buffer.py jadwal <nama> --jadwal "..." --kode XXXXXXXX     # tayang otomatis, PUBLIK
     python tiktok/tiktok-buffer.py ganti <nama> --kode XXXXXXXX     # ganti video dan sampul post yang masih terjadwal
     python tiktok/tiktok-buffer.py geser "<nama> <nama>" --jadwal "..."              # tanpa kode: cek dan cetak kode
@@ -15,6 +16,7 @@
     Sumber: <commit> <folder>       folder video di commit branch sementara (branch-nya boleh sudah terhapus),
                                     atau langsung alamat berkas .mp4-nya
     Sumber: drive <id berkas>       video di Google Drive yang aksesnya "siapa saja yang punya link"
+    Sumber: buffer <sha256>         video yang belum boleh terlihat di repo; salinannya sudah diunggah ke Buffer
     Jadwal: YYYY-MM-DD HH:MM        opsional, WIB, dipakai kalau --jadwal kosong
     Sampul: 0.1                     opsional, detik untuk gambar sampul, atau
     Sampul: gambar                  tiktok/sampul/<nama>.jpg ditempel di 0,1 detik pertama video dan dipakai sebagai sampul
@@ -212,12 +214,15 @@ def baca_post(nama):
     jadwal = re.search(r"^Jadwal:\s*(.+?)\s*$", kepala, re.M)
     sampul = re.search(r"^Sampul:\s*([\d.]+)\s*$", kepala, re.M)
     drive = re.search(r"^Sumber:\s*drive\s+([\w-]{20,})\s*$", kepala, re.M)
+    buffer = re.search(r"^Sumber:\s*buffer\s+([0-9a-f]{64})\s*$", kepala, re.M)
     gambar = os.path.join(AKAR, "tiktok", "sampul", nama + ".jpg") if re.search(
         r"^Sampul:\s*gambar\s*$", kepala, re.M) else None
     if gambar and not os.path.exists(gambar):
         raise yt.Gagal(f"tiktok/sampul/{nama}.jpg tidak ada")
-    if not drive and (not sumber or ".." in sumber.group(2)):
-        raise yt.Gagal('baris "Sumber: <commit 40 huruf> <folder>" atau "Sumber: drive <id>" tidak ada atau salah')
+    if buffer and gambar:
+        raise yt.Gagal("untuk Sumber: buffer, sampulnya harus sudah ditempel di videonya (pakai Sampul: 0.05)")
+    if not drive and not buffer and (not sumber or ".." in sumber.group(2)):
+        raise yt.Gagal('baris "Sumber: <commit 40 huruf> <folder>" atau "Sumber: drive <id>", "Sumber: buffer <sha256>" tidak ada atau salah')
     if not ada or not caption:
         raise yt.Gagal("caption kosong")
     if len(caption) > 2200:
@@ -228,8 +233,8 @@ def baca_post(nama):
     kena = sorted({h for h in re.findall(r"#(\w+)", caption) if h.lower() in larang})
     if kena:
         raise yt.Gagal("tagar terlarang: " + ", ".join(kena))
-    return {"nama": nama, "commit": "drive" if drive else sumber.group(1),
-            "folder": drive.group(1) if drive else sumber.group(2), "caption": caption,
+    return {"nama": nama, "commit": "drive" if drive else "buffer" if buffer else sumber.group(1),
+            "folder": (drive or buffer).group(1) if drive or buffer else sumber.group(2), "caption": caption,
             "jadwal": jadwal.group(1) if jadwal else None,
             "sampul": 0.05 if gambar else float(sampul.group(1)) if sampul else None, "gambar": gambar}
 
@@ -291,14 +296,7 @@ def tayang_youtube(folder):
     return jam
 
 
-def siapkan(nama, jadwal, tujuan):
-    post = baca_post(nama)
-    jadwal = jadwal or post["jadwal"]
-    post["dueAt"] = jam_utc(jadwal) if jadwal else None
-    yt_jam = tayang_youtube(post["folder"])
-    if yt_jam and post["dueAt"] and post["dueAt"] < yt_jam:
-        raise yt.Gagal(f"video ini baru tayang di YouTube {yt.ke_lokal(yt_jam)} WIB, TikTok tidak boleh lebih dulu")
-    post["berkas"], post["sha256"] = ambil_video(post, tujuan)
+def cek_video(post):
     lebar, tinggi, detik = yt.info_mp4(post["berkas"])
     if tinggi <= lebar:
         raise yt.Gagal(f"video {lebar}x{tinggi} tidak tegak")
@@ -306,13 +304,29 @@ def siapkan(nama, jadwal, tujuan):
         raise yt.Gagal(f"durasi {detik} detik, TikTok lewat Buffer hanya 3 detik sampai 10 menit")
     if post["sampul"] is not None and post["sampul"] >= detik:
         raise yt.Gagal("Sampul lebih besar dari durasi video")
+    return f"{lebar}x{tinggi}, {detik:.1f} detik, {os.path.getsize(post['berkas']) / 1e6:.1f} MB"
+
+
+def siapkan(nama, jadwal, tujuan):
+    post = baca_post(nama)
+    jadwal = jadwal or post["jadwal"]
+    post["dueAt"] = jam_utc(jadwal) if jadwal else None
+    yt_jam = tayang_youtube(post["folder"])
+    if yt_jam and post["dueAt"] and post["dueAt"] < yt_jam:
+        raise yt.Gagal(f"video ini baru tayang di YouTube {yt.ke_lokal(yt_jam)} WIB, TikTok tidak boleh lebih dulu")
+    if post["commit"] == "buffer":
+        post["berkas"], post["sha256"] = None, post["folder"]  # sudah dicek waktu unggah-tertutup
+        info = "salinan yang sudah ada di Buffer"
+    else:
+        post["berkas"], post["sha256"] = ambil_video(post, tujuan)
+        info = cek_video(post)
     if post["gambar"]:
         with open(post["gambar"], "rb") as f:
             post["sha256"] += "+" + hashlib.sha256(f.read()).hexdigest()
     bahan = [AKUN, post["caption"], post["sha256"], post["sampul"], post["dueAt"]]
     post["kode"] = hashlib.sha256(json.dumps(bahan).encode()).hexdigest()[:8] if post["dueAt"] else None
     print(f"Post       : {nama}  (video {post['folder']} @ {post['commit'][:10]})")
-    print(f"Video      : {lebar}x{tinggi}, {detik:.1f} detik, {os.path.getsize(post['berkas']) / 1e6:.1f} MB")
+    print(f"Video      : {info}")
     print(f"Sampul     : " + ("gambar tiktok/sampul/" + nama + ".jpg" if post["gambar"] else
                               f"detik {post['sampul']}" if post["sampul"] is not None else "frame pertama"))
     print(f"YouTube    : tayang {yt.ke_lokal(yt_jam) + ' WIB' if yt_jam else 'tidak ada di catatan unggahan'}")
@@ -351,11 +365,51 @@ def aset_siap(org, post):
             if d and d[0]["node"]["status"] == "ready":
                 print(f"{post['nama']}: memakai file yang sudah ada di Buffer")
                 return lama[-1]["aset"]
+    if post["commit"] == "buffer":
+        raise yt.Gagal(f"salinan {post['nama']} tidak ada lagi di Buffer, jalankan unggah-tertutup lagi")
     aset = unggah(org, tempel_sampul(post) if post["gambar"] else post["berkas"])
+    catat_aset(post, aset)
+    return aset
+
+
+def catat_aset(post, aset):
     with open(ASET, "a", encoding="utf-8") as f:
         f.write(json.dumps({"waktu": datetime.now(yt.zona()).isoformat(timespec="seconds"), "nama": post["nama"],
                             "isi": post["sha256"], "aset": aset}) + "\n")
-    return aset
+
+
+def unggah_tertutup(nama):
+    """Unggah video dari <nama>.enc di branch tertutup-<nama> ke Buffer. Belum menjadwalkan apa pun.
+
+    Kuncinya hanya ada di isian `kunci` waktu workflow dijalankan. Isian itu dibaca dari berkas event, supaya
+    tidak ikut tercetak di log. Isi video harus sama dengan sha256 di baris Sumber: berkas post.
+    """
+    post = baca_post(nama)
+    if post["commit"] != "buffer":
+        raise yt.Gagal('berkas post harus memakai "Sumber: buffer <sha256>"')
+    with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as f:
+        kunci_berkas = ((json.load(f).get("inputs") or {}).get("kunci") or "").strip()
+    if len(kunci_berkas) < 32:
+        raise yt.Gagal("isian kunci kosong atau terlalu pendek")
+    sembunyikan(kunci_berkas)
+    pohon = json.loads(github(f"git/trees/tertutup-{nama}", "application/vnd.github+json"))["tree"]
+    sha = [x["sha"] for x in pohon if x["path"] == nama + ".enc"]
+    if not sha:
+        raise yt.Gagal(f"{nama}.enc tidak ada di branch tertutup-{nama}")
+    with tempfile.TemporaryDirectory() as t:
+        enc, post["berkas"] = os.path.join(t, "isi.enc"), os.path.join(t, nama + ".mp4")
+        with open(enc, "wb") as f:
+            f.write(github(f"git/blobs/{sha[0]}", "application/vnd.github.raw"))
+        r = subprocess.run(["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-pass", "stdin", "-in", enc,
+                            "-out", post["berkas"]], input=kunci_berkas.encode(), capture_output=True)
+        if r.returncode:
+            raise yt.Gagal("berkas tidak bisa dibuka, kuncinya salah")
+        with open(post["berkas"], "rb") as f:
+            post["sha256"] = hashlib.sha256(f.read()).hexdigest()
+        if post["sha256"] != post["folder"]:
+            raise yt.Gagal("isi video berbeda dari sha256 di berkas post")
+        print(f"Video      : {cek_video(post)}, sha256 cocok")
+        catat_aset(post, unggah(cari_akun()[0], post["berkas"]))
 
 
 # ---------- catatan ----------
@@ -664,7 +718,7 @@ def status():
 
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    a.add_argument("aksi", choices=["cek-akun", "coba", "uji-unggah", "jadwal", "ganti", "geser", "antrean", "status"])
+    a.add_argument("aksi", choices=["cek-akun", "coba", "uji-unggah", "unggah-tertutup", "jadwal", "ganti", "geser", "antrean", "status"])
     a.add_argument("nama", nargs="?", default="")
     a.add_argument("--jadwal", default="", metavar='"YYYY-MM-DD HH:MM"')
     a.add_argument("--kode", default="")
@@ -674,6 +728,8 @@ def main():
             cek_akun()
         elif a.aksi == "status":
             status()
+        elif a.aksi == "unggah-tertutup":
+            unggah_tertutup(a.nama)
         elif a.aksi == "antrean":
             antrean()
         elif a.aksi == "jadwal":

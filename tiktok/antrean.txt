@@ -18,3 +18,6 @@ s36-uang-plastik  af055e3e  # 29 Des 18.00
 s37-indomie       8691a49c  # 30 Des 12.00
 s38-khong-guan    e4046647  # 30 Des 18.00
 s39-lele-ember    49906cf2  # 31 Des 12.00
+
+# Disetujui 24 Des 2026 16.15 ("Oke"). Videonya tidak ada di repo, lihat README bagian "Video yang belum boleh terlihat"
+h01-palasik       7b037582  # 31 Des 21.00, khusus horor

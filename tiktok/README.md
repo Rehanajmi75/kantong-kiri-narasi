@@ -24,6 +24,7 @@ GitHub > **Actions > TikTok kantongceritaid (lewat Buffer) > Run workflow**, pil
 | `cek-akun` | - | Hanya membaca: key, channel yang tersambung, sisa kuota jadwal |
 | `coba` | `nama`, `jadwal` | Cek video, caption, dan jam, lalu mencetak kode. Tidak memakai key |
 | `uji-unggah` | `nama` | Mengunggah file ke Buffer tanpa membuat post. Buffer menghapusnya sendiri setelah 7 hari |
+| `unggah-tertutup` | `nama`, `kunci` | Seperti `uji-unggah`, tapi dari berkas terenkripsi. Lihat "Video yang belum boleh terlihat" |
 | `jadwal` | `nama`, `jadwal`, `kode` | **Menjadwalkan post publik.** Ditolak kalau kode tidak cocok, sudah pernah dikirim, atau antrean penuh |
 | `ganti` | `nama`, `kode` | Mengganti video dan sampul post yang **masih terjadwal**. Caption dan jam tetap. Perlu ya dari Raihan. Terbukti jalan 24 Des 2026 |
 | `geser` | `nama`, `jadwal`, `kode` | Memindahkan jam tayang post yang **masih terjadwal**, satu jam untuk semua nama. Jalankan tanpa kode dulu untuk mengecek dan mendapat kodenya |
@@ -54,6 +55,19 @@ Sampul post yang sudah tayang tidak bisa diganti dari Buffer.
 
 `Sumber: drive <id berkas>` mengambil video dari Drive kalau aksesnya "siapa saja yang punya link". Repo ini publik,
 jadi begitu id-nya masuk `main`, siapa pun bisa menonton videonya sebelum tayang. Baru diuji dengan berkas tiruan.
+
+## Video yang belum boleh terlihat
+
+Repo ini publik, jadi video horor tidak ditaruh di sini sebelum tayang. Caranya:
+
+1. Tempel sampul di 0,1 detik pertama video di komputer sendiri (fungsi `tempel_sampul`).
+2. Tulis `post/<nama>.md` dengan `Sumber: buffer <sha256 video itu>` dan `Sampul: 0.05`.
+3. Enkripsi videonya (`openssl enc -aes-256-cbc -pbkdf2`) jadi `<nama>.enc` dan push ke branch `tertutup-<nama>`.
+4. Jalankan `unggah-tertutup` dengan kuncinya, lalu hapus branch itu. Buffer sekarang memegang salinannya.
+5. Lanjut seperti biasa: `coba`, izin Raihan, lalu `antrean.txt`. Salinan yang belum terjadwal hanya bertahan 7 hari,
+   jadi alat menolaknya sesudah 6 hari dan langkah 3 dan 4 perlu diulang.
+
+Kuncinya jangan ditulis di repo, catatan, atau log.
 
 Kamis 21.00 khusus horor (keputusan Raihan, 23 Des 2026), jadi video lama Kantong Kiri melewati hari Kamis.
 
