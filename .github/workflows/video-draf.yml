@@ -1,9 +1,17 @@
-name: Video draft akhir tahun
-# Render satu video draft dari kode. Jalan saat animasi2d/anime/rakit/render.txt berubah di cabang benda-sehari-hari: isi = nomor video. Hasil disimpan di cabang video-sementara-<nomor>, dihapus setelah diambil.
+name: Video 2.5D (anime dan Pak Kantong)
+# Render video dari kode di animasi2d/anime/rakit/. Dua cara menjalankan:
+# 1. Manual: Actions > Run workflow, isi nomor video. mode=cek hanya membuat lembar frame, mode=render membuat videonya.
+# 2. Di cabang benda-sehari-hari: jalan saat rakit/render.txt berubah, isinya nomor video.
+# Hasil render ada di cabang video-sementara-<nomor>, lembar cek di cek-sementara-<nomor>. Tidak ada yang diunggah atau ditayangkan.
 on:
   push:
     branches: [benda-sehari-hari]
     paths: ["animasi2d/anime/rakit/render.txt"]
+  workflow_dispatch:
+    inputs:
+      video: {description: "Nomor video, dipisah spasi (misalnya 41 42)", required: true, type: string}
+      mode: {description: "cek = lembar frame, render = video utuh", type: choice, options: [cek, render], default: cek}
+      waktu: {description: "Untuk cek: detik yang dilihat, dipisah spasi", type: string, default: "0 3 8 14 20 27 34 41"}
 permissions:
   contents: write
 env: {KERJA: /tmp/kerja, NM: /tmp/kerja/node_modules}
@@ -14,9 +22,30 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: d
-        run: echo "v=$(python3 -c "import json;print(json.dumps(open('animasi2d/anime/rakit/render.txt').read().split()))")" >> $GITHUB_OUTPUT
+        env: {VIDEO: "${{ inputs.video }}"}
+        run: python3 -c "import json,os,re;v=(os.environ['VIDEO'] or open('animasi2d/anime/rakit/render.txt').read()).split();assert v and all(re.fullmatch('[0-9]+',x) for x in v);print('v='+json.dumps(v))" >> $GITHUB_OUTPUT
+  cek:
+    needs: daftar
+    if: inputs.mode == 'cek'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy: {fail-fast: false, matrix: {v: "${{ fromJson(needs.daftar.outputs.v) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash animasi2d/anime/rakit/siap.sh ${{ matrix.v }}
+      - name: Lembar frame
+        env: {WAKTU: "${{ inputs.waktu }}"}
+        run: |
+          read -ra W <<< "$WAKTU"; for x in "${W[@]}"; do [[ $x =~ ^[0-9]+(\.[0-9]+)?$ ]] || { echo "waktu salah: $x"; exit 1; }; done
+          bash animasi2d/anime/rakit/cek.sh ${{ matrix.v }} /tmp/cek-${{ matrix.v }}.jpg 4 "${W[@]}"
+      - name: Simpan ke cabang sementara
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          B=cek-sementara-${{ matrix.v }}; git checkout -q --orphan $B && git rm -rqf --cached . && git clean -qfdx; cp /tmp/cek-${{ matrix.v }}.jpg .
+          git add -f *.jpg && git commit -qm "Lembar cek ${{ matrix.v }}" && git push -qf origin $B
   bagian:
     needs: daftar
+    if: inputs.mode != 'cek'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy:
@@ -46,7 +75,7 @@ jobs:
         with: {name: "v${{ matrix.v }}-${{ matrix.k }}", path: "/tmp/b-*.mp4", retention-days: 3}
   gabung:
     needs: [daftar, bagian]
-    if: ${{ !cancelled() && needs.daftar.result == 'success' }} # satu video gagal tidak menahan yang lain
+    if: ${{ !cancelled() && inputs.mode != 'cek' && needs.daftar.result == 'success' }} # satu video gagal tidak menahan yang lain
     runs-on: ubuntu-latest
     strategy: {fail-fast: false, matrix: {v: "${{ fromJson(needs.daftar.outputs.v) }}"}}
     steps:

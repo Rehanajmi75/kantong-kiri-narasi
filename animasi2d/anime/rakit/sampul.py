@@ -2,7 +2,7 @@
 import os,sys,io
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 from fontTools.ttLib import TTFont
-K=os.environ.get('KERJA','/tmp/kerja');f=TTFont(K+'/node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2');f.flavor=None;f.save(K+'/inter900.ttf')
+K=os.environ.get('KERJA','/tmp/kerja');W_=K+'/node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2';f=TTFont(W_ if os.path.exists(W_) else os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../../tools3d/fonts/InterDisplay-Black.otf'));f.flavor=None;f.save(K+'/inter900.ttf')
 P,Q=(255,255,255),(255,214,64)
 # gambar, geser ke atas, y atas, y bawah, atas, bawah
 S={'34':('34/00072.png',0,272,1450,['TUKANG JAHIT'],['DAPAT 50 RIBU SEHARI','SEBULAN BERAPA?']),

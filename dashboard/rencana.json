@@ -1,0 +1,320 @@
+{
+ "keterangan": "Isian tangan untuk pantauan jadwal. Video yang sudah terjadwal atau tayang dibaca otomatis dari YouTube dan catatan TikTok; di sini hanya nama, genre, izin, dan slot yang masih draf.",
+ "nama": {
+  "s01-nol-rupiah": [
+   "Nol di rupiah",
+   "Sejarah uang"
+  ],
+  "s02-galon": [
+   "Air galon isi ulang",
+   "Uang dan bisnis"
+  ],
+  "s03-gaji-bokek": [
+   "Gaji naik tetap bokek",
+   "Uang dan bisnis"
+  ],
+  "s05-krismon": [
+   "Krismon 1998",
+   "Sejarah uang"
+  ],
+  "s06-penjaga-warung": [
+   "Gaji penjaga warung Madura",
+   "Uang dan bisnis"
+  ],
+  "s07-seribu-jadi-satu": [
+   "Rp1.000 jadi Rp1",
+   "Sejarah uang"
+  ],
+  "s08-sanering": [
+   "Sanering vs redenominasi",
+   "Sejarah uang"
+  ],
+  "s09-paralon": [
+   "Sayur di paralon",
+   "Bikin sendiri"
+  ],
+  "s10-sayur-cepat": [
+   "Sayur cepat panen",
+   "Bikin sendiri"
+  ],
+  "s11-bakso": [
+   "Modal bakso",
+   "Uang dan bisnis"
+  ],
+  "s12-esteh": [
+   "Es teh jumbo",
+   "Uang dan bisnis"
+  ],
+  "s13-lele": [
+   "Kolam terpal lele",
+   "Bikin sendiri"
+  ],
+  "s14-uang": [
+   "Uang merah vs putih",
+   "Sejarah uang"
+  ],
+  "s15b-kompos-3d": [
+   "Kompos keranjang",
+   "Bikin sendiri"
+  ],
+  "s16-kopi": [
+   "Kopi susu setahun",
+   "Uang dan bisnis"
+  ],
+  "s17-laundry": [
+   "Modal laundry",
+   "Uang dan bisnis"
+  ],
+  "s18-warmindo": [
+   "Untung warmindo",
+   "Uang dan bisnis"
+  ],
+  "s19-gorengan": [
+   "Omzet gorengan",
+   "Uang dan bisnis"
+  ],
+  "s20-ojol": [
+   "Penghasilan ojol",
+   "Uang dan bisnis"
+  ],
+  "s21-koin": [
+   "Koin kelapa sawit",
+   "Sejarah uang"
+  ],
+  "s22-kurir": [
+   "Kurir paket",
+   "Uang dan bisnis"
+  ],
+  "s23-pisang": [
+   "Pisang keju",
+   "Uang dan bisnis"
+  ],
+  "s24-parkir": [
+   "Tukang parkir minimarket",
+   "Uang dan bisnis"
+  ],
+  "s25-kipas": [
+   "Bersihin kipas angin",
+   "Bikin sendiri"
+  ],
+  "s26-maggot": [
+   "Maggot pengurai sampah",
+   "Bikin sendiri"
+  ],
+  "s27-gunting": [
+   "Gunting Syafruddin 1950",
+   "Sejarah uang"
+  ],
+  "s28-cucisepatu": [
+   "Jasa cuci sepatu",
+   "Uang dan bisnis"
+  ],
+  "s29-guru": [
+   "Gaji guru honorer",
+   "Uang dan bisnis"
+  ],
+  "s31-gerobak-gorengan": [
+   "Rahasia gerobak gorengan",
+   "Rahasia di balik benda sehari-hari"
+  ],
+  "s32-kopikeliling": [
+   "Kopi keliling starling",
+   "Uang dan bisnis"
+  ],
+  "s33-pentol": [
+   "Jualan pentol",
+   "Uang dan bisnis"
+  ],
+  "warung-madura-panjang": [
+   "Warung Madura (panjang)",
+   "Uang dan bisnis"
+  ],
+  "warung-madura-teaser": [
+   "Omzet warung Madura (cuplikan)",
+   "Uang dan bisnis"
+  ]
+ },
+ "id_awal": {
+  "jIAJ6ZtVKPI": "s02-galon",
+  "Hulh7Kts5Pg": "s01-nol-rupiah",
+  "MWTKahgVY3A": "s07-seribu-jadi-satu",
+  "S_a-xkfAHv4": "s06-penjaga-warung",
+  "GpGW_gr3rCU": "s11-bakso",
+  "Kn-imFliBpk": "s09-paralon",
+  "2Y1usbYp_nk": "s08-sanering",
+  "auyZ_ljxFos": "s10-sayur-cepat",
+  "H-w0oYzXZGc": "s03-gaji-bokek",
+  "UubCVOS9x-I": "s05-krismon"
+ },
+ "tiktok_sudah_diizinkan": [
+  "s09-paralon",
+  "s33-pentol"
+ ],
+ "catatan_tiktok": {
+  "s01-nol-rupiah": "Buffer mencatat terkirim, tapi dari luar Indonesia tidak bisa dibuka"
+ },
+ "slot": [
+  {
+   "waktu": "2026-12-28 18:00",
+   "platform": [
+    "YouTube",
+    "TikTok"
+   ],
+   "video": "Tukang jahit keliling",
+   "genre": "Uang dan bisnis",
+   "status": "Siap",
+   "catatan": "",
+   "nomor": 34,
+   "izin": true
+  },
+  {
+   "waktu": "2026-12-29 12:00",
+   "platform": [
+    "YouTube",
+    "TikTok"
+   ],
+   "video": "Lubang biopori",
+   "genre": "Bikin sendiri",
+   "status": "Produksi",
+   "catatan": "Sudah disetujui, sedang diselesaikan",
+   "nomor": 35,
+   "izin": true
+  },
+  {
+   "waktu": "2026-12-29 18:00",
+   "platform": [
+    "YouTube",
+    "TikTok"
+   ],
+   "video": "Uang plastik 1999",
+   "genre": "Sejarah uang",
+   "status": "Produksi",
+   "catatan": "Sudah disetujui, suaranya sedang diganti",
+   "nomor": 36,
+   "izin": true
+  },
+  {
+   "waktu": "2026-12-30 12:00",
+   "platform": [
+    "YouTube",
+    "TikTok"
+   ],
+   "video": "Asal-usul Indomie",
+   "genre": "Merek jadul",
+   "status": "Produksi",
+   "catatan": "Sudah disetujui, suaranya sedang diganti",
+   "nomor": 37,
+   "izin": true
+  },
+  {
+   "waktu": "2026-12-30 18:00",
+   "platform": [
+    "YouTube",
+    "TikTok"
+   ],
+   "video": "Kaleng Khong Guan",
+   "genre": "Merek jadul",
+   "status": "Produksi",
+   "catatan": "Sudah disetujui, suaranya sedang diganti",
+   "nomor": 38,
+   "izin": true
+  },
+  {
+   "waktu": "2026-12-31 12:00",
+   "platform": [
+    "YouTube",
+    "TikTok"
+   ],
+   "video": "Ternak lele di ember",
+   "genre": "Bikin sendiri",
+   "status": "Produksi",
+   "catatan": "Sudah disetujui, suaranya sedang diganti",
+   "nomor": 39,
+   "izin": true
+  },
+  {
+   "waktu": "2026-12-31 18:00",
+   "platform": [
+    "YouTube",
+    "TikTok"
+   ],
+   "video": "Jualan jagung tahun baru",
+   "genre": "Uang dan bisnis",
+   "status": "Siap",
+   "catatan": "",
+   "nomor": 40,
+   "izin": true
+  },
+  {
+   "waktu": "2026-12-31 21:00",
+   "platform": [
+    "TikTok"
+   ],
+   "video": "Horor (Kamis 21.00)",
+   "genre": "Horor",
+   "status": "Siap",
+   "catatan": "Menunggu izinmu"
+  }
+ ],
+ "draf": [
+  {
+   "nomor": 41,
+   "video": "WC rumah",
+   "genre": "Rahasia di balik benda sehari-hari",
+   "platform": [
+    "YouTube",
+    "TikTok"
+   ],
+   "status": "Draft",
+   "catatan": "Gambar disetujui, video sedang dibuat"
+  },
+  {
+   "nomor": 42,
+   "video": "Rumah panggung",
+   "genre": "Rahasia di balik benda sehari-hari",
+   "platform": [
+    "YouTube",
+    "TikTok"
+   ],
+   "status": "Draft",
+   "catatan": "Gambar disetujui, video sedang dibuat"
+  },
+  {
+   "nomor": 43,
+   "video": "Helm",
+   "genre": "Rahasia di balik benda sehari-hari",
+   "platform": [
+    "YouTube",
+    "TikTok"
+   ],
+   "status": "Draft",
+   "catatan": "Gambar disetujui, video sedang dibuat"
+  },
+  {
+   "nomor": 44,
+   "video": "Mesin ATM",
+   "genre": "Rahasia di balik benda sehari-hari",
+   "platform": [
+    "YouTube",
+    "TikTok"
+   ],
+   "status": "Draft",
+   "catatan": "Gambar disetujui, video sedang dibuat"
+  },
+  {
+   "nomor": 45,
+   "video": "Kulkas",
+   "genre": "Rahasia di balik benda sehari-hari",
+   "platform": [
+    "YouTube",
+    "TikTok"
+   ],
+   "status": "Draft",
+   "catatan": "Gambar disetujui, video sedang dibuat"
+  }
+ ],
+ "folder_draf": [
+  "paket-unggah"
+ ],
+ "folder_slot": "paket-unggah"
+}

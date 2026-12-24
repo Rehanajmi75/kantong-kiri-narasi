@@ -1,7 +1,12 @@
-name: Narasi ElevenLabs (manual, dipakai lagi setelah channel menghasilkan)
+name: Narasi ElevenLabs (manual, memakai kredit)
 
 on:
   workflow_dispatch:
+    inputs:
+      nama:
+        description: "Nama naskah tanpa .txt, boleh beberapa dipisah spasi. Kosong = SEMUA naskah yang belum punya MP3"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -21,6 +26,7 @@ jobs:
       - name: Buat MP3 untuk naskah baru
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          HANYA: ${{ inputs.nama }}
         run: python scripts/tts.py
       - name: Simpan MP3 ke repo
         run: |

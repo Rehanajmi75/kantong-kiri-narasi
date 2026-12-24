@@ -3,7 +3,7 @@ STATUS: ke-13 karakter DISETUJUI Raihan 24 Des (12 karakter jam 14.25, Upi jam 1
 Berlaku hanya untuk video yang belum dibuat. Video jadi dan Pak Kantong tidak berubah.
 
 ## Memuat
-Kode ada di branch `karakter-anime` (turunan `draft-akhir-tahun`): `git merge origin/karakter-anime`. `rakit/lapis.js` di branch itu sudah memuat `karakter.js` dan `pemain.js` sesudah `alat.js`, sebelum `wajah.js`, jadi `v<nomor>.js` langsung bisa memakai semua nama di bawah. Tokoh lama dan video 34, 36 sampai 40 tetap termuat (`node uji_muat.js`).
+Kodenya di folder ini. `../rakit/lapis.js` sudah memuat `karakter.js` dan `pemain.js`, jadi `v<nomor>.js` langsung bisa memakai semua nama di bawah. Periksa pemuatan dengan `node uji_muat.js`. Lembar gambarnya: `panduan/gambar/13-karakter.jpg`.
 
 ## Memanggil
 `psg(c,'jaya',X,Z,1.1,{t,yaw,talk,blink:kedip(t),smile,sendiR:[siku,tangan],...})`, pose sama seperti tokoh lama.

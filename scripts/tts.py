@@ -95,8 +95,14 @@ def save_quota():
 def main():
     if not KEY:
         sys.exit("Secret ELEVENLABS_API_KEY belum diisi di Settings > Secrets and variables > Actions.")
+    hanya = set(os.environ.get("HANYA", "").split())  # kosong = semua naskah yang belum punya MP3
+    tak_ada = [n for n in sorted(hanya) if not (ROOT / "naskah" / f"{n}.txt").is_file()]
+    if tak_ada:
+        sys.exit(f"Naskah tidak ada: {', '.join(tak_ada)}")
     todo = []
     for txt in sorted((ROOT / "naskah").glob("*.txt")):
+        if hanya and txt.stem not in hanya:
+            continue
         mp3 = ROOT / "audio" / (txt.stem + ".mp3")
         text = txt.read_text(encoding="utf-8").strip()
         if text and not mp3.exists():

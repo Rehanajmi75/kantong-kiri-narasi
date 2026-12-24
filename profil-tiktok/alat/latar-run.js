@@ -1,0 +1,4 @@
+const fs=require('fs'),path=require('path');const {GlobalFonts,loadImage}=require('@napi-rs/canvas');GlobalFonts.registerFromPath('/home/user/repo/animasi2d/baloo.woff2','Baloo');
+const D='/home/user/kj/animasi2d',X=D+'/anime';const j=require(X+'/draf/jalan.js')([D,X,X+'/draf',X+'/karakter',X+'/rakit',__dirname],['lib.js','world25.js','tokoh.js','dunia.js','pentol.js','lukis.js','dua.js','pentol33.js','gambar.js','alat.js','karakter.js','pemain.js','latar.js','latar-isi.js']);
+(async()=>{for(const n of['sapa','dua','senter','tegak']){j.main.__x=await loadImage(`out/pk-${n}.png`);j.ev(`GB.${n}=MAIN.__x`)}
+for(const n of process.argv[2].split(',')){j.ev(`MAIN.width=LW;MAIN.height=LH;{const c=MAIN.getContext('2d');c.imageSmoothingQuality='high';LT.${n}(c)}`);fs.writeFileSync(`out/latar-${n}.png`,j.main.toBuffer('image/png'))}})().catch(e=>{console.log(String(e.stack).slice(0,900));process.exit(1)})

@@ -1,0 +1,1 @@
+Skrip pembuat sampul hook video lama (24 Des 2026), disimpan sebagai acuan. Path di dalamnya masih `/tmp/v/...`: isi `/tmp/v/art` dengan gambar dari cabang `gambar-sementara` dan `/tmp/v/h` dengan frame video. Untuk video baru pakai `animasi2d/anime/rakit/sampul.sh` dan `sampul.py`.

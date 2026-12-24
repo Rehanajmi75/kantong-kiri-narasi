@@ -1,0 +1,52 @@
+name: Lukis latar anime (Animagine, gratis di runner)
+# Mengubah gambar acuan jadi latar lukisan. Sekitar 25 menit per ragam. Tidak memakai kunci atau kredit.
+# Acuan: gambar-prompt/acuan-draf/<nama>.png (768x1344). Isi: baris <nama> di animasi2d/anime/latar/isi.txt.
+# Hasil: cabang latar-sementara-<nama>, berisi <nama>-55a.png, <nama>-62a.png, <nama>-58a.png. Pilih satu, salin ke animasi2d/anime/latar/.
+on:
+  workflow_dispatch:
+    inputs:
+      nama: {description: "Nama latar, misalnya pasar", required: true, type: string}
+permissions:
+  contents: write
+concurrency:
+  group: lukis-latar-${{ inputs.nama }}
+jobs:
+  lukis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        ragam: ["55a 0.55 9244", "62a 0.62 9101", "58a 0.58 7310"]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cek nama dan isi
+        env: {NAMA: "${{ inputs.nama }}"}
+        run: |
+          [[ $NAMA =~ ^[a-z0-9]+$ ]] && test -f "gambar-prompt/acuan-draf/$NAMA.png" && grep -q "^$NAMA | " animasi2d/anime/latar/isi.txt
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo fallocate -l 10G /swap-ekstra && sudo chmod 600 /swap-ekstra && sudo mkswap /swap-ekstra && sudo swapon /swap-ekstra
+      - run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install diffusers transformers accelerate safetensors
+      - name: Lukis
+        env: {NAMA: "${{ inputs.nama }}", RAGAM: "${{ matrix.ragam }}"}
+        run: |
+          read -r K KUAT SEED <<< "$RAGAM"; ISI=$(grep "^$NAMA | " animasi2d/anime/latar/isi.txt | head -1 | cut -d'|' -f2- | sed 's/^ //')
+          python scripts/lukis_ulang.py "gambar-prompt/acuan-draf/$NAMA.png" "/tmp/hasil/$NAMA-$K.png" "$KUAT" "$SEED" "$ISI"
+      - uses: actions/upload-artifact@v4
+        with: {name: "latar-${{ strategy.job-index }}", path: "/tmp/hasil/*.png", retention-days: 3}
+  simpan:
+    needs: lukis
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "latar-*", path: /tmp/hasil, merge-multiple: true}
+      - env: {NAMA: "${{ inputs.nama }}"}
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          B=latar-sementara-$NAMA; git checkout -q --orphan $B && git rm -rqf --cached . && git clean -qfdx; cp /tmp/hasil/*.png .
+          git add -f *.png && git commit -qm "Latar $NAMA" && git push -qf origin $B

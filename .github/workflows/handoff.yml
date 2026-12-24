@@ -1,0 +1,34 @@
+name: Perbarui HANDOFF.md
+# Menyusun ulang bagian status dan jadwal di HANDOFF.md dari catatan di repo. Tidak memakai kunci apa pun dan tidak menayangkan apa pun.
+# Commit dari workflow lain memakai GITHUB_TOKEN dan tidak memicu "push", jadi workflow_run dipakai untuk mengikuti catatan YouTube dan TikTok.
+# Tidak memicu dirinya sendiri: HANDOFF.md tidak ada di daftar paths, dan commit-nya juga memakai GITHUB_TOKEN.
+on:
+  workflow_run:
+    workflows: ["YouTube Kantong Kiri (unggah, jadwal, cek status)", "TikTok kantongceritaid (lewat Buffer)"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["youtube/status-unggahan.jsonl", "tiktok/status-tiktok.jsonl", "tiktok/antrean.txt", "tiktok/post/**", "rencana.txt", "scripts/handoff.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: handoff
+  cancel-in-progress: false
+jobs:
+  susun:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - name: Susun dan simpan kalau berubah
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main && python3 scripts/handoff.py
+            git add HANDOFF.md; if git diff --cached --quiet; then echo "Tidak berubah"; exit 0; fi
+            git commit -qm "HANDOFF: status dan jadwal terbaru" && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
