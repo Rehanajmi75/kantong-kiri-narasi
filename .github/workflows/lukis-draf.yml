@@ -1,0 +1,47 @@
+name: Lukis latar draft akhir tahun
+# Hanya jalan di cabang draft-akhir-tahun, saat acuan atau workflow ini berubah.
+on:
+  push:
+    branches: [draft-akhir-tahun]
+    paths: ["gambar-prompt/acuan-draf/**", ".github/workflows/lukis-draf.yml"]
+permissions:
+  contents: write
+jobs:
+  lukis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        nama: [pasar, pasarsore, kota99, dapur72, ruangtamu, malam]
+        ragam: ["55a 0.55 9244", "62a 0.62 9101"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo fallocate -l 10G /swap-ekstra && sudo chmod 600 /swap-ekstra && sudo mkswap /swap-ekstra && sudo swapon /swap-ekstra
+      - run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install diffusers transformers accelerate safetensors
+      - env: {NAMA: "${{ matrix.nama }}", RAGAM: "${{ matrix.ragam }}"}
+        run: |
+          read -r K KUAT SEED <<< "$RAGAM"
+          case "$NAMA" in
+            pasar) ISI="small Indonesian traditional market roadside in the morning, row of three simple one-storey kiosks with faded striped awnings and shelves of goods, orange clay tile roofs, big shady tree on the right, wooden utility pole with sagging wires, white cumulus clouds in a blue sky, wide empty paved ground in the lower half";;
+            pasarsore) ISI="small Indonesian traditional market roadside at late golden afternoon, row of three simple one-storey kiosks closed with gray metal rolling shutters, faded striped awnings, orange clay tile roofs, big shady tree on the right, wooden utility pole with sagging wires, peach and apricot cumulus clouds, long soft violet shadows on the wide empty ground in the lower half";;
+            kota99) ISI="main street of a small Indonesian town in the 1990s at hot noon, old two-storey plaster shophouses with wooden louvered shutters in teal, brick red and blue, orange clay tile roofs, folding wooden doors, utility pole with sagging wires, white cumulus clouds, empty asphalt road with white dashes in the lower half";;
+            dapur72) ISI="interior of a simple wooden Indonesian village food stall kitchen in the 1970s, warm wooden plank walls, shelves with enamel jars and glass jars, hanging iron pans, open window with a view of a green tropical garden and banana plant, morning sunbeam, empty earthen floor in the lower half";;
+            ruangtamu) ISI="interior of a modest Indonesian living room in the 1970s, pale green walls, wooden window with yellow curtains and garden view, wooden wall clock, wooden cabinet with a potted plant, red and cream checkered cement tile floor, warm morning sunbeam";;
+            malam) ISI="Indonesian village roadside on new year eve at night, colorful fireworks in a deep blue starry sky, string of small colorful bulbs, small one-storey houses with tile roofs and warm glowing windows, coconut palm silhouette, wide empty ground with warm orange light in the lower half";;
+          esac
+          python scripts/lukis_ulang.py "gambar-prompt/acuan-draf/$NAMA.png" "/tmp/hasil/$NAMA-$K.png" "$KUAT" "$SEED" "$ISI"
+      - name: Simpan ke cabang gambar sementara
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q origin gambar-sementara && git checkout -qf -B gambar-sementara FETCH_HEAD
+            mkdir -p gambar/draf-akhir-tahun && cp /tmp/hasil/*.png gambar/draf-akhir-tahun/
+            git add gambar/draf-akhir-tahun && git commit -qm "Latar draft ${{ matrix.nama }}" && git push origin gambar-sementara && break
+            sleep $((RANDOM % 15 + 5))
+          done
