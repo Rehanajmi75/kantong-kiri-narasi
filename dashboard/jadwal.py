@@ -232,12 +232,30 @@ for s in R.get("draf", []):
             hasil.append({"platform": p, "video": s["video"], "genre": s["genre"], "waktu": usulan.get(s["nomor"], ""), "status": s["status"], "catatan": s["catatan"], "url": ""})
 # Instagram. Catatannya instagram/status-instagram.jsonl, bentuknya sama dengan catatan TikTok; 25 Reels pertama ada di
 # instagram-awal.jsonl. Video lain mengikuti kartu YouTube: Draft dan Produksi sama, sisanya Siap sampai catatan bilang terjadwal.
-akhir_ig, dibaca_ig = {}, ""
+akhir_ig, dibaca_ig, kode_url = {}, "", {}
+menit = lambda w: datetime.strptime(w, "%Y-%m-%d %H:%M")
+
+
+def kode_reels(b):
+    """Reels yang dipasang di luar alat kita tidak punya nama: dikenali dari link, atau dari jam tayang YouTube yang sama."""
+    if b.get("nama"):
+        return b["nama"], ""
+    if b.get("url") in kode_url:
+        return kode_url[b["url"]], ""
+    dekat = [(abs((menit(w) - menit(b["jam"])).total_seconds()), folder[i]) for i, w in unggahan.items() if i in folder]
+    if dekat and min(dekat)[0] <= 1200:
+        return min(dekat)[1], "Dicocokkan dari jam tayangnya"
+    return "Reels tanpa nama " + b["jam"], "Dipasang di luar alat kita, perlu dicek"
+
+
 for p in (os.path.join(sini, "instagram-awal.jsonl"), os.path.join(repo, "instagram/status-instagram.jsonl")):
     for l in open(p, encoding="utf-8") if os.path.exists(p) else []:
         try:
             b = json.loads(l)
             b["jam"] = wib(re.sub(r"\.\d+", "", b["dueAt"]))
+            b["nama"], b["ket"] = kode_reels(b)
+            if b.get("url"):
+                kode_url[b["url"]] = b["nama"]
             akhir_ig[b["nama"]] = b
             dibaca_ig = max(dibaca_ig, b["waktu"][:16].replace("T", " "))
         except (ValueError, KeyError, TypeError):
@@ -246,7 +264,7 @@ for p in (os.path.join(sini, "instagram-awal.jsonl"), os.path.join(repo, "instag
 for k, b in akhir_ig.items():
     st = {"sent": "Published", "scheduled": "Terjadwal", "sending": "Terjadwal"}.get(b.get("status"), "Siap")
     v, g = nama(k)
-    hasil.append({"platform": "Instagram", "video": v, "genre": g, "waktu": b["jam"], "status": st, "catatan": "Perlu dicek di Buffer" if st == "Siap" else "", "url": b.get("url") or ""})
+    hasil.append({"platform": "Instagram", "video": v, "genre": g, "waktu": b["jam"], "status": st, "catatan": "Perlu dicek di Buffer" if st == "Siap" else b["ket"], "url": b.get("url") or ""})
 sudah = {h["video"] for h in hasil if h["platform"] == "Instagram"}
 for h in [h for h in hasil if h["platform"] == "YouTube"]:
     if h["video"] in sudah or (h["status"] == "Published" and h["waktu"] <= "2026-12-24 18:00"):
@@ -259,6 +277,18 @@ TUNGGU = {"YouTube": "Menunggu dijadwalkan", "TikTok": "Menunggu antrean TikTok"
 for h in hasil:
     if h["status"] in ("Draft", "Produksi") and h["video"] in jadi:
         h.update(status="Siap", catatan=TUNGGU[h["platform"]])
+# Jam dan izin Reels yang belum terpasang: instagram/post/<nama>.md dan instagram/antrean.txt, sama seperti TikTok.
+F_IG = os.path.join(repo, "instagram/antrean.txt")
+antre_ig = {l.split()[0] for l in open(F_IG, encoding="utf-8") if l.strip() and not l.startswith("#")} if os.path.exists(F_IG) else set()
+rencana_ig = {}
+for f in glob.glob(os.path.join(repo, "instagram/post/*.md")):
+    k = os.path.basename(f)[:-3]
+    m = re.search(r"^Jadwal: (\d{4}-\d\d-\d\d \d\d:\d\d)", open(f, encoding="utf-8").read(), re.M)
+    rencana_ig[nama(k)[0]] = (m[1] if m else "", k in antre_ig)
+for h in hasil:
+    if h["platform"] == "Instagram" and h["catatan"] == TUNGGU["Instagram"] and h["video"] in rencana_ig:
+        w, izin = rencana_ig[h["video"]]
+        h.update(waktu=w or h["waktu"], catatan="Menunggu antrean Instagram" if izin else "Menunggu izinmu")
 URUT = {"YouTube": 0, "TikTok": 1, "Instagram": 2}
 hasil.sort(key=lambda h: (h["waktu"] or "9", URUT[h["platform"]]))
 for h in hasil:
