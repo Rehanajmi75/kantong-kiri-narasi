@@ -71,6 +71,7 @@ git fetch origin cek-sementara-46 && git show FETCH_HEAD:cek-46.jpg > cek-46.jpg
 
 2. Lihat satu per satu: benda melayang atau terpotong, wajah tertutup, teks bertabrakan, tangan tidak menempel. Perbaiki sampai bersih. Cek biasanya selesai dalam 2 menit. Kalau satu pekerjaan macet lebih dari 5 menit, batalkan dan jalankan lagi.
 3. `gh workflow run video-draf.yml -f video=46 -f mode=render`. Hasilnya `video-46.mp4` di cabang `video-sementara-46`.
+   Dengan `-f simpan=r2` videonya tersimpan privat di R2 dan tidak pernah muncul di repo. Langkah lengkapnya di [r2/README.md](../r2/README.md). Sesi Claude belum bisa mengunduh dari R2, jadi yang bisa dicek dari sesi hanya lembar 20 frame dan volumenya.
 4. Cek videonya: 1080x1920, 60 fps, ada suara, sekitar -14 sampai -16 LUFS, di bawah 100 MB. Tonton dari awal sampai akhir.
 5. Buat sampul: [sampul.md](sampul.md).
 

@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Kamis 24 Desember 2026, 16.50 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Kamis 24 Desember 2026, 20.20 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -36,6 +36,7 @@ Rinciannya di [panduan/genre-dan-gaya.md](panduan/genre-dan-gaya.md) dan [pandua
 - 13 karakter anime yang disetujui. Wajah dalam satu video harus berbeda.
 - Gambar dulu, baru video, untuk gaya atau tokoh baru. Sekitar 3 latar per video.
 - Suara langsung ElevenLabs, sekali saja setelah naskah final.
+- Video di Cloudflare R2 disimpan paling lama 7 hari sesudah tayang, bahan ringannya tetap. Pemakaian R2 tidak boleh lewat 10 GB. Rinciannya di [r2/README.md](r2/README.md).
 - Sampul berisi hook: benda, angka, pertanyaan. Tanpa pita biru tua.
 - Di genre 6, "selamat" hanya sekali di akhir solusi. Topiknya bergantian.
 - Setiap angka punya sumber yang dibuka sendiri. Omzet bukan untung.
@@ -221,6 +222,7 @@ Langkah demi langkah ada di [panduan/produksi.md](panduan/produksi.md): naskah, 
 | Cek frame dan render video baru | `video-draf.yml` |
 | Lukis latar anime | `lukis-latar.yml` |
 | Unggah dan jadwalkan YouTube | `youtube.yml` |
+| Simpan video privat di R2, dan rapikan sesuai aturan 7 hari | `r2.yml`, dan `r2-rapikan.yml` yang jalan sendiri |
 | Jadwalkan TikTok | `tiktok.yml`, juga jalan sendiri 12.17, 18.17, 21.17 |
 | Memperbarui status di berkas ini | `handoff.yml`, jalan sendiri setelah catatan berubah |
 
@@ -232,6 +234,7 @@ Hanya namanya. Isinya tidak pernah ditulis di repo, chat, atau log. Secret tetap
 |---|---|---|
 | `ELEVENLABS_API_KEY` | Settings > Secrets and variables > Actions | Suara |
 | `BUFFER_API_KEY` | Settings > Secrets and variables > Actions | TikTok |
+| `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` | Settings > Secrets and variables > Actions | Video privat di R2, bucket `kantong-cerita` |
 | `YOUTUBE_CLIENT_JSON`, `YOUTUBE_TOKEN_JSON` | Settings > Environments > `youtube-unggah` | YouTube |
 
 Kalau izin YouTube habis, Raihan menjalankan `python youtube/youtube-izin.py --ke-github` di komputernya.
@@ -240,9 +243,9 @@ Kalau izin YouTube habis, Raihan menjalankan `python youtube/youtube-izin.py --k
 
 | Apa | Di mana | Kalau hilang |
 |---|---|---|
-| Video final Short 34 sampai 40 | Arsip privat Raihan, dan cabang `video-sementara-34` sampai `40`. Cabangnya jangan dihapus sebelum semuanya masuk Buffer | Render ulang dengan `video-draf.yml` |
-| Video final Short 41 sampai 45 | Cabang `video-yt-20261224-0936`, sampai semuanya masuk Buffer | Render ulang dengan `video-draf.yml` |
-| Video final Short 1 sampai 33 | Arsip privat Raihan, lengkap kecuali Short 4 (tidak ditemukan) dan Short 30 (tidak pernah tayang). Commit lama di cabang yang sudah terhapus bisa dibersihkan GitHub kapan saja | Unduh dari YouTube Studio, atau arsipkan ke PC dengan [ARSIP-PC.md](ARSIP-PC.md) |
+| Video final Short 34 sampai 40 | R2, arsip privat Raihan, dan cabang `video-sementara-34` sampai `40`. Cabangnya jangan dihapus sebelum semuanya masuk Buffer | Render ulang dengan `video-draf.yml` |
+| Video final Short 41 sampai 45 | R2, dan cabang `video-yt-20261224-0936`, sampai semuanya masuk Buffer | Render ulang dengan `video-draf.yml` |
+| Video final Short 1 sampai 33 | R2 dan arsip privat Raihan, lengkap kecuali Short 4 (tidak ditemukan) dan Short 30 (tidak pernah tayang). Commit lama di cabang yang sudah terhapus bisa dibersihkan GitHub kapan saja | Unduh dari YouTube Studio, atau arsipkan ke PC dengan [ARSIP-PC.md](ARSIP-PC.md) |
 | Gambar video gaya anime 1990-an (sebagian Short 11 sampai 32) | Cabang `gambar-sementara` | Buat ulang dengan `gambar-gratis.yml` |
 | Penyusun video gaya anime 1990-an | Tidak ditemukan. Hilang bersama akun lama | Tidak perlu, gaya itu sudah diganti anime 2.5D |
 | Kode 3D kipas, kolam lele, dan kompos | Tidak ditemukan. Hilang bersama akun lama | Tidak perlu, genre itu sekarang Pak Kantong 2.5D |
