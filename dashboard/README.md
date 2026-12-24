@@ -24,3 +24,5 @@ Raihan meminta pembaruan tiap hari 10 menit setelah jam tayang (12.10, 18.10, 21
 - Published hanya kalau YouTube bilang public atau Buffer bilang sent. Terjadwal kalau ada `publishAt` atau post Buffer berstatus scheduled.
 - Produksi harus sama di tab YouTube dan TikTok, karena videonya satu (Raihan, 24 Des).
 - Kartu di satu tab tidak menampilkan status platform lain (Raihan, 24 Des).
+
+Kartu pindah kolom sendiri dari `youtube/status-unggahan.jsonl`, log aksi=daftar, dan `tiktok/status-tiktok.jsonl`. Izin tayang TikTok dibaca dari `tiktok/antrean.txt`. Video baru: tambahkan ke `slot` di `rencana.json` (status Draft, Produksi, atau Siap) dan namanya ke `nama`, dengan kode yang sama seperti nama folder unggahnya.

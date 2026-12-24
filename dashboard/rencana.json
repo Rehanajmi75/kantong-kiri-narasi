@@ -132,6 +132,58 @@
   "warung-madura-teaser": [
    "Omzet warung Madura (cuplikan)",
    "Uang dan bisnis"
+  ],
+  "s41-wc-rumah": [
+   "WC rumah",
+   "Rahasia di balik benda sehari-hari"
+  ],
+  "s42-rumah-panggung": [
+   "Rumah panggung",
+   "Rahasia di balik benda sehari-hari"
+  ],
+  "s43-helm": [
+   "Helm",
+   "Rahasia di balik benda sehari-hari"
+  ],
+  "s44-mesin-atm": [
+   "Mesin ATM",
+   "Rahasia di balik benda sehari-hari"
+  ],
+  "s45-kulkas": [
+   "Kulkas",
+   "Rahasia di balik benda sehari-hari"
+  ],
+  "s34-penjahit": [
+   "Tukang jahit keliling",
+   "Uang dan bisnis"
+  ],
+  "s35-biopori": [
+   "Lubang biopori",
+   "Bikin sendiri"
+  ],
+  "s36-uang-plastik": [
+   "Uang plastik 1999",
+   "Sejarah uang"
+  ],
+  "s37-indomie": [
+   "Asal-usul Indomie",
+   "Merek jadul"
+  ],
+  "s38-khong-guan": [
+   "Kaleng Khong Guan",
+   "Merek jadul"
+  ],
+  "s39-lele-ember": [
+   "Ternak lele di ember",
+   "Bikin sendiri"
+  ],
+  "s40-jagung": [
+   "Jualan jagung tahun baru",
+   "Uang dan bisnis"
+  ],
+  "h01-palasik": [
+   "Horor (Kamis 21.00)",
+   "Horor"
   ]
  },
  "id_awal": {
@@ -175,8 +227,8 @@
    ],
    "video": "Lubang biopori",
    "genre": "Bikin sendiri",
-   "status": "Produksi",
-   "catatan": "Sudah disetujui, sedang diselesaikan",
+   "status": "Siap",
+   "catatan": "",
    "nomor": 35,
    "izin": true
   },
@@ -188,8 +240,8 @@
    ],
    "video": "Uang plastik 1999",
    "genre": "Sejarah uang",
-   "status": "Produksi",
-   "catatan": "Sudah disetujui, suaranya sedang diganti",
+   "status": "Siap",
+   "catatan": "",
    "nomor": 36,
    "izin": true
   },
@@ -201,8 +253,8 @@
    ],
    "video": "Asal-usul Indomie",
    "genre": "Merek jadul",
-   "status": "Produksi",
-   "catatan": "Sudah disetujui, suaranya sedang diganti",
+   "status": "Siap",
+   "catatan": "",
    "nomor": 37,
    "izin": true
   },
@@ -214,8 +266,8 @@
    ],
    "video": "Kaleng Khong Guan",
    "genre": "Merek jadul",
-   "status": "Produksi",
-   "catatan": "Sudah disetujui, suaranya sedang diganti",
+   "status": "Siap",
+   "catatan": "",
    "nomor": 38,
    "izin": true
   },
@@ -227,8 +279,8 @@
    ],
    "video": "Ternak lele di ember",
    "genre": "Bikin sendiri",
-   "status": "Produksi",
-   "catatan": "Sudah disetujui, suaranya sedang diganti",
+   "status": "Siap",
+   "catatan": "",
    "nomor": 39,
    "izin": true
   },
@@ -253,66 +305,76 @@
    "video": "Horor (Kamis 21.00)",
    "genre": "Horor",
    "status": "Siap",
-   "catatan": "Menunggu izinmu"
-  }
- ],
- "draf": [
+   "catatan": "",
+   "izin": true
+  },
   {
-   "nomor": 41,
+   "waktu": "2027-01-02 12:00",
+   "platform": [
+    "YouTube",
+    "TikTok"
+   ],
    "video": "WC rumah",
    "genre": "Rahasia di balik benda sehari-hari",
+   "status": "Siap",
+   "catatan": "",
+   "nomor": 41,
+   "izin": true
+  },
+  {
+   "waktu": "2027-01-05 18:00",
    "platform": [
     "YouTube",
     "TikTok"
    ],
-   "status": "Draft",
-   "catatan": "Gambar disetujui, video sedang dibuat"
-  },
-  {
-   "nomor": 42,
    "video": "Rumah panggung",
    "genre": "Rahasia di balik benda sehari-hari",
+   "status": "Siap",
+   "catatan": "",
+   "nomor": 42,
+   "izin": true
+  },
+  {
+   "waktu": "2027-01-08 12:00",
    "platform": [
     "YouTube",
     "TikTok"
    ],
-   "status": "Draft",
-   "catatan": "Gambar disetujui, video sedang dibuat"
-  },
-  {
-   "nomor": 43,
    "video": "Helm",
    "genre": "Rahasia di balik benda sehari-hari",
+   "status": "Siap",
+   "catatan": "",
+   "nomor": 43,
+   "izin": true
+  },
+  {
+   "waktu": "2027-01-12 18:00",
    "platform": [
     "YouTube",
     "TikTok"
    ],
-   "status": "Draft",
-   "catatan": "Gambar disetujui, video sedang dibuat"
-  },
-  {
-   "nomor": 44,
    "video": "Mesin ATM",
    "genre": "Rahasia di balik benda sehari-hari",
-   "platform": [
-    "YouTube",
-    "TikTok"
-   ],
-   "status": "Draft",
-   "catatan": "Gambar disetujui, video sedang dibuat"
+   "status": "Siap",
+   "catatan": "",
+   "nomor": 44,
+   "izin": true
   },
   {
-   "nomor": 45,
-   "video": "Kulkas",
-   "genre": "Rahasia di balik benda sehari-hari",
+   "waktu": "2027-01-15 12:00",
    "platform": [
     "YouTube",
     "TikTok"
    ],
-   "status": "Draft",
-   "catatan": "Gambar disetujui, video sedang dibuat"
+   "video": "Kulkas",
+   "genre": "Rahasia di balik benda sehari-hari",
+   "status": "Siap",
+   "catatan": "",
+   "nomor": 45,
+   "izin": true
   }
  ],
+ "draf": [],
  "folder_draf": [
   "paket-unggah"
  ],

@@ -12,9 +12,14 @@ log_tt = sys.argv[4] if len(sys.argv) > 4 else None
 sini = os.path.dirname(os.path.abspath(__file__))
 R = json.load(open(os.path.join(sini, "rencana.json"), encoding="utf-8"))
 SAMPUL = json.load(open(os.path.join(sini, "sampul.json"), encoding="utf-8"))
-SAMPAI = max([s["waktu"] for s in R["slot"]] + ["2026-12-31 23:59"])
+SAMPAI = "2026-12-31 23:59"  # video lama TikTok sesudah ini hanya tampil kalau sudah disetujui
 wib = lambda z: (datetime.fromisoformat(z.replace("Z", "+00:00")).replace(tzinfo=None) + timedelta(hours=7)).strftime("%Y-%m-%d %H:%M")
 baris = lambda p: [json.loads(x) for x in open(os.path.join(repo, p), encoding="utf-8") if x.strip()]
+
+# Post TikTok yang sudah disetujui: baris di tiktok/antrean.txt, ditambah isian tangan.
+diizinkan = set(R["tiktok_sudah_diizinkan"])
+if os.path.exists(os.path.join(repo, "tiktok/antrean.txt")):
+    diizinkan |= {l.split()[0] for l in open(os.path.join(repo, "tiktok/antrean.txt"), encoding="utf-8") if l.strip() and not l.startswith("#")}
 
 folder = dict(R["id_awal"])
 for u in baris("youtube/status-unggahan.jsonl"):
@@ -76,18 +81,19 @@ for k, b in akhir.items():
 for f in sorted(os.listdir(os.path.join(repo, "tiktok/post"))):
     k = f[:-3]
     m = re.search(r"^Jadwal: (\S+ \S+)", open(os.path.join(repo, "tiktok/post", f), encoding="utf-8").read(), re.M)
-    if k in akhir or not m or m[1] > SAMPAI:
+    if k in akhir or not m or (m[1] > SAMPAI and k not in diizinkan):
         continue
     v, g = nama(k, "TikTok", m[1])
     if ("TikTok", m[1]) in slot:
         continue  # masih video baru, statusnya mengikuti slot rencana
-    ct = "Menunggu antrean TikTok" if k in R["tiktok_sudah_diizinkan"] else "Menunggu izinmu"
+    ct = "Menunggu antrean TikTok" if k in diizinkan else "Menunggu izinmu"
     hasil.append({"platform": "TikTok", "video": v, "genre": g, "waktu": m[1], "status": "Siap", "catatan": ct, "url": ""})
 
 isi = {(h["platform"], h["waktu"]) for h in hasil}
 # Satu berkas video untuk semua platform, jadi "Produksi" harus sama di tiap tab.
 # Begitu berkasnya jadi (status Siap di rencana, ada *final*.mp4, atau sudah terpasang di platform lain), kartunya pindah ke Siap.
 terpasang = {h["video"] for h in hasil if h["status"] in ("Terjadwal", "Published")}
+sudah = {(h["platform"], h["video"]) for h in hasil}
 
 
 def sudah_jadi(s):
@@ -98,7 +104,7 @@ def sudah_jadi(s):
 
 for s in R["slot"]:
     for p in s["platform"]:
-        if (p, s["waktu"]) in isi:
+        if (p, s["waktu"]) in isi or (p, s["video"]) in sudah:
             continue
         st, ct = s["status"], s["catatan"]
         if sudah_jadi(s):
