@@ -230,7 +230,7 @@ Sudah tayang di Instagram: 25 Reels. Link-nya di [catatan](instagram/status-inst
 | Sembilan video lama untuk TikTok 1 sampai 10 Januari 21.00 | Berkas post ada, sampul hook dan izinnya belum |
 | Instagram | Reels 28 Des sampai 15 Jan sudah diizinkan dan masuk antrean. Enam Reels 25 sampai 27 Des diizinkan **hanya kalau tidak muncul sendiri** dari jadwal vidIQ lama: cek 30 menit sesudah jam tayang, lalu `instagram.yml` aksi=jadwal kalau belum ada ([instagram/README.md](instagram/README.md)) |
 | Video jadi Short 46 sampai 57 (slot 1 sampai 7 Januari) | Gambarnya sudah disetujui. Videonya dibuat dua per hari mulai 25 Des, sekitar 7 hari sebelum tayang. **Izin tayangnya belum ada**, ditanyakan setelah videonya jadi |
-| Hapus 17 cabang lama yang berisi video | GitHub menolak penghapusan cabang dari sesi Claude, jadi Raihan yang menjalankan perintahnya. Daftarnya di [Cabang](#cabang) |
+| Hapus 2 cabang lama yang masih berisi video | GitHub menolak penghapusan cabang dari sesi Claude, jadi Raihan yang menjalankan perintahnya. Daftarnya di [Cabang](#cabang) |
 | Cara mengecek render baru | Ditanyakan 24 Des, belum dijawab: boleh atau tidak salinan terkunci lewat GitHub. Selama belum ada jawaban, jangan dipakai: Raihan menonton videonya di dashboard Cloudflare |
 | Profil TikTok | Foto, latar, dan bio sudah dipilih, dia pasang sendiri. Berkasnya di [profil-tiktok/](profil-tiktok/) |
 | Channel YouTube untuk horor | Belum diputuskan, dipisah atau digabung |
@@ -306,8 +306,8 @@ Kerja di `main`. Tarik dulu sebelum push, jangan force-push. Sesi Claude tidak b
 | Cabang | Guna |
 |---|---|
 | `cek-sementara-NN`, `latar-sementara-...` | Lembar frame dan latar dari workflow, tanpa video |
-| `video-sementara-34` sampai `45`, `video-yt-warung-teaser`, `tertutup-h01-palasik`, `tmp-reel-warung`, `tmp-uji-youtube`, `tmp-uji-r2` | 17 cabang lama, tidak dipakai post mana pun. **Menunggu Raihan hapus.** Jangan membuat cabang `video-sementara-NN` baru |
-| `video-sementara`, `video-yt-20261224-0936` | Berisi video. Dihapus Raihan sesudah Short 44 dan 45 naik ke YouTube |
+| `video-sementara`, `video-yt-20261224-0936` | Berisi video lama, tidak dipakai post mana pun lagi. **Menunggu Raihan hapus.** Jangan membuat cabang `video-sementara-NN` baru |
+| `tertutup-render-NN` | Salinan render terkunci, terhapus sendiri setelah sehari |
 | `video-yt-r2-atm-kulkas` | Paket unggah Short 44 dan 45, videonya diambil dari R2 |
 | `video-yt-...` lainnya | Batch unggah YouTube, terhapus otomatis |
 | `gambar-sementara` | Semua gambar AI lama, sekitar 600 MB. Jangan diklon kalau tidak perlu |
