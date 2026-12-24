@@ -1,6 +1,6 @@
 Sumber: 85044ec500fc8aa7e551e686b9164a4780f6c180 unggah/s23-pisang
 Jadwal: 2026-12-24 12:00
-Sampul: 3
+Sampul: gambar
 Caption:
 Pisang keju Rp10 ribu, laku 700 porsi sehari.
 

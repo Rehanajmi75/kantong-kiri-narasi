@@ -4,6 +4,7 @@
     python tiktok/tiktok-buffer.py coba <nama> [--jadwal "YYYY-MM-DD HH:MM"]        # tanpa key, tanpa posting
     python tiktok/tiktok-buffer.py uji-unggah <nama>                # unggah file ke Buffer saja, tidak dijadwalkan
     python tiktok/tiktok-buffer.py jadwal <nama> --jadwal "..." --kode XXXXXXXX     # tayang otomatis, PUBLIK
+    python tiktok/tiktok-buffer.py ganti <nama> --kode XXXXXXXX     # ganti video dan sampul post yang masih terjadwal
     python tiktok/tiktok-buffer.py status                           # baca hasil tayang dari Buffer, perbarui catatan
 
 <nama> = berkas tiktok/post/<nama>.md:
@@ -12,7 +13,8 @@
                                     atau langsung alamat berkas .mp4-nya
     Sumber: drive <id berkas>       video di Google Drive yang aksesnya "siapa saja yang punya link"
     Jadwal: YYYY-MM-DD HH:MM        opsional, WIB, dipakai kalau --jadwal kosong
-    Sampul: 0.1                     opsional, detik untuk gambar sampul
+    Sampul: 0.1                     opsional, detik untuk gambar sampul, atau
+    Sampul: gambar                  tiktok/sampul/<nama>.jpg ditempel di 0,1 detik pertama video dan dipakai sebagai sampul
     Caption:
     teks caption, boleh beberapa baris, sampai akhir berkas
 
@@ -26,6 +28,7 @@ import hashlib
 import json
 import os
 import re
+import subprocess
 import sys
 import tempfile
 import time
@@ -42,6 +45,7 @@ REPO = "Rehanajmi75/kantong-kiri-narasi"
 AKUN = "kantongceritaid"
 API = "https://api.buffer.com"
 UNGGAH = "https://uploads.buffer.com/uploads"
+ASET = os.path.join(AKAR, "tiktok", "aset-buffer.jsonl")  # file yang sudah diunggah tapi mungkin belum dipakai
 CATATAN = os.path.join(AKAR, "tiktok", "status-tiktok.jsonl")
 POTONGAN = 20 * 1000 * 1000
 UA = "kantong-kiri-tiktok/1.0"
@@ -204,6 +208,10 @@ def baca_post(nama):
     jadwal = re.search(r"^Jadwal:\s*(.+?)\s*$", kepala, re.M)
     sampul = re.search(r"^Sampul:\s*([\d.]+)\s*$", kepala, re.M)
     drive = re.search(r"^Sumber:\s*drive\s+([\w-]{20,})\s*$", kepala, re.M)
+    gambar = os.path.join(AKAR, "tiktok", "sampul", nama + ".jpg") if re.search(
+        r"^Sampul:\s*gambar\s*$", kepala, re.M) else None
+    if gambar and not os.path.exists(gambar):
+        raise yt.Gagal(f"tiktok/sampul/{nama}.jpg tidak ada")
     if not drive and (not sumber or ".." in sumber.group(2)):
         raise yt.Gagal('baris "Sumber: <commit 40 huruf> <folder>" atau "Sumber: drive <id>" tidak ada atau salah')
     if not ada or not caption:
@@ -219,7 +227,7 @@ def baca_post(nama):
     return {"nama": nama, "commit": "drive" if drive else sumber.group(1),
             "folder": drive.group(1) if drive else sumber.group(2), "caption": caption,
             "jadwal": jadwal.group(1) if jadwal else None,
-            "sampul": float(sampul.group(1)) if sampul else None}
+            "sampul": 0.05 if gambar else float(sampul.group(1)) if sampul else None, "gambar": gambar}
 
 
 def github(path, terima):
@@ -294,16 +302,56 @@ def siapkan(nama, jadwal, tujuan):
         raise yt.Gagal(f"durasi {detik} detik, TikTok lewat Buffer hanya 3 detik sampai 10 menit")
     if post["sampul"] is not None and post["sampul"] >= detik:
         raise yt.Gagal("Sampul lebih besar dari durasi video")
+    if post["gambar"]:
+        with open(post["gambar"], "rb") as f:
+            post["sha256"] += "+" + hashlib.sha256(f.read()).hexdigest()
     bahan = [AKUN, post["caption"], post["sha256"], post["sampul"], post["dueAt"]]
     post["kode"] = hashlib.sha256(json.dumps(bahan).encode()).hexdigest()[:8] if post["dueAt"] else None
     print(f"Post       : {nama}  (video {post['folder']} @ {post['commit'][:10]})")
     print(f"Video      : {lebar}x{tinggi}, {detik:.1f} detik, {os.path.getsize(post['berkas']) / 1e6:.1f} MB")
+    print(f"Sampul     : " + ("gambar tiktok/sampul/" + nama + ".jpg" if post["gambar"] else
+                              f"detik {post['sampul']}" if post["sampul"] is not None else "frame pertama"))
     print(f"YouTube    : tayang {yt.ke_lokal(yt_jam) + ' WIB' if yt_jam else 'tidak ada di catatan unggahan'}")
     print(f"Akun       : TikTok @{AKUN}, PUBLIK, label AI menyala")
     print(f"Tayang     : {jadwal or '-'} WIB ({post['dueAt'] or 'belum diisi'})")
     print("Caption    :\n" + "\n".join("  " + b for b in post["caption"].splitlines()))
     print(f"Kode       : {post['kode'] or '- (isi jadwal untuk mendapat kode)'}")
     return post
+
+
+def tempel_sampul(post):
+    """Tempel gambar sampul di 0,1 detik pertama. Suara dan panjang video tidak berubah."""
+    keluar = post["berkas"][:-4] + "-sampul.mp4"
+    r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", post["berkas"], "-i", post["gambar"], "-filter_complex",
+                        "[1:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1[s];"
+                        "[0:v][s]overlay=0:0:enable='lt(t,0.099)'[v]", "-map", "[v]", "-map", "0:a?", "-c:v", "libx264",
+                        "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "copy",
+                        "-movflags", "+faststart", keluar], capture_output=True, text=True)
+    if r.returncode:
+        raise yt.Gagal("ffmpeg gagal menempel sampul: " + r.stderr[-300:])
+    if abs(yt.info_mp4(keluar)[2] - yt.info_mp4(post["berkas"])[2]) > 0.2:
+        raise yt.Gagal("durasi berubah sesudah sampul ditempel")
+    return keluar
+
+
+def aset_siap(org, post):
+    """Id aset Buffer untuk video ini. Yang sudah diunggah kurang dari 6 hari lalu dan belum terpakai, dipakai lagi."""
+    if os.path.exists(ASET):
+        batas = datetime.now(timezone.utc) - timedelta(days=6)
+        with open(ASET, encoding="utf-8") as f:
+            lama = [b for b in map(json.loads, filter(str.strip, f))
+                    if b["isi"] == post["sha256"] and datetime.fromisoformat(b["waktu"]) > batas]
+        if lama:
+            d = gql("query($o: OrganizationId!, $i: [AssetId!]) { assets(input: {organizationId: $o, ids: $i}) "
+                    "{ edges { node { id status } } } }", {"o": org, "i": [lama[-1]["aset"]]})["assets"]["edges"]
+            if d and d[0]["node"]["status"] == "ready":
+                print(f"{post['nama']}: memakai file yang sudah ada di Buffer")
+                return lama[-1]["aset"]
+    aset = unggah(org, tempel_sampul(post) if post["gambar"] else post["berkas"])
+    with open(ASET, "a", encoding="utf-8") as f:
+        f.write(json.dumps({"waktu": datetime.now(yt.zona()).isoformat(timespec="seconds"), "nama": post["nama"],
+                            "isi": post["sha256"], "aset": aset}) + "\n")
+    return aset
 
 
 # ---------- catatan ----------
@@ -382,10 +430,49 @@ def jadwalkan(nama, jadwal, kode):
             buat_post(org, c["id"], post)
 
 
-def buat_post(org, channel, post):
-    aset = {"id": unggah(org, post["berkas"])}
+def aset_video(org, post):
+    aset = {"id": aset_siap(org, post)}
     if post["sampul"] is not None:
         aset["metadata"] = {"thumbnailOffset": int(post["sampul"] * 1000)}
+    return aset
+
+
+def ganti(nama, kode):
+    """Ganti video dan sampul post yang masih terjadwal. Caption, jam, dan akunnya tidak berubah, post tidak dihapus."""
+    catatan = {b["nama"]: b for b in keadaan_terakhir().values()}
+    with tempfile.TemporaryDirectory() as t:
+        semua, benar = siapkan_semua(nama, "", t)
+        if not benar or kode.strip().lower() != benar:
+            raise yt.Gagal("kode tidak cocok. Jalankan coba lagi dan minta persetujuan ulang")
+        org, c, _ = cari_akun()
+        kini = {p["id"]: p for p in post_di_buffer(org, c["id"])}
+        for post in semua:
+            p = kini.get(catatan.get(post["nama"], {}).get("id"))
+            if not p or p["status"] != "scheduled":
+                raise yt.Gagal(f"{post['nama']} tidak sedang terjadwal di Buffer ({p and p['status']})")
+            if p["text"].strip() != post["caption"] or p["dueAt"][:16] != post["dueAt"][:16]:
+                raise yt.Gagal(f"caption atau jam {post['nama']} di Buffer berbeda dari berkas post")
+        for post in semua:
+            print(f"== {post['nama']}")
+            i = catatan[post["nama"]]["id"]
+            aset = aset_video(org, post)
+            if datetime.fromisoformat(post["dueAt"].replace("Z", "+00:00")) < datetime.now(timezone.utc) + timedelta(minutes=4):
+                raise yt.Gagal(f"{post['nama']} tayang kurang dari 4 menit lagi, tidak diganti")
+            r = gql("mutation($i: EditPostInput!) { editPost(input: $i) { __typename ... on PostActionSuccess { post "
+                    "{ id status dueAt schedulingType text } } ... on MutationError { message } } }",
+                    {"i": {"id": i, "assets": [{"video": aset}],
+                           "metadata": {"tiktok": {"isAiGenerated": True}}}})["editPost"]
+            if not r.get("post"):
+                raise yt.Gagal(f"Buffer menolak perubahan ({r['__typename']}): {r.get('message')}")
+            p = r["post"]
+            catat(aksi="ganti", nama=post["nama"], folder=post["folder"], id=p["id"], status=p["status"],
+                  dueAt=p["dueAt"], url=None, galat=None, kode=post["kode"])
+            print(f"Diganti di Buffer: {yt.ke_lokal(p['dueAt'])} WIB, {p['status']}, {p['schedulingType']}, "
+                  f"caption {'sama' if p['text'].strip() == post['caption'] else 'BERUBAH'}")
+
+
+def buat_post(org, channel, post):
+    aset = aset_video(org, post)
     r = gql("mutation($i: CreatePostInput!) { createPost(input: $i) { __typename ... on PostActionSuccess { post "
             "{ id status dueAt schedulingType } } ... on MutationError { message } } }",
             {"i": {"channelId": channel, "text": post["caption"], "schedulingType": "automatic",
@@ -420,7 +507,7 @@ def status():
 
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    a.add_argument("aksi", choices=["cek-akun", "coba", "uji-unggah", "jadwal", "status"])
+    a.add_argument("aksi", choices=["cek-akun", "coba", "uji-unggah", "jadwal", "ganti", "status"])
     a.add_argument("nama", nargs="?", default="")
     a.add_argument("--jadwal", default="", metavar='"YYYY-MM-DD HH:MM"')
     a.add_argument("--kode", default="")
@@ -432,13 +519,15 @@ def main():
             status()
         elif a.aksi == "jadwal":
             jadwalkan(a.nama, a.jadwal, a.kode)
+        elif a.aksi == "ganti":
+            ganti(a.nama, a.kode)
         else:
             with tempfile.TemporaryDirectory() as t:
                 semua, _ = siapkan_semua(a.nama, a.jadwal, t)
                 if a.aksi == "uji-unggah":
                     org = cari_akun()[0]
                     for post in semua:
-                        unggah(org, post["berkas"])
+                        aset_siap(org, post)
             print("\nTidak ada yang dijadwalkan atau diposting.")
     except yt.Gagal as e:
         yt.berhenti(str(e))

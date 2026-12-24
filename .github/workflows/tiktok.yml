@@ -8,7 +8,7 @@ on:
       aksi:
         description: "coba = cek video, caption, jam (tanpa key). jadwal = tayang PUBLIK"
         type: choice
-        options: [coba, cek-akun, uji-unggah, jadwal, status]
+        options: [coba, cek-akun, uji-unggah, jadwal, ganti, status]
         default: coba
       nama:
         description: "Nama berkas di tiktok/post/ tanpa .md, boleh beberapa dipisah spasi"
@@ -19,7 +19,7 @@ on:
         type: string
         default: ""
       kode:
-        description: "Kode 8 huruf dari hasil coba (wajib untuk jadwal)"
+        description: "Kode 8 huruf dari hasil coba (wajib untuk jadwal dan ganti)"
         type: string
         default: ""
 
@@ -48,6 +48,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Pasang ffmpeg untuk sampul
+        if: contains(fromJSON('["uji-unggah","jadwal","ganti"]'), inputs.aksi)
+        run: command -v ffmpeg || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
       - name: Jalankan
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -57,12 +60,11 @@ jobs:
           python -u tiktok/tiktok-buffer.py "$AKSI" "$NAMA" --jadwal "$JADWAL" --kode "$KODE" 2>&1 | tee hasil.txt
           { echo '```'; grep -v '^::add-mask::' hasil.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Simpan catatan ke main
-        if: always() && (inputs.aksi == 'jadwal' || inputs.aksi == 'status')
+        if: always() && contains(fromJSON('["uji-unggah","jadwal","ganti","status"]'), inputs.aksi)
         run: |
-          [ -f tiktok/status-tiktok.jsonl ] || { echo "Belum ada catatan"; exit 0; }
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add tiktok/status-tiktok.jsonl
+          for b in tiktok/status-tiktok.jsonl tiktok/aset-buffer.jsonl; do if [ -f "$b" ]; then git add "$b"; fi; done
           if git diff --cached --quiet; then echo "Catatan tidak berubah"; exit 0; fi
           git commit -m "Catatan post TikTok"
           for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done
