@@ -69,6 +69,8 @@ python3 waktu.py short-NN-topik animasi2d/waktu_<topik>.json
 Kalau muncul `KeyError: 'kata'`, file cek itu versi lama. Jalankan `cek-narasi.yml` untuk MP3 itu, lalu `git pull` dan ulangi.
 
 ## Cek frame, lalu render
+**Hasil workflow ini terlihat publik di GitHub, jadi jangan dipakai merender video utuh.** Untuk video, pakai `r2/render.py` di [produksi.md](produksi.md).
+
 Push file adegan ke `main` dulu. Workflow ini memakai **satu branch hasil bersama**, `animasi-sementara`, yang ditimpa tiap run. Pastikan tidak ada run lain yang berjalan:
 
 ```

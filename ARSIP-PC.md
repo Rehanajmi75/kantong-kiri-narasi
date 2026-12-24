@@ -21,6 +21,7 @@ Bicara dengan Raihan dalam bahasa Indonesia, singkat, hasilnya di depan.
 - Setelah branch terhapus, GitHub masih menyimpan isinya untuk sementara. Riwayat aktivitas repo mencatat commit terakhir branch itu, jadi videonya masih bisa diunduh lewat commit tersebut.
 - Skrip `arsip.py` di bagian 9 memakai cara itu. Tidak ada workflow yang perlu diubah dan tidak ada video yang perlu ditaruh lagi di repo.
 - **Batasnya:** GitHub tidak menjanjikan berapa lama isi branch terhapus disimpan. Pada 23 Desember, isi branch dari tanggal 16 Desember masih utuh. Karena itu, jalankan tiap minggu dan jangan ditunda.
+- **Mulai Short 46** video tidak lagi lewat branch terbuka, jadi `arsip.py` tidak akan menemukannya. Videonya ada di Cloudflare R2 sampai 7 hari sesudah tayang.
 
 Daftar video yang tayang diambil dari `youtube/status-unggahan.jsonl` di `main`. Jam `publishAt` di sana dalam UTC, dan skrip mengubahnya ke WIB. Sepuluh video pertama tayang sebelum catatan itu ada, jadi datanya ditulis langsung di skrip.
 
@@ -129,16 +130,9 @@ Bagian `<commit>` membuat GitHub menolak penghapusan kalau branch berubah setela
 | `BOLEH DIHAPUS` | Minta ya, lalu hapus |
 | `TANYA RAIHAN` | Ada video yang tidak ada di arsip. Sebutkan nama filenya dan tanya mau dibuang atau tidak |
 | `JANGAN DULU` | Masih dipakai, atau arsip belum lengkap. Biarkan, cek lagi minggu depan |
-| `JANGAN DIHAPUS` atau `JANGAN DISENTUH` | Biarkan dan laporkan |
+| `JANGAN DISENTUH` | Biarkan dan laporkan |
 
-**Branch yang berisi video pada 23 Desember:**
-
-| Branch | Isi | Catatan |
-|---|---|---|
-| `video-yt-warung-teaser` | Teaser Warung Madura, sama dengan yang tayang | Boleh dihapus setelah diarsipkan |
-| `tmp-reel-warung` | Teaser yang sama, versi Reels Instagram | Tanya Raihan |
-| `tmp-uji-youtube` | Versi lama Modal Laundry, bekas uji unggah | Tanya Raihan |
-| `video-sementara` | Bakso versi tayang, dan 7 versi lama yang tidak dipakai | **Dipakai rutin oleh produksi.** Jangan dihapus, cukup laporkan |
+**Per 24 Desember 2026 tidak ada lagi branch lama yang berisi video.** Raihan sudah menghapus semuanya, termasuk `video-sementara`, dan produksi tidak menaruh video di branch lagi. Kalau `cabang` tetap menemukan branch berisi video, laporkan ke Raihan.
 
 `animasi-sementara` dipakai bergantian untuk hasil render dan ditimpa setiap kali. Isinya kadang gambar, kadang video yang belum tayang.
 
@@ -606,8 +600,6 @@ def cabang():
         lain = [p for p, blob, _ in video if blob not in arsip]
         if not SEMENTARA.match(nama):
             putusan = "JANGAN DISENTUH: bukan branch video sementara. Laporkan"
-        elif nama == "video-sementara":
-            putusan = "JANGAN DIHAPUS: dipakai rutin oleh produksi. Laporkan saja"
         elif kurang:
             putusan = f"JANGAN DULU: masih ada {kurang} video tayang yang belum diarsipkan"
         elif jalan:
