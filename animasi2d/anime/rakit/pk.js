@@ -1,0 +1,14 @@
+// node pk.js <vid> <keluar-dir> <mulai> <langkah> [frame,...]   render utuh video Pak Kantong (latar, tokoh, warna, teks)
+const fs=require('fs'),path=require('path');const X=path.join(__dirname,'..'),D=path.join(X,'..'),K=process.env.KERJA||'/tmp/kerja';const {GlobalFonts,loadImage,createCanvas}=require((process.env.NM||K+'/node_modules')+'/@napi-rs/canvas');GlobalFonts.registerFromPath(K+'/baloo.ttf','Baloo');
+const [,,v,O,m,st,fl]=process.argv,V=`${K}/v${v}`,J=JSON.parse(fs.readFileSync(V+'/video.json')),M=J.mulai,NA=M.length-1;fs.mkdirSync(O,{recursive:true});
+const j=require('../draf/jalan.js')([V,D,path.join(X,'draf'),__dirname],['lib.js','art.js','film.js','world25.js','gorengan25.js','pk.js','alatpk.js',`v${v}.js`].map(f=>f=='pk.js'?'pk.js':f));
+(async()=>{await j.ev('init25()');j.ev(`KATA=${JSON.stringify(J.kata)};MULAI=${JSON.stringify(M)};if(typeof siapV=='function')siapV()`);const tk=[];for(let i=0;i<J.teks.length;i++)tk.push(await loadImage(`${V}/teks/${i}.png`));
+const c=j.main.getContext('2d');j.ev('MAIN.width=W;MAIN.height=H');const F=fl?fl.split(',').map(Number).filter((q,i)=>i%+st==+m):[];if(!fl)for(let i=+m;i<Math.round(J.T*60);i+=+st)F.push(i);
+const G=(n,t)=>j.ev(`{NS=${n};const c=MAIN.getContext('2d');c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over';c.filter='none';c.imageSmoothingQuality='high';ADEGAN[${n}](c,${t-M[n]});cx=c}`);
+for(const f of F){const t=f/60;let n=0;for(let k=0;k<NA;k++)if(t>=M[k]-1e-9)n=k;G(n,t);
+  // peralihan: geser cepat antar adegan 0,16 detik
+  for(let k=1;k<NA;k++){const u=(t-M[k]+.08)/.16;if(u>0&&u<1){const q=u*u*(3-2*u);G(k-1,t);const a=createCanvas(1080,1920);a.getContext('2d').drawImage(j.main,0,0);G(k,t);const b=createCanvas(1080,1920);b.getContext('2d').drawImage(j.main,0,0);c.setTransform(1,0,0,1,0,0);c.drawImage(a,-1080*q,0);c.drawImage(b,1080*(1-q),0);break}}
+  j.ev(`{const c=MAIN.getContext('2d'),t=${t};c.setTransform(1,0,0,1,0,0);const b=bloom.getContext('2d');b.globalCompositeOperation='copy';b.filter='blur(7px) contrast(1.3) brightness(.86)';b.drawImage(MAIN,0,0,270,480);b.filter='none';c.save();c.globalCompositeOperation='screen';c.globalAlpha=.2;c.imageSmoothingQuality='medium';c.drawImage(bloom,0,0,W,H);c.restore();c.drawImage(vig,0,0,W,H);c.save();c.globalCompositeOperation='overlay';c.globalAlpha=.12;const g=(t*12)|0;c.drawImage(grain[g%3],-((g*97)%200),-((g*61)%200));c.restore()}`);
+  J.teks.forEach((q,k)=>{if(t>=q.a&&t<q.b){const u=Math.min(1,Math.max(0,(t-q.a)/.13)),s=.78+.22*(1+1.9*(u-1)**3+.9*(u-1)**2);c.save();c.globalAlpha=Math.min(1,u*2+.2);c.translate(540,170);c.scale(s,s);c.drawImage(tk[k],-540,-150);c.restore()}});
+  fs.writeFileSync(`${O}/${String(f).padStart(5,'0')}.jpg`,j.main.toBuffer('image/jpeg',96))}
+})().catch(e=>{console.log(String(e.stack).slice(0,900));process.exit(1)});

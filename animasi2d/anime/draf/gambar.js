@@ -33,13 +33,13 @@ function kemeja(c,f,b,g){cel(c,J2('M-26 0 L26 0 L58 26 L46 56 L34 46 L36 120 L-3
 function gerobakJahit(c,t,o={}){const g='#4a2f20',a=[-330,-20],z0=0,z1=130,y=-250;
   for(const X of[a[0]+50,a[1]-50])roda(c,X,z1,60,0);
   // tiang jemuran
-  for(const X of[a[0]+8,a[1]-8])q4(c,[[X-6,y,z1],[X+6,y,z1],[X+6,-600,z1],[X-6,-600,z1]],'#a5764a',g,2.4);q4(c,[[a[0]-20,-606,z1],[a[1]+20,-606,z1],[a[1]+20,-594,z1],[a[0]-20,-594,z1]],'#c08a56',g,2.4);
-  const w=Math.sin(t*1.4)*.02;di(c,a[0]+62,-592,z1-4,c=>{c.rotate(w);jins(c)},1.0);di(c,a[0]+165,-592,z1-4,c=>{c.rotate(-w);kemeja(c,'#f3e6cc','#cdb8a0','#6a5040')},1.05);di(c,a[1]-58,-592,z1-4,c=>{c.rotate(w*1.3);jins(c,'#7a6a5a','#584a40',0)},.92);
+  if(!o.polos){for(const X of[a[0]+8,a[1]-8])q4(c,[[X-6,y,z1],[X+6,y,z1],[X+6,-600,z1],[X-6,-600,z1]],'#a5764a',g,2.4);q4(c,[[a[0]-20,-606,z1],[a[1]+20,-606,z1],[a[1]+20,-594,z1],[a[0]-20,-594,z1]],'#c08a56',g,2.4);
+  const w=Math.sin(t*1.4)*.02;di(c,a[0]+62,-592,z1-4,c=>{c.rotate(w);jins(c)},1.0);di(c,a[0]+165,-592,z1-4,c=>{c.rotate(-w);kemeja(c,'#f3e6cc','#cdb8a0','#6a5040')},1.05);di(c,a[1]-58,-592,z1-4,c=>{c.rotate(w*1.3);jins(c,'#7a6a5a','#584a40',0)},.92);}
   q4(c,[[a[0]-14,y,z1],[a[1]+14,y,z1],[a[1]+14,y,z0-10],[a[0]-14,y,z0-10]],'#d9a566',g,2.6);
   q4(c,[[a[0],y+14,z0],[a[1],y+14,z0],[a[1],-86,z0],[a[0],-86,z0]],'#3d7f9a',g,3.2);{const A=P3(a[0],y+14,z0),B=P3(a[1],-86,z0);c.save();c.beginPath();c.rect(A[0],A[1],B[0]-A[0],B[1]-A[1]);c.clip();seed(8);kuas(c,A[0],A[1],B[0],B[1],['#57a0b8','#2c6680','#6fb4c6'],150,120,9,0,.35);c.fillStyle=lg(c,0,A[1],0,A[1]+44,[[0,'rgba(16,26,56,.45)'],[1,'rgba(16,26,56,0)']]);c.fillRect(A[0],A[1],B[0]-A[0],44);c.restore();c.strokeStyle='#f4e7c4';c.lineWidth=4;c.strokeRect(A[0]+13,A[1]+13,B[0]-A[0]-26,B[1]-A[1]-26);const x=(A[0]+B[0])/2,k=A[2]/1.35;huruf(c,'PERMAK',x,A[1]+84*k,80*k,'#ffd65a','#22303c',13);huruf(c,'JAHIT DI SINI',x,A[1]+126*k,36*k,'#fff5dc')}
   q4(c,[[a[0]-16,y,z0-10],[a[1]+16,y,z0-10],[a[1]+16,y+16,z0-10],[a[0]-16,y+16,z0-10]],'#b97a44',g,2.8);
   for(const X of[a[0]+56,a[1]-56])roda(c,X,z0-8,64,0);
-  di(c,-190,y,50,c=>mesin(c,t*(o.putar||0)),1.02);
+  if(o.kain)o.kain(c,y);di(c,-190,y,50,c=>mesin(c,t*(o.putar||0)),1.02);
   // benang dan kaleng kancing
   [['#3f8f86',-66],['#e2843f',-42]].forEach(([f,X])=>di(c,X,y,30,c=>{rr(c,-9,-30,18,28,3,f,'#4a2f20',2);c.fillStyle='#f3e2c0';c.fillRect(-12,-33,24,5);c.fillRect(-12,-4,24,5)}))}
 function kaleng0(c){cel(c,J2('M-34 -52 L-34 0 Q0 9 34 0 L34 -52Z'),'#d8b25a','#a87a34','#5a3a18',2.6,8);el(c,0,-52,34,9,'#4a3424','#5a3a18',2.6)}
