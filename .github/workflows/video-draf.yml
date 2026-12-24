@@ -84,7 +84,7 @@ jobs:
         run: python3 r2/r2.py taruh-bagian ${{ github.run_id }} ${{ matrix.v }}-${{ matrix.k }} /tmp/b-${{ matrix.k }}.mp4
       - uses: actions/upload-artifact@v4
         if: env.SIMPAN != 'r2'
-        with: {name: "v${{ matrix.v }}-${{ matrix.k }}", path: "/tmp/b-*.mp4", retention-days: 3}
+        with: {name: "v${{ matrix.v }}-${{ matrix.k }}", path: "/tmp/b-*.mp4", retention-days: 1}
   gabung:
     needs: [daftar, bagian]
     if: ${{ !cancelled() && inputs.mode != 'cek' && needs.daftar.result == 'success' }} # satu video gagal tidak menahan yang lain

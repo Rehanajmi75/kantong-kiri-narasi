@@ -23,8 +23,8 @@ Alatnya hanya jalan di GitHub Actions, karena kuncinya ada di sana. Sesi Claude 
 | `bahan/<video>/` | Bahan ringan tiap video, termasuk `cara-membuat-ulang.txt` |
 | `bahan/latar/`, `bahan/karakter-dan-gaya/` | Bahan bersama |
 
-`kantong-horor/` memakai nama folder yang sama. Aturan 7 hari belum berlaku di sana: pindahkan dengan aksi `selesai`, dan
-jangan menghapus tanpa izin Raihan. R2 tidak menyimpan folder kosong, jadi sebuah folder muncul setelah ada isinya.
+`kantong-horor/` memakai nama folder yang sama, tapi untuk sekarang kosong: Raihan memilih (24 Des) episode horor diserahkan lewat
+folder channel horor, tidak lewat repo ini. R2 tidak menyimpan folder kosong, jadi sebuah folder muncul setelah ada isinya.
 
 ## Berkas
 
@@ -53,6 +53,9 @@ render, dan tiap pagi. Dijalankan tangan tanpa mencentang `terapkan`, hasilnya h
 | `titip` | `nama`, `kunci` | Dijalankan oleh `r2.py kirim` |
 
 ## Video baru, tanpa terlihat di repo publik
+
+**Belum dipakai untuk produksi.** Sesi Claude tidak bisa mengunduh dari R2, jadi render baru tetap `simpan=cabang` supaya videonya bisa
+ditonton dan dikirim ke Raihan. Sesudah final, arsipkan ke R2 dengan cara di bawah bagian ini.
 
 1. Render: `gh workflow run video-draf.yml -f video=46 -f mode=render -f simpan=r2`. Log-nya mencetak `r2:<sha256>:<byte>`, dan
    lembar 20 frame ada di cabang `cek-sementara-46`.
