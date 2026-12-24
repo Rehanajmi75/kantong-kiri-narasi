@@ -528,9 +528,10 @@ def rincian(org, channel):
             cocok = "sama" if p["text"].strip() == post["caption"] else "BERBEDA"
         print(f"== {b or '?'} {p['id']} {yt.ke_lokal(p['dueAt'])} WIB, {p['schedulingType']}, {p['shareMode']}, "
               f"diubah {p['updatedAt']}, caption {cocok}")
-        # alamat berkas dipotong supaya tautan bertanda tangan tidak masuk log
-        aman = re.sub(r'https?://([^/"?]+)[^"]*', r"https://\1/...", json.dumps([p["metadata"], p["assets"]]))
-        print("   " + aman)
+        m, v = p["metadata"] or {}, [(a.get("video") or {}, a) for a in p["assets"]]
+        print(f"   label AI {m.get('isAiGenerated')}, iklan {m.get('isBrandedContent')}; " + "; ".join(
+            f"video {a['id']} {a.get('status')} {x.get('width')}x{x.get('height')} {(x.get('durationMs') or 0) / 1000} detik "
+            f"{x.get('fileSize')} byte, sampul di {x.get('thumbnailOffset')} ms" for x, a in v))
 
 
 def status():
