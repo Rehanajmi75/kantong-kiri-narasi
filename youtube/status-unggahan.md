@@ -44,3 +44,4 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-24 11:29 | unggah-jadwal | Jualan Pentol Modal Rp3,5 Juta, Benar Laku 300 Cup Sehari? #shorts | IQcMz6nIbeU | https://youtube.com/shorts/IQcMz6nIbeU | private | 2026-12-28 12:00 | processed |
 | 2026-12-24 14:09 | unggah-jadwal | Penghasilan Tukang Jahit Keliling: Rp50 Ribu Sehari, Kadang Nol #shorts | Zjed67f2qtY | https://youtube.com/shorts/Zjed67f2qtY | private | 2026-12-28 18:00 | processed |
 | 2026-12-24 14:25 | unggah-jadwal | Jualan Jagung Tahun Baru: 1 Ton Habis Sehari, Untungnya? #shorts | y6vQn1w7MjM | https://youtube.com/shorts/y6vQn1w7MjM | private | 2026-12-31 18:00 | processed |
+| 2026-12-24 14:35 | unggah-jadwal | Halaman Becek Tiap Hujan? Bikin Lubang Biopori 1 Meter #shorts | 0M7xYnRxqVE | https://youtube.com/shorts/0M7xYnRxqVE | private | 2026-12-29 12:00 | processed |
