@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        nama: [pasar, pasarsore, kota99, dapur72, ruangtamu, malam]
+        nama: [bank99, pabrik, kantor84, studio72] # enam latar pertama sudah jadi
         ragam: ["55a 0.55 9244", "62a 0.62 9101"]
     steps:
       - uses: actions/checkout@v4
@@ -33,6 +33,10 @@ jobs:
             dapur72) ISI="interior of a simple wooden Indonesian village food stall kitchen in the 1970s, warm wooden plank walls, shelves with enamel jars and glass jars, hanging iron pans, open window with a view of a green tropical garden and banana plant, morning sunbeam, empty earthen floor in the lower half";;
             ruangtamu) ISI="interior of a modest Indonesian living room in the 1970s, pale green walls, wooden window with yellow curtains and garden view, wooden wall clock, wooden cabinet with a potted plant, red and cream checkered cement tile floor, warm morning sunbeam";;
             malam) ISI="Indonesian village roadside on new year eve at night, colorful fireworks in a deep blue starry sky, string of small colorful bulbs, small one-storey houses with tile roofs and warm glowing windows, coconut palm silhouette, wide empty ground with warm orange light in the lower half";;
+            bank99) ISI="interior of a small Indonesian bank branch in 1999, cream walls, teller counter of polished wood with three glass windows, round wall clock, tall window with garden view, potted plant, checkered cream and pale green tile floor, clean empty floor in the lower half";;
+            pabrik) ISI="interior of a small clean food factory in the 1970s, pale green walls, steel roof trusses, three large grid windows with bright sky, copper pipe, steel tank with a gauge, teal machine with round knobs, empty concrete floor in the lower half";;
+            kantor84) ISI="director office interior in Jakarta in the 1980s, dark wood panel walls, large window with red curtains and a view of city buildings and trees, tall bookshelf with colorful books, potted plant, empty red carpet floor with a gold line in the lower half";;
+            studio72) ISI="interior of a small painter studio in the 1970s, cream walls, framed landscape paintings, wooden window with garden view, blank canvases leaning on the wall, wooden table with paint jars and brushes, wooden plank floor with small paint drops, warm sunbeam";;
           esac
           python scripts/lukis_ulang.py "gambar-prompt/acuan-draf/$NAMA.png" "/tmp/hasil/$NAMA-$K.png" "$KUAT" "$SEED" "$ISI"
       - name: Simpan ke cabang gambar sementara
