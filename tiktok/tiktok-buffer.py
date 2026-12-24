@@ -510,7 +510,8 @@ def geser(nama, jadwal, kode):
     for post, b in semua:
         r = gql("mutation($i: EditPostInput!) { editPost(input: $i) { __typename ... on PostActionSuccess { post "
                 "{ id status dueAt schedulingType text } } ... on MutationError { message } } }",
-                {"i": {"id": b["id"], "mode": "customScheduled", "dueAt": baru}})["editPost"]
+                {"i": {"id": b["id"], "mode": "customScheduled", "dueAt": baru,
+                       "metadata": {"tiktok": {"isAiGenerated": True}}}})["editPost"]
         if not r.get("post"):
             raise yt.Gagal(f"Buffer menolak {post['nama']} ({r['__typename']}): {r.get('message')}")
         p = r["post"]
