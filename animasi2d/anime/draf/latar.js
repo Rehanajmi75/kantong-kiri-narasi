@@ -92,3 +92,58 @@ function L_studio72(c){kotak(c,0,0,W,1230,'#e9d3a4',['#f6e6bf','#c9ae80']);kotak
   for(const[x,h,f]of[[30,360,'#f6efe0'],[110,300,'#d9e2d0'],[930,330,'#f6efe0']]){c.save();c.translate(x,1230);c.rotate(-.06);c.fillStyle='#8a5c3c';c.fillRect(-8,-h-8,206,h+8);c.fillStyle=f;c.fillRect(4,-h+4,182,h-16);c.restore()}
   kotak(c,470,1010,380,26,'#8a5c3c');c.fillStyle='#6a4430';c.fillRect(490,1036,20,194);c.fillRect(810,1036,20,194);seed(8);for(let i=0;i<6;i++){const x=492+i*58,h=R(50,86);rr(c,x,1010-h,44,h,8,['#d9553f','#3f8f86','#e2b04a','#f6efe0','#4a6f94','#b8604a'][i]);if(i%2==0)for(let k=0;k<4;k++){c.strokeStyle='#a5764a';c.lineWidth=5;c.beginPath();c.moveTo(x+10+k*8,1010-h);c.lineTo(x+4+k*13,1010-h-R(50,90));c.stroke()}}
   c.fillStyle='#a87246';c.fillRect(0,1230,W,H);for(let i=0;i<9;i++){const y=1230+Math.pow(i/9,1.5)*690;c.fillStyle=i%2?'#b8804f':'#9c683e';c.fillRect(0,y,W,140);c.fillStyle='rgba(60,34,26,.4)';c.fillRect(0,y,W,5)}seed(12);for(let i=0;i<16;i++)el(c,R(W),R(1280,1860),R(10,30),R(4,10),['#d9553f','#3f8f86','#e2b04a','#4a6f94'][i%4])}
+// ===== Latar tambahan video 1 sampai 7 Januari 2027 =====
+const gedungL=(c,x,w,h,f,j,y=1190)=>{kotak(c,x,y-h,w,h,f,null);c.fillStyle='rgba(255,255,255,.14)';c.fillRect(x,y-h,w*.18,h);c.fillStyle=j;const n=Math.max(2,Math.round(w/44));for(let r=0;r<h/58-1.4;r++)for(let i=0;i<n;i++)c.fillRect(x+12+i*(w-16)/n,y-h+26+r*58,(w-16)/n-12,34)};
+// 11. jalan besar kota, menjelang subuh sesudah pesta tahun baru
+function L_subuh27(c){c.drawImage(langit([[0,'#34528c'],[.35,'#7d86b4'],[.58,'#e8a992'],[.75,'#fbd29a'],[1,'#ffe9b8']],0,5,{k:['#ffe0c0','#5a6aa4','#f0a890']}),-200,-420,1500,1500);c.drawImage(awan(760,560,gumpal(380,440,660,300,20,31),AW_SORE,[-.4,-.2,.6]),200,120,860,620);
+  gedungL(c,-30,190,760,'#6a6f9a','#ffd68a');gedungL(c,150,150,560,'#7f7fa6','#a9b4d6');gedungL(c,800,170,860,'#646a96','#ffd68a');gedungL(c,960,180,640,'#7a7aa2','#a9b4d6');gedungL(c,640,170,520,'#8a88ae','#ffd68a');gedungL(c,290,120,420,'#918db0','#a9b4d6');
+  semakL(c,['#27434a','#3a6250','#5f8a58','#a3ae5c','#e0c46c','#f6dc92']);for(const x of[130,900]){c.fillStyle='#4a4a62';c.fillRect(x-7,560,14,640);c.fillRect(x-7,560,x<500?110:-110,10);el(c,x+(x<500?104:-104),576,26,10,'#ffe9a8')}
+  tanahL(c,1190,['#7f7f96','#a3a0b0','#c9bfc0','#6c6c86'],6);c.fillStyle='#d9cfc8';c.fillRect(0,1190,W,26);c.fillStyle='rgba(60,50,90,.35)';c.fillRect(0,1216,W,10);for(let i=0;i<4;i++)B_(c,[[470-i*4,1330+i*150],[600+i*4,1330+i*150],[630+i*14,1400+i*170],[440-i*14,1400+i*170]],'rgba(255,246,226,.55)')}
+// 12. ruang museum sejarah
+function L_museum(c){kotak(c,0,0,W,1230,'#e4d6b8',['#f2e8cd','#cbb893']);c.fillStyle='#cdbb96';c.fillRect(0,0,W,110);c.fillStyle='#f6eed8';c.fillRect(0,96,W,16);
+  for(const x of[40,960]){c.fillStyle='#d2c09a';c.fillRect(x-60,112,130,1118);c.fillStyle='#efe4c8';c.fillRect(x-44,112,24,1118);c.fillStyle='rgba(90,60,40,.22)';c.fillRect(x+40,112,30,1118);c.fillStyle='#bfa97e';c.fillRect(x-76,112,162,40);c.fillRect(x-76,1170,162,60)}
+  // relief besar di dinding dan lampu sorot
+  c.fillStyle='#8a5c3c';c.fillRect(270,280,540,380);kotak(c,292,302,496,336,'#b98258',['#d29c6e','#96623e']);c.strokeStyle='#7a4a30';c.lineWidth=12;c.lineCap='round';for(const[x,y,r]of[[400,470,70],[540,440,90],[680,480,66]]){c.beginPath();c.arc(x,y,r,Math.PI,TAU);c.stroke();c.beginPath();c.moveTo(x-r,y);c.lineTo(x-r,y+110);c.moveTo(x+r,y);c.lineTo(x+r,y+110);c.stroke()}
+  for(const x of[340,540,740]){el(c,x,130,24,14,'#4a3a34');B_(c,[[x-20,140],[x+20,140],[x+130,720],[x-130,720]],'rgba(255,240,190,.2)')}
+  // lemari kaca rendah di kanan kiri
+  for(const x of[130,730]){kotak(c,x,960,220,270,'#7a4e34',['#94623f','#5f3a28']);c.fillStyle='#a9cdd0';c.fillRect(x+10,800,200,164);c.fillStyle='rgba(255,255,255,.45)';B_(c,[[x+30,804],[x+80,804],[x+40,960],[x+12,960]],'rgba(255,255,255,.45)');seed(x);for(let i=0;i<4;i++)el(c,x+40+i*46,940,17,22,['#b8693c','#c98f4a','#8a5a3a','#d2a86a'][i]);c.fillStyle='#5f3a28';c.fillRect(x,956,220,14);c.fillRect(x,790,220,12)}
+  lantaiL(c,1230,'#e8d8b4','#c9a878')}
+// 13. pom bensin kecil di pinggir jalan
+function L_pom74(c){c.drawImage(langit([[0,'#3f97d2'],[.35,'#86c8e6'],[.6,'#cfeae4'],[1,'#fbf2cc']],0,5),-200,-420,1500,1500);c.drawImage(awan(760,560,gumpal(380,430,640,430,20,44),AW_SIANG),-120,120,840,620);
+  semakL(c,HIJAU);kelapa(c,60,1180,1.0,5);pohonL(c,1010,1190,.62,HIJAU,14);
+  // kantor kecil dan kanopi
+  kotak(c,560,770,400,420,'#f1e0b4',['#fff3d2','#d2b98a']);genteng(c,[[590,650],[930,650],[990,775],[530,775]],GT,5);c.fillStyle='#5f8f9a';c.fillRect(600,850,130,130);c.fillStyle='#bfe0e2';c.fillRect(610,860,110,110);c.fillStyle='#8a5436';c.fillRect(800,870,110,320);
+  c.fillStyle='#d9d2c2';for(const x of[130,470])c.fillRect(x,640,30,555);kotak(c,40,540,560,110,'#e9e2d0',['#fff8e6','#cbbfa6']);c.fillStyle='#d2553f';c.fillRect(40,580,560,34);c.fillStyle='rgba(40,40,80,.25)';c.fillRect(40,650,560,16);
+  tanahL(c,1190,['#a7a29c','#c9c2b4','#e2d8c4','#948f8c'],6,'rgba(90,80,130,.22)');c.fillStyle='#d9cfb8';c.fillRect(0,1190,W,22);c.fillStyle='rgba(80,60,90,.28)';c.fillRect(0,1212,W,10)}
+// 14. trotoar kota waktu hujan sore
+function L_hujankota(c){c.drawImage(langit([[0,'#54688a'],[.4,'#7f93ac'],[.7,'#a9b9c4'],[1,'#cfd6d2']],0,5,{k:['#b9c6d2','#465a7c','#8fa3b8']}),-200,-420,1500,1500);c.drawImage(awan(900,560,gumpal(450,430,820,360,24,12),['#4a5876','#5f7090','#7f90aa','#9fb0c2','#bccad4']),-60,-40,1200,560);
+  gedungL(c,-40,230,820,'#5f7488','#e9c98a');gedungL(c,170,170,620,'#6f8496','#94aabb');gedungL(c,740,200,900,'#586c82','#e9c98a');gedungL(c,920,200,700,'#6a7f92','#94aabb');gedungL(c,330,150,460,'#8093a2','#e9c98a');gedungL(c,560,190,560,'#76899a','#94aabb');
+  semakL(c,['#1f3f40','#2c5a4a','#417452','#659460','#93b06e','#b9c488']);
+  // halte
+  c.fillStyle='#46586a';for(const x of[620,1010])c.fillRect(x,760,16,440);kotak(c,580,720,500,46,'#3f7f8a',['#5f9ea6','#2c6270']);c.fillStyle='rgba(190,220,226,.6)';c.fillRect(640,790,366,250);c.fillStyle='#8a6a4a';c.fillRect(640,1080,366,26);c.fillRect(660,1106,18,90);c.fillRect(970,1106,18,90);
+  tanahL(c,1190,['#6f7f8e','#8c9ba6','#a9b6bc','#5c6b7c'],6);c.fillStyle='#a9b0ae';c.fillRect(0,1190,W,26);seed(8);for(let i=0;i<16;i++){const y=1260+R(600),k=(y-1190)/700;el(c,R(W),y,60+160*k,7+20*k,'rgba(200,220,230,.55)')}for(const[x,f]of[[200,'#e9c98a'],[830,'#e9c98a'],[540,'#bccad4']]){c.fillStyle=lg(c,0,1230,0,1600,[[0,f+'88'],[1,f+'00']]);c.fillRect(x-40,1230,80,370)}}
+// 15. toko sepatu lama
+function L_tokosepatu(c){kotak(c,0,0,W,1230,'#efe0c0',['#fbf0d6','#d6c29a']);c.fillStyle='#b5483e';c.fillRect(0,0,W,120);c.fillStyle='#f6ead0';c.fillRect(0,120,W,14);
+  for(const[x,w]of[[20,430],[640,430]]){c.fillStyle='#8a5c3c';c.fillRect(x,240,w,980);c.fillStyle='#d9b888';c.fillRect(x+18,258,w-36,944);for(let r=0;r<6;r++){const y=400+r*158;c.fillStyle='#8a5c3c';c.fillRect(x+10,y,w-20,18);c.fillStyle='rgba(70,40,30,.25)';c.fillRect(x+18,y+18,w-36,16);for(let i=0;i<4;i++){const X=x+34+i*(w-50)/4,f=['#3a3438','#8a4a30','#f6efe0','#b5483e','#3f6f8a','#c98f4a'][(i*2+r)%6];if(r==5){kotak(c,X,y-90,80,88,['#c8553d','#e2b04a','#3f8f86','#d9c39a'][i],null);continue}el(c,X+44,y-14,42,13,f);el(c,X+24,y-32,24,24,f)}}}
+  // jendela etalase tengah dan bangku coba
+  c.fillStyle='#7a5038';c.fillRect(470,300,150,560);c.save();c.beginPath();c.rect(486,316,118,528);c.clip();c.drawImage(langit([[0,'#8fcfe8'],[.6,'#e6f2dc'],[1,'#fff2c4']],0,5),300,200,620,620);seed(6);rimbun(c,[...Array(12)].map((_,i)=>[490+i*11,830-R(130),R(30,56)]),HIJAU,10,.8);c.restore();
+  lantaiL(c,1230,'#ead6ac','#a9654a')}
+// 16. kebun tembakau zaman Belanda, gudang kayu besar
+function L_kebun(c){c.drawImage(langit([[0,'#5a9fc6'],[.35,'#a9cfd6'],[.6,'#f0e0b8'],[1,'#fbe8b4']],0,5,{k:['#fff0d0','#6fa4c0','#f0d8a8']}),-200,-420,1500,1500);c.drawImage(awan(760,560,gumpal(380,430,660,360,20,61),['#a08a9c','#c9a89c','#efd0a8','#fbe6c0','#fff6da']),220,100,860,620);
+  B_(c,[[0,960],[260,800],[520,920],[800,770],[1080,900],[1080,1200],[0,1200]],'#8fae9c');B_(c,[[0,1040],[340,940],[700,1020],[1080,950],[1080,1200],[0,1200]],'#7a9f72');
+  // gudang pengering
+  kotak(c,470,800,560,390,'#a8754a',['#c48e5c','#805434']);for(let i=0;i<14;i++){c.fillStyle='rgba(60,34,26,.4)';c.fillRect(470+i*40,800,5,390)}B_(c,[[440,810],[750,560],[1070,810]],'#8f6a48');B_(c,[[420,820],[750,545],[770,560],[460,830]],'#c9a468');B_(c,[[1090,820],[750,545],[735,562],[1050,830]],'#6f4e36');c.fillStyle='#4a3028';c.fillRect(680,920,150,270);
+  c.fillStyle='#2c6446';c.fillRect(0,1120,W,140);kelapa(c,120,1180,1.05,9);seed(3);for(let r=0;r<4;r++)rimbun(c,[...Array(14)].map((_,i)=>[i*(84-r*2)-20+r*30,1150+r*24-R(20),30+r*7]),HIJAU,12,.8);
+  tanahL(c,1250,['#a87c58','#c99c70','#e2bc88','#946848'],5,'rgba(90,50,80,.2)');for(let r=0;r<3;r++)for(let i=0;i<2;i++)rimbun(c,[[i?1010+r*40:60-r*40,1360+r*150,56+r*18],[i?1050+r*40:20-r*40,1330+r*150,50+r*18]],HIJAU,14+r*3,.8)}
+// 17. pangkas rambut kecil
+function L_pangkas(c){kotak(c,0,0,W,1230,'#cfe2dc',['#e6f2ea','#a9c6c0']);kotak(c,0,880,W,350,'#5f97a0',['#78adb4','#467c86']);c.fillStyle='#f6efe0';c.fillRect(0,868,W,18);c.fillStyle='#f0e8d4';c.fillRect(0,0,W,90);
+  // dua cermin besar dan meja
+  for(const x of[90,590]){c.fillStyle='#8a5c3c';c.fillRect(x,260,400,520);c.fillStyle=lg(c,x,280,x+360,760,[[0,'#dff0f2'],[.5,'#b4d4da'],[1,'#d6e9ea']]);c.fillRect(x+20,280,360,480);B_(c,[[x+60,280],[x+150,280],[x+60,760],[x+20,760],[x+20,480]],'rgba(255,255,255,.5)');for(let i=0;i<5;i++)el(c,x+50+i*75,236,17,17,'#ffeeb4')}
+  kotak(c,40,880,1000,44,'#c98f5c',['#dca670','#a87246']);kotak(c,60,924,960,150,'#a86c42',['#bd8052','#875434']);seed(4);for(let i=0;i<13;i++){const x=110+i*70,h=R(50,104);if(i==6)continue;rr(c,x,880-h,34,h,8,['#d9553f','#3f8f86','#e2b04a','#f6efe0','#4a6f94'][i%5]);c.fillStyle='#4a3a34';c.fillRect(x+10,868-h,14,14)}
+  lantaiL(c,1230,'#eae4d4','#4f6f7c')}
+// 18. ruang tenun rumah kayu tua
+function L_tenun(c){c.fillStyle='#9a6a42';c.fillRect(0,0,W,H);for(let i=0;i<13;i++)kotak(c,i*86-10,0,82,1240,['#a8744a','#94633e','#b48054'][i%3],['#c99460','#74482e']);c.fillStyle='#5f3b28';c.fillRect(0,0,W,80);c.fillRect(0,196,W,22);
+  c.fillStyle='#5f3b28';c.fillRect(360,320,400,520);c.save();c.beginPath();c.rect(384,344,352,472);c.clip();c.drawImage(langit([[0,'#6fbce0'],[.5,'#cfeae0'],[1,'#fbf2cc']],0,5),320,220,620,560);c.fillStyle='#4f9fb4';c.fillRect(384,650,352,170);seed(7);kuas(c,384,650,736,816,['#8fd0d6','#3f8aa4'],50,60,6,0,.5);B_(c,[[384,650],[470,600],[600,630],[736,590],[736,656],[384,656]],'#6f9f7c');c.restore();c.fillStyle='#5f3b28';c.fillRect(552,344,16,472);
+  // kain bergaris tergantung
+  const kn=(x,w,P)=>{for(let i=0;i<P.length;i++){c.fillStyle=P[i];c.fillRect(x+i*w/P.length,240,w/P.length+1,560)}c.fillStyle='rgba(50,24,30,.2)';for(let i=0;i<3;i++)c.fillRect(x+w*(.2+i*.3),240,w*.07,560);c.fillStyle='#4a2c20';c.fillRect(x-16,226,w+32,18)};kn(60,220,['#b5483e','#e2b45c','#b5483e','#3f5f7a','#e8d9b4','#3f5f7a','#b5483e','#e2b45c']);kn(820,220,['#3f7f6a','#e8d9b4','#3f7f6a','#8a3f5a','#e2b45c','#8a3f5a','#3f7f6a','#e8d9b4']);
+  kotak(c,0,1100,W,140,'#7a4e32',['#94623f','#5a3826']);c.fillStyle='#a87246';c.fillRect(0,1230,W,H);for(let i=0;i<9;i++){const y=1230+Math.pow(i/9,1.5)*690;c.fillStyle=i%2?'#b8804f':'#9c683e';c.fillRect(0,y,W,140);c.fillStyle='rgba(60,34,26,.4)';c.fillRect(0,y,W,5)}B_(c,[[390,1240],[740,1240],[900,1800],[260,1800]],'rgba(255,236,170,.18)')}
