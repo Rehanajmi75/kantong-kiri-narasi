@@ -1,51 +1,219 @@
-"""Kirim Reels Kantong ke Instagram lewat API Buffer. Memakai fungsi bersama dari tiktok/tiktok-buffer.py."""
+"""Kirim Reels ke Instagram @kantongkiriid lewat API Buffer (hanya pustaka standar Python).
+
+    python instagram/instagram-buffer.py cek-akun                   # hanya membaca: channel dan kuota
+    python instagram/instagram-buffer.py coba "<nama> <nama>"       # tanpa key, tanpa posting; mencetak kode
+    python instagram/instagram-buffer.py uji-unggah <nama>          # unggah file ke Buffer saja, tidak dijadwalkan
+    python instagram/instagram-buffer.py jadwal "<nama>" --kode XXXXXXXX     # tayang otomatis, PUBLIK
+    python instagram/instagram-buffer.py antrean                    # isi tempat kosong dari instagram/antrean.txt, PUBLIK
+    python instagram/instagram-buffer.py status                     # baca hasil tayang dari Buffer, perbarui catatan
+
+<nama> = berkas instagram/post/<nama>.md. Video dan sampulnya diambil dari tiktok/post/<nama>.md yang bernama sama:
+
+    Jadwal: YYYY-MM-DD HH:MM        opsional, WIB, dipakai kalau --jadwal kosong
+    Caption:
+    teks caption, boleh beberapa baris, sampai akhir berkas
+
+Pengambilan video, unggahan, kode persetujuan, dan antrean memakai fungsi di tiktok/tiktok-buffer.py. Yang berbeda untuk
+Instagram ditimpa di bawah, di bagian "yang khusus Instagram". Kalau nama fungsi di sana berubah, ubah juga di sini.
+"""
 import argparse
+import difflib
+import glob
+import hashlib
 import importlib.util
+import json
 import os
-import sys
+import re
+import tempfile
 
 AKAR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-_s = importlib.util.spec_from_file_location("tb", os.path.join(AKAR, "tiktok", "tiktok-buffer.py"))
-tb = importlib.util.module_from_spec(_s)
-_s.loader.exec_module(tb)
+_spek = importlib.util.spec_from_file_location("tiktok_buffer", os.path.join(AKAR, "tiktok", "tiktok-buffer.py"))
+tb = importlib.util.module_from_spec(_spek)
+_spek.loader.exec_module(tb)
 yt = tb.yt
 
+AKUN = "kantongkiriid"
+MAKS_MBPS = 25  # batas bitrate video Reels lewat API Instagram
+baca_post_tiktok, tempel_sampul_tiktok = tb.baca_post, tb.tempel_sampul
+
+
+# ---------- yang khusus Instagram ----------
+
+def cari_akun(cetak=False):
+    """Kembalikan (id organisasi, channel Instagram yang benar, batas jadwal)."""
+    cocok = []
+    for o in tb.gql("query { account { organizations { id limits { scheduledPosts } } } }")["account"]["organizations"]:
+        tb.sembunyikan(o["id"])
+        for c in tb.gql("query($o: OrganizationId!) { channels(input: {organizationId: $o}) { id name service type "
+                        "isDisconnected isLocked isQueuePaused externalLink } }", {"o": o["id"]})["channels"]:
+            if c["service"] == "instagram" and str(c["name"] or "").lstrip("@").lower() == AKUN:
+                cocok.append((o["id"], c, o["limits"]["scheduledPosts"]))
+    if len(cocok) != 1:
+        raise yt.Gagal(f"channel Instagram @{AKUN} " + ("ada lebih dari satu" if cocok else "tidak ditemukan") + " di Buffer")
+    c = cocok[0][1]
+    if c["isDisconnected"] or c["isLocked"]:
+        raise yt.Gagal(f"channel @{AKUN} terputus atau terkunci di Buffer. Sambungkan ulang di buffer.com")
+    if c["type"] not in ("business", "creator"):
+        raise yt.Gagal(f"akun Instagram berjenis {c['type']}; tayang otomatis hanya untuk akun bisnis atau kreator")
+    if cetak:
+        print(f"  {c['name']} ({c['type']}) tersambung, antrean dijeda: {c['isQueuePaused']}, {c['externalLink']}")
+    return cocok[0]
+
+
+def baca_caption(berkas):
+    """(kepala, caption) dari satu berkas instagram/post/."""
+    with open(berkas, encoding="utf-8") as f:
+        kepala, _, caption = ("\n" + f.read()).partition("\nCaption:")
+    return kepala, caption.strip()
+
+
+def baca_post(nama):
+    if not re.fullmatch(r"[a-z0-9][a-z0-9-]{1,60}", nama or ""):
+        raise yt.Gagal("nama hanya boleh huruf kecil, angka, dan tanda minus")
+    berkas = os.path.join(AKAR, "instagram", "post", nama + ".md")
+    if not os.path.exists(berkas):
+        raise yt.Gagal(f"instagram/post/{nama}.md tidak ada")
+    kepala, caption = baca_caption(berkas)
+    if not caption:
+        raise yt.Gagal("caption kosong")
+    if len(caption) > 2200:
+        raise yt.Gagal(f"caption {len(caption)} karakter, maksimal 2200")
+    tagar = re.findall(r"#(\w+)", caption)
+    if len(tagar) > 5:
+        raise yt.Gagal(f"{len(tagar)} tagar, paling banyak 5")
+    with open(os.path.join(AKAR, "youtube", "tag-terlarang.txt"), encoding="utf-8") as f:
+        larang = {"shorts"} | {b.strip().lower() for b in f if b.strip() and not b.startswith("#")}
+    kena = sorted({h for h in tagar if h.lower() in larang})
+    if kena:
+        raise yt.Gagal("tagar terlarang: " + ", ".join(kena))
+    jadwal = re.search(r"^Jadwal:\s*(.+?)\s*$", kepala, re.M)
+    return {**baca_post_tiktok(nama), "caption": caption, "jadwal": jadwal.group(1) if jadwal else None}
+
+
+def siapkan(nama, jadwal, tujuan):
+    post = baca_post(nama)
+    jadwal = jadwal or post["jadwal"]
+    post["dueAt"] = tb.jam_utc(jadwal) if jadwal else None
+    yt_jam = tb.tayang_youtube(post)
+    if yt_jam and post["dueAt"] and post["dueAt"] < yt_jam:
+        raise yt.Gagal(f"{nama} baru tayang di YouTube {yt.ke_lokal(yt_jam)} WIB, Instagram tidak boleh lebih dulu")
+    if post["commit"] == "buffer":
+        raise yt.Gagal("Sumber: buffer hanya untuk TikTok; pakai Sumber: r2")
+    post["berkas"], post["sha256"] = tb.ambil_video(post, tujuan)
+    info = tb.cek_video(post)
+    if post["gambar"]:
+        with open(post["gambar"], "rb") as f:
+            post["sha256"] += "+" + hashlib.sha256(f.read()).hexdigest()
+    bahan = ["instagram", AKUN, post["caption"], post["sha256"], post["sampul"], post["dueAt"]]
+    post["kode"] = hashlib.sha256(json.dumps(bahan).encode()).hexdigest()[:8] if post["dueAt"] else None
+    print(f"Post       : {nama}  (video {post['folder'][:60]} @ {post['commit'][:10]})")
+    print(f"Video      : {info}")
+    print("Sampul     : " + (f"gambar tiktok/sampul/{nama}.jpg" if post["gambar"] else
+                             f"detik {post['sampul']}" if post["sampul"] is not None else "frame pertama"))
+    print(f"YouTube    : tayang {yt.ke_lokal(yt_jam) + ' WIB' if yt_jam else 'tidak ada di catatan unggahan'}")
+    print(f"Akun       : Instagram @{AKUN}, Reel PUBLIK, juga di grid profil, label AI menyala")
+    print(f"Tayang     : {jadwal or '-'} WIB ({post['dueAt'] or 'belum diisi'})")
+    print("Caption    :\n" + "\n".join("  " + b for b in post["caption"].splitlines()))
+    print(f"Kode       : {post['kode'] or '- (isi jadwal untuk mendapat kode)'}")
+    return post
+
+
+def tempel_sampul(post):
+    berkas = tempel_sampul_tiktok(post)
+    mbps = os.path.getsize(berkas) * 8 / yt.info_mp4(berkas)[2] / 1e6
+    if mbps > MAKS_MBPS:
+        raise yt.Gagal(f"{post['nama']}: {mbps:.0f} Mbps sesudah sampul ditempel, batas Instagram {MAKS_MBPS} Mbps")
+    return berkas
+
+
+def mirip(a, b):
+    rapi = lambda t: re.sub(r"\W+", " ", t.lower()).strip()[:300]
+    return difflib.SequenceMatcher(None, rapi(a), rapi(b), autojunk=False).ratio()
+
+
+def buat_post(org, channel, post):
+    # Jadwal lama di vidIQ juga menayangkan Reels ke akun ini, jadi cek lagi supaya video yang sama tidak tayang dua kali.
+    for p in tb.post_di_buffer(org, channel):
+        if p["status"] not in ("error", "draft") and mirip(p["text"], post["caption"]) > 0.7:
+            raise yt.Gagal(f"{post['nama']} sudah ada di Instagram atau di Buffer ({p['status']}, {p['externalLink'] or p['dueAt']})")
+    r = tb.gql("mutation($i: CreatePostInput!) { createPost(input: $i) { __typename ... on PostActionSuccess { post "
+               "{ id status dueAt schedulingType } } ... on MutationError { message } } }",
+               {"i": {"channelId": channel, "text": post["caption"], "schedulingType": "automatic",
+                      "mode": "customScheduled", "dueAt": post["dueAt"], "assets": [{"video": tb.aset_video(org, post)}],
+                      "metadata": {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}}}}
+               )["createPost"]
+    if not r.get("post"):
+        raise yt.Gagal(f"Buffer menolak post ({r['__typename']}): {r.get('message')}")
+    p = r["post"]
+    tb.catat(aksi="jadwal", nama=post["nama"], folder=post["folder"], id=p["id"], status=p["status"], dueAt=p["dueAt"],
+             url=None, galat=None, kode=post["kode"])
+    print(f"Terjadwal di Buffer: {yt.ke_lokal(p['dueAt'])} WIB, {p['status']}, {p['schedulingType']}")
+    if p["schedulingType"] != "automatic":
+        print("PERINGATAN: Buffer tidak menyimpannya sebagai tayang otomatis")
+
+
+tb.AKUN = AKUN
+tb.CATATAN = os.path.join(AKAR, "instagram", "status-instagram.jsonl")
+tb.ASET = os.path.join(AKAR, "instagram", "aset-buffer.jsonl")
+tb.ANTREAN = os.path.join(AKAR, "instagram", "antrean.txt")
+tb.cari_akun, tb.baca_post, tb.siapkan = cari_akun, baca_post, siapkan
+tb.tempel_sampul, tb.buat_post = tempel_sampul, buat_post
+
+
+# ---------- aksi ----------
 
 def cek_akun():
-    orgs = tb.gql("query { account { organizations { id name limits { channels scheduledPosts } } } }")["account"]["organizations"]
-    for o in orgs:
-        tb.sembunyikan(o["id"])
-        kolom = tb.pilihan("Channel", 2)
-        for c in tb.gql("query($o: OrganizationId!) { channels(input: {organizationId: $o}) { id name displayName service "
-                        "type isDisconnected isLocked isQueuePaused externalLink } }", {"o": o["id"]})["channels"]:
-            print({k: v for k, v in c.items() if k != "id"}, o["limits"])
-            if c["service"] == "instagram":
-                try:
-                    d = tb.gql("query($i: ChannelId!) { channel(input: {id: $i}) { metadata { __typename ... on InstagramMetadata { defaultToReminders } } } }", {"i": c["id"]})
-                    print(d)
-                except yt.Gagal as e:
-                    print("metadata:", e)
-                for p in tb.post_di_buffer(o["id"], c["id"]):
-                    print(p["status"], p["dueAt"], p["externalLink"], repr(p["text"][:80]))
-    for t in ("CreatePostInput", "PostInputMetaData", "InstagramPostMetadataInput", "AssetInput", "VideoAssetInput",
-              "VideoAssetMetadataInput", "VideoMetadataInput"):
-        d = tb.gql("query($n: String!) { __type(name: $n) { inputFields { name description type { kind name ofType { kind name ofType { kind name ofType { name } } } } } } }", {"n": t})["__type"]
-        print("==", t, "tidak ada" if not d else "")
-        for f in (d or {}).get("inputFields") or []:
-            print("  ", f["name"], f["type"], "-", (f["description"] or "")[:200])
-    d = tb.gql('{ __type(name: "PostType") { enumValues { name } } }')["__type"]
-    print("PostType", [e["name"] for e in (d or {}).get("enumValues") or []])
+    org, c, batas = cari_akun(cetak=True)
+    antre = [p for p in tb.post_di_buffer(org, c["id"]) if p["status"] not in ("sent", "error", "draft")]
+    print(f"OK: Reels terjadwal {len(antre)} dari maksimal {batas}.")
+    for p in sorted(antre, key=lambda p: p["dueAt"] or ""):
+        print(f"  {yt.ke_lokal(p['dueAt'])} WIB  {p['status']}  {p['text'][:60]!r}")
+
+
+def catat_dari_luar():
+    """Reels yang tayang bukan dari alat ini (vidIQ, atau diunggah dari HP) ikut dicatat, kalau Buffer menampilkannya."""
+    org, c, _ = cari_akun()
+    kenal = {}
+    for berkas in glob.glob(os.path.join(AKAR, "instagram", "post", "*.md")):
+        kenal[os.path.basename(berkas)[:-3]] = baca_caption(berkas)[1]
+    ada = tb.keadaan_terakhir()
+    for p in sorted(tb.post_di_buffer(org, c["id"]), key=lambda p: p["sentAt"] or ""):
+        if p["id"] in ada or p["status"] != "sent":
+            continue
+        nilai, nama = max(((mirip(p["text"], t), n) for n, t in kenal.items()), default=(0, None))
+        nama = nama if nilai > 0.7 else None
+        tb.catat(aksi="luar", nama=nama, folder=baca_post_tiktok(nama)["folder"] if nama else None, id=p["id"], status="sent", dueAt=p["sentAt"] or p["dueAt"],
+                 url=p["externalLink"], galat=None, kode=None)
+        print(f"Tercatat dari luar: {nama or 'TIDAK DIKENAL'} {yt.ke_lokal(p['sentAt'])} WIB {p['externalLink']} {p['text'][:70]!r}")
 
 
 def main():
-    a = argparse.ArgumentParser(description=__doc__)
-    a.add_argument("aksi", choices=["cek-akun"])
+    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    a.add_argument("aksi", choices=["cek-akun", "coba", "uji-unggah", "jadwal", "antrean", "status"])
     a.add_argument("nama", nargs="?", default="")
-    a.add_argument("--jadwal", default="")
+    a.add_argument("--jadwal", default="", metavar='"YYYY-MM-DD HH:MM"')
     a.add_argument("--kode", default="")
     a = a.parse_args()
     try:
-        cek_akun()
+        if a.aksi == "cek-akun":
+            cek_akun()
+        elif a.aksi == "status":
+            catat_dari_luar()
+            org, c, _ = cari_akun()
+            tb.perbarui_catatan({p["id"]: p for p in tb.post_di_buffer(org, c["id"])})
+        elif a.aksi == "antrean":
+            catat_dari_luar()
+            tb.antrean()
+        elif a.aksi == "jadwal":
+            tb.jadwalkan(a.nama, a.jadwal, a.kode)
+        else:
+            with tempfile.TemporaryDirectory() as t:
+                semua, _ = tb.siapkan_semua(a.nama, a.jadwal, t)
+                if a.aksi == "uji-unggah":
+                    org = cari_akun()[0]
+                    for post in semua:
+                        tb.aset_siap(org, post)
+            print("\nTidak ada yang dijadwalkan atau diposting.")
     except yt.Gagal as e:
         yt.berhenti(str(e))
 

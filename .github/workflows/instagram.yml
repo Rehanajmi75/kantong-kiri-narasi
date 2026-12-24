@@ -1,12 +1,18 @@
 name: Instagram Reels (lewat Buffer)
 
+# Aksi "jadwal" dan "antrean" membuat Reel, dan hasilnya PUBLIK di Instagram. Keduanya butuh kode dari "coba",
+# jadi yang terkirim persis yang sudah disetujui Raihan.
 on:
+  schedule:
+    # Aksi antrean sesudah jam tayang: 12.27, 18.27, 21.27 WIB. Jadwal GitHub bisa terlambat.
+    # Buffer gratis hanya memberi 1.000 permintaan API sebulan per channel, jadi jangan dibuat lebih sering.
+    - cron: "27 5,11,14 * * *"
   workflow_dispatch:
     inputs:
       aksi:
         description: "coba = cek video, caption, jam (tanpa key). jadwal = tayang PUBLIK"
         type: choice
-        options: [coba, cek-akun, uji-unggah, jadwal, ganti, geser, antrean, status]
+        options: [coba, cek-akun, uji-unggah, jadwal, antrean, status]
         default: coba
       nama:
         description: "Nama berkas di instagram/post/ tanpa .md, boleh beberapa dipisah spasi"
@@ -17,7 +23,7 @@ on:
         type: string
         default: ""
       kode:
-        description: "Kode 8 huruf dari hasil coba (wajib untuk jadwal dan ganti)"
+        description: "Kode 8 huruf dari hasil coba (wajib untuk jadwal)"
         type: string
         default: ""
 
@@ -34,7 +40,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      AKSI: ${{ inputs.aksi }}
+      AKSI: ${{ inputs.aksi || 'antrean' }}
       NAMA: ${{ inputs.nama }}
       JADWAL: ${{ inputs.jadwal }}
       KODE: ${{ inputs.kode }}
@@ -47,7 +53,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Pasang ffmpeg untuk sampul
-        if: contains(fromJSON('["uji-unggah","jadwal","ganti","antrean","status"]'), inputs.aksi)
+        if: contains(fromJSON('["uji-unggah","jadwal","antrean","status"]'), inputs.aksi || 'antrean')
         run: command -v ffmpeg || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
       - name: Jalankan
         env:
@@ -62,7 +68,7 @@ jobs:
           python -u instagram/instagram-buffer.py "$AKSI" "$NAMA" --jadwal "$JADWAL" --kode "$KODE" 2>&1 | tee hasil.txt
           { echo '```'; grep -v '^::add-mask::' hasil.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Simpan catatan ke main
-        if: always() && contains(fromJSON('["uji-unggah","jadwal","ganti","antrean","status"]'), inputs.aksi)
+        if: always() && contains(fromJSON('["uji-unggah","jadwal","antrean","status"]'), inputs.aksi || 'antrean')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
