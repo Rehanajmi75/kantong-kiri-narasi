@@ -13,8 +13,10 @@ Di akun Claude lain halaman itu tidak bisa dibuka. Buat yang baru dari `index.ht
 | `instagram-awal.jsonl` | 25 Reels yang sudah tayang menurut Buffer, 24 Des 2026 20.06 WIB |
 | `publik.json` | Id video YouTube yang sudah dipastikan publik, diisi otomatis |
 | `segarkan.py` | Cara lama lewat workflow, untuk pemeriksaan silang |
-| `parse.py`, `build.py`, `emit.py` | Angka views. Path di dalamnya masih folder kerja lama, sesuaikan dulu |
-| `video.json`, `pembacaan.json` | Angka terakhir, 23 Des 2026 21.21 WIB |
+| `angka.py` | Dipakai `papan.yml`: mencatat views dan like 15 video terbaru dari feed resmi YouTube (RSS, tanpa kunci) |
+| `bacaan.jsonl`, `pembacaan-awal.json` | Semua bacaan angka. `feed` = otomatis, `lengkap` = semua video termasuk komentar |
+| `video-info.json` | Isian per video: gaya, durasi, dan nama yang tidak bisa dibaca otomatis |
+| `rapor.py` | Menyusun `video.json` dan `pembacaan.json` untuk tab Rapor views |
 
 ## Memperbarui papan jadwal
 Cukup salinan repo ini. Tidak perlu masuk GitHub, menjalankan workflow, atau folder lain.
@@ -30,6 +32,17 @@ Tab Instagram terisi sendiri: 25 Reels pertama dari `instagram-awal.jsonl`, sesu
 `segarkan.py` adalah cara lama yang membaca daftar lengkap lewat workflow, untuk pemeriksaan silang.
 
 Raihan meminta pembaruan tiap hari 10 menit setelah jam tayang (12.10, 18.10, 21.10 WIB). Kabari dia hanya kalau ada video yang belum tayang padahal sudah jamnya.
+
+## Memperbarui tab Rapor views
+Sesudah langkah 1 di atas, dari folder yang sama:
+
+1. `python3 -I dashboard/rapor.py . <folder kerja>`. Skrip ini memakai `<folder kerja>/jadwal.json` dan menulis `video.json` dan `pembacaan.json`.
+2. Unggah keduanya ke artifact, lalu `update` dokumen `datasets/video` dan `datasets/pembacaan` dengan cara yang sama seperti papan.
+3. Kalau muncul `ANGKA BASI`, bacaan otomatisnya lebih dari 30 jam yang lalu: cek run `papan.yml`.
+
+Angkanya otomatis, analisanya tidak. Bagian Analisa, Perbanyak, Tahan dulu, dan Uji di `index.html` ditulis tangan dan punya tanggal. Kalau ditulis ulang, ganti juga tanggalnya dan `ANALISA` di skrip halaman.
+Komentar dan video di luar 15 terbaru hanya berubah lewat bacaan lengkap (`youtube.yml` aksi=daftar, video_id=semua), ditambahkan sebagai baris `lengkap` di `bacaan.jsonl`. Lama tonton dan retensi tidak terbaca, jangan ditebak.
+Gaya video baru diisi dari genrenya. Kalau berbeda, atau untuk mencatat durasinya, tambah id-nya di `video-info.json`.
 
 ## Aturan papan
 - Published hanya kalau YouTube bilang public atau Buffer bilang sent. Terjadwal kalau ada `publishAt` atau post Buffer berstatus scheduled.

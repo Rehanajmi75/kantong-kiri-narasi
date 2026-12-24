@@ -1,10 +1,12 @@
-name: Papan jadwal (catat video YouTube yang sudah publik)
+name: Papan jadwal dan angka YouTube
 # Sesudah jam tayang, mencatat di dashboard/publik.json video mana yang sudah publik di YouTube, supaya papan jadwal
-# bisa disusun dari isi repo saja. Hanya membaca halaman publik YouTube. Tidak memakai kunci dan tidak menayangkan apa pun.
+# bisa disusun dari isi repo saja. Sekalian mencatat views dan like dari feed resmi YouTube ke dashboard/bacaan.jsonl. Hanya membaca halaman publik YouTube. Tidak memakai kunci dan tidak menayangkan apa pun.
 on:
   schedule:
     # 12.07, 18.07, 21.07 WIB, diulang 12.37, 18.37, 21.37. Jadwal GitHub bisa terlambat; mengulang aman.
     - cron: "7,37 5,11,14 * * *"
+    # Cadangan untuk angka Rapor views: 05.23, 08.23, 10.23 WIB
+    - cron: "23 22,1,3 * * *"
   workflow_run:
     workflows: ["TikTok kantongceritaid (lewat Buffer)"]
     types: [completed]
@@ -22,16 +24,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
-      - name: Coba feed angka YouTube
-        continue-on-error: true
-        run: python3 -I dashboard/angka.py . --coba
       - name: Cek dan simpan kalau berubah
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           for i in 1 2 3; do
             git fetch -q origin main && git reset -q --hard origin/main && python3 -I dashboard/jadwal.py . --catat-publik
-            git add dashboard/publik.json; if git diff --cached --quiet; then echo "Tidak berubah"; exit 0; fi
-            git commit -qm "Papan: video YouTube yang sudah publik" && git push origin HEAD:main && exit 0
+            python3 -I dashboard/angka.py . || echo "Angka tidak terbaca, dicoba lagi di run berikutnya"
+            git add dashboard/publik.json dashboard/bacaan.jsonl; if git diff --cached --quiet; then echo "Tidak berubah"; exit 0; fi
+            git commit -qm "Papan: video publik dan angka YouTube [skip ci]" && git push origin HEAD:main && exit 0
             sleep 5
           done
           exit 1

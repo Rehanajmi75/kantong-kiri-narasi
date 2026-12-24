@@ -11,7 +11,7 @@ from datetime import datetime, timedelta, timezone
 
 F = os.path.join(sys.argv[1], "dashboard/bacaan.jsonl")
 UNGGAHAN = "9-hY57NOQcREweXsoeJDCQ"  # id kanal Kantong Kiri tanpa awalan UC
-JEDA = timedelta(hours=2)  # tidak perlu mencatat lebih rapat dari ini
+JEDA = timedelta(hours=2, minutes=30)  # tidak perlu mencatat lebih rapat dari ini
 kini = datetime.now(timezone(timedelta(hours=7)))
 N = {"a": "http://www.w3.org/2005/Atom", "y": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
 
@@ -41,10 +41,13 @@ if "--coba" in sys.argv:
 
 lama = [json.loads(l) for l in open(F, encoding="utf-8") if l.strip()] if os.path.exists(F) else []
 if lama and kini - datetime.fromisoformat(max(b["waktu"] for b in lama)) < JEDA:
-    sys.exit("Bacaan terakhir belum 2 jam, tidak dicatat lagi")
+    sys.exit("Bacaan terakhir masih baru, tidak dicatat lagi")
 h = feed("channel_id=UC" + UNGGAHAN)
 if not h:
     sys.exit("Feed kosong, tidak dicatat")
+kenal = {i for b in lama for i, x in b["video"].items() if x.get("judul")}
+for i in kenal & h.keys():  # judul dan jam tayang cukup dicatat sekali
+    h[i] = {k: h[i][k] for k in ("views", "likes")}
 with open(F, "a", encoding="utf-8") as f:
     f.write(json.dumps({"waktu": kini.isoformat(timespec="seconds"), "sumber": "feed", "video": h}, ensure_ascii=False) + "\n")
 print("Dicatat", len(h), "video")

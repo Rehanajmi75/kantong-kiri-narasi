@@ -62,6 +62,13 @@
 .kk-plat[aria-pressed=true]{background:var(--color-fg);color:var(--color-bg);font-weight:var(--cds-font-weight-medium)}
 .kk button:focus-visible,.kk-papan:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}
 .kk-lompat{display:none}
+.kk-cap{display:inline-block;font-size:12px;line-height:1.3;color:var(--color-fg);border:1px solid var(--color-border-line);border-radius:4px;padding:1px 6px;margin-right:4px;background:var(--color-panel)}
+#analisa ul{max-width:74ch}
+.kk-jam{display:grid;grid-template-columns:34px repeat(24,minmax(0,1fr));gap:2px;max-width:560px;font-size:12px;line-height:14px;color:var(--color-fg-muted)}
+.kk-sel{height:14px;border-radius:2px;background:color-mix(in srgb,var(--color-fg) 8%,var(--color-panel));position:relative}
+.kk-sel i{position:absolute;inset:0;border-radius:2px}
+.kk-jamt{grid-column:span 6}
+.kk-legend .kk-tangga{display:inline-grid;grid-template-columns:repeat(5,16px);gap:3px}.kk-legend .kk-tangga .kk-sel{display:block;width:16px}
 .kk-r2{margin-top:12px;max-width:420px;min-height:52px;font-size:14px;line-height:1.4}
 .kk-r2 p{margin:0}
 .kk-r2i{height:6px;border-radius:3px;margin:6px 0 4px;background:color-mix(in srgb,var(--color-fg) 12%,var(--color-bg));overflow:hidden}
@@ -156,99 +163,111 @@ a.kk-jdl{text-underline-offset:3px}
 
 <div class="kk-panel" id="rapor" role="tabpanel" aria-labelledby="tab-rapor" hidden>
 <section id="ringkasan">
-  <p class="kk-lead">Dari <b data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=n_short">—</b> Short, <b data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=n_mati">—</b> nyaris tidak ditonton. Yang sudah selesai naik semuanya berhenti di antara <b data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=min_selesai">—</b> dan <b data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=max_selesai">—</b> views, apa pun genre dan gayanya.</p>
-  <p class="kk-sub" style="margin-top:8px">Angka dibaca dari YouTube <span data-draw="waktu" data-source="video" data-field="dibaca" data-row="0">—</span>. Video game lama yang sudah diprivat tidak ikut dihitung.</p>
+  <p class="kk-lead">Dari <b data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=n_short">—</b> Short yang tayang, <b data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=n_jalan">—</b> jalan dan <b data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=n_mati">—</b> nyaris tidak ditonton. Yang sudah lewat 48 jam dan jalan berhenti di antara <b data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=min_selesai">—</b> dan <b data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=max_selesai">—</b> views.</p>
+  <p class="kk-sub" style="margin-top:8px"><span class="kk-cap">Angka</span> <span data-draw="bacaan" data-source="video">—</span></p>
 </section>
 
 <section class="kk-kpis" id="angka-utama">
   <div class="kk-card" id="kpi-views" data-embeddable><span class="kk-num" data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=total_views">—</span><span class="kk-lab">views dari semua video yang tayang</span></div>
   <div class="kk-card" id="kpi-jalan" data-embeddable><span class="kk-num" data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=n_jalan">—</span><span class="kk-lab">Short yang jalan, dari <b data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=n_short">—</b> yang tayang</span></div>
-  <div class="kk-card" id="kpi-median" data-embeddable><span class="kk-num" data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=median_selesai">—</span><span class="kk-lab">views di tengah-tengah (median) untuk Short yang sudah selesai naik</span></div>
+  <div class="kk-card" id="kpi-median" data-embeddable><span class="kk-num" data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=median_selesai">—</span><span class="kk-lab">views di tengah-tengah (median) untuk Short yang jalan dan sudah lewat 48 jam</span></div>
   <div class="kk-card" id="kpi-like" data-embeddable><span class="kk-num" data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=like_semua">—</span><span class="kk-lab">like per 1.000 views, dari total <b data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=total_likes">—</b> like</span></div>
 </section>
 
+<section class="kk-card" id="analisa" data-embeddable>
+  <h2>Analisa</h2>
+  <p class="kk-sub kk-gap"><span class="kk-cap">Analisa</span> Ditulis Claude Jum 25 Des 2026 dari angka jam 02.41 WIB, tidak berubah sendiri. <span data-draw="basi" data-source="video"></span></p>
+  <ul>
+    <li><b>Enam Short terakhir semuanya jalan.</b> Dari 11 Short tanggal 17 sampai 22 Desember jam 12.00, enam tidak sampai 150 views. Sejak ojol tanggal 22 jam 18.00 tidak ada lagi. Penyebabnya belum diketahui.</li>
+    <li><b>Ojol dan kurir tertahan di sekitar 540 views,</b> di bawah setengah nilai tengah Short lain (1.251). Dua-duanya soal penghasilan pengantar. Baru dua video, jadi belum pasti topiknya.</li>
+    <li><b>Tukang parkir paling cepat malam itu:</b> 744 views dalam 9 jam. Pisang keju butuh hampir 15 jam untuk 755. Parkir tayang jam 18.00, saat penonton paling ramai, tapi koin sawit yang tayang jam 12.00 juga pernah sampai 1.116 dalam 8 jam.</li>
+    <li><b>Pak Kantong versi 2.5D lebih disukai daripada versi 3D:</b> 15,1 like per 1.000 views, versi 3D 5,2. Versi 2.5D baru satu video.</li>
+  </ul>
+</section>
+
+<section class="kk-act" id="langkah">
+  <div class="kk-card" id="perbanyak"><h3>Perbanyak</h3><ul>
+    <li>Hitungan usaha dan gaji dengan tokoh anime. Di genre uang dan bisnis, anime dapat 16 like per 1.000 views, grafis 2D 9,7.</li>
+    <li>Pak Kantong 2.5D untuk benda sehari-hari dan bikin sendiri. Gerobak gorengan sampai 1.258 views.</li>
+  </ul></div>
+  <div class="kk-card" id="tahan"><h3>Tahan dulu</h3><ul>
+    <li>Pak Kantong 3D sesudah maggot (25 Des) dan kipas (27 Des). Views-nya normal, like-nya paling rendah.</li>
+    <li>Video panjang baru. Cuplikan warung Madura dapat 799 views, video panjangnya cuma 2.</li>
+  </ul></div>
+  <div class="kk-card" id="uji"><h3>Uji</h3><ul>
+    <li>Topik terkuat di jam 18.00, lalu bandingkan dengan yang jam 12.00 setelah seminggu.</li>
+    <li>Buat ulang topik yang tidak jalan. Gorengan tanggal 22 berhenti di 7 views, versi barunya besoknya 1.258.</li>
+  </ul></div>
+</section>
+
+<section class="kk-card" id="jam-penonton" data-embeddable>
+  <h2>Kapan penontonmu ada di YouTube</h2>
+  <p class="kk-sub kk-gap"><span class="kk-cap">Tangkapan Studio</span> Dari YouTube Studio 25 Des 2026, 28 hari terakhir, WIB. Paling ramai jam 18.00 sampai 21.00, dan Minggu sudah ramai sejak 15.00. Kata YouTube, jam tayang tidak diketahui berpengaruh langsung pada hasil jangka panjang.</p>
+  <div class="kk-jam" data-draw="jam"></div>
+  <div class="kk-legend"><span>Sepi</span><span class="kk-tangga" data-draw="tangga"></span><span>Ramai</span></div>
+</section>
+
 <section class="kk-card" id="per-hari" data-embeddable>
-  <h2>Tanggal 17 sampai 22 Desember, tiap hari cuma satu Short yang jalan</h2>
-  <p class="kk-sub">Dari <b data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=hari_pasangan">—</b> hari itu, semuanya tayang dua Short, dan di <b data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=hari_satu">—</b> hari salah satunya tidak sampai 150 views. Awalnya selalu yang jam 18.00, lalu pindah ke yang jam 12.00, jadi jamnya sendiri bukan penjelasan. Polanya putus tanggal 23. Penyebabnya belum diketahui.</p>
-  <div class="kk-legend"><span><i class="kk-key" data-key-main></i>Selesai naik</span><span><i class="kk-key" style="opacity:.45" data-key-main></i>Masih naik</span><span><i class="kk-key" style="background:var(--cds-chart-status-critical)"></i>Tidak jalan (di bawah 150 views setelah 24 jam)</span></div>
+  <h2>Views tiap Short, per hari</h2>
+  <p class="kk-sub">14 hari terakhir. Yang lebih lama ada di daftar semua video.</p>
+  <div class="kk-legend"><span><i class="kk-key" data-key-main></i>Sudah lewat 48 jam</span><span><i class="kk-key" style="opacity:.45" data-key-main></i>Belum 48 jam</span><span><i class="kk-key" style="background:var(--cds-chart-status-critical)"></i>Tidak jalan (di bawah 150 views setelah 24 jam)</span></div>
   <div class="kk-days" data-draw="hari" data-source="video"></div>
 </section>
 
 <section class="kk-two">
   <div class="kk-card" id="kurva" data-embeddable>
-    <h2>Short berhenti naik dalam dua hari</h2>
-    <p class="kk-sub kk-gap">Setelah 48 jam, tambahan terbesar cuma <b data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=tambah48">—</b> persen. Sumbu bawah: jam sejak tayang. Titik adalah saat angkanya dibaca. Yang diberi nama masih baru, sisanya Short yang lebih lama.</p>
-    <div class="kk-chart" data-draw="kurva" data-source="pembacaan"></div>
+    <h2>Kecepatan naik sejak tayang</h2>
+    <p class="kk-sub kk-gap">Setelah 48 jam, tambahan terbesar cuma <b data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=tambah48">—</b> persen. Sumbu bawah: jam sejak tayang. Titik adalah saat angkanya dibaca. Yang diberi nama empat Short terbaru.</p>
+    <div class="kk-chart" data-draw="kurva" data-source="pembacaan video"></div>
   </div>
   <div class="kk-card" id="like-gaya" data-embeddable>
-    <h2>Gaya anime dapat like paling banyak</h2>
-    <p class="kk-sub kk-gap">Like per 1.000 views, satu titik satu Short yang jalan, garis tegak adalah gabungannya. Gaya 2.5D baru satu video, jadi belum bisa disimpulkan.</p>
+    <h2>Like per 1.000 views, per gaya</h2>
+    <p class="kk-sub kk-gap">Satu titik satu Short yang jalan, garis tegak adalah gabungannya. Gaya yang baru satu atau dua video belum bisa disimpulkan.</p>
     <div class="kk-strip" data-draw="strip" data-source="video kelompok"></div>
   </div>
 </section>
 
 <section class="kk-card" id="perbandingan" data-embeddable>
   <h2>Perbandingan per kelompok</h2>
-  <p class="kk-sub">Median hanya dari Short yang sudah lewat 40 jam, supaya umurnya adil. Like dihitung dari semua Short yang jalan. Kelompoknya kecil, jadi anggap ini petunjuk, bukan bukti. Views juga cenderung turun dari minggu pertama ke berikutnya, dan video awal semuanya grafis 2D, jadi selisih median antar gaya belum tentu karena gayanya.</p>
+  <p class="kk-sub">Median hanya dari Short yang sudah lewat 48 jam, supaya umurnya adil. Like dihitung dari semua Short yang jalan. Kelompoknya kecil, jadi anggap ini petunjuk, bukan bukti. Video awal semuanya grafis 2D, jadi selisih median antar gaya belum tentu karena gayanya.</p>
   <div class="kk-scroll"><table class="kk-table" data-source="kelompok" data-row-key="kunci">
     <thead><tr><th data-field="kelompok">Kelompok</th><th class="kk-r" data-field="jalan">Yang jalan</th><th class="kk-r" data-field="median">Median views</th><th class="kk-r" data-field="like">Like per 1.000</th></tr></thead>
     <tbody data-draw="kelompok"></tbody>
   </table></div>
 </section>
 
-<section id="langkah">
-  <h2 class="kk-gap">Untuk video berikutnya</h2>
-  <div class="kk-act">
-    <div class="kk-card" id="perbanyak"><h3>Perbanyak</h3><ul>
-      <li>Hitungan usaha dan gaji dengan tokoh anime. Di genre uang dan bisnis saja, anime dapat <b data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=ub_anime">—</b> like per 1.000 views, grafis 2D <b data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=ub_2d">—</b>.</li>
-      <li>Lukis 2.5D untuk cerita usaha. Video pertamanya sampai <b data-draw="v" data-source="video" data-field="views" data-where="id=whwBxFZjqTE">—</b> views di hari yang sama.</li>
-    </ul></div>
-    <div class="kk-card" id="tahan"><h3>Tahan dulu</h3><ul>
-      <li>3D Pak Kantong di luar maggot dan kipas yang sudah terjadwal. Views-nya normal, tapi like-nya paling rendah, <b data-draw="r" data-source="ringkas" data-field="nilai" data-where="kunci=like_3d">—</b> per 1.000. Dua video itu jadi penentunya.</li>
-      <li>Video panjang baru. Cuplikan warung Madura dapat <b data-draw="v" data-source="video" data-field="views" data-where="id=P_0SWKApRl0">—</b> views, video panjangnya cuma <b data-draw="v" data-source="video" data-field="views" data-where="id=BYykpB1TmMQ">—</b>. Pastikan dulu cuplikannya benar-benar menautkan ke sana.</li>
-    </ul></div>
-    <div class="kk-card" id="uji"><h3>Uji</h3><ul>
-      <li>Buat ulang topik yang tidak jalan, jangan dibuang. Gorengan tanggal 22 mati di <b data-draw="v" data-source="video" data-field="views" data-where="id=v2nuJ9r2l8k">—</b> views, tapi versi barunya besoknya jalan.</li>
-      <li>Satu Short sehari selama beberapa hari, lalu bandingkan. Ini menguji langsung pola satu dari dua tadi.</li>
-    </ul></div>
-  </div>
+<section class="kk-card" id="semua-video" data-embeddable>
+  <div class="kk-bar2"><h2>Semua video</h2><label for="urut">Urutkan <select id="urut" class="dash-select kk-urut"><option value="tayang">Terbaru</option><option value="views">Views terbanyak</option><option value="like_per_1000">Like per 1.000 tertinggi</option></select></label></div>
+  <div class="kk-scroll"><table class="kk-table kk-all" data-source="video" data-row-key="id">
+    <thead><tr><th data-field="nama">Video</th><th data-field="tayang">Tayang</th><th class="kk-r" data-field="umur">Umur</th><th class="kk-r" data-field="views">Views</th><th class="kk-r" data-field="likes">Like</th><th class="kk-r" data-field="like_per_1000">Like per 1.000</th><th class="kk-r" data-field="komentar">Komentar</th><th class="kk-r" data-field="detik">Detik</th><th data-field="genre">Genre</th><th data-field="gaya">Gaya</th></tr></thead>
+    <tbody data-draw="semua"></tbody>
+  </table></div>
 </section>
 
 <section class="kk-card" id="belum-terukur">
   <h2>Yang belum bisa diukur</h2>
-  <p class="kk-sub" style="max-width:78ch">Akses YouTube yang dipakai sekarang hanya memberi views, like, komentar, dan durasi. Berapa lama orang menonton, berapa yang menggeser, dan dari mana penontonnya datang tidak terbaca, jadi tidak ditebak di sini. Untuk Short, YouTube menghitung satu view tiap kali video mulai diputar. Jadi Short dengan views di bawah sepuluh kemungkinan besar memang hampir tidak pernah muncul di feed, bukan muncul lalu digeser. Alasannya hanya mungkin kelihatan di YouTube Studio, bagian Analytics tiap video.</p>
-</section>
-
-<section class="kk-card" id="semua-video" data-embeddable>
-  <div class="kk-bar2"><h2>Semua video</h2><label for="urut">Urutkan <select id="urut" class="dash-select kk-urut"><option value="tayang">Terbaru</option><option value="views">Views terbanyak</option><option value="like_per_1000">Like per 1.000 tertinggi</option></select></label></div>
-  <div class="kk-scroll"><table class="kk-table kk-all" data-source="video" data-row-key="id">
-    <thead><tr><th data-field="nama">Video</th><th data-field="tayang">Tayang</th><th class="kk-r" data-field="views">Views</th><th class="kk-r" data-field="likes">Like</th><th class="kk-r" data-field="like_per_1000">Like per 1.000</th><th class="kk-r" data-field="komentar">Komentar</th><th class="kk-r" data-field="detik">Detik</th><th data-field="genre">Genre</th><th data-field="gaya">Gaya</th></tr></thead>
-    <tbody data-draw="semua"></tbody>
-  </table></div>
+  <p class="kk-sub" style="max-width:78ch">Lama orang menonton, berapa yang menggeser, dan dari mana penontonnya datang tidak terbaca otomatis, jadi tidak ditebak di sini. Itu hanya ada di YouTube Studio, bagian Analytics tiap video. Untuk Short, YouTube menghitung satu view tiap kali video mulai diputar. Jadi Short dengan views di bawah sepuluh kemungkinan besar memang hampir tidak pernah muncul di feed, bukan muncul lalu digeser.</p>
 </section>
 </div>
 </div>
 
 <script>
-dash.calc('ringkas', {inputs: ['video', 'pembacaan'], title: 'Angka ringkas', description: 'Total, median, dan pola harian dari daftar video.', fn: (video, pembacaan) => {
+dash.calc('ringkas', {inputs: ['video', 'pembacaan'], title: 'Angka ringkas', description: 'Total dan median dari daftar video.', fn: (video, pembacaan) => {
   const s = video.filter((v) => v.jenis === 'Short'), sum = (a, f) => a.reduce((t, v) => t + v[f], 0);
   const med = (a) => { a = a.map((v) => v.views).sort((x, y) => x - y); const m = a.length >> 1; return a.length ? (a.length % 2 ? a[m] : (a[m - 1] + a[m]) / 2) : null; };
   const rate = (a) => { const t = sum(a, 'views'); return t ? Math.round(10000 * sum(a, 'likes') / t) / 10 : null; };
   const mati = s.filter((v) => v.keadaan === 'Tidak jalan'), jalan = s.filter((v) => v.keadaan !== 'Tidak jalan'), selesai = s.filter((v) => v.keadaan === 'Selesai');
-  const hari = {}; s.forEach((v) => { const d = v.tayang.slice(0, 10); if (d >= '2026-12-17' && d <= '2026-12-22') (hari[d] ??= []).push(v); });
-  const pasang = Object.values(hari).filter((a) => a.length === 2);
   const tambah = selesai.map((v) => { const p = pembacaan.filter((x) => x.id === v.id && x.jam >= 48).sort((a, b) => a.jam - b.jam); return p.length > 1 ? 100 * (p[p.length - 1].views - p[0].views) / p[0].views : 0; });
-  const ub = jalan.filter((v) => v.genre === 'Uang dan bisnis');
   const o = {total_views: sum(video, 'views'), total_likes: sum(video, 'likes'), n_short: s.length, n_mati: mati.length, n_jalan: jalan.length,
     min_selesai: Math.min(...selesai.map((v) => v.views)), max_selesai: Math.max(...selesai.map((v) => v.views)), median_selesai: med(selesai),
-    like_semua: rate(video), like_3d: rate(jalan.filter((v) => v.gaya === '3D Pak Kantong')), ub_anime: rate(ub.filter((v) => v.gaya === 'Anime 90-an')), ub_2d: rate(ub.filter((v) => v.gaya === 'Grafis 2D')),
-    hari_pasangan: pasang.length, hari_satu: pasang.filter((a) => a.filter((v) => v.keadaan === 'Tidak jalan').length === 1).length, tambah48: Math.round(10 * Math.max(0, ...tambah)) / 10};
+    like_semua: rate(video),
+    tambah48: Math.round(10 * Math.max(0, ...tambah)) / 10};
   return Object.entries(o).map(([kunci, nilai]) => ({kunci, nilai}));
 }});
 dash.calc('kelompok', {inputs: ['video'], title: 'Perbandingan per kelompok', description: 'Short dikelompokkan menurut genre, gaya, judul, jam tayang, dan durasi.', fn: (video) => {
   const s = video.filter((v) => v.jenis === 'Short');
-  const jam = (v) => { const h = +v.tayang.slice(11, 13); return h < 13 ? 'Jam 12.00' : h < 18 ? 'Jam 13.00 sampai 17.59' : 'Jam 18.00 sampai 19.00'; };
-  const dur = (v) => v.detik <= 40 ? 'Sampai 40 detik' : v.detik <= 50 ? '41 sampai 50 detik' : 'Lebih dari 50 detik';
+  const jam = (v) => { const h = +v.tayang.slice(11, 13); return h < 13 ? 'Jam 12.00' : h < 18 ? 'Jam 13.00 sampai 17.59' : 'Jam 18.00 ke atas'; };
+  const dur = (v) => v.detik == null ? 'Belum tercatat' : v.detik <= 40 ? 'Sampai 40 detik' : v.detik <= 50 ? '41 sampai 50 detik' : 'Lebih dari 50 detik';
   const dims = [['Genre', (v) => v.genre], ['Gaya visual', (v) => v.gaya], ['Pola judul', (v) => v.pola], ['Jam tayang', jam], ['Durasi', dur]], out = [];
   for (const [dimensi, f] of dims) {
     const names = [...new Set(s.map(f))], rows = names.map((k) => {
@@ -257,7 +276,7 @@ dash.calc('kelompok', {inputs: ['video'], title: 'Perbandingan per kelompok', de
       return {kunci: dimensi + ': ' + k, dimensi, kelompok: k, n: a.length, n_jalan: j.length, jalan: j.length + ' dari ' + a.length, median: m.length ? Math.round(m.length % 2 ? m[h] : (m[h - 1] + m[h]) / 2) : null, like: t ? Math.round(10000 * j.reduce((n, v) => n + v.likes, 0) / t) / 10 : null};
     });
     if (dimensi === 'Jam tayang') rows.sort((a, b) => a.kelompok < b.kelompok ? -1 : 1);
-    else if (dimensi === 'Durasi') rows.sort((a, b) => names.length && ['S', '4', 'L'].indexOf(a.kelompok[0]) - ['S', '4', 'L'].indexOf(b.kelompok[0]));
+    else if (dimensi === 'Durasi') rows.sort((a, b) => ['S', '4', 'L', 'B'].indexOf(a.kelompok[0]) - ['S', '4', 'L', 'B'].indexOf(b.kelompok[0]));
     else rows.sort((a, b) => b.n - a.n);
     out.push(...rows);
   }
@@ -273,6 +292,7 @@ const nf = new Intl.NumberFormat('id-ID', {maximumFractionDigits: 1});
 const BLN = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'], HARI = ['Min', 'Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab'];
 const tgl = (s) => { const [y, m, d] = s.slice(0, 10).split('-').map(Number); return HARI[new Date(Date.UTC(y, m - 1, d)).getUTCDay()] + ' ' + d + ' ' + BLN[m - 1]; };
 const jamT = (s) => s.slice(11, 16).replace(':', '.');
+const epoch = (s) => Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10), +s.slice(11, 13) - 7, +s.slice(14, 16));
 const mk = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
 const main = dash.colors[0];
 document.querySelectorAll('.kk [data-key-main]').forEach((e) => { e.style.background = main; });
@@ -280,26 +300,38 @@ const warna = (v) => v.keadaan === 'Tidak jalan' ? 'var(--cds-chart-status-criti
 const gagal = (el, d) => { if (d.status === 'ok') return false; el.replaceChildren(...(d.status === 'error' ? [mk('p', 'kk-sub', 'Data tidak bisa dimuat.')] : [])); return true; };
 
 dash.draw('r', (el) => { const k = (el.dataset.where || '').split('=')[1], d = dash.data('ringkas'), r = d.status === 'ok' && d.data.find((x) => x.kunci === k); el.textContent = r && r.nilai != null ? nf.format(r.nilai) : '—'; });
-dash.draw('v', (el) => { const k = (el.dataset.where || '').split('=')[1], d = dash.data('video'), r = d.status === 'ok' && d.data.find((x) => x.id === k); el.textContent = r ? nf.format(r.views) : '—'; });
-dash.draw('waktu', (el) => { const d = dash.data('video'); const t = d.status === 'ok' && d.data.length ? d.data[0].dibaca : null; el.textContent = t ? tgl(t) + ' ' + t.slice(0, 4) + ' jam ' + jamT(t) + ' WIB' : '—'; });
+dash.draw('bacaan', (el) => {
+  const d = dash.data('video'); if (d.status !== 'ok' || !d.data.length) { el.textContent = '—'; return; }
+  const w = (s) => tgl(s) + ' jam ' + jamT(s) + ' WIB', a = d.data.map((v) => v.dibaca).sort(), baru = a.at(-1), lama = d.data.filter((v) => v.dibaca < baru).length, k = d.data.map((v) => v.komentar_dibaca).filter(Boolean).sort().at(-1);
+  el.replaceChildren('Dibaca otomatis tiap hari, terakhir ' + w(baru) + '.' + (lama ? ' ' + lama + ' video lama memakai bacaan ' + w(a[lama - 1]) + ', karena angkanya sudah hampir berhenti.' : '') + (k && k < baru ? ' Komentar dibaca ' + w(k) + '.' : ''));
+  if (Date.now() - epoch(baru) > 36 * 36e5) el.append(mk('span', 'kk-lewat', ' Sudah lebih dari sehari belum diperbarui.'));
+});
+const ANALISA = '2026-12-25 02:41';
+dash.draw('basi', (el) => { const d = dash.data('video'), n = d.status === 'ok' ? d.data.filter((v) => v.tayang > ANALISA).length : 0; el.textContent = n ? 'Sejak itu ' + n + ' video baru tayang dan belum masuk analisa ini.' : ''; });
+const RAMAI = '000001211223433333444210|000001211123333333444310|000001211123333334444310|000001211123333333444310|000001211223333334344210|000001222233343333444211|000001123333333444444310'.split('|');
+const sel = (n) => { const c = mk('span', 'kk-sel'); if (n > 0) { const i = mk('i'); i.style.background = main; i.style.opacity = [0, .18, .4, .65, 1][n]; c.append(i); } return c; };
+dash.draw('jam', (el) => {
+  el.setAttribute('role', 'img'); el.setAttribute('aria-label', 'Penonton paling ramai jam 18.00 sampai 21.00 tiap hari, sepi dari jam 22.00 sampai 05.00.');
+  el.replaceChildren(...['Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab', 'Min'].flatMap((h, i) => [mk('span', '', h), ...[...RAMAI[i]].map((n, j) => { const c = sel(+n); c.title = h + ' ' + String(j).padStart(2, '0') + '.00'; return c; })]), mk('span', ''), ...['00', '06', '12', '18'].map((x) => mk('span', 'kk-jamt', x)));
+});
+dash.draw('tangga', (el) => { el.replaceChildren(...[0, 1, 2, 3, 4].map(sel)); });
 
 dash.draw('hari', (el) => {
   const d = dash.data('video'); if (gagal(el, d)) return;
   const s = d.data.filter((v) => v.jenis === 'Short').sort((a, b) => a.tayang < b.tayang ? 1 : -1), max = d3.max(s, (v) => v.views);
-  el.replaceChildren(...d3.groups(s, (v) => v.tayang.slice(0, 10)).map(([day, a]) => {
+  el.replaceChildren(...d3.groups(s, (v) => v.tayang.slice(0, 10)).slice(0, 14).map(([day, a]) => {
     const w = mk('div', 'kk-day'), box = mk('div'); w.append(mk('div', 'kk-date', tgl(day)), box);
     a.slice().reverse().forEach((v) => {
       const r = mk('div', 'kk-row'), t = mk('div', 'kk-track'), b = mk('div', 'kk-bar');
       b.style.cssText = 'width:calc((100% - 118px) * ' + v.views / max + ')'; b.style.background = warna(v); if (v.keadaan === 'Masih bergerak') b.style.opacity = .45;
       const n = mk('span', 'kk-val', nf.format(v.views)); n.dataset.source = 'video'; n.dataset.field = 'views'; n.dataset.where = 'id=' + v.id;
-      t.append(b, n); if (v.keadaan !== 'Selesai') t.append(mk('span', 'kk-tag', v.keadaan === 'Tidak jalan' ? 'tidak jalan' : 'masih naik'));
+      t.append(b, n); if (v.keadaan !== 'Selesai') t.append(mk('span', 'kk-tag', v.keadaan === 'Tidak jalan' ? 'tidak jalan' : 'belum 48 jam'));
       r.append(mk('span', 'kk-time', jamT(v.tayang)), mk('span', '', v.nama), t); box.append(r);
     });
     return w;
   }));
 });
 
-const epoch = (s) => Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10), +s.slice(11, 13) - 7, +s.slice(14, 16));
 const hariWib = (n = 0) => new Date(Date.now() + 7 * 36e5 + n * 864e5).toISOString().slice(0, 10);
 dash.draw('r2', (el) => {
   const d = dash.data('jadwal'), r = d.status === 'ok' && d.data[0];
@@ -369,13 +401,15 @@ function tip(el) {
 }
 
 dash.draw('kurva', (el) => {
-  const d = dash.data('pembacaan'); if (gagal(el, d)) return; el.replaceChildren();
+  const d = dash.data('pembacaan'), vd = dash.data('video'); if (gagal(el, d) || gagal(el, vd)) return; el.replaceChildren();
   const W = el.clientWidth, H = 330, m = {t: 14, r: 92, b: 30, l: 46}, batas = 31;
   const g = d3.groups(d.data.filter((p) => p.jam <= batas), (p) => p.nama).map(([nama, p]) => ({nama, p: [{jam: 0, views: 0, nol: true}, ...p.filter((q) => q.jam > .5)]})).filter((s) => s.p.length > 1 && s.p[1].jam < 23 && s.p.at(-1).views > 150);
-  const fokus = {'Koin kelapa sawit': 'Koin sawit', 'Rahasia gerobak gorengan': 'Gerobak 2.5D', 'Kurir paket': 'Kurir', 'Penghasilan ojol': 'Ojol'};
-  const x = d3.scaleLinear([0, batas], [m.l, W - m.r]), y = d3.scaleLinear([0, 1400], [H - m.b, m.t]);
-  const svg = d3.select(el).append('svg').attr('height', H).attr('viewBox', [0, 0, W, H]).attr('role', 'img').attr('aria-label', 'Garis views per jam sejak tayang. Kebanyakan Short naik cepat di 10 jam pertama lalu mendatar. Ojol naik jauh lebih pelan.');
-  for (const v of [0, 500, 1000]) { svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(v)).attr('y2', y(v)).style('stroke', 'var(--cds-chart-grid)'); svg.append('text').attr('x', m.l - 8).attr('y', y(v) + 4).attr('text-anchor', 'end').text(nf.format(v)); }
+  const urutan = vd.data.slice().sort((a, b) => d3.descending(a.tayang, b.tayang)).map((v) => v.nama).filter((n) => g.some((s) => s.nama === n)).slice(0, 4);
+  const pendek = (n) => { const k = n.replace(/^(Rahasia|Penghasilan|Gaji|Untung|Modal|Omzet|Jualan|Tukang) /, '').split(' ').slice(0, 2).join(' '); const p = k.length > 12 ? k.split(' ')[0].slice(0, 12) : k; return p[0].toUpperCase() + p.slice(1); };
+  const fokus = Object.fromEntries(urutan.map((n) => [n, pendek(n)])), atas = Math.max(1400, d3.max(g, (s) => d3.max(s.p, (p) => p.views)) * 1.05);
+  const x = d3.scaleLinear([0, batas], [m.l, W - m.r]), y = d3.scaleLinear([0, atas], [H - m.b, m.t]);
+  const svg = d3.select(el).append('svg').attr('height', H).attr('viewBox', [0, 0, W, H]).attr('role', 'img').attr('aria-label', 'Garis views per jam sejak tayang. Kebanyakan Short naik cepat di 10 jam pertama lalu mendatar.');
+  for (const v of y.ticks(4)) { svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(v)).attr('y2', y(v)).style('stroke', 'var(--cds-chart-grid)'); svg.append('text').attr('x', m.l - 8).attr('y', y(v) + 4).attr('text-anchor', 'end').text(nf.format(v)); }
   for (const v of W < 420 ? [0, 12, 24] : [0, 6, 12, 18, 24, 30]) svg.append('text').attr('x', x(v)).attr('y', H - 8).attr('text-anchor', 'middle').text(v === 0 ? '0' : v + ' jam');
   const line = d3.line((p) => x(p.jam), (p) => y(p.views)), T = tip(el);
   g.sort((a, b) => (a.nama in fokus) - (b.nama in fokus)).forEach((s) => {
@@ -384,17 +418,19 @@ dash.draw('kurva', (el) => {
     svg.append('g').selectAll('circle').data(s.p.filter((p) => !p.nol)).join('circle').attr('cx', (p) => x(p.jam)).attr('cy', (p) => y(p.views)).attr('r', 4).style('fill', c).style('stroke', 'var(--color-panel)').attr('stroke-width', 2);
   });
   const lab = g.filter((s) => s.nama in fokus).map((s) => ({t: fokus[s.nama], p: s.p.at(-1)}));
-  lab.forEach((l) => svg.append('text').attr('x', x(l.p.jam) + 9).attr('y', y(l.p.views) + (l.t === 'Koin sawit' ? -8 : 4)).style('fill', 'var(--color-fg)').attr('paint-order', 'stroke').style('stroke', 'var(--color-panel)').style('stroke-width', 4).text(l.t));
+  lab.forEach((l) => { l.x = x(l.p.jam) + 9; l.y = y(l.p.views) + 4; });
+  lab.sort((a, b) => a.y - b.y).forEach((l, i) => { for (const o of lab.slice(0, i)) if (Math.abs(o.x - l.x) < 90 && l.y - o.y < 16) l.y = o.y + 16; });
+  lab.forEach((l) => svg.append('text').attr('x', l.x).attr('y', l.y).style('fill', 'var(--color-fg)').attr('paint-order', 'stroke').style('stroke', 'var(--color-panel)').style('stroke-width', 4).text(l.t));
   svg.append('g').selectAll('circle').data(g.flatMap((s) => s.p.filter((p) => !p.nol).map((p) => ({...p, nama: s.nama})))).join('circle').attr('cx', (p) => x(p.jam)).attr('cy', (p) => y(p.views)).attr('r', 13).attr('fill', 'transparent').on('pointerenter pointerdown', (e, p) => T.show(x(p.jam), y(p.views), [p.nama, nf.format(p.views) + ' views setelah ' + nf.format(p.jam) + ' jam'])).on('pointerleave', () => T.hide());
 });
 
 dash.draw('strip', (el) => {
   const d = dash.data('video'), k = dash.data('kelompok'); if (gagal(el, d) || gagal(el, k)) return; el.replaceChildren();
   const gaya = k.data.filter((r) => r.dimensi === 'Gaya visual' && r.like != null).sort((a, b) => b.like - a.like);
-  const a = d.data.filter((v) => v.jenis === 'Short' && v.keadaan !== 'Tidak jalan'), W = el.clientWidth, RH = 72, H = gaya.length * RH + 30, m = {l: 10, r: 18};
-  const x = d3.scaleLinear([0, 25], [m.l, W - m.r]);
+  const a = d.data.filter((v) => v.jenis === 'Short' && v.keadaan !== 'Tidak jalan' && v.like_per_1000 != null), W = el.clientWidth, RH = 72, H = gaya.length * RH + 30, m = {l: 10, r: 18};
+  const puncak = Math.max(25, Math.ceil((d3.max(a, (v) => v.like_per_1000) || 0) / 5) * 5), x = d3.scaleLinear([0, puncak], [m.l, W - m.r]);
   const svg = d3.select(el).append('svg').attr('height', H).attr('viewBox', [0, 0, W, H]).attr('role', 'img').attr('aria-label', 'Like per 1.000 views per gaya visual: ' + gaya.map((g) => g.kelompok + ' ' + nf.format(g.like)).join(', '));
-  for (const v of [0, 5, 10, 15, 20, 25]) { svg.append('line').attr('x1', x(v)).attr('x2', x(v)).attr('y1', 0).attr('y2', H - 24).style('stroke', 'var(--cds-chart-grid)'); svg.append('text').attr('x', x(v)).attr('y', H - 6).attr('text-anchor', v === 25 ? 'end' : v === 0 ? 'start' : 'middle').text(v); }
+  for (const v of d3.range(0, puncak + 1, puncak > 30 ? 10 : 5)) { svg.append('line').attr('x1', x(v)).attr('x2', x(v)).attr('y1', 0).attr('y2', H - 24).style('stroke', 'var(--cds-chart-grid)'); svg.append('text').attr('x', x(v)).attr('y', H - 6).attr('text-anchor', v === puncak ? 'end' : v === 0 ? 'start' : 'middle').text(v); }
   const T = tip(el);
   gaya.forEach((g, i) => {
     const y = i * RH + 48;
@@ -420,7 +456,7 @@ dash.draw('semua', (el) => {
   el.replaceChildren(...d.data.slice().sort((a, b) => d3.descending(a[urut] ?? -1, b[urut] ?? -1)).map((v) => {
     const t = mk('tr'); t.dataset.key = v.id; const c = mk('td');
     if (/^[\w-]{11}$/.test(v.id)) { const l = mk('a', '', v.nama); l.href = 'https://www.youtube.com/watch?v=' + v.id; l.target = '_blank'; l.rel = 'noopener'; c.append(l); } else c.textContent = v.nama;
-    t.append(c, mk('td', '', tgl(v.tayang) + ' ' + jamT(v.tayang)), ...['views', 'likes', 'like_per_1000', 'komentar', 'detik'].map((f) => mk('td', 'kk-r', v[f] == null ? '–' : nf.format(v[f]))), mk('td', '', v.genre), mk('td', '', v.gaya));
+    t.append(c, mk('td', '', tgl(v.tayang) + ' ' + jamT(v.tayang)), mk('td', 'kk-r', v.umur < 48 ? nf.format(Math.round(v.umur)) + ' jam' : nf.format(Math.floor(v.umur / 24)) + ' hari'), ...['views', 'likes', 'like_per_1000', 'komentar', 'detik'].map((f) => mk('td', 'kk-r', v[f] == null ? '–' : nf.format(v[f]))), mk('td', '', v.genre), mk('td', '', v.gaya));
     return t;
   }));
 });

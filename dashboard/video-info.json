@@ -1,0 +1,289 @@
+{
+ "keterangan": "Isian per id video YouTube. Yang tidak diisi dicari sendiri oleh rapor.py: nama dan genre dari papan jadwal, judul dan jam tayang dari feed.",
+ "video": {
+  "jIAJ6ZtVKPI": {
+   "nama": "Air galon isi ulang",
+   "genre": "Uang dan bisnis",
+   "gaya": "Grafis 2D",
+   "pola": "Ternyata segini",
+   "judul": "Untung Jualan Air Galon Isi Ulang Ternyata Segini",
+   "tayang": "2026-12-13 15:10",
+   "detik": 39
+  },
+  "Hulh7Kts5Pg": {
+   "nama": "Nol di rupiah",
+   "genre": "Sejarah uang",
+   "gaya": "Grafis 2D",
+   "pola": "Pertanyaan",
+   "judul": "Kenapa Rupiah Punya Banyak Angka Nol?",
+   "tayang": "2026-12-13 18:08",
+   "detik": 48
+  },
+  "MWTKahgVY3A": {
+   "nama": "Rp1.000 jadi Rp1",
+   "genre": "Sejarah uang",
+   "gaya": "Grafis 2D",
+   "pola": "Pertanyaan",
+   "judul": "Kalau Rp1.000 Jadi Rp1, Gaji Kamu Turun?",
+   "tayang": "2026-12-14 13:48",
+   "detik": 32
+  },
+  "S_a-xkfAHv4": {
+   "nama": "Gaji penjaga warung Madura",
+   "genre": "Uang dan bisnis",
+   "gaya": "Grafis 2D",
+   "pola": "Ternyata segini",
+   "judul": "Gaji Penjaga Warung Madura Ternyata Segini",
+   "tayang": "2026-12-14 19:00",
+   "detik": 40
+  },
+  "GpGW_gr3rCU": {
+   "nama": "Modal bakso",
+   "genre": "Uang dan bisnis",
+   "gaya": "Anime 90-an",
+   "pola": "Angka usaha",
+   "judul": "Modal Bakso Rp200 Ribu, Omzet Rp27 Juta Sebulan",
+   "tayang": "2026-12-15 17:12",
+   "detik": 51
+  },
+  "Kn-imFliBpk": {
+   "nama": "Sayur di paralon",
+   "genre": "Bikin sendiri",
+   "gaya": "Grafis 2D",
+   "pola": "Cara bikin",
+   "judul": "Cara Tanam Sayur di Paralon, 1 Pipa 10 Tanaman",
+   "tayang": "2026-12-15 18:00",
+   "detik": 34
+  },
+  "xg1PSroPF1U": {
+   "nama": "Es teh jumbo",
+   "genre": "Uang dan bisnis",
+   "gaya": "Anime 90-an",
+   "pola": "Angka usaha",
+   "judul": "Untung Es Teh Jumbo: 20 Gelas Pertama Belum Untung",
+   "tayang": "2026-12-16 15:00",
+   "detik": 59
+  },
+  "2Y1usbYp_nk": {
+   "nama": "Sanering vs redenominasi",
+   "genre": "Sejarah uang",
+   "gaya": "Grafis 2D",
+   "pola": "Lainnya",
+   "judul": "Beda Sanering dan Redenominasi dalam 40 Detik",
+   "tayang": "2026-12-16 18:00",
+   "detik": 38
+  },
+  "auyZ_ljxFos": {
+   "nama": "Sayur cepat panen",
+   "genre": "Bikin sendiri",
+   "gaya": "Grafis 2D",
+   "pola": "Ternyata segini",
+   "judul": "Sayur Paling Cepat Panen di Rumah, Ternyata Ini",
+   "tayang": "2026-12-17 12:00",
+   "detik": 23
+  },
+  "H-w0oYzXZGc": {
+   "nama": "Gaji naik tetap bokek",
+   "genre": "Uang dan bisnis",
+   "gaya": "Grafis 2D",
+   "pola": "Pertanyaan",
+   "judul": "Kenapa Gaji Naik Tapi Tetap Bokek?",
+   "tayang": "2026-12-17 18:00",
+   "detik": 36
+  },
+  "erUC75ntWK4": {
+   "nama": "Kompos keranjang",
+   "genre": "Bikin sendiri",
+   "gaya": "3D Pak Kantong",
+   "pola": "Cara bikin",
+   "judul": "Cara Bikin Kompos Keranjang dari Sisa Dapur",
+   "tayang": "2026-12-18 12:00",
+   "detik": 50
+  },
+  "8Z-ZbVAq3sE": {
+   "nama": "Uang merah vs putih",
+   "genre": "Sejarah uang",
+   "gaya": "Anime 90-an",
+   "pola": "Lainnya",
+   "judul": "Uang Merah vs Uang Putih: Perang Uang 1946",
+   "tayang": "2026-12-18 18:00",
+   "detik": 68
+  },
+  "7mWGpHJtbkw": {
+   "nama": "Untung warmindo",
+   "genre": "Uang dan bisnis",
+   "gaya": "Anime 90-an",
+   "pola": "Ternyata segini",
+   "judul": "Untung Warmindo Sebulan Ternyata Segini",
+   "tayang": "2026-12-19 12:00",
+   "detik": 47
+  },
+  "VcrnHNzOeBk": {
+   "nama": "Modal laundry",
+   "genre": "Uang dan bisnis",
+   "gaya": "Anime 90-an",
+   "pola": "Pertanyaan",
+   "judul": "Modal Laundry Kiloan di Bawah Rp4 Juta, Isinya Apa?",
+   "tayang": "2026-12-19 18:00",
+   "detik": 59
+  },
+  "BYykpB1TmMQ": {
+   "nama": "Warung Madura (panjang)",
+   "genre": "Uang dan bisnis",
+   "gaya": "Belum dicek",
+   "pola": "Pertanyaan",
+   "judul": "Siapa Bilang Warung Madura Sepi? Ini Hitungan Omzet Aslinya!",
+   "tayang": "2026-12-19 19:00",
+   "detik": 524
+  },
+  "kMOXLO-8dSk": {
+   "nama": "Kolam terpal lele",
+   "genre": "Bikin sendiri",
+   "gaya": "3D Pak Kantong",
+   "pola": "Cara bikin",
+   "judul": "Cara Bikin Kolam Terpal Lele, Jangan Lewatkan Ini",
+   "tayang": "2026-12-20 12:00",
+   "detik": 51
+  },
+  "UubCVOS9x-I": {
+   "nama": "Krismon 1998",
+   "genre": "Sejarah uang",
+   "gaya": "Grafis 2D",
+   "pola": "Lainnya",
+   "judul": "Krismon 1998 dalam 60 Detik",
+   "tayang": "2026-12-20 18:00",
+   "detik": 43
+  },
+  "759X1wGI17o": {
+   "nama": "Kopi susu setahun",
+   "genre": "Uang dan bisnis",
+   "gaya": "Anime 90-an",
+   "pola": "Angka usaha",
+   "judul": "Kopi Susu Rp25 Ribu Tiap Hari = Rp6,6 Juta Setahun",
+   "tayang": "2026-12-21 12:00",
+   "detik": 56
+  },
+  "P_0SWKApRl0": {
+   "nama": "Omzet warung Madura (cuplikan)",
+   "genre": "Uang dan bisnis",
+   "gaya": "Anime 90-an",
+   "pola": "Pertanyaan",
+   "judul": "Omzet Warung Madura 150 Juta Sebulan, Untungnya Berapa?",
+   "tayang": "2026-12-21 18:00",
+   "detik": 44
+  },
+  "v2nuJ9r2l8k": {
+   "nama": "Omzet gorengan",
+   "genre": "Uang dan bisnis",
+   "gaya": "Anime 90-an",
+   "pola": "Angka usaha",
+   "judul": "Omzet Gorengan Sehari Bisa Rp2 Juta dari 1 Gerobak",
+   "tayang": "2026-12-22 12:00",
+   "detik": 50
+  },
+  "_AlnPN2DvtA": {
+   "nama": "Penghasilan ojol",
+   "genre": "Uang dan bisnis",
+   "gaya": "Anime 90-an",
+   "pola": "Ternyata segini",
+   "judul": "Penghasilan Ojol Sehari Ternyata Segini, 73% di Bawah Rp100 Ribu",
+   "tayang": "2026-12-22 18:00",
+   "detik": 54
+  },
+  "TDhFXr3w_8k": {
+   "nama": "Koin kelapa sawit",
+   "genre": "Sejarah uang",
+   "gaya": "Anime 90-an",
+   "pola": "Pertanyaan",
+   "judul": "Koin Rp1.000 Kelapa Sawit Sudah Tidak Berlaku, Masih Bisa Ditukar?",
+   "tayang": "2026-12-23 12:00",
+   "detik": 43
+  },
+  "whwBxFZjqTE": {
+   "nama": "Rahasia gerobak gorengan",
+   "genre": "Rahasia di balik benda sehari-hari",
+   "gaya": "Pak Kantong 2.5D",
+   "pola": "Lainnya",
+   "judul": "Rahasia Gerobak Gorengan Biar Laris Sampai Malam",
+   "tayang": "2026-12-23 15:00",
+   "detik": 70
+  },
+  "skCXQgsA3k0": {
+   "nama": "Kurir paket",
+   "genre": "Uang dan bisnis",
+   "gaya": "Anime 90-an",
+   "pola": "Pertanyaan",
+   "judul": "Kurir Paket Dibayar Segini per Paket, Cuma Rp2.000?",
+   "tayang": "2026-12-23 18:00",
+   "detik": 52
+  },
+  "sNFJKZVRZ0M": {
+   "detik": 46,
+   "gaya": "Anime 90-an",
+   "judul": "Pisang Keju Rp10 Ribu Laku 700 Porsi Sehari, Dulu Kuli Bata"
+  },
+  "o9oErzJ_T6w": {
+   "detik": 46,
+   "gaya": "Anime 90-an",
+   "judul": "Penghasilan Tukang Parkir Minimarket Sehari, Rp2.000 x 100 Motor"
+  },
+  "AUj5_l7JZRk": {
+   "detik": 62,
+   "gaya": "3D Pak Kantong"
+  },
+  "i9in4Qh3o4Q": {
+   "detik": 61,
+   "gaya": "3D Pak Kantong"
+  },
+  "bAmySctZ2Yc": {
+   "detik": 53,
+   "gaya": "Anime 90-an"
+  },
+  "0iQHYiMW7xs": {
+   "detik": 57,
+   "gaya": "Anime 90-an"
+  },
+  "6YK0Qt36qBE": {
+   "detik": 62,
+   "gaya": "Anime 90-an"
+  },
+  "uhpmSr_yhus": {
+   "detik": 61,
+   "gaya": "Anime 2.5D"
+  },
+  "IQcMz6nIbeU": {
+   "detik": 58,
+   "gaya": "Anime 2.5D"
+  },
+  "Zjed67f2qtY": {
+   "detik": 57
+  },
+  "y6vQn1w7MjM": {
+   "detik": 61
+  },
+  "0M7xYnRxqVE": {
+   "detik": 66
+  },
+  "fjCXdnfq5Qs": {
+   "detik": 61
+  },
+  "StMr0M40lpU": {
+   "detik": 61
+  },
+  "dbc9-CgxLQw": {
+   "detik": 61
+  },
+  "JOOn26is0jA": {
+   "detik": 58
+  },
+  "BeGLEfROkJ8": {
+   "detik": 64
+  },
+  "sO3-0ojLjEM": {
+   "detik": 66
+  },
+  "mQiI-R3dYho": {
+   "detik": 66
+  }
+ }
+}
