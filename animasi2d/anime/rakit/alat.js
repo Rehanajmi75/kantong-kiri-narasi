@@ -29,3 +29,5 @@ function kembang(c,x,y,r,f,t,a,sd=1){const u=t-a;if(u<-.7||u>1.9)return;seed(sd*
 const FA=['#ffc14d','#ff6f61','#6fd0c8','#c79bff','#8fe07a'];
 const pesta=(c,t,sd=0,n=6)=>{for(let i=0;i<n;i++)kembang(c,[250,830,560,180,900,480][i]+sd*20,[430,560,360,700,380,620][i],[230,200,260,170,190,210][i],FA[(i+sd)%5],t,.1+i*.62,i+sd)};
 function hujanL(c,t,k=1){if(k<=0)return;seed(77);c.lineCap='round';for(let i=0;i<150*k;i++){const x=R(-160,1300),v=R(1500,2300),l=R(40,96),y=((R()*2400+t*v)%2300)-260;c.strokeStyle=`rgba(206,226,250,${R(.3,.7)})`;c.lineWidth=R(3,6);c.beginPath();c.moveTo(x-y*.08,y);c.lineTo(x-(y+l)*.08,y+l);c.stroke()}}
+// sepatu untuk tokoh dewasa yang punya G.sepatu (kaki bawaan bersandal)
+const kaki0_=kaki;kaki=function(c,G,h,f,arah,o){kaki0_(c,G,h,f,arah,o);if(!G.sepatu||G.pendek)return;const L=(o.duduk?[128,150]:[152,146]).map(v=>v*(o.sk||1)),[,a]=sendi2(h,f,L[0],L[1],arah),d=o.hadap||0,z=d<0?-1:1,D=Math.abs(d)*30;rr(c,a[0]-13,a[1]-34,26,30,6,'#2a262e','#120f14',2);cel(c,halus([[-17,-12],[-19,18],[D*.5,21],[D+18,20],[D+17,6],[15,-13]].map(q=>[a[0]+z*q[0],a[1]+q[1]]),1,.8),G.sepatu,'#1c181e','#120f14',2.6,5)};

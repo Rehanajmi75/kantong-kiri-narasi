@@ -103,7 +103,7 @@ function rangka(p,sk=1){const H=p.hip||[0,-310*sk],ln=p.lean||0,by=p.by===undefi
   const T=(x,y)=>{y*=sk;const X=x*sk*(p.lebar||1)*1.04*(1-.2*Math.abs(by)),c=Math.cos(r),s=Math.sin(r);return[H[0]+X*c-y*s,H[1]+X*s+y*c]};
   return{H,T,by,r,bL:T(-45+by*8,-157),bR:T(45+by*8,-157),leher:T(by*7,-176)}}
 function lengan(c,G,b,h,arah,pose,cermin,o){const lb=G.lebar||1;const[e,w]=o.sendi||sendi2(b,h,98*(o.sk||1),90*(o.sk||1),arah),an=(o.putar||0)+Math.atan2(w[1]-e[1],w[0]-e[0]);
-  celT(c,tabung([[mix(b[0],e[0],.3),mix(b[1],e[1],.3)],e,w],[15.5*lb,14*lb,10.3*lb]),G.kulit,G.kulitB,G.garisK,2.1,8);
+  celT(c,tabung([[mix(b[0],e[0],.3),mix(b[1],e[1],.3)],e,w],G.panjang?[18*lb,17*lb,14.5*lb]:[15.5*lb,14*lb,10.3*lb]),G.panjang?G.baju:G.kulit,G.panjang?G.bajuB:G.kulitB,G.panjang?G.garisB:G.garisK,2.1,8);
   if(o.pegangBawah)o.pegangBawah(c,w,an);
   tangan2(c,G,[w[0]+Math.cos(an)*3,w[1]+Math.sin(an)*3],an,pose,cermin,(o.st||1)*(G.lebar?1.08:1));
   if(o.pegangAtas)o.pegangAtas(c,w,an);
