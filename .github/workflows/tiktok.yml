@@ -63,6 +63,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           BUFFER_API_KEY: ${{ inputs.aksi != 'coba' && secrets.BUFFER_API_KEY || '' }}
+          # Hanya dipakai kalau berkas post memakai "Sumber: r2", juga waktu coba.
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
         run: |
           set -o pipefail
           python -u tiktok/tiktok-buffer.py "$AKSI" "$NAMA" --jadwal "$JADWAL" --kode "$KODE" 2>&1 | tee hasil.txt

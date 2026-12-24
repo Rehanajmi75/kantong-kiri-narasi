@@ -17,6 +17,8 @@
                                     atau langsung alamat berkas .mp4-nya
     Sumber: drive <id berkas>       video di Google Drive yang aksesnya "siapa saja yang punya link"
     Sumber: buffer <sha256>         video yang belum boleh terlihat di repo; salinannya sudah diunggah ke Buffer
+    Sumber: r2 <sha256>             video titipan di R2 (privat), dari folder menunggu-tayang. Lihat r2/README.md
+    YouTube: <folder>               opsional, untuk Sumber: r2: folder unggahan YouTube-nya, supaya TikTok tidak mendahului
     Jadwal: YYYY-MM-DD HH:MM        opsional, WIB, dipakai kalau --jadwal kosong
     Sampul: 0.1                     opsional, detik untuk gambar sampul, atau
     Sampul: gambar                  tiktok/sampul/<nama>.jpg ditempel di 0,1 detik pertama video dan dipakai sebagai sampul
@@ -45,6 +47,8 @@ from datetime import datetime, timedelta, timezone
 AKAR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(AKAR, "youtube"))
 import yt_umum as yt  # noqa: E402
+sys.path.insert(0, os.path.join(AKAR, "r2"))
+import r2  # noqa: E402
 
 REPO = "Rehanajmi75/kantong-kiri-narasi"
 AKUN = "kantongceritaid"
@@ -215,14 +219,19 @@ def baca_post(nama):
     sampul = re.search(r"^Sampul:\s*([\d.]+)\s*$", kepala, re.M)
     drive = re.search(r"^Sumber:\s*drive\s+([\w-]{20,})\s*$", kepala, re.M)
     buffer = re.search(r"^Sumber:\s*buffer\s+([0-9a-f]{64})\s*$", kepala, re.M)
+    titipan = re.search(r"^Sumber:\s*r2\s+([0-9a-f]{64})\s*$", kepala, re.M)
+    folder_yt = re.search(r"^YouTube:\s*([\w./-]+?)/?\s*$", kepala, re.M)
     gambar = os.path.join(AKAR, "tiktok", "sampul", nama + ".jpg") if re.search(
         r"^Sampul:\s*gambar\s*$", kepala, re.M) else None
     if gambar and not os.path.exists(gambar):
         raise yt.Gagal(f"tiktok/sampul/{nama}.jpg tidak ada")
     if buffer and gambar:
         raise yt.Gagal("untuk Sumber: buffer, sampulnya harus sudah ditempel di videonya (pakai Sampul: 0.05)")
-    if not drive and not buffer and (not sumber or ".." in sumber.group(2)):
-        raise yt.Gagal('baris "Sumber: <commit 40 huruf> <folder>" atau "Sumber: drive <id>", "Sumber: buffer <sha256>" tidak ada atau salah')
+    if not drive and not buffer and not titipan and (not sumber or ".." in sumber.group(2)):
+        raise yt.Gagal('baris "Sumber: <commit 40 huruf> <folder>" atau "Sumber: drive <id>", "Sumber: buffer <sha256>", '
+                       '"Sumber: r2 <sha256>" tidak ada atau salah')
+    if folder_yt and not titipan:
+        raise yt.Gagal('baris "YouTube:" hanya untuk "Sumber: r2"')
     if not ada or not caption:
         raise yt.Gagal("caption kosong")
     if len(caption) > 2200:
@@ -233,8 +242,10 @@ def baca_post(nama):
     kena = sorted({h for h in re.findall(r"#(\w+)", caption) if h.lower() in larang})
     if kena:
         raise yt.Gagal("tagar terlarang: " + ", ".join(kena))
-    return {"nama": nama, "commit": "drive" if drive else "buffer" if buffer else sumber.group(1),
-            "folder": (drive or buffer).group(1) if drive or buffer else sumber.group(2), "caption": caption,
+    luar = drive or buffer or titipan
+    return {"nama": nama, "commit": "drive" if drive else "buffer" if buffer else "r2" if titipan else sumber.group(1),
+            "folder": luar.group(1) if luar else sumber.group(2), "caption": caption,
+            "youtube": folder_yt.group(1) if folder_yt else None,
             "jadwal": jadwal.group(1) if jadwal else None,
             "sampul": 0.05 if gambar else float(sampul.group(1)) if sampul else None, "gambar": gambar}
 
@@ -269,6 +280,8 @@ def ambil_drive(post, berkas):
 def ambil_video(post, tujuan):
     if post["commit"] == "drive":
         return ambil_drive(post, os.path.join(tujuan, post["nama"] + ".mp4"))
+    if post["commit"] == "r2":
+        return r2.ambil(post["folder"], os.path.join(tujuan, post["nama"] + ".mp4")), post["folder"]
     pohon = json.loads(github(f"git/trees/{post['commit']}?recursive=1", "application/vnd.github+json"))["tree"]
     pola = re.escape(post["folder"]) + (r"" if post["folder"].endswith(".mp4") else r"/[^/]+\.mp4") + r"(\.part-\d+)?"
     bagian = sorted((x["path"], x["sha"]) for x in pohon if x["type"] == "blob"
@@ -286,13 +299,15 @@ def ambil_video(post, tujuan):
     return berkas, sidik.hexdigest()
 
 
-def tayang_youtube(folder):
-    """Jam tayang YouTube untuk folder ini (UTC ISO), atau None kalau tidak tercatat."""
-    jam = None
+def tayang_youtube(post):
+    """Jam tayang YouTube untuk video ini (UTC ISO), atau None kalau tidak tercatat."""
+    folder, jam = post["youtube"] or post["folder"], None
     with open(yt.BERKAS_JSONL, encoding="utf-8") as f:
         for b in map(json.loads, filter(str.strip, f)):
             if b.get("folder") == folder and b.get("publishAt"):
                 jam = b["publishAt"]
+    if post["youtube"] and not jam:
+        raise yt.Gagal(f"{folder} belum ada di catatan unggahan YouTube")
     return jam
 
 
@@ -311,7 +326,7 @@ def siapkan(nama, jadwal, tujuan):
     post = baca_post(nama)
     jadwal = jadwal or post["jadwal"]
     post["dueAt"] = jam_utc(jadwal) if jadwal else None
-    yt_jam = tayang_youtube(post["folder"])
+    yt_jam = tayang_youtube(post)
     if yt_jam and post["dueAt"] and post["dueAt"] < yt_jam:
         raise yt.Gagal(f"video ini baru tayang di YouTube {yt.ke_lokal(yt_jam)} WIB, TikTok tidak boleh lebih dulu")
     if post["commit"] == "buffer":
@@ -577,7 +592,7 @@ def geser(nama, jadwal, kode):
         post, b = baca_post(n), catatan.get(n)
         if not b:
             raise yt.Gagal(f"{n} belum pernah dijadwalkan")
-        yt_jam = tayang_youtube(post["folder"])
+        yt_jam = tayang_youtube(post)
         if yt_jam and baru < yt_jam:
             raise yt.Gagal(f"{n} baru tayang di YouTube {yt.ke_lokal(yt_jam)} WIB, TikTok tidak boleh lebih dulu")
         semua.append((post, b))
