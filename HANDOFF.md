@@ -58,7 +58,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Kam 24 Des 2026 20.50 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Kam 24 Des 2026 21.03 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -86,12 +86,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Kam 24 Des 21.00 | [s12-esteh](tiktok/post/s12-esteh.md) |
 | Jum 25 Des 12.00 | [s26-maggot](tiktok/post/s26-maggot.md) |
 | Jum 25 Des 18.00 | [s27-gunting](tiktok/post/s27-gunting.md) |
 | Jum 25 Des 21.00 | [s18-warmindo](tiktok/post/s18-warmindo.md) |
 | Sab 26 Des 12.00 | [s28-cucisepatu](tiktok/post/s28-cucisepatu.md) |
 | Sab 26 Des 18.00 | [s29-guru](tiktok/post/s29-guru.md) |
+| Sab 26 Des 21.00 | [s10-sayur-cepat](tiktok/post/s10-sayur-cepat.md) |
 | Min 27 Des 12.00 | [s25-kipas](tiktok/post/s25-kipas.md) |
 | Min 27 Des 18.00 | [s32-kopikeliling](tiktok/post/s32-kopikeliling.md) |
 | Sen 28 Des 12.00 | [s33-pentol](tiktok/post/s33-pentol.md) |
@@ -101,7 +101,6 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Sab 26 Des 21.00 | [s10-sayur-cepat](tiktok/post/s10-sayur-cepat.md) |
 | Min 27 Des 21.00 | [s08-sanering](tiktok/post/s08-sanering.md) |
 | Sen 28 Des 21.00 | [s14-uang](tiktok/post/s14-uang.md) |
 | Sel 29 Des 12.00 | [s35-biopori](tiktok/post/s35-biopori.md) |
@@ -204,10 +203,11 @@ Sudah tayang di Instagram: 25 Reels. Link-nya di [catatan](instagram/status-inst
 
 </details>
 
-<details><summary>TikTok, 8 video (menurut Buffer)</summary>
+<details><summary>TikTok, 9 video (menurut Buffer)</summary>
 
 | Tayang (WIB) | Post | Link |
 |---|---|---|
+| Kam 24 Des 21.00 | s12-esteh | https://tiktok.com/@kantongceritaid/video/7722870409103772929 |
 | Kam 24 Des 18.00 | s24-parkir | https://tiktok.com/@kantongceritaid/video/7722824044197793042 |
 | Kam 24 Des 15.00 | s11-bakso | https://tiktok.com/@kantongceritaid/video/7722777439616634113 |
 | Kam 24 Des 15.00 | s09-paralon | https://tiktok.com/@kantongceritaid/video/7722777410982120756 |
