@@ -1,5 +1,5 @@
 Sumber: 7f4334ddd6314928870d4f33409734d728dbec4f unggah/s18-warmindo
-Jadwal: 2026-12-29 21:00
+Jadwal: 2026-12-25 21:00
 Sampul: gambar
 Caption:
 Untung warmindo sebulan ternyata segini.
