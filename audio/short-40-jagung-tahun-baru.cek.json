@@ -1,0 +1,671 @@
+{
+ "audio": "audio/short-40-jagung-tahun-baru.mp3",
+ "naskah": "naskah/short-40-jagung-tahun-baru.txt",
+ "model": "large-v3",
+ "terdengar": "Satu ton jagung, habis dalam sehari. Ini kejadian menjelang malam tahun baru di Tasikmalaya. Namanya Dede. Sehari-hari dia jualan sayur di pasar. Tanggal 30 Desember, dua tahun lalu, dia jualan jagung dadakan. Harganya 10.000 sekilo. Satu ton itu seribu kilo, jadi uang masuknya 10 juta dalam sehari. Besoknya harga naik jadi 12 ribu, dan targetnya 2 ton. Tapi ingat, 10 juta itu omset, bukan untung. Di Cirebon ada Uye, penjual kelapa muda yang tiap tahun baru ganti jualan jagung. Dia memperkirakan kalau dagangannya habis, untungnya sekitar 3 juta. Kata kuncinya, kalau habis. Dan musuhnya satu, hujan. Begitu hujan turun, pembelinya berkurang. Jadi rezekinya semalam, risikonya juga semalam. Malam ini kamu tim A, bakar jagung. Atau tim B, tidur duluan? Jawab di komen. Follow Kantong Kiri, sampai ketemu tahun depan.",
+ "masalah": [
+  {
+   "naskah": "omzet",
+   "terdengar": "omset",
+   "detik": 30.24
+  }
+ ],
+ "lolos": false,
+ "kata": [
+  {
+   "kata": "Satu",
+   "mulai": 0.0,
+   "selesai": 0.36
+  },
+  {
+   "kata": "ton",
+   "mulai": 0.36,
+   "selesai": 0.5
+  },
+  {
+   "kata": "jagung,",
+   "mulai": 0.5,
+   "selesai": 1.12
+  },
+  {
+   "kata": "habis",
+   "mulai": 1.16,
+   "selesai": 2.04
+  },
+  {
+   "kata": "dalam",
+   "mulai": 2.04,
+   "selesai": 2.22
+  },
+  {
+   "kata": "sehari.",
+   "mulai": 2.22,
+   "selesai": 2.68
+  },
+  {
+   "kata": "Ini",
+   "mulai": 3.1,
+   "selesai": 3.48
+  },
+  {
+   "kata": "kejadian",
+   "mulai": 3.48,
+   "selesai": 4.0
+  },
+  {
+   "kata": "menjelang",
+   "mulai": 4.0,
+   "selesai": 4.44
+  },
+  {
+   "kata": "malam",
+   "mulai": 4.44,
+   "selesai": 4.74
+  },
+  {
+   "kata": "tahun",
+   "mulai": 4.74,
+   "selesai": 4.88
+  },
+  {
+   "kata": "baru",
+   "mulai": 4.88,
+   "selesai": 5.3
+  },
+  {
+   "kata": "di",
+   "mulai": 5.3,
+   "selesai": 5.46
+  },
+  {
+   "kata": "Tasikmalaya.",
+   "mulai": 5.46,
+   "selesai": 6.1
+  },
+  {
+   "kata": "Namanya",
+   "mulai": 6.44,
+   "selesai": 7.2
+  },
+  {
+   "kata": "Dede.",
+   "mulai": 7.2,
+   "selesai": 7.72
+  },
+  {
+   "kata": "Sehari",
+   "mulai": 7.84,
+   "selesai": 8.56
+  },
+  {
+   "kata": "-hari",
+   "mulai": 8.56,
+   "selesai": 8.94
+  },
+  {
+   "kata": "dia",
+   "mulai": 8.94,
+   "selesai": 9.18
+  },
+  {
+   "kata": "jualan",
+   "mulai": 9.18,
+   "selesai": 9.6
+  },
+  {
+   "kata": "sayur",
+   "mulai": 9.6,
+   "selesai": 9.98
+  },
+  {
+   "kata": "di",
+   "mulai": 9.98,
+   "selesai": 10.06
+  },
+  {
+   "kata": "pasar.",
+   "mulai": 10.06,
+   "selesai": 10.3
+  },
+  {
+   "kata": "Tanggal",
+   "mulai": 10.98,
+   "selesai": 11.36
+  },
+  {
+   "kata": "30",
+   "mulai": 11.36,
+   "selesai": 11.54
+  },
+  {
+   "kata": "Desember,",
+   "mulai": 11.54,
+   "selesai": 12.34
+  },
+  {
+   "kata": "dua",
+   "mulai": 12.46,
+   "selesai": 12.66
+  },
+  {
+   "kata": "tahun",
+   "mulai": 12.66,
+   "selesai": 12.94
+  },
+  {
+   "kata": "lalu,",
+   "mulai": 12.94,
+   "selesai": 13.38
+  },
+  {
+   "kata": "dia",
+   "mulai": 13.42,
+   "selesai": 13.94
+  },
+  {
+   "kata": "jualan",
+   "mulai": 13.94,
+   "selesai": 14.46
+  },
+  {
+   "kata": "jagung",
+   "mulai": 14.46,
+   "selesai": 14.8
+  },
+  {
+   "kata": "dadakan.",
+   "mulai": 14.8,
+   "selesai": 15.2
+  },
+  {
+   "kata": "Harganya",
+   "mulai": 15.64,
+   "selesai": 16.4
+  },
+  {
+   "kata": "10",
+   "mulai": 16.4,
+   "selesai": 16.76
+  },
+  {
+   "kata": ".000",
+   "mulai": 16.76,
+   "selesai": 17.2
+  },
+  {
+   "kata": "sekilo.",
+   "mulai": 17.2,
+   "selesai": 17.56
+  },
+  {
+   "kata": "Satu",
+   "mulai": 17.7,
+   "selesai": 18.42
+  },
+  {
+   "kata": "ton",
+   "mulai": 18.42,
+   "selesai": 18.54
+  },
+  {
+   "kata": "itu",
+   "mulai": 18.54,
+   "selesai": 18.76
+  },
+  {
+   "kata": "seribu",
+   "mulai": 18.76,
+   "selesai": 19.32
+  },
+  {
+   "kata": "kilo,",
+   "mulai": 19.32,
+   "selesai": 19.56
+  },
+  {
+   "kata": "jadi",
+   "mulai": 19.74,
+   "selesai": 20.36
+  },
+  {
+   "kata": "uang",
+   "mulai": 20.36,
+   "selesai": 20.82
+  },
+  {
+   "kata": "masuknya",
+   "mulai": 20.82,
+   "selesai": 21.34
+  },
+  {
+   "kata": "10",
+   "mulai": 21.34,
+   "selesai": 21.66
+  },
+  {
+   "kata": "juta",
+   "mulai": 21.66,
+   "selesai": 22.24
+  },
+  {
+   "kata": "dalam",
+   "mulai": 22.24,
+   "selesai": 22.48
+  },
+  {
+   "kata": "sehari.",
+   "mulai": 22.48,
+   "selesai": 22.92
+  },
+  {
+   "kata": "Besoknya",
+   "mulai": 23.3,
+   "selesai": 24.06
+  },
+  {
+   "kata": "harga",
+   "mulai": 24.06,
+   "selesai": 24.5
+  },
+  {
+   "kata": "naik",
+   "mulai": 24.5,
+   "selesai": 24.9
+  },
+  {
+   "kata": "jadi",
+   "mulai": 24.9,
+   "selesai": 25.1
+  },
+  {
+   "kata": "12",
+   "mulai": 25.1,
+   "selesai": 25.38
+  },
+  {
+   "kata": "ribu,",
+   "mulai": 25.38,
+   "selesai": 26.0
+  },
+  {
+   "kata": "dan",
+   "mulai": 26.0,
+   "selesai": 26.5
+  },
+  {
+   "kata": "targetnya",
+   "mulai": 26.5,
+   "selesai": 27.1
+  },
+  {
+   "kata": "2",
+   "mulai": 27.1,
+   "selesai": 27.48
+  },
+  {
+   "kata": "ton.",
+   "mulai": 27.48,
+   "selesai": 27.82
+  },
+  {
+   "kata": "Tapi",
+   "mulai": 27.82,
+   "selesai": 28.56
+  },
+  {
+   "kata": "ingat,",
+   "mulai": 28.56,
+   "selesai": 29.0
+  },
+  {
+   "kata": "10",
+   "mulai": 29.04,
+   "selesai": 29.48
+  },
+  {
+   "kata": "juta",
+   "mulai": 29.48,
+   "selesai": 29.94
+  },
+  {
+   "kata": "itu",
+   "mulai": 29.94,
+   "selesai": 30.24
+  },
+  {
+   "kata": "omset,",
+   "mulai": 30.24,
+   "selesai": 30.98
+  },
+  {
+   "kata": "bukan",
+   "mulai": 30.98,
+   "selesai": 31.44
+  },
+  {
+   "kata": "untung.",
+   "mulai": 31.44,
+   "selesai": 32.08
+  },
+  {
+   "kata": "Di",
+   "mulai": 32.34,
+   "selesai": 32.78
+  },
+  {
+   "kata": "Cirebon",
+   "mulai": 32.78,
+   "selesai": 33.24
+  },
+  {
+   "kata": "ada",
+   "mulai": 33.24,
+   "selesai": 33.52
+  },
+  {
+   "kata": "Uye,",
+   "mulai": 33.52,
+   "selesai": 33.86
+  },
+  {
+   "kata": "penjual",
+   "mulai": 34.06,
+   "selesai": 34.7
+  },
+  {
+   "kata": "kelapa",
+   "mulai": 34.7,
+   "selesai": 34.98
+  },
+  {
+   "kata": "muda",
+   "mulai": 34.98,
+   "selesai": 35.46
+  },
+  {
+   "kata": "yang",
+   "mulai": 35.46,
+   "selesai": 35.64
+  },
+  {
+   "kata": "tiap",
+   "mulai": 35.64,
+   "selesai": 36.06
+  },
+  {
+   "kata": "tahun",
+   "mulai": 36.06,
+   "selesai": 36.22
+  },
+  {
+   "kata": "baru",
+   "mulai": 36.22,
+   "selesai": 36.58
+  },
+  {
+   "kata": "ganti",
+   "mulai": 36.58,
+   "selesai": 37.14
+  },
+  {
+   "kata": "jualan",
+   "mulai": 37.14,
+   "selesai": 37.5
+  },
+  {
+   "kata": "jagung.",
+   "mulai": 37.5,
+   "selesai": 37.84
+  },
+  {
+   "kata": "Dia",
+   "mulai": 38.16,
+   "selesai": 38.6
+  },
+  {
+   "kata": "memperkirakan",
+   "mulai": 38.6,
+   "selesai": 39.32
+  },
+  {
+   "kata": "kalau",
+   "mulai": 39.32,
+   "selesai": 39.76
+  },
+  {
+   "kata": "dagangannya",
+   "mulai": 39.76,
+   "selesai": 40.34
+  },
+  {
+   "kata": "habis,",
+   "mulai": 40.34,
+   "selesai": 40.92
+  },
+  {
+   "kata": "untungnya",
+   "mulai": 40.92,
+   "selesai": 41.68
+  },
+  {
+   "kata": "sekitar",
+   "mulai": 41.68,
+   "selesai": 42.16
+  },
+  {
+   "kata": "3",
+   "mulai": 42.16,
+   "selesai": 42.42
+  },
+  {
+   "kata": "juta.",
+   "mulai": 42.42,
+   "selesai": 42.82
+  },
+  {
+   "kata": "Kata",
+   "mulai": 43.24,
+   "selesai": 43.68
+  },
+  {
+   "kata": "kuncinya,",
+   "mulai": 43.68,
+   "selesai": 44.22
+  },
+  {
+   "kata": "kalau",
+   "mulai": 44.22,
+   "selesai": 44.62
+  },
+  {
+   "kata": "habis.",
+   "mulai": 44.62,
+   "selesai": 45.48
+  },
+  {
+   "kata": "Dan",
+   "mulai": 45.6,
+   "selesai": 46.04
+  },
+  {
+   "kata": "musuhnya",
+   "mulai": 46.04,
+   "selesai": 46.58
+  },
+  {
+   "kata": "satu,",
+   "mulai": 46.58,
+   "selesai": 46.86
+  },
+  {
+   "kata": "hujan.",
+   "mulai": 47.22,
+   "selesai": 47.94
+  },
+  {
+   "kata": "Begitu",
+   "mulai": 48.46,
+   "selesai": 48.9
+  },
+  {
+   "kata": "hujan",
+   "mulai": 48.9,
+   "selesai": 49.16
+  },
+  {
+   "kata": "turun,",
+   "mulai": 49.16,
+   "selesai": 49.62
+  },
+  {
+   "kata": "pembelinya",
+   "mulai": 49.66,
+   "selesai": 50.18
+  },
+  {
+   "kata": "berkurang.",
+   "mulai": 50.18,
+   "selesai": 50.84
+  },
+  {
+   "kata": "Jadi",
+   "mulai": 50.88,
+   "selesai": 51.54
+  },
+  {
+   "kata": "rezekinya",
+   "mulai": 51.54,
+   "selesai": 52.26
+  },
+  {
+   "kata": "semalam,",
+   "mulai": 52.26,
+   "selesai": 52.8
+  },
+  {
+   "kata": "risikonya",
+   "mulai": 52.92,
+   "selesai": 53.78
+  },
+  {
+   "kata": "juga",
+   "mulai": 53.78,
+   "selesai": 54.2
+  },
+  {
+   "kata": "semalam.",
+   "mulai": 54.2,
+   "selesai": 54.76
+  },
+  {
+   "kata": "Malam",
+   "mulai": 54.98,
+   "selesai": 55.7
+  },
+  {
+   "kata": "ini",
+   "mulai": 55.7,
+   "selesai": 55.88
+  },
+  {
+   "kata": "kamu",
+   "mulai": 55.88,
+   "selesai": 56.2
+  },
+  {
+   "kata": "tim",
+   "mulai": 56.2,
+   "selesai": 56.48
+  },
+  {
+   "kata": "A,",
+   "mulai": 56.48,
+   "selesai": 56.8
+  },
+  {
+   "kata": "bakar",
+   "mulai": 56.92,
+   "selesai": 57.4
+  },
+  {
+   "kata": "jagung.",
+   "mulai": 57.4,
+   "selesai": 57.8
+  },
+  {
+   "kata": "Atau",
+   "mulai": 57.82,
+   "selesai": 58.56
+  },
+  {
+   "kata": "tim",
+   "mulai": 58.56,
+   "selesai": 58.74
+  },
+  {
+   "kata": "B,",
+   "mulai": 58.74,
+   "selesai": 59.0
+  },
+  {
+   "kata": "tidur",
+   "mulai": 59.08,
+   "selesai": 59.58
+  },
+  {
+   "kata": "duluan?",
+   "mulai": 59.58,
+   "selesai": 59.9
+  },
+  {
+   "kata": "Jawab",
+   "mulai": 60.02,
+   "selesai": 60.66
+  },
+  {
+   "kata": "di",
+   "mulai": 60.66,
+   "selesai": 60.72
+  },
+  {
+   "kata": "komen.",
+   "mulai": 60.72,
+   "selesai": 60.92
+  },
+  {
+   "kata": "Follow",
+   "mulai": 61.1,
+   "selesai": 61.72
+  },
+  {
+   "kata": "Kantong",
+   "mulai": 61.72,
+   "selesai": 62.08
+  },
+  {
+   "kata": "Kiri,",
+   "mulai": 62.08,
+   "selesai": 62.4
+  },
+  {
+   "kata": "sampai",
+   "mulai": 62.4,
+   "selesai": 62.8
+  },
+  {
+   "kata": "ketemu",
+   "mulai": 62.8,
+   "selesai": 63.22
+  },
+  {
+   "kata": "tahun",
+   "mulai": 63.22,
+   "selesai": 63.38
+  },
+  {
+   "kata": "depan.",
+   "mulai": 63.38,
+   "selesai": 63.8
+  }
+ ]
+}
