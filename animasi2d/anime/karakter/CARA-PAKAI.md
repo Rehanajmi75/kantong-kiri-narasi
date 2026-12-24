@@ -1,5 +1,5 @@
 # Karakter anime Kantong Kiri 
-STATUS: 12 karakter DISETUJUI Raihan 24 Des 14.25 ("Yg lain sudah oke"), boleh dipakai di video baru. **Upi menunggu dia suka gambarnya.**
+STATUS: ke-13 karakter DISETUJUI Raihan 24 Des (12 karakter jam 14.25, Upi jam 15.32 "Sudah oke, pakai"). Boleh dipakai di video baru.
 Berlaku hanya untuk video yang belum dibuat. Video jadi dan Pak Kantong tidak berubah.
 
 ## Memuat
