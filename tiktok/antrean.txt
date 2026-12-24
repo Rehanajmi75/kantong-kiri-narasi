@@ -21,3 +21,10 @@ s39-lele-ember    49906cf2  # 31 Des 12.00
 
 # Disetujui 24 Des 2026 16.15 ("Oke"). Videonya tidak ada di repo, lihat README bagian "Video yang belum boleh terlihat"
 h01-palasik       7b037582  # 31 Des 21.00, khusus horor
+
+# Disetujui 24 Des 2026 16.35 ("Oke")
+s41-wc-rumah       8d802b11  # 2 Jan 12.00
+s42-rumah-panggung cf118254  # 5 Jan 18.00
+s43-helm           ee10340f  # 8 Jan 12.00
+s44-mesin-atm      e24ebc1d  # 12 Jan 18.00
+s45-kulkas         290e75d5  # 15 Jan 12.00
