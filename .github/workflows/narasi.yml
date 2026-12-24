@@ -7,7 +7,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: narasi-35-40
+  group: narasi-36-39
   cancel-in-progress: false
 
 jobs:
@@ -29,11 +29,11 @@ jobs:
           git add audio/ 2>/dev/null || true
           if git diff --cached --quiet; then echo "Tidak ada MP3 baru"; exit 0; fi
           git commit -m "Narasi baru dari ElevenLabs"
-          git push origin HEAD:suara-35-40
+          git push origin HEAD:suara-36-39
       - name: Cek pengucapan
         env: {WHISPER_MODEL: large-v3}
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q faster-whisper
-          python scripts/cek_narasi.py $(ls audio/short-35*.mp3 audio/short-40*.mp3)
-          git add audio/*.cek.json && git commit -m "Hasil cek narasi" && git push origin HEAD:suara-35-40
+          python scripts/cek_narasi.py $(ls audio/short-3[6789]-*.mp3)
+          git add audio/short-3*.cek.json && git commit -m "Hasil cek narasi" && git push origin HEAD:suara-36-39
