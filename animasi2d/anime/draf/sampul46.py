@@ -6,8 +6,8 @@ K=os.environ.get('KERJA','/tmp/kerja');D=os.path.dirname(os.path.abspath(__file_
 if not os.path.exists(T):f=TTFont(K+'/node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2');f.flavor=None;f.save(T)
 SAM=dict(zip([str(n) for n in range(46,58)],re.findall(r'^sam="(.+?)"',open(D+'/paket46.py').read(),re.M)))
 # geser gambar ke atas (+) atau ke bawah (-), y tulisan atas, y tulisan bawah
-A={n:(0,250,1430) for n in SAM}
-A.update({'47':(60,250,1455),'48':(60,250,1460),'49':(0,250,1440),'50':(-90,250,1450),'55':(70,250,1480),'57':(75,250,1470)})
+A={n:(0,278,1430) for n in SAM}
+A.update({'47':(60,278,1455),'48':(60,278,1460),'49':(0,278,1440),'50':(-90,278,1450),'55':(70,278,1480),'57':(75,278,1470)})
 def geser(im,u):
     if not u:return im
     o=Image.new('RGB',im.size)
