@@ -2,7 +2,7 @@
 const fs=require('fs'),path=require('path');const X=path.join(__dirname,'..'),D=path.join(X,'..'),K=process.env.KERJA||'/tmp/kerja';const {GlobalFonts,loadImage,createCanvas}=require((process.env.NM||K+'/node_modules')+'/@napi-rs/canvas');GlobalFonts.registerFromPath(K+'/baloo.ttf','Baloo');
 const [,,v,O,m,st,fl]=process.argv,V=`${K}/v${v}`,J=JSON.parse(fs.readFileSync(V+'/video.json')),M=J.mulai,NA=M.length-1;fs.mkdirSync(O,{recursive:true});
 const j=require('../draf/jalan.js')([V,D,path.join(X,'draf'),__dirname],['lib.js','art.js','film.js','world25.js','gorengan25.js','pk.js','alatpk.js',`v${v}.js`].map(f=>f=='pk.js'?'pk.js':f));
-(async()=>{await j.ev('init25()');j.ev(`KATA=${JSON.stringify(J.kata)};MULAI=${JSON.stringify(M)};if(typeof siapV=='function')siapV()`);const tk=[];for(let i=0;i<J.teks.length;i++)tk.push(await loadImage(`${V}/teks/${i}.png`));
+(async()=>{await j.ev('init25()');j.ev(`KATA=${JSON.stringify(J.kata)};MULAI=${JSON.stringify(M)};if(typeof siapV=='function')siapV()`);if(process.env.SAMPUL){j.ev('kar=()=>{}');J.teks=[]}const tk=[];for(let i=0;i<J.teks.length;i++)tk.push(await loadImage(`${V}/teks/${i}.png`));
 const c=j.main.getContext('2d');j.ev('MAIN.width=W;MAIN.height=H');const F=fl?fl.split(',').map(Number).filter((q,i)=>i%+st==+m):[];if(!fl)for(let i=+m;i<Math.round(J.T*60);i+=+st)F.push(i);
 const G=(n,t)=>j.ev(`{NS=${n};const c=MAIN.getContext('2d');c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over';c.filter='none';c.imageSmoothingQuality='high';ADEGAN[${n}](c,${t-M[n]});cx=c}`);
 for(const f of F){const t=f/60;let n=0;for(let k=0;k<NA;k++)if(t>=M[k]-1e-9)n=k;G(n,t);

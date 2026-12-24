@@ -1,7 +1,7 @@
 """python susun_video.py <vid> <keluar> <mulai> <langkah> [frame,...]   |   cek: python susun_video.py <vid> daftar t1 t2 ... -> adegan:frame"""
 import os,sys,json
 os.environ['ASLI']='1';sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'../susun'))
-K_=os.environ.get('KERJA','/tmp/kerja');v=sys.argv[1];O=f'{K_}/v{v}';J=json.load(open(O+'/video.json'));M=J['mulai'];X=.075;NA=len(M)-1
+K_=os.environ.get('KERJA','/tmp/kerja');v=sys.argv[1];O=f'{K_}/v{v}';J=json.load(open(O+'/video.json'));M=J['mulai'];J['teks']=[] if os.environ.get('SAMPUL') else J['teks'];X=.075;NA=len(M)-1
 def perlu(t):
     n=max(k for k in range(NA) if t>=M[k]-1e-9);o=[(n,t)]
     for k in range(1,NA):
