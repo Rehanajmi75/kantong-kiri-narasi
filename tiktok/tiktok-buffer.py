@@ -488,6 +488,51 @@ def buat_post(org, channel, post):
         print("PERINGATAN: Buffer tidak menyimpannya sebagai tayang otomatis")
 
 
+def pilihan(tipe, dalam=2):
+    """Susun isian GraphQL untuk satu tipe: semua kolom sederhana, dan kolom objek sampai `dalam` tingkat."""
+    d = gql("query($n: String!) { __type(name: $n) { fields { name args { type { kind } } type { kind name ofType "
+            "{ kind name ofType { kind name ofType { kind name } } } } } } }", {"n": tipe})["__type"]
+    keluar = ["__typename"]
+    for f in (d or {}).get("fields") or []:
+        if any(a["type"]["kind"] == "NON_NULL" for a in f["args"]):
+            continue
+        t = f["type"]
+        while t.get("ofType"):
+            t = t["ofType"]
+        if t["kind"] in ("SCALAR", "ENUM"):
+            keluar.append(f["name"])
+        elif t["kind"] == "OBJECT" and dalam > 1:
+            keluar.append(f"{f['name']} {{ {pilihan(t['name'], dalam - 1)} }}")
+    return " ".join(keluar)
+
+
+def rincian(org, channel):
+    """Baca ulang isi post yang masih terjadwal: caption, label AI, video, dan sampulnya. Hanya membaca."""
+    tanya = ("query($o: OrganizationId!, $c: [ChannelId!]) { posts(first: 50, input: {organizationId: $o, filter: "
+             "{channelIds: $c}}) { edges { node { id status text dueAt schedulingType shareMode createdAt updatedAt "
+             "metadata { %s } assets { %s } } } } }")
+    v = {"o": org, "c": [channel]}
+    n = [e["node"] for e in gql(tanya % ("__typename", "__typename id"), v)["posts"]["edges"]]
+    jenis = lambda daftar: " ".join(f"... on {t} {{ {pilihan(t)} }}" for t in sorted(daftar)) or "__typename"
+    q = tanya % (jenis({p["metadata"]["__typename"] for p in n if p["metadata"]}),
+                 jenis({a["__typename"] for p in n for a in p["assets"]}))
+    n = [e["node"] for e in gql(q, v)["posts"]["edges"]]
+    nama = {i: b["nama"] for i, b in keadaan_terakhir().items()}
+    n = sorted((p for p in n if p["status"] == "scheduled"), key=lambda p: p["dueAt"])
+    print(f"\nRincian {len(n)} post terjadwal:")
+    for p in n:
+        b = nama.get(p["id"])
+        cocok = "tidak tercatat di repo"
+        if b:
+            post = baca_post(b)
+            cocok = "sama" if p["text"].strip() == post["caption"] else "BERBEDA"
+        print(f"== {b or '?'} {p['id']} {yt.ke_lokal(p['dueAt'])} WIB, {p['schedulingType']}, {p['shareMode']}, "
+              f"diubah {p['updatedAt']}, caption {cocok}")
+        # alamat berkas dipotong supaya tautan bertanda tangan tidak masuk log
+        aman = re.sub(r'https?://([^/"?]+)[^"]*', r"https://\1/...", json.dumps([p["metadata"], p["assets"]]))
+        print("   " + aman)
+
+
 def status():
     lama = keadaan_terakhir()
     if not lama:
@@ -503,6 +548,10 @@ def status():
             catat(**{**{k: v for k, v in b.items() if k not in ("waktu", "run")}, **baru, "aksi": "status"})
         print(f"{b['nama']}: {baru['status']}, {yt.ke_lokal(b.get('dueAt'))} WIB, "
               f"{baru.get('url') or '-'} {baru.get('galat') or ''}")
+    try:
+        rincian(org, c["id"])
+    except Exception as e:
+        print(f"Rincian tidak terbaca: {str(e)[:300]}")
 
 
 def main():
