@@ -2,12 +2,13 @@
 
 Video diunggah dari GitHub ke Buffer, lalu Buffer menayangkannya sendiri di TikTok pada jam yang ditentukan.
 **Setiap post langsung publik**, jadi aksi `jadwal` hanya dijalankan sesudah Raihan bilang ya untuk video,
-caption, dan jam itu.
+caption, dan jam itu. Hal yang sama berlaku untuk isi `antrean.txt`.
 
 | Berkas | Isi |
 |---|---|
 | `post/<nama>.md` | Satu post: sumber video, jam tayang, sampul (opsional), caption |
 | `sampul/<nama>.jpg` | Gambar sampul 1080x1920, dipakai kalau berkas post berisi `Sampul: gambar` |
+| `antrean.txt` | Post yang **sudah disetujui Raihan** dan menunggu tempat di Buffer: nama dan kode dari `coba` |
 | `tiktok-buffer.py` | Alatnya. Format berkas post ada di bagian atas skrip |
 | `status-tiktok.jsonl` | Catatan post yang sudah dikirim, diisi otomatis. Mencegah kirim dua kali |
 | `../.github/workflows/tiktok.yml` | Menjalankan alat di GitHub Actions |
@@ -26,6 +27,7 @@ GitHub > **Actions > TikTok kantongceritaid (lewat Buffer) > Run workflow**, pil
 | `jadwal` | `nama`, `jadwal`, `kode` | **Menjadwalkan post publik.** Ditolak kalau kode tidak cocok, sudah pernah dikirim, atau antrean penuh |
 | `ganti` | `nama`, `kode` | Mengganti video dan sampul post yang **masih terjadwal**. Caption dan jam tetap. Perlu ya dari Raihan. Terbukti jalan 24 Des 2026 |
 | `geser` | `nama`, `jadwal`, `kode` | Memindahkan jam tayang post yang **masih terjadwal**, satu jam untuk semua nama. Jalankan tanpa kode dulu untuk mengecek dan mendapat kodenya |
+| `antrean` | - | **Menjadwalkan post publik** dari `antrean.txt` selama ada tempat kosong, jam tayang terdekat dulu. Jalan sendiri tiap 12.17, 18.17, dan 21.17 WIB |
 | `status` | - | Membaca hasil tayang dan link TikTok dari Buffer, memperbarui catatan, dan membaca ulang label AI serta sampul post terjadwal |
 
 `nama` boleh berisi beberapa nama dipisah spasi. Semua dicek dulu, lalu dikirim dengan satu kode. `jadwal` boleh
@@ -38,6 +40,7 @@ Alur satu video atau satu batch:
 2. Jalankan `coba`, dengan jam tayang WIB di isian `jadwal` atau di berkas post.
 3. Tunjukkan video, caption, dan jam ke Raihan, minta ya.
 4. Jalankan `jadwal` dengan isian yang sama dan kode dari langkah 2.
+   Kalau Buffer penuh, tambahkan nama dan kodenya ke `antrean.txt`, hanya sesudah Raihan bilang ya.
 5. Sesudah jam tayang, jalankan `status` dan pastikan ada link TikTok-nya.
 
 ## Sampul

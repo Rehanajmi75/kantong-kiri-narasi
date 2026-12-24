@@ -1,0 +1,20 @@
+# Post TikTok yang sudah disetujui Raihan dan menunggu tempat di Buffer. Tiap baris: nama, kode dari "coba".
+# Jangan menambah baris sebelum ada izinnya. Urutan kirim mengikuti jam tayang di berkas post.
+
+# Disetujui 24 Des 2026 15.32 ("Ya, jadwalkan")
+s18-warmindo      2fac0c5e  # 25 Des 21.00
+s10-sayur-cepat   79ffdd4d  # 26 Des 21.00
+s08-sanering      605c4f35  # 27 Des 21.00
+s14-uang          8bf5df69  # 28 Des 21.00
+s03-gaji-bokek    deefec41  # 29 Des 21.00
+s15b-kompos-3d    ebfd10f6  # 30 Des 21.00
+
+# Disetujui 24 Des 2026 13.57 ("Oke, tayangkan dua2nya")
+s35-biopori       677f6740  # 29 Des 12.00
+s40-jagung        d7e36059  # 31 Des 18.00
+
+# Disetujui 24 Des 2026 14.37 ("Oke, tayangkan empatnya")
+s36-uang-plastik  af055e3e  # 29 Des 18.00
+s37-indomie       8691a49c  # 30 Des 12.00
+s38-khong-guan    e4046647  # 30 Des 18.00
+s39-lele-ember    49906cf2  # 31 Des 12.00

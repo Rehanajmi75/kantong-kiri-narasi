@@ -1,14 +1,16 @@
 name: TikTok kantongceritaid (lewat Buffer)
 
-# Hanya dijalankan manual. Hanya aksi "jadwal" yang membuat post, dan hasilnya PUBLIK di TikTok.
-# Aksi itu butuh kode dari "coba", jadi yang terkirim persis yang sudah disetujui Raihan.
+# Aksi "jadwal" (manual) dan "antrean" (manual dan otomatis 3x sehari) membuat post, dan hasilnya PUBLIK di TikTok.
+# Keduanya butuh kode dari "coba", jadi yang terkirim persis yang sudah disetujui Raihan.
 on:
+  schedule:
+    - cron: "17 5,11,14 * * *"  # 12.17, 18.17, 21.17 WIB: aksi antrean, sesudah jam tayang harian
   workflow_dispatch:
     inputs:
       aksi:
         description: "coba = cek video, caption, jam (tanpa key). jadwal = tayang PUBLIK"
         type: choice
-        options: [coba, cek-akun, uji-unggah, jadwal, ganti, geser, status]
+        options: [coba, cek-akun, uji-unggah, jadwal, ganti, geser, antrean, status]
         default: coba
       nama:
         description: "Nama berkas di tiktok/post/ tanpa .md, boleh beberapa dipisah spasi"
@@ -36,7 +38,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      AKSI: ${{ inputs.aksi }}
+      AKSI: ${{ inputs.aksi || 'antrean' }}
       NAMA: ${{ inputs.nama }}
       JADWAL: ${{ inputs.jadwal }}
       KODE: ${{ inputs.kode }}
@@ -49,7 +51,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Pasang ffmpeg untuk sampul
-        if: contains(fromJSON('["uji-unggah","jadwal","ganti","status"]'), inputs.aksi)
+        if: contains(fromJSON('["uji-unggah","jadwal","ganti","antrean","status"]'), inputs.aksi || 'antrean')
         run: command -v ffmpeg || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
       - name: Jalankan
         env:
@@ -60,7 +62,7 @@ jobs:
           python -u tiktok/tiktok-buffer.py "$AKSI" "$NAMA" --jadwal "$JADWAL" --kode "$KODE" 2>&1 | tee hasil.txt
           { echo '```'; grep -v '^::add-mask::' hasil.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Simpan catatan ke main
-        if: always() && contains(fromJSON('["uji-unggah","jadwal","ganti","status"]'), inputs.aksi)
+        if: always() && contains(fromJSON('["uji-unggah","jadwal","ganti","antrean","status"]'), inputs.aksi || 'antrean')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"

@@ -7,6 +7,7 @@
     python tiktok/tiktok-buffer.py ganti <nama> --kode XXXXXXXX     # ganti video dan sampul post yang masih terjadwal
     python tiktok/tiktok-buffer.py geser "<nama> <nama>" --jadwal "..."              # tanpa kode: cek dan cetak kode
     python tiktok/tiktok-buffer.py geser "<nama> <nama>" --jadwal "..." --kode XXXXXXXX   # pindahkan jam tayangnya
+    python tiktok/tiktok-buffer.py antrean                          # isi tempat kosong dari tiktok/antrean.txt, PUBLIK
     python tiktok/tiktok-buffer.py status                           # baca hasil tayang dari Buffer, perbarui catatan
 
 <nama> = berkas tiktok/post/<nama>.md:
@@ -48,6 +49,7 @@ AKUN = "kantongceritaid"
 API = "https://api.buffer.com"
 UNGGAH = "https://uploads.buffer.com/uploads"
 ASET = os.path.join(AKAR, "tiktok", "aset-buffer.jsonl")  # file yang sudah diunggah tapi mungkin belum dipakai
+ANTREAN = os.path.join(AKAR, "tiktok", "antrean.txt")  # hanya post yang sudah disetujui Raihan
 CATATAN = os.path.join(AKAR, "tiktok", "status-tiktok.jsonl")
 POTONGAN = 20 * 1000 * 1000
 UA = "kantong-kiri-tiktok/1.0"
@@ -432,6 +434,40 @@ def jadwalkan(nama, jadwal, kode):
             buat_post(org, c["id"], post)
 
 
+def antrean():
+    """Isi tempat kosong di Buffer dengan post dari antrean.txt, jam tayang terdekat dulu.
+
+    Tiap baris: <nama> <kode dari coba>. Kode mengikat baris itu ke video, sampul, caption, dan jam yang disetujui,
+    jadi post yang berubah sesudah disetujui ditolak. Post yang sudah pernah dikirim dilewati, juga yang gagal tayang.
+    """
+    with open(ANTREAN, encoding="utf-8") as f:
+        baris = [b.split("#")[0].split() for b in f]
+    baris = [b for b in baris if b]
+    if any(len(b) != 2 for b in baris) or len({b[0] for b in baris}) != len(baris):
+        raise yt.Gagal("antrean.txt: tiap baris harus berisi satu nama dan satu kode, tanpa nama dobel")
+    pernah = {b["nama"] for b in keadaan_terakhir().values()}
+    tunggu = sorted((baca_post(n)["jadwal"] or "", n, k) for n, k in baris if n not in pernah)
+    if not tunggu:
+        print("Antrean kosong, semua post sudah dikirim ke Buffer.")
+        return
+    org, c, batas = cari_akun()
+    kosong = batas - sum(p["status"] not in ("sent", "error", "draft") for p in post_di_buffer(org, c["id"]))
+    print(f"Menunggu {len(tunggu)} post, tempat kosong di Buffer {kosong}.")
+    gagal = []
+    for jam, n, k in tunggu:
+        if kosong <= 0:
+            print(f"  menunggu tempat: {n} ({jam or 'tanpa jadwal'})")
+            continue
+        try:
+            jadwalkan(n, "", k)
+            kosong -= 1
+        except yt.Gagal as e:
+            print(f"GAGAL {n}: {e}")
+            gagal.append(n)
+    if gagal:
+        raise yt.Gagal("tidak terkirim: " + ", ".join(gagal))
+
+
 def aset_video(org, post):
     aset = {"id": aset_siap(org, post)}
     if post["sampul"] is not None:
@@ -628,7 +664,7 @@ def status():
 
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    a.add_argument("aksi", choices=["cek-akun", "coba", "uji-unggah", "jadwal", "ganti", "geser", "status"])
+    a.add_argument("aksi", choices=["cek-akun", "coba", "uji-unggah", "jadwal", "ganti", "geser", "antrean", "status"])
     a.add_argument("nama", nargs="?", default="")
     a.add_argument("--jadwal", default="", metavar='"YYYY-MM-DD HH:MM"')
     a.add_argument("--kode", default="")
@@ -638,6 +674,8 @@ def main():
             cek_akun()
         elif a.aksi == "status":
             status()
+        elif a.aksi == "antrean":
+            antrean()
         elif a.aksi == "jadwal":
             jadwalkan(a.nama, a.jadwal, a.kode)
         elif a.aksi == "geser":
