@@ -49,3 +49,6 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-24 15:18 | unggah-jadwal | Indomie Awalnya Bukan Buatan Indofood, Ini Pembuatnya #shorts | StMr0M40lpU | https://youtube.com/shorts/StMr0M40lpU | private | 2026-12-30 12:00 | processed |
 | 2026-12-24 15:19 | unggah-jadwal | Ternak Lele di Ember 80 Liter, Atasnya Panen Kangkung #shorts | dbc9-CgxLQw | https://youtube.com/shorts/dbc9-CgxLQw | private | 2026-12-31 12:00 | processed |
 | 2026-12-24 15:21 | unggah-jadwal | Kaleng Khong Guan: Kenapa Ayahnya Nggak Ada? #shorts | JOOn26is0jA | https://youtube.com/shorts/JOOn26is0jA | private | 2026-12-30 18:00 | processed |
+| 2026-12-24 16:40 | unggah-jadwal | Kenapa Pipa WC Sengaja Dibengkokin? Ini Rahasianya #shorts | BeGLEfROkJ8 | https://youtube.com/shorts/BeGLEfROkJ8 | private | 2027-01-02 12:00 | processed |
+| 2026-12-24 16:41 | unggah-jadwal | Kenapa Tiang Rumah Panggung Nggak Ditanam? #shorts | sO3-0ojLjEM | https://youtube.com/shorts/sO3-0ojLjEM | private | 2027-01-05 18:00 | processed |
+| 2026-12-24 16:43 | unggah-jadwal | Helm Bekas Jatuh Masih Mulus, Kok Harus Diganti? #shorts | mQiI-R3dYho | https://youtube.com/shorts/mQiI-R3dYho | private | 2027-01-08 12:00 | processed |
