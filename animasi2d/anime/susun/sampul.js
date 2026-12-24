@@ -1,0 +1,3 @@
+const fs=require('fs');const D='/home/claude/kantong-kiri-narasi/animasi2d';const {GlobalFonts}=require('@napi-rs/canvas');GlobalFonts.registerFromPath('/tmp/kerja/baloo.ttf','Baloo');
+const j=require('./jalan.js')([D,D+'/anime'],['lib.js','world25.js','tokoh.js','dunia.js','pentol.js','lukis.js','dua.js','pentol33.js','sampul33.js']);const S=1.5;
+j.ev(`ASLI=1;GARIS=.8;buatGerobak();lapTeras();siap33();MAIN.width=${1400*S};MAIN.height=${2160*S};{const c=MAIN.getContext('2d');c.setTransform(${S},0,0,${S},${160*S},${120*S});SAMPUL33(c,0)}`);fs.writeFileSync('sampul-grup.png',j.main.toBuffer('image/png'));
