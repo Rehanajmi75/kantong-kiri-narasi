@@ -65,7 +65,7 @@ V=[
 "#tahunbaru #jualanjagung #jagungbakar #kantongkiri","jualan jagung tahun baru, jagung bakar, omzet jualan jagung, malam tahun baru, ide jualan, usaha musiman, kantong kiri",
 "Satu ton jagung habis dalam sehari, uang masuknya Rp10 juta. Tapi itu omzet. Untungnya tergantung dua hal: habis, dan nggak hujan.","#tahunbaru #jagungbakar #idejualan #malamtahunbaru #kantongkiri","#tahunbaru #jagungbakar #idejualan #kantongceritaid"),
 ]
-SAMPUL={'34': 'TUKANG JAHIT / 50 RIBU SEHARI / SEBULAN ?', '35': 'HALAMAN BECEK / LUBANG 1 METER / ISINYA ?', '36': '100 RIBU / DARI PLASTIK / KOK HILANG ?', '37': 'INDOMIE / TAHUN 1972 / PUNYA SIAPA ?', '38': 'KHONG GUAN / IBU + 2 ANAK / AYAHNYA ?', '39': 'LELE DI EMBER / 60 EKOR / MUAT ?', '40': 'JAGUNG / 1 TON SEHARI / UNTUNG ?'}
+SAMPUL={'34': 'TUKANG JAHIT / DAPAT 50 RIBU SEHARI / SEBULAN BERAPA ?', '35': 'HALAMAN BECEK / GALI LUBANG 1 METER / DIISI APA ?', '36': 'UANG 100 RIBU / DARI PLASTIK / KENAPA DIGANTI ?', '37': 'INDOMIE / LAHIR TAHUN 1972 / SIAPA PEMBUATNYA ?', '38': 'KALENG KHONG GUAN / IBU + 2 ANAK / AYAHNYA MANA ?', '39': 'TERNAK LELE / 60 EKOR DI 1 EMBER / KOK BISA ?', '40': 'JUALAN JAGUNG / 1 TON HABIS SEHARI / UNTUNG BERAPA ?'}
 if __name__=='__main__':
     for no,slug,slot,genre,gaya,nas,hook,d0,bayar,jud,des,tanya,sumber,foll,tg,tag,cap,tig,ttt in V:
         p=f'{D}short-{no}-{slug}';os.makedirs(p,exist_ok=True)
