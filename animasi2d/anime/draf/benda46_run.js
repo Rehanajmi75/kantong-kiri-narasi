@@ -1,0 +1,4 @@
+// node benda46_run.js <k49|k55> <keluar.png>   gambar kunci Pak Kantong. Perlu @napi-rs/canvas dan baloo.ttf di $KERJA, lihat ../rakit/siap.sh
+const fs=require('fs'),path=require('path');const K=process.env.KERJA||'/tmp/kerja';const {GlobalFonts}=require((process.env.NM||K+'/node_modules')+'/@napi-rs/canvas');GlobalFonts.registerFromPath(K+'/baloo.ttf','Baloo');
+const X=path.join(__dirname,'..'),D=path.join(X,'..');const [,,n,o]=process.argv;const j=require('./jalan.js')([D,X,path.join(X,'draf'),path.join(X,'draf-benda'),path.join(X,'rakit')],['lib.js','art.js','film.js','world25.js','gorengan25.js','orang25.js','orang25b.js','kopi25-diam.js','benda.js','v45.js','benda46.js']);
+(async()=>{await j.ev(`mulai('${n}')`);j.ev(`MAIN.width=W;MAIN.height=H;KB.${n}(MAIN.getContext('2d'),1.2)`);fs.writeFileSync(o,j.main.toBuffer('image/png'));console.log(n)})().catch(e=>{console.log(n,String(e.stack).slice(0,900));process.exit(1)});

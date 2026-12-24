@@ -1,0 +1,5 @@
+// node gambar46_run.js <keluar-dir> 46 47 ...   kelompok tokoh transparan 1,5x (Short 46 sampai 57, versi anime)
+const fs=require('fs'),path=require('path');const X=path.join(__dirname,'..'),D=path.join(X,'..'),K=process.env.KERJA||'/tmp/kerja';const {GlobalFonts}=require((process.env.NM||K+'/node_modules')+'/@napi-rs/canvas');GlobalFonts.registerFromPath(K+'/baloo.ttf','Baloo');
+const S=1.5,o=process.argv[2];fs.mkdirSync(o,{recursive:true});
+const j=require('./jalan.js')([D,X,__dirname,path.join(X,'rakit'),path.join(X,'karakter')],['lib.js','world25.js','tokoh.js','dunia.js','pentol.js','lukis.js','dua.js','pentol33.js','gambar.js','alat.js','karakter.js','pemain.js','gambar46.js']);
+for(const n of process.argv.slice(3)){try{j.ev(`MAIN.width=${1080*S};MAIN.height=${1920*S};{const c=MAIN.getContext('2d');c.setTransform(${S},0,0,${S},0,0);c.imageSmoothingQuality='high';KJ.k${n}(c,1.2)}`);fs.writeFileSync(`${o}/${n}.png`,j.main.toBuffer('image/png'));console.log(n)}catch(e){console.log(n,'GAGAL',String(e.stack).slice(0,300))}}
