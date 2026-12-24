@@ -1,0 +1,691 @@
+{
+ "audio": "audio/short-36-uang-plastik-1999.mp3",
+ "naskah": "naskah/short-36-uang-plastik-1999.txt",
+ "model": "large-v3",
+ "terdengar": "Uang 100 ribu ini bisa mengerut kena panas, soalnya bahannya plastik. Tahun 1999, Bank Indonesia mengeluarkan 100 ribu dari polimer. Gambarnya Soekarno dan Hatta, dan dicetaknya di Australia. Kenapa di sana? Waktu itu, dunia takut komputer kacau begitu masuk tahun 2000. BI bersiap kalau orang ramai-ramai butuh uang tunai. Plastik dianggap bersih dan awet, bahkan diklaim 2,5 kali lebih kuat dari kertas. Kenyataannya beda. Kata Deputi Gubernur BI waktu itu, uangnya gampang rusak, mengerut kalau panas, dan bisa lengket di mesin ATM. Memalsukannya juga dinilai lebih mudah. Akhirnya, 100 ribu kembali ke kertas. Yang plastik sudah nggak berlaku, dan batas tukarnya di BI sudah lewat 8 tahun lalu. Sekarang tinggal jadi koleksi. Kamu tim A pernah pegang? Atau tim B baru tahu sekarang? Jawab di komen. Follow Kantong Kiri buat sejarah uang lainnya.",
+ "masalah": [
+  {
+   "naskah": "sukarno",
+   "terdengar": "soekarno",
+   "detik": 12.56
+  }
+ ],
+ "lolos": false,
+ "kata": [
+  {
+   "kata": "Uang",
+   "mulai": 0.0,
+   "selesai": 0.18
+  },
+  {
+   "kata": "100",
+   "mulai": 0.18,
+   "selesai": 0.46
+  },
+  {
+   "kata": "ribu",
+   "mulai": 0.46,
+   "selesai": 0.86
+  },
+  {
+   "kata": "ini",
+   "mulai": 0.86,
+   "selesai": 1.08
+  },
+  {
+   "kata": "bisa",
+   "mulai": 1.08,
+   "selesai": 1.5
+  },
+  {
+   "kata": "mengerut",
+   "mulai": 1.5,
+   "selesai": 2.12
+  },
+  {
+   "kata": "kena",
+   "mulai": 2.12,
+   "selesai": 2.32
+  },
+  {
+   "kata": "panas,",
+   "mulai": 2.32,
+   "selesai": 2.9
+  },
+  {
+   "kata": "soalnya",
+   "mulai": 2.92,
+   "selesai": 3.66
+  },
+  {
+   "kata": "bahannya",
+   "mulai": 3.66,
+   "selesai": 4.32
+  },
+  {
+   "kata": "plastik.",
+   "mulai": 4.32,
+   "selesai": 5.02
+  },
+  {
+   "kata": "Tahun",
+   "mulai": 5.12,
+   "selesai": 5.84
+  },
+  {
+   "kata": "1999,",
+   "mulai": 5.84,
+   "selesai": 6.6
+  },
+  {
+   "kata": "Bank",
+   "mulai": 7.92,
+   "selesai": 8.42
+  },
+  {
+   "kata": "Indonesia",
+   "mulai": 8.42,
+   "selesai": 8.84
+  },
+  {
+   "kata": "mengeluarkan",
+   "mulai": 8.84,
+   "selesai": 9.6
+  },
+  {
+   "kata": "100",
+   "mulai": 9.6,
+   "selesai": 10.04
+  },
+  {
+   "kata": "ribu",
+   "mulai": 10.04,
+   "selesai": 10.78
+  },
+  {
+   "kata": "dari",
+   "mulai": 10.78,
+   "selesai": 10.92
+  },
+  {
+   "kata": "polimer.",
+   "mulai": 10.92,
+   "selesai": 11.46
+  },
+  {
+   "kata": "Gambarnya",
+   "mulai": 11.78,
+   "selesai": 12.56
+  },
+  {
+   "kata": "Soekarno",
+   "mulai": 12.56,
+   "selesai": 13.28
+  },
+  {
+   "kata": "dan",
+   "mulai": 13.28,
+   "selesai": 13.42
+  },
+  {
+   "kata": "Hatta,",
+   "mulai": 13.42,
+   "selesai": 13.82
+  },
+  {
+   "kata": "dan",
+   "mulai": 13.92,
+   "selesai": 14.36
+  },
+  {
+   "kata": "dicetaknya",
+   "mulai": 14.36,
+   "selesai": 14.9
+  },
+  {
+   "kata": "di",
+   "mulai": 14.9,
+   "selesai": 15.08
+  },
+  {
+   "kata": "Australia.",
+   "mulai": 15.08,
+   "selesai": 15.4
+  },
+  {
+   "kata": "Kenapa",
+   "mulai": 16.13,
+   "selesai": 16.52
+  },
+  {
+   "kata": "di",
+   "mulai": 16.52,
+   "selesai": 16.62
+  },
+  {
+   "kata": "sana?",
+   "mulai": 16.62,
+   "selesai": 16.8
+  },
+  {
+   "kata": "Waktu",
+   "mulai": 17.0,
+   "selesai": 17.62
+  },
+  {
+   "kata": "itu,",
+   "mulai": 17.62,
+   "selesai": 17.92
+  },
+  {
+   "kata": "dunia",
+   "mulai": 18.0,
+   "selesai": 18.5
+  },
+  {
+   "kata": "takut",
+   "mulai": 18.5,
+   "selesai": 18.94
+  },
+  {
+   "kata": "komputer",
+   "mulai": 18.94,
+   "selesai": 19.3
+  },
+  {
+   "kata": "kacau",
+   "mulai": 19.3,
+   "selesai": 19.92
+  },
+  {
+   "kata": "begitu",
+   "mulai": 19.92,
+   "selesai": 20.18
+  },
+  {
+   "kata": "masuk",
+   "mulai": 20.18,
+   "selesai": 20.46
+  },
+  {
+   "kata": "tahun",
+   "mulai": 20.46,
+   "selesai": 20.72
+  },
+  {
+   "kata": "2000.",
+   "mulai": 20.72,
+   "selesai": 21.08
+  },
+  {
+   "kata": "BI",
+   "mulai": 21.64,
+   "selesai": 22.2
+  },
+  {
+   "kata": "bersiap",
+   "mulai": 22.2,
+   "selesai": 23.0
+  },
+  {
+   "kata": "kalau",
+   "mulai": 23.0,
+   "selesai": 23.22
+  },
+  {
+   "kata": "orang",
+   "mulai": 23.22,
+   "selesai": 23.48
+  },
+  {
+   "kata": "ramai",
+   "mulai": 23.48,
+   "selesai": 23.84
+  },
+  {
+   "kata": "-ramai",
+   "mulai": 23.84,
+   "selesai": 24.18
+  },
+  {
+   "kata": "butuh",
+   "mulai": 24.18,
+   "selesai": 24.58
+  },
+  {
+   "kata": "uang",
+   "mulai": 24.58,
+   "selesai": 24.78
+  },
+  {
+   "kata": "tunai.",
+   "mulai": 24.78,
+   "selesai": 25.16
+  },
+  {
+   "kata": "Plastik",
+   "mulai": 25.16,
+   "selesai": 26.04
+  },
+  {
+   "kata": "dianggap",
+   "mulai": 26.04,
+   "selesai": 26.5
+  },
+  {
+   "kata": "bersih",
+   "mulai": 26.5,
+   "selesai": 27.0
+  },
+  {
+   "kata": "dan",
+   "mulai": 27.0,
+   "selesai": 27.1
+  },
+  {
+   "kata": "awet,",
+   "mulai": 27.1,
+   "selesai": 27.56
+  },
+  {
+   "kata": "bahkan",
+   "mulai": 27.6,
+   "selesai": 28.32
+  },
+  {
+   "kata": "diklaim",
+   "mulai": 28.32,
+   "selesai": 28.78
+  },
+  {
+   "kata": "2",
+   "mulai": 28.78,
+   "selesai": 29.08
+  },
+  {
+   "kata": ",5",
+   "mulai": 29.08,
+   "selesai": 29.54
+  },
+  {
+   "kata": "kali",
+   "mulai": 29.54,
+   "selesai": 29.8
+  },
+  {
+   "kata": "lebih",
+   "mulai": 29.8,
+   "selesai": 30.06
+  },
+  {
+   "kata": "kuat",
+   "mulai": 30.06,
+   "selesai": 30.52
+  },
+  {
+   "kata": "dari",
+   "mulai": 30.52,
+   "selesai": 30.68
+  },
+  {
+   "kata": "kertas.",
+   "mulai": 30.68,
+   "selesai": 31.04
+  },
+  {
+   "kata": "Kenyataannya",
+   "mulai": 31.66,
+   "selesai": 32.38
+  },
+  {
+   "kata": "beda.",
+   "mulai": 32.38,
+   "selesai": 33.18
+  },
+  {
+   "kata": "Kata",
+   "mulai": 33.36,
+   "selesai": 33.94
+  },
+  {
+   "kata": "Deputi",
+   "mulai": 33.94,
+   "selesai": 34.22
+  },
+  {
+   "kata": "Gubernur",
+   "mulai": 34.22,
+   "selesai": 34.74
+  },
+  {
+   "kata": "BI",
+   "mulai": 34.74,
+   "selesai": 34.9
+  },
+  {
+   "kata": "waktu",
+   "mulai": 34.9,
+   "selesai": 35.24
+  },
+  {
+   "kata": "itu,",
+   "mulai": 35.24,
+   "selesai": 35.58
+  },
+  {
+   "kata": "uangnya",
+   "mulai": 35.8,
+   "selesai": 36.52
+  },
+  {
+   "kata": "gampang",
+   "mulai": 36.52,
+   "selesai": 36.94
+  },
+  {
+   "kata": "rusak,",
+   "mulai": 36.94,
+   "selesai": 37.4
+  },
+  {
+   "kata": "mengerut",
+   "mulai": 37.46,
+   "selesai": 38.2
+  },
+  {
+   "kata": "kalau",
+   "mulai": 38.2,
+   "selesai": 38.32
+  },
+  {
+   "kata": "panas,",
+   "mulai": 38.32,
+   "selesai": 38.9
+  },
+  {
+   "kata": "dan",
+   "mulai": 38.9,
+   "selesai": 39.2
+  },
+  {
+   "kata": "bisa",
+   "mulai": 39.2,
+   "selesai": 39.42
+  },
+  {
+   "kata": "lengket",
+   "mulai": 39.42,
+   "selesai": 39.92
+  },
+  {
+   "kata": "di",
+   "mulai": 39.92,
+   "selesai": 40.08
+  },
+  {
+   "kata": "mesin",
+   "mulai": 40.08,
+   "selesai": 40.38
+  },
+  {
+   "kata": "ATM.",
+   "mulai": 40.38,
+   "selesai": 40.6
+  },
+  {
+   "kata": "Memalsukannya",
+   "mulai": 41.26,
+   "selesai": 41.98
+  },
+  {
+   "kata": "juga",
+   "mulai": 41.98,
+   "selesai": 42.28
+  },
+  {
+   "kata": "dinilai",
+   "mulai": 42.28,
+   "selesai": 42.74
+  },
+  {
+   "kata": "lebih",
+   "mulai": 42.74,
+   "selesai": 42.92
+  },
+  {
+   "kata": "mudah.",
+   "mulai": 42.92,
+   "selesai": 43.42
+  },
+  {
+   "kata": "Akhirnya,",
+   "mulai": 43.62,
+   "selesai": 44.34
+  },
+  {
+   "kata": "100",
+   "mulai": 44.38,
+   "selesai": 44.72
+  },
+  {
+   "kata": "ribu",
+   "mulai": 44.72,
+   "selesai": 45.34
+  },
+  {
+   "kata": "kembali",
+   "mulai": 45.34,
+   "selesai": 45.96
+  },
+  {
+   "kata": "ke",
+   "mulai": 45.96,
+   "selesai": 46.06
+  },
+  {
+   "kata": "kertas.",
+   "mulai": 46.06,
+   "selesai": 46.52
+  },
+  {
+   "kata": "Yang",
+   "mulai": 46.66,
+   "selesai": 47.24
+  },
+  {
+   "kata": "plastik",
+   "mulai": 47.24,
+   "selesai": 47.8
+  },
+  {
+   "kata": "sudah",
+   "mulai": 47.8,
+   "selesai": 47.92
+  },
+  {
+   "kata": "nggak",
+   "mulai": 47.92,
+   "selesai": 48.16
+  },
+  {
+   "kata": "berlaku,",
+   "mulai": 48.16,
+   "selesai": 48.64
+  },
+  {
+   "kata": "dan",
+   "mulai": 48.74,
+   "selesai": 49.18
+  },
+  {
+   "kata": "batas",
+   "mulai": 49.18,
+   "selesai": 49.58
+  },
+  {
+   "kata": "tukarnya",
+   "mulai": 49.58,
+   "selesai": 49.92
+  },
+  {
+   "kata": "di",
+   "mulai": 49.92,
+   "selesai": 50.1
+  },
+  {
+   "kata": "BI",
+   "mulai": 50.1,
+   "selesai": 50.36
+  },
+  {
+   "kata": "sudah",
+   "mulai": 50.36,
+   "selesai": 50.72
+  },
+  {
+   "kata": "lewat",
+   "mulai": 50.72,
+   "selesai": 51.3
+  },
+  {
+   "kata": "8",
+   "mulai": 51.3,
+   "selesai": 51.5
+  },
+  {
+   "kata": "tahun",
+   "mulai": 51.5,
+   "selesai": 51.88
+  },
+  {
+   "kata": "lalu.",
+   "mulai": 51.88,
+   "selesai": 52.28
+  },
+  {
+   "kata": "Sekarang",
+   "mulai": 52.7,
+   "selesai": 53.42
+  },
+  {
+   "kata": "tinggal",
+   "mulai": 53.42,
+   "selesai": 53.9
+  },
+  {
+   "kata": "jadi",
+   "mulai": 53.9,
+   "selesai": 54.02
+  },
+  {
+   "kata": "koleksi.",
+   "mulai": 54.02,
+   "selesai": 54.56
+  },
+  {
+   "kata": "Kamu",
+   "mulai": 54.56,
+   "selesai": 55.3
+  },
+  {
+   "kata": "tim",
+   "mulai": 55.3,
+   "selesai": 55.4
+  },
+  {
+   "kata": "A",
+   "mulai": 55.4,
+   "selesai": 55.64
+  },
+  {
+   "kata": "pernah",
+   "mulai": 55.64,
+   "selesai": 56.04
+  },
+  {
+   "kata": "pegang?",
+   "mulai": 56.04,
+   "selesai": 56.6
+  },
+  {
+   "kata": "Atau",
+   "mulai": 56.74,
+   "selesai": 57.34
+  },
+  {
+   "kata": "tim",
+   "mulai": 57.34,
+   "selesai": 57.54
+  },
+  {
+   "kata": "B",
+   "mulai": 57.54,
+   "selesai": 57.82
+  },
+  {
+   "kata": "baru",
+   "mulai": 57.82,
+   "selesai": 58.26
+  },
+  {
+   "kata": "tahu",
+   "mulai": 58.26,
+   "selesai": 58.5
+  },
+  {
+   "kata": "sekarang?",
+   "mulai": 58.5,
+   "selesai": 58.8
+  },
+  {
+   "kata": "Jawab",
+   "mulai": 59.18,
+   "selesai": 59.78
+  },
+  {
+   "kata": "di",
+   "mulai": 59.78,
+   "selesai": 59.86
+  },
+  {
+   "kata": "komen.",
+   "mulai": 59.86,
+   "selesai": 60.06
+  },
+  {
+   "kata": "Follow",
+   "mulai": 60.32,
+   "selesai": 60.92
+  },
+  {
+   "kata": "Kantong",
+   "mulai": 60.92,
+   "selesai": 61.32
+  },
+  {
+   "kata": "Kiri",
+   "mulai": 61.32,
+   "selesai": 61.62
+  },
+  {
+   "kata": "buat",
+   "mulai": 61.62,
+   "selesai": 61.82
+  },
+  {
+   "kata": "sejarah",
+   "mulai": 61.82,
+   "selesai": 62.36
+  },
+  {
+   "kata": "uang",
+   "mulai": 62.36,
+   "selesai": 62.58
+  },
+  {
+   "kata": "lainnya.",
+   "mulai": 62.58,
+   "selesai": 62.96
+  }
+ ]
+}

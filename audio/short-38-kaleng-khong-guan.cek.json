@@ -1,0 +1,665 @@
+{
+ "audio": "audio/short-38-kaleng-khong-guan.mp3",
+ "naskah": "naskah/short-38-kaleng-khong-guan.txt",
+ "model": "large-v3",
+ "terdengar": "Ayahnya kemana? Ini pertanyaan paling awet soal kaleng biskuit Kongguan. Di gambarnya cuma ada ibu dan dua anak di meja makan. Jawabannya ada di pelukisnya, Bernardus Prasojo. Dia mengerjakan gambar itu tahun 70-an. Lucunya, dia nggak pernah ketemu orang Kongguan. Pesanannya lewat perusahaan perantara, dan contohnya cuma guntingan majalah yang sudah lusuh. Dia bikin sketsa, diubah sedikit, disetujui, baru dilukis. Terus, ayahnya? Kata Bernardus, bapaknya nggak penting, karena yang belanja ibunya. Jadi gambar itu memang dibuat supaya ibu-ibu mau beli. Dan dia dibayar sekali saja. Nggak ada royalti, walaupun gambarnya dipakai puluhan tahun. Sekarang kalengnya malah punya hidup baru. Dibuka dengan semangat, eh isinya rengginang. Di rumahmu isinya apa? A. Biskuit, atau B. Rengginang? Jawab di komen. Follow kantong kiri buat cerita merk jadul lainnya. Terima kasih sudah menonton.",
+ "masalah": [],
+ "lolos": true,
+ "kata": [
+  {
+   "kata": "Ayahnya",
+   "mulai": 0.0,
+   "selesai": 0.38
+  },
+  {
+   "kata": "kemana?",
+   "mulai": 0.38,
+   "selesai": 0.82
+  },
+  {
+   "kata": "Ini",
+   "mulai": 0.94,
+   "selesai": 1.54
+  },
+  {
+   "kata": "pertanyaan",
+   "mulai": 1.54,
+   "selesai": 2.2
+  },
+  {
+   "kata": "paling",
+   "mulai": 2.2,
+   "selesai": 2.62
+  },
+  {
+   "kata": "awet",
+   "mulai": 2.62,
+   "selesai": 3.14
+  },
+  {
+   "kata": "soal",
+   "mulai": 3.14,
+   "selesai": 3.46
+  },
+  {
+   "kata": "kaleng",
+   "mulai": 3.46,
+   "selesai": 3.82
+  },
+  {
+   "kata": "biskuit",
+   "mulai": 3.82,
+   "selesai": 4.2
+  },
+  {
+   "kata": "Kongguan.",
+   "mulai": 4.2,
+   "selesai": 4.7
+  },
+  {
+   "kata": "Di",
+   "mulai": 4.82,
+   "selesai": 5.42
+  },
+  {
+   "kata": "gambarnya",
+   "mulai": 5.42,
+   "selesai": 5.9
+  },
+  {
+   "kata": "cuma",
+   "mulai": 5.9,
+   "selesai": 6.22
+  },
+  {
+   "kata": "ada",
+   "mulai": 6.22,
+   "selesai": 6.54
+  },
+  {
+   "kata": "ibu",
+   "mulai": 6.54,
+   "selesai": 7.0
+  },
+  {
+   "kata": "dan",
+   "mulai": 7.0,
+   "selesai": 7.14
+  },
+  {
+   "kata": "dua",
+   "mulai": 7.14,
+   "selesai": 7.36
+  },
+  {
+   "kata": "anak",
+   "mulai": 7.36,
+   "selesai": 7.72
+  },
+  {
+   "kata": "di",
+   "mulai": 7.72,
+   "selesai": 7.88
+  },
+  {
+   "kata": "meja",
+   "mulai": 7.88,
+   "selesai": 8.12
+  },
+  {
+   "kata": "makan.",
+   "mulai": 8.12,
+   "selesai": 8.34
+  },
+  {
+   "kata": "Jawabannya",
+   "mulai": 8.82,
+   "selesai": 9.62
+  },
+  {
+   "kata": "ada",
+   "mulai": 9.62,
+   "selesai": 10.04
+  },
+  {
+   "kata": "di",
+   "mulai": 10.04,
+   "selesai": 10.24
+  },
+  {
+   "kata": "pelukisnya,",
+   "mulai": 10.24,
+   "selesai": 10.82
+  },
+  {
+   "kata": "Bernardus",
+   "mulai": 10.9,
+   "selesai": 11.88
+  },
+  {
+   "kata": "Prasojo.",
+   "mulai": 11.88,
+   "selesai": 12.4
+  },
+  {
+   "kata": "Dia",
+   "mulai": 12.62,
+   "selesai": 13.26
+  },
+  {
+   "kata": "mengerjakan",
+   "mulai": 13.26,
+   "selesai": 13.76
+  },
+  {
+   "kata": "gambar",
+   "mulai": 13.76,
+   "selesai": 14.16
+  },
+  {
+   "kata": "itu",
+   "mulai": 14.16,
+   "selesai": 14.34
+  },
+  {
+   "kata": "tahun",
+   "mulai": 14.34,
+   "selesai": 14.64
+  },
+  {
+   "kata": "70",
+   "mulai": 14.64,
+   "selesai": 15.08
+  },
+  {
+   "kata": "-an.",
+   "mulai": 15.08,
+   "selesai": 15.48
+  },
+  {
+   "kata": "Lucunya,",
+   "mulai": 15.66,
+   "selesai": 16.46
+  },
+  {
+   "kata": "dia",
+   "mulai": 16.6,
+   "selesai": 17.04
+  },
+  {
+   "kata": "nggak",
+   "mulai": 17.04,
+   "selesai": 17.22
+  },
+  {
+   "kata": "pernah",
+   "mulai": 17.22,
+   "selesai": 17.66
+  },
+  {
+   "kata": "ketemu",
+   "mulai": 17.66,
+   "selesai": 18.06
+  },
+  {
+   "kata": "orang",
+   "mulai": 18.06,
+   "selesai": 18.2
+  },
+  {
+   "kata": "Kongguan.",
+   "mulai": 18.2,
+   "selesai": 18.74
+  },
+  {
+   "kata": "Pesanannya",
+   "mulai": 18.98,
+   "selesai": 19.78
+  },
+  {
+   "kata": "lewat",
+   "mulai": 19.78,
+   "selesai": 20.14
+  },
+  {
+   "kata": "perusahaan",
+   "mulai": 20.14,
+   "selesai": 20.68
+  },
+  {
+   "kata": "perantara,",
+   "mulai": 20.68,
+   "selesai": 21.26
+  },
+  {
+   "kata": "dan",
+   "mulai": 21.28,
+   "selesai": 21.72
+  },
+  {
+   "kata": "contohnya",
+   "mulai": 21.72,
+   "selesai": 22.34
+  },
+  {
+   "kata": "cuma",
+   "mulai": 22.34,
+   "selesai": 22.62
+  },
+  {
+   "kata": "guntingan",
+   "mulai": 22.62,
+   "selesai": 23.16
+  },
+  {
+   "kata": "majalah",
+   "mulai": 23.16,
+   "selesai": 23.6
+  },
+  {
+   "kata": "yang",
+   "mulai": 23.6,
+   "selesai": 23.78
+  },
+  {
+   "kata": "sudah",
+   "mulai": 23.78,
+   "selesai": 23.98
+  },
+  {
+   "kata": "lusuh.",
+   "mulai": 23.98,
+   "selesai": 24.44
+  },
+  {
+   "kata": "Dia",
+   "mulai": 24.82,
+   "selesai": 25.22
+  },
+  {
+   "kata": "bikin",
+   "mulai": 25.22,
+   "selesai": 25.54
+  },
+  {
+   "kata": "sketsa,",
+   "mulai": 25.54,
+   "selesai": 26.1
+  },
+  {
+   "kata": "diubah",
+   "mulai": 26.14,
+   "selesai": 26.82
+  },
+  {
+   "kata": "sedikit,",
+   "mulai": 26.82,
+   "selesai": 27.32
+  },
+  {
+   "kata": "disetujui,",
+   "mulai": 27.46,
+   "selesai": 28.28
+  },
+  {
+   "kata": "baru",
+   "mulai": 28.4,
+   "selesai": 28.9
+  },
+  {
+   "kata": "dilukis.",
+   "mulai": 28.9,
+   "selesai": 29.46
+  },
+  {
+   "kata": "Terus,",
+   "mulai": 30.0,
+   "selesai": 30.44
+  },
+  {
+   "kata": "ayahnya?",
+   "mulai": 30.44,
+   "selesai": 31.16
+  },
+  {
+   "kata": "Kata",
+   "mulai": 31.22,
+   "selesai": 31.8
+  },
+  {
+   "kata": "Bernardus,",
+   "mulai": 31.8,
+   "selesai": 32.46
+  },
+  {
+   "kata": "bapaknya",
+   "mulai": 32.5,
+   "selesai": 33.1
+  },
+  {
+   "kata": "nggak",
+   "mulai": 33.1,
+   "selesai": 33.26
+  },
+  {
+   "kata": "penting,",
+   "mulai": 33.26,
+   "selesai": 33.8
+  },
+  {
+   "kata": "karena",
+   "mulai": 33.8,
+   "selesai": 34.26
+  },
+  {
+   "kata": "yang",
+   "mulai": 34.26,
+   "selesai": 34.56
+  },
+  {
+   "kata": "belanja",
+   "mulai": 34.56,
+   "selesai": 35.08
+  },
+  {
+   "kata": "ibunya.",
+   "mulai": 35.08,
+   "selesai": 35.46
+  },
+  {
+   "kata": "Jadi",
+   "mulai": 35.68,
+   "selesai": 36.32
+  },
+  {
+   "kata": "gambar",
+   "mulai": 36.32,
+   "selesai": 36.72
+  },
+  {
+   "kata": "itu",
+   "mulai": 36.72,
+   "selesai": 36.88
+  },
+  {
+   "kata": "memang",
+   "mulai": 36.88,
+   "selesai": 37.18
+  },
+  {
+   "kata": "dibuat",
+   "mulai": 37.18,
+   "selesai": 37.7
+  },
+  {
+   "kata": "supaya",
+   "mulai": 37.7,
+   "selesai": 38.1
+  },
+  {
+   "kata": "ibu",
+   "mulai": 38.1,
+   "selesai": 38.32
+  },
+  {
+   "kata": "-ibu",
+   "mulai": 38.32,
+   "selesai": 38.66
+  },
+  {
+   "kata": "mau",
+   "mulai": 38.66,
+   "selesai": 38.8
+  },
+  {
+   "kata": "beli.",
+   "mulai": 38.8,
+   "selesai": 39.26
+  },
+  {
+   "kata": "Dan",
+   "mulai": 39.28,
+   "selesai": 39.82
+  },
+  {
+   "kata": "dia",
+   "mulai": 39.82,
+   "selesai": 40.08
+  },
+  {
+   "kata": "dibayar",
+   "mulai": 40.08,
+   "selesai": 40.62
+  },
+  {
+   "kata": "sekali",
+   "mulai": 40.62,
+   "selesai": 40.84
+  },
+  {
+   "kata": "saja.",
+   "mulai": 40.84,
+   "selesai": 41.24
+  },
+  {
+   "kata": "Nggak",
+   "mulai": 41.54,
+   "selesai": 41.94
+  },
+  {
+   "kata": "ada",
+   "mulai": 41.94,
+   "selesai": 42.1
+  },
+  {
+   "kata": "royalti,",
+   "mulai": 42.1,
+   "selesai": 42.72
+  },
+  {
+   "kata": "walaupun",
+   "mulai": 42.72,
+   "selesai": 43.36
+  },
+  {
+   "kata": "gambarnya",
+   "mulai": 43.36,
+   "selesai": 43.82
+  },
+  {
+   "kata": "dipakai",
+   "mulai": 43.82,
+   "selesai": 44.26
+  },
+  {
+   "kata": "puluhan",
+   "mulai": 44.26,
+   "selesai": 44.74
+  },
+  {
+   "kata": "tahun.",
+   "mulai": 44.74,
+   "selesai": 45.1
+  },
+  {
+   "kata": "Sekarang",
+   "mulai": 45.56,
+   "selesai": 46.32
+  },
+  {
+   "kata": "kalengnya",
+   "mulai": 46.32,
+   "selesai": 46.84
+  },
+  {
+   "kata": "malah",
+   "mulai": 46.84,
+   "selesai": 47.1
+  },
+  {
+   "kata": "punya",
+   "mulai": 47.1,
+   "selesai": 47.24
+  },
+  {
+   "kata": "hidup",
+   "mulai": 47.24,
+   "selesai": 47.54
+  },
+  {
+   "kata": "baru.",
+   "mulai": 47.54,
+   "selesai": 47.82
+  },
+  {
+   "kata": "Dibuka",
+   "mulai": 48.02,
+   "selesai": 48.78
+  },
+  {
+   "kata": "dengan",
+   "mulai": 48.78,
+   "selesai": 48.9
+  },
+  {
+   "kata": "semangat,",
+   "mulai": 48.9,
+   "selesai": 49.5
+  },
+  {
+   "kata": "eh",
+   "mulai": 49.54,
+   "selesai": 49.92
+  },
+  {
+   "kata": "isinya",
+   "mulai": 49.92,
+   "selesai": 50.66
+  },
+  {
+   "kata": "rengginang.",
+   "mulai": 50.66,
+   "selesai": 51.32
+  },
+  {
+   "kata": "Di",
+   "mulai": 51.46,
+   "selesai": 51.94
+  },
+  {
+   "kata": "rumahmu",
+   "mulai": 51.94,
+   "selesai": 52.38
+  },
+  {
+   "kata": "isinya",
+   "mulai": 52.38,
+   "selesai": 52.7
+  },
+  {
+   "kata": "apa?",
+   "mulai": 52.7,
+   "selesai": 52.96
+  },
+  {
+   "kata": "A.",
+   "mulai": 53.18,
+   "selesai": 53.7
+  },
+  {
+   "kata": "Biskuit,",
+   "mulai": 53.9,
+   "selesai": 54.66
+  },
+  {
+   "kata": "atau",
+   "mulai": 54.68,
+   "selesai": 55.1
+  },
+  {
+   "kata": "B.",
+   "mulai": 55.1,
+   "selesai": 55.38
+  },
+  {
+   "kata": "Rengginang?",
+   "mulai": 55.54,
+   "selesai": 56.18
+  },
+  {
+   "kata": "Jawab",
+   "mulai": 56.3,
+   "selesai": 56.92
+  },
+  {
+   "kata": "di",
+   "mulai": 56.92,
+   "selesai": 57.04
+  },
+  {
+   "kata": "komen.",
+   "mulai": 57.04,
+   "selesai": 57.22
+  },
+  {
+   "kata": "Follow",
+   "mulai": 57.44,
+   "selesai": 57.96
+  },
+  {
+   "kata": "kantong",
+   "mulai": 57.96,
+   "selesai": 58.34
+  },
+  {
+   "kata": "kiri",
+   "mulai": 58.34,
+   "selesai": 58.64
+  },
+  {
+   "kata": "buat",
+   "mulai": 58.64,
+   "selesai": 58.88
+  },
+  {
+   "kata": "cerita",
+   "mulai": 58.88,
+   "selesai": 59.28
+  },
+  {
+   "kata": "merk",
+   "mulai": 59.28,
+   "selesai": 59.48
+  },
+  {
+   "kata": "jadul",
+   "mulai": 59.48,
+   "selesai": 59.9
+  },
+  {
+   "kata": "lainnya.",
+   "mulai": 59.9,
+   "selesai": 60.26
+  },
+  {
+   "kata": "Terima",
+   "mulai": 60.32,
+   "selesai": 60.54
+  },
+  {
+   "kata": "kasih",
+   "mulai": 60.54,
+   "selesai": 60.54
+  },
+  {
+   "kata": "sudah",
+   "mulai": 60.54,
+   "selesai": 60.54
+  },
+  {
+   "kata": "menonton.",
+   "mulai": 60.54,
+   "selesai": 60.54
+  }
+ ]
+}

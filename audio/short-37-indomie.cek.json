@@ -1,0 +1,641 @@
+{
+ "audio": "audio/short-37-indomie.mp3",
+ "naskah": "naskah/short-37-indomie.txt",
+ "model": "large-v3",
+ "terdengar": "Yang pertama, bikin Indomie bukan Indofood. Ada nama lain yang jarang disebut, namanya Jayadijaya. April 1970, dia dan tiga temannya mendirikan Sanmarufood. Dua tahun kemudian, pabriknya jalan dan lahirlah Indomie, singkatan dari Indonesia Mie. Rasa pertamanya bukan goreng, tapi kuah, kaldu ayam, dan udang. Yang goreng baru muncul 10 tahun kemudian. Lalu datang saingan bermodal besar, Lim Siu Leong dengan merek Sarimi. Jayadi diajak patungan. Awalnya dia enggan, tapi tahun 1984 mereka akhirnya satu perusahaan. Jayadi pegang 57,5 persen, Lim 42,5. Awal 90-an, Jayadi keluar, dan Indomie dipegang grup salim sampai sekarang. Jayadi? Dia tetap jualan mie, lewat perusahaan lain. Kamu tim A? A, kuah, atau tim B, goreng? Jawab di komen. Follow kantong kiri buat cerita merek jadul lainnya.",
+ "masalah": [
+  {
+   "naskah": "mi",
+   "terdengar": "mie",
+   "detik": 19.76
+  },
+  {
+   "naskah": "liong",
+   "terdengar": "leong",
+   "detik": 32.12
+  },
+  {
+   "naskah": "mi",
+   "terdengar": "mie",
+   "detik": 19.76
+  }
+ ],
+ "lolos": false,
+ "kata": [
+  {
+   "kata": "Yang",
+   "mulai": 0.0,
+   "selesai": 0.12
+  },
+  {
+   "kata": "pertama,",
+   "mulai": 0.12,
+   "selesai": 0.4
+  },
+  {
+   "kata": "bikin",
+   "mulai": 0.72,
+   "selesai": 1.26
+  },
+  {
+   "kata": "Indomie",
+   "mulai": 1.26,
+   "selesai": 1.66
+  },
+  {
+   "kata": "bukan",
+   "mulai": 1.66,
+   "selesai": 1.96
+  },
+  {
+   "kata": "Indofood.",
+   "mulai": 1.96,
+   "selesai": 2.68
+  },
+  {
+   "kata": "Ada",
+   "mulai": 2.92,
+   "selesai": 3.36
+  },
+  {
+   "kata": "nama",
+   "mulai": 3.36,
+   "selesai": 3.7
+  },
+  {
+   "kata": "lain",
+   "mulai": 3.7,
+   "selesai": 3.94
+  },
+  {
+   "kata": "yang",
+   "mulai": 3.94,
+   "selesai": 4.18
+  },
+  {
+   "kata": "jarang",
+   "mulai": 4.18,
+   "selesai": 4.72
+  },
+  {
+   "kata": "disebut,",
+   "mulai": 4.72,
+   "selesai": 5.16
+  },
+  {
+   "kata": "namanya",
+   "mulai": 5.2,
+   "selesai": 6.0
+  },
+  {
+   "kata": "Jayadijaya.",
+   "mulai": 6.0,
+   "selesai": 7.28
+  },
+  {
+   "kata": "April",
+   "mulai": 7.92,
+   "selesai": 8.36
+  },
+  {
+   "kata": "1970,",
+   "mulai": 8.36,
+   "selesai": 9.16
+  },
+  {
+   "kata": "dia",
+   "mulai": 10.2,
+   "selesai": 10.64
+  },
+  {
+   "kata": "dan",
+   "mulai": 10.64,
+   "selesai": 10.96
+  },
+  {
+   "kata": "tiga",
+   "mulai": 10.96,
+   "selesai": 11.36
+  },
+  {
+   "kata": "temannya",
+   "mulai": 11.36,
+   "selesai": 11.8
+  },
+  {
+   "kata": "mendirikan",
+   "mulai": 11.8,
+   "selesai": 12.48
+  },
+  {
+   "kata": "Sanmarufood.",
+   "mulai": 12.48,
+   "selesai": 13.46
+  },
+  {
+   "kata": "Dua",
+   "mulai": 13.86,
+   "selesai": 14.3
+  },
+  {
+   "kata": "tahun",
+   "mulai": 14.3,
+   "selesai": 14.52
+  },
+  {
+   "kata": "kemudian,",
+   "mulai": 14.52,
+   "selesai": 15.04
+  },
+  {
+   "kata": "pabriknya",
+   "mulai": 15.04,
+   "selesai": 15.62
+  },
+  {
+   "kata": "jalan",
+   "mulai": 15.62,
+   "selesai": 15.98
+  },
+  {
+   "kata": "dan",
+   "mulai": 15.98,
+   "selesai": 16.42
+  },
+  {
+   "kata": "lahirlah",
+   "mulai": 16.42,
+   "selesai": 17.2
+  },
+  {
+   "kata": "Indomie,",
+   "mulai": 17.2,
+   "selesai": 17.76
+  },
+  {
+   "kata": "singkatan",
+   "mulai": 17.96,
+   "selesai": 18.92
+  },
+  {
+   "kata": "dari",
+   "mulai": 18.92,
+   "selesai": 19.12
+  },
+  {
+   "kata": "Indonesia",
+   "mulai": 19.12,
+   "selesai": 19.76
+  },
+  {
+   "kata": "Mie.",
+   "mulai": 19.76,
+   "selesai": 20.4
+  },
+  {
+   "kata": "Rasa",
+   "mulai": 20.62,
+   "selesai": 21.38
+  },
+  {
+   "kata": "pertamanya",
+   "mulai": 21.38,
+   "selesai": 21.9
+  },
+  {
+   "kata": "bukan",
+   "mulai": 21.9,
+   "selesai": 22.2
+  },
+  {
+   "kata": "goreng,",
+   "mulai": 22.2,
+   "selesai": 22.82
+  },
+  {
+   "kata": "tapi",
+   "mulai": 22.82,
+   "selesai": 23.16
+  },
+  {
+   "kata": "kuah,",
+   "mulai": 23.16,
+   "selesai": 23.66
+  },
+  {
+   "kata": "kaldu",
+   "mulai": 23.74,
+   "selesai": 24.4
+  },
+  {
+   "kata": "ayam,",
+   "mulai": 24.4,
+   "selesai": 24.82
+  },
+  {
+   "kata": "dan",
+   "mulai": 24.82,
+   "selesai": 25.0
+  },
+  {
+   "kata": "udang.",
+   "mulai": 25.0,
+   "selesai": 25.46
+  },
+  {
+   "kata": "Yang",
+   "mulai": 25.68,
+   "selesai": 26.12
+  },
+  {
+   "kata": "goreng",
+   "mulai": 26.12,
+   "selesai": 26.62
+  },
+  {
+   "kata": "baru",
+   "mulai": 26.62,
+   "selesai": 26.8
+  },
+  {
+   "kata": "muncul",
+   "mulai": 26.8,
+   "selesai": 27.26
+  },
+  {
+   "kata": "10",
+   "mulai": 27.26,
+   "selesai": 27.6
+  },
+  {
+   "kata": "tahun",
+   "mulai": 27.6,
+   "selesai": 28.06
+  },
+  {
+   "kata": "kemudian.",
+   "mulai": 28.06,
+   "selesai": 28.64
+  },
+  {
+   "kata": "Lalu",
+   "mulai": 28.64,
+   "selesai": 29.6
+  },
+  {
+   "kata": "datang",
+   "mulai": 29.6,
+   "selesai": 30.02
+  },
+  {
+   "kata": "saingan",
+   "mulai": 30.02,
+   "selesai": 30.42
+  },
+  {
+   "kata": "bermodal",
+   "mulai": 30.42,
+   "selesai": 30.82
+  },
+  {
+   "kata": "besar,",
+   "mulai": 30.82,
+   "selesai": 31.06
+  },
+  {
+   "kata": "Lim",
+   "mulai": 31.3,
+   "selesai": 31.76
+  },
+  {
+   "kata": "Siu",
+   "mulai": 31.76,
+   "selesai": 32.12
+  },
+  {
+   "kata": "Leong",
+   "mulai": 32.12,
+   "selesai": 32.46
+  },
+  {
+   "kata": "dengan",
+   "mulai": 32.46,
+   "selesai": 32.84
+  },
+  {
+   "kata": "merek",
+   "mulai": 32.84,
+   "selesai": 33.4
+  },
+  {
+   "kata": "Sarimi.",
+   "mulai": 33.4,
+   "selesai": 33.9
+  },
+  {
+   "kata": "Jayadi",
+   "mulai": 34.66,
+   "selesai": 35.08
+  },
+  {
+   "kata": "diajak",
+   "mulai": 35.08,
+   "selesai": 35.64
+  },
+  {
+   "kata": "patungan.",
+   "mulai": 35.64,
+   "selesai": 36.16
+  },
+  {
+   "kata": "Awalnya",
+   "mulai": 36.22,
+   "selesai": 37.0
+  },
+  {
+   "kata": "dia",
+   "mulai": 37.0,
+   "selesai": 37.32
+  },
+  {
+   "kata": "enggan,",
+   "mulai": 37.32,
+   "selesai": 37.74
+  },
+  {
+   "kata": "tapi",
+   "mulai": 37.86,
+   "selesai": 38.56
+  },
+  {
+   "kata": "tahun",
+   "mulai": 38.56,
+   "selesai": 38.98
+  },
+  {
+   "kata": "1984",
+   "mulai": 38.98,
+   "selesai": 39.48
+  },
+  {
+   "kata": "mereka",
+   "mulai": 39.48,
+   "selesai": 40.14
+  },
+  {
+   "kata": "akhirnya",
+   "mulai": 40.14,
+   "selesai": 40.72
+  },
+  {
+   "kata": "satu",
+   "mulai": 40.72,
+   "selesai": 41.02
+  },
+  {
+   "kata": "perusahaan.",
+   "mulai": 41.02,
+   "selesai": 41.82
+  },
+  {
+   "kata": "Jayadi",
+   "mulai": 42.32,
+   "selesai": 42.74
+  },
+  {
+   "kata": "pegang",
+   "mulai": 42.74,
+   "selesai": 43.22
+  },
+  {
+   "kata": "57",
+   "mulai": 43.22,
+   "selesai": 43.58
+  },
+  {
+   "kata": ",5",
+   "mulai": 43.58,
+   "selesai": 44.48
+  },
+  {
+   "kata": "persen,",
+   "mulai": 44.48,
+   "selesai": 44.98
+  },
+  {
+   "kata": "Lim",
+   "mulai": 45.02,
+   "selesai": 45.56
+  },
+  {
+   "kata": "42",
+   "mulai": 45.56,
+   "selesai": 46.16
+  },
+  {
+   "kata": ",5.",
+   "mulai": 46.16,
+   "selesai": 46.98
+  },
+  {
+   "kata": "Awal",
+   "mulai": 47.26,
+   "selesai": 48.02
+  },
+  {
+   "kata": "90",
+   "mulai": 48.02,
+   "selesai": 48.28
+  },
+  {
+   "kata": "-an,",
+   "mulai": 48.28,
+   "selesai": 48.76
+  },
+  {
+   "kata": "Jayadi",
+   "mulai": 48.82,
+   "selesai": 49.28
+  },
+  {
+   "kata": "keluar,",
+   "mulai": 49.28,
+   "selesai": 49.6
+  },
+  {
+   "kata": "dan",
+   "mulai": 49.78,
+   "selesai": 50.2
+  },
+  {
+   "kata": "Indomie",
+   "mulai": 50.2,
+   "selesai": 50.58
+  },
+  {
+   "kata": "dipegang",
+   "mulai": 50.58,
+   "selesai": 51.1
+  },
+  {
+   "kata": "grup",
+   "mulai": 51.1,
+   "selesai": 51.34
+  },
+  {
+   "kata": "salim",
+   "mulai": 51.34,
+   "selesai": 51.82
+  },
+  {
+   "kata": "sampai",
+   "mulai": 51.82,
+   "selesai": 52.16
+  },
+  {
+   "kata": "sekarang.",
+   "mulai": 52.16,
+   "selesai": 52.6
+  },
+  {
+   "kata": "Jayadi?",
+   "mulai": 52.96,
+   "selesai": 53.78
+  },
+  {
+   "kata": "Dia",
+   "mulai": 53.88,
+   "selesai": 54.46
+  },
+  {
+   "kata": "tetap",
+   "mulai": 54.46,
+   "selesai": 54.8
+  },
+  {
+   "kata": "jualan",
+   "mulai": 54.8,
+   "selesai": 55.14
+  },
+  {
+   "kata": "mie,",
+   "mulai": 55.14,
+   "selesai": 55.26
+  },
+  {
+   "kata": "lewat",
+   "mulai": 55.38,
+   "selesai": 55.86
+  },
+  {
+   "kata": "perusahaan",
+   "mulai": 55.86,
+   "selesai": 56.36
+  },
+  {
+   "kata": "lain.",
+   "mulai": 56.36,
+   "selesai": 56.52
+  },
+  {
+   "kata": "Kamu",
+   "mulai": 57.14,
+   "selesai": 57.56
+  },
+  {
+   "kata": "tim",
+   "mulai": 57.56,
+   "selesai": 57.68
+  },
+  {
+   "kata": "A?",
+   "mulai": 57.68,
+   "selesai": 57.94
+  },
+  {
+   "kata": "A,",
+   "mulai": 57.94,
+   "selesai": 58.02
+  },
+  {
+   "kata": "kuah,",
+   "mulai": 58.06,
+   "selesai": 58.76
+  },
+  {
+   "kata": "atau",
+   "mulai": 58.76,
+   "selesai": 59.16
+  },
+  {
+   "kata": "tim",
+   "mulai": 59.16,
+   "selesai": 59.38
+  },
+  {
+   "kata": "B,",
+   "mulai": 59.38,
+   "selesai": 59.56
+  },
+  {
+   "kata": "goreng?",
+   "mulai": 59.7,
+   "selesai": 60.3
+  },
+  {
+   "kata": "Jawab",
+   "mulai": 60.5,
+   "selesai": 61.04
+  },
+  {
+   "kata": "di",
+   "mulai": 61.04,
+   "selesai": 61.1
+  },
+  {
+   "kata": "komen.",
+   "mulai": 61.1,
+   "selesai": 61.3
+  },
+  {
+   "kata": "Follow",
+   "mulai": 61.56,
+   "selesai": 62.1
+  },
+  {
+   "kata": "kantong",
+   "mulai": 62.1,
+   "selesai": 62.5
+  },
+  {
+   "kata": "kiri",
+   "mulai": 62.5,
+   "selesai": 62.78
+  },
+  {
+   "kata": "buat",
+   "mulai": 62.78,
+   "selesai": 63.04
+  },
+  {
+   "kata": "cerita",
+   "mulai": 63.04,
+   "selesai": 63.48
+  },
+  {
+   "kata": "merek",
+   "mulai": 63.48,
+   "selesai": 63.76
+  },
+  {
+   "kata": "jadul",
+   "mulai": 63.76,
+   "selesai": 64.04
+  },
+  {
+   "kata": "lainnya.",
+   "mulai": 64.04,
+   "selesai": 64.38
+  }
+ ]
+}
