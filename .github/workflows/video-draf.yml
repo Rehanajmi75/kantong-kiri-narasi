@@ -46,6 +46,7 @@ jobs:
         with: {name: "v${{ matrix.v }}-${{ matrix.k }}", path: "/tmp/b-*.mp4", retention-days: 3}
   gabung:
     needs: [daftar, bagian]
+    if: ${{ !cancelled() && needs.daftar.result == 'success' }} # satu video gagal tidak menahan yang lain
     runs-on: ubuntu-latest
     strategy: {fail-fast: false, matrix: {v: "${{ fromJson(needs.daftar.outputs.v) }}"}}
     steps:
