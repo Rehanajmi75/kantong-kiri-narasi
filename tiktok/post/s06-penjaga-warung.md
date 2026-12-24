@@ -1,5 +1,5 @@
 Sumber: 5cdb3d19e6219c3dd7c3d75de736b4fc6c6610e9 reels/short-06-gaji-penjaga-warung-madura.mp4
-Jadwal: 2026-12-25 21:00
+Jadwal: 2026-12-24 15:00
 Sampul: gambar
 Caption:
 Gaji penjaga warung Madura ternyata segini.

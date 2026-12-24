@@ -1,5 +1,6 @@
 Sumber: 704e6df3acbfa7a36f13a2c5b8ea3ca94231049c unggah/s12-esteh
-Jadwal: 2026-12-28 21:00
+Jadwal: 2026-12-24 21:00
+Sampul: gambar
 Caption:
 Jualan es teh jumbo, 20 gelas pertama ternyata belum untung!
 
