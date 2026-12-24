@@ -14,6 +14,7 @@ Instagram berstatus sent kalau videonya punya post di sana. Tujuh hari dihitung 
 kantong-horor tidak disentuh. Aslinya di luar R2 juga tidak disentuh.
 """
 import glob
+import hashlib
 import importlib.util
 import json
 import os
@@ -147,7 +148,7 @@ def cara(nama):
 
 def salin_bahan(namas):
     """Salin bahan tiap video ke bahan/<nama>/ dan bahan bersama, lalu buang salinan lama yang isinya sudah pindah."""
-    ada, mau = {k for k, _ in r2.daftar(BAHAN)}, {}
+    ada, mau = {k: md5 for k, _, _, md5 in r2.daftar(BAHAN, rinci=True)}, {}
     for nama in namas:
         for p in bahan(nama)[0]:
             akhir = os.path.basename(p) if not p.endswith("upload.md") else "judul-dan-deskripsi.md"
@@ -157,7 +158,9 @@ def salin_bahan(namas):
             mau[f"{BAHAN}{folder}/{os.path.basename(p)}"] = p
     berubah = set()
     for k, p in sorted(mau.items()):
-        if r2.simpan(p, k, r2.sha_berkas(p), ganti=True):
+        with open(p, "rb") as f:
+            sama = ada.get(k) == hashlib.md5(f.read()).hexdigest()  # dari daftar, supaya tidak bertanya per berkas
+        if not sama and r2.simpan(p, k, r2.sha_berkas(p), ganti=True):
             berubah.add(k.split("/")[2])
     for nama in namas:
         k = f"{BAHAN}{nama}/cara-membuat-ulang.txt"
@@ -168,7 +171,7 @@ def salin_bahan(namas):
                 r2.simpan(f.name, k, r2.sha_berkas(f.name), ganti=True)
     isi = {r2.sha_berkas(p) for p in mau.values()}
     pindah = 0
-    for k in sorted(ada - set(mau)):
+    for k in sorted(set(ada) - set(mau)):
         if not k.endswith("cara-membuat-ulang.txt") and (r2.lihat(k) or {}).get("x-amz-meta-sha256") in isi:
             r2.minta("DELETE", k)
             pindah += 1
@@ -212,7 +215,7 @@ def rencana(kini=None):
     # Hasil render yang tidak dipakai: hanya versi terbaru tiap nomor yang disimpan.
     dikenal = {s[:16] for _, _, s, *_ in hasil}
     terbaru = {}
-    for k, _, w in r2.daftar(RENDER, waktu=True):
+    for k, _, w, _ in r2.daftar(RENDER, rinci=True):
         m = re.fullmatch(re.escape(RENDER) + r"(short-\d+)--([0-9a-f]{16})\.mp4", k)
         if m and m.group(2) not in dikenal:
             terbaru.setdefault(m.group(1), []).append((w, k, m.group(2)))

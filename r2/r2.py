@@ -174,8 +174,8 @@ def lihat(kunci):
         raise
 
 
-def daftar(awalan="", waktu=False):
-    """[(kunci, ukuran)] semua objek dengan awalan ini, atau [(kunci, ukuran, waktu diunggah)]."""
+def daftar(awalan="", rinci=False):
+    """[(kunci, ukuran)] semua objek dengan awalan ini, atau [(kunci, ukuran, waktu diunggah, md5)]."""
     hasil, lanjut = [], None
     while True:
         q = {"list-type": "2", "prefix": awalan, **({"continuation-token": lanjut} if lanjut else {})}
@@ -183,7 +183,7 @@ def daftar(awalan="", waktu=False):
         ns = {"s": akar.tag[1:].split("}")[0]} if akar.tag.startswith("{") else {}
         p = "s:" if ns else ""
         hasil += [(c.find(p + "Key", ns).text, int(c.find(p + "Size", ns).text)) +
-                  ((c.find(p + "LastModified", ns).text,) if waktu else ()) for c in akar.findall(p + "Contents", ns)]
+                  ((c.find(p + "LastModified", ns).text, c.find(p + "ETag", ns).text.strip('"')) if rinci else ()) for c in akar.findall(p + "Contents", ns)]
         if (akar.findtext(p + "IsTruncated", "false", ns)) != "true":
             return hasil
         lanjut = akar.findtext(p + "NextContinuationToken", None, ns)
