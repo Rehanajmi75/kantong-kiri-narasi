@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Kamis 24 Desember 2026, 16.20 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Kamis 24 Desember 2026, 16.32 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -224,8 +224,8 @@ Kalau izin YouTube habis, Raihan menjalankan `python youtube/youtube-izin.py --k
 
 | Apa | Di mana | Kalau hilang |
 |---|---|---|
-| Video final Short 34 sampai 40 | Cabang `video-sementara-34` sampai `40`, dan ruang kerja Claude akun ini. Cabangnya jangan dihapus sebelum semuanya masuk Buffer | Render ulang dengan `video-draf.yml` |
-| Video final Short 1 sampai 33 | Commit lama di cabang `video-sementara` dan cabang `video-yt-...` yang sudah terhapus. GitHub bisa membersihkannya kapan saja | Arsipkan ke PC dengan [ARSIP-PC.md](ARSIP-PC.md) |
+| Video final Short 34 sampai 40 | Arsip privat Raihan, dan cabang `video-sementara-34` sampai `40`. Cabangnya jangan dihapus sebelum semuanya masuk Buffer | Render ulang dengan `video-draf.yml` |
+| Video final Short 1 sampai 33 | Arsip privat Raihan, lengkap kecuali Short 4 (tidak ditemukan) dan Short 30 (tidak pernah tayang). Commit lama di cabang yang sudah terhapus bisa dibersihkan GitHub kapan saja | Unduh dari YouTube Studio, atau arsipkan ke PC dengan [ARSIP-PC.md](ARSIP-PC.md) |
 | Gambar video gaya anime 1990-an (sebagian Short 11 sampai 32) | Cabang `gambar-sementara` | Buat ulang dengan `gambar-gratis.yml` |
 | Penyusun video gaya anime 1990-an | Tidak ditemukan. Hilang bersama akun lama | Tidak perlu, gaya itu sudah diganti anime 2.5D |
 | Kode 3D kipas, kolam lele, dan kompos | Tidak ditemukan. Hilang bersama akun lama | Tidak perlu, genre itu sekarang Pak Kantong 2.5D |
