@@ -1,6 +1,6 @@
 Sumber: 772235bf0de190d633a88cb9a9a7e20d8e395570 unggah/s25-kipas
 Jadwal: 2026-12-27 12:00
-Sampul: 1.5
+Sampul: gambar
 Caption:
 Kipas anginmu terakhir dibersihin kapan?
 

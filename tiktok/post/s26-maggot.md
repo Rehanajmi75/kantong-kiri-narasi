@@ -1,6 +1,6 @@
 Sumber: d47fbdef4c03473cec280dc87dde9d1e19b55bf0 unggah/s26-maggot
 Jadwal: 2026-12-25 12:00
-Sampul: 3
+Sampul: gambar
 Caption:
 Satu kilo maggot bisa menghabiskan 5 sampai 10 kilo sampah dapur sehari.
 
