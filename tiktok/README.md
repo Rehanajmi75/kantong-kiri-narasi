@@ -7,6 +7,7 @@ caption, dan jam itu.
 | Berkas | Isi |
 |---|---|
 | `post/<nama>.md` | Satu post: sumber video, jam tayang, sampul (opsional), caption |
+| `sampul/<nama>.jpg` | Gambar sampul 1080x1920, dipakai kalau berkas post berisi `Sampul: gambar` |
 | `tiktok-buffer.py` | Alatnya. Format berkas post ada di bagian atas skrip |
 | `status-tiktok.jsonl` | Catatan post yang sudah dikirim, diisi otomatis. Mencegah kirim dua kali |
 | `../.github/workflows/tiktok.yml` | Menjalankan alat di GitHub Actions |
@@ -23,6 +24,7 @@ GitHub > **Actions > TikTok kantongceritaid (lewat Buffer) > Run workflow**, pil
 | `coba` | `nama`, `jadwal` | Cek video, caption, dan jam, lalu mencetak kode. Tidak memakai key |
 | `uji-unggah` | `nama` | Mengunggah file ke Buffer tanpa membuat post. Buffer menghapusnya sendiri setelah 7 hari |
 | `jadwal` | `nama`, `jadwal`, `kode` | **Menjadwalkan post publik.** Ditolak kalau kode tidak cocok, sudah pernah dikirim, atau antrean penuh |
+| `ganti` | `nama`, `kode` | Mengganti video dan sampul post yang **masih terjadwal**. Caption dan jam tetap. Perlu ya dari Raihan. Belum pernah dijalankan pada post sungguhan |
 | `status` | - | Membaca hasil tayang dan link TikTok dari Buffer, lalu memperbarui catatan |
 
 `nama` boleh berisi beberapa nama dipisah spasi. Semua dicek dulu, lalu dikirim dengan satu kode. `jadwal` boleh
@@ -36,6 +38,18 @@ Alur satu video atau satu batch:
 3. Tunjukkan video, caption, dan jam ke Raihan, minta ya.
 4. Jalankan `jadwal` dengan isian yang sama dan kode dari langkah 2.
 5. Sesudah jam tayang, jalankan `status` dan pastikan ada link TikTok-nya.
+
+## Sampul
+
+TikTok lewat Buffer hanya bisa memakai frame dari videonya sendiri, dan banyak video mulai dari frame yang hampir
+kosong. Dengan `Sampul: gambar`, alat menempelkan `sampul/<nama>.jpg` di 0,1 detik pertama lalu memilihnya sebagai
+sampul. Gaya sampul (keputusan Raihan, 24 Des 2026): gambar utuh, judul pendek bergaris tepi tebal, tanpa pita biru tua.
+Sampul post yang sudah tayang tidak bisa diganti dari Buffer.
+
+## Video dari Google Drive
+
+`Sumber: drive <id berkas>` mengambil video dari Drive kalau aksesnya "siapa saja yang punya link". Repo ini publik,
+jadi begitu id-nya masuk `main`, siapa pun bisa menonton videonya sebelum tayang. Baru diuji dengan berkas tiruan.
 
 Kamis 21.00 khusus horor (keputusan Raihan, 23 Des 2026), jadi video lama Kantong Kiri melewati hari Kamis.
 
