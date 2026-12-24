@@ -19,6 +19,7 @@ Kode ada di branch `karakter-anime` (turunan `draft-akhir-tahun`): `git merge or
 
 ## Sifat Upi (kata Raihan, 24 Des)
 "pemuda kota berumur 25 tahun", "sangat penasaran akan suatu hal baru dan bagaimana suatu hal bekerja". Jadi dia yang bertanya, mendekat dan membungkuk melihat benda, mata lebar, satu alis naik, lalu "Oh, gitu kerjanya!" saat paham.
+Dia tokoh tetap yang selalu bertanya "kok bisa?" (disetujui Raihan 24 Des 14.27); Pak Kantong juga tetap.
 
 | nama | orang | cocok jadi |
 |---|---|---|
