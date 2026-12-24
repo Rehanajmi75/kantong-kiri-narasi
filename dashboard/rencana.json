@@ -182,8 +182,56 @@
    "Uang dan bisnis"
   ],
   "h01-palasik": [
-   "Horor (Kamis 21.00)",
+   "Horor ep01 Palasik",
    "Horor"
+  ],
+  "s46-gaji-pasukan-oranye": [
+   "Gaji pasukan oranye",
+   "Uang dan bisnis"
+  ],
+  "s47-celengan-majapahit": [
+   "Celengan Majapahit",
+   "Sejarah uang"
+  ],
+  "s48-aqua-lebih-mahal-dari-bensin": [
+   "Aqua lebih mahal dari bensin",
+   "Merek jadul"
+  ],
+  "s49-jebakan-nyamuk": [
+   "Jebakan nyamuk",
+   "Bikin sendiri"
+  ],
+  "s50-ojek-payung": [
+   "Ojek payung",
+   "Uang dan bisnis"
+  ],
+  "s51-sepatu-bata": [
+   "Sepatu Bata",
+   "Merek jadul"
+  ],
+  "s52-uang-kebon-deli": [
+   "Uang kebon Deli",
+   "Sejarah uang"
+  ],
+  "s53-tukang-cukur-garut": [
+   "Tukang cukur Garut",
+   "Uang dan bisnis"
+  ],
+  "s54-harga-bensin-dulu": [
+   "Harga bensin dulu",
+   "Sejarah uang"
+  ],
+  "s55-bikin-tempe": [
+   "Bikin tempe",
+   "Bikin sendiri"
+  ],
+  "s56-uang-kain-buton": [
+   "Uang kain Buton",
+   "Sejarah uang"
+  ],
+  "s57-konter-pulsa": [
+   "Konter pulsa",
+   "Uang dan bisnis"
   ]
  },
  "id_awal": {
@@ -302,7 +350,7 @@
    "platform": [
     "TikTok"
    ],
-   "video": "Horor (Kamis 21.00)",
+   "video": "Horor ep01 Palasik",
    "genre": "Horor",
    "status": "Siap",
    "catatan": "",

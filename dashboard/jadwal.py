@@ -1,19 +1,31 @@
 """Menyusun jadwal.json untuk tab Jadwal di dashboard Rapor YouTube Kantong Kiri.
 
-    python3 -I jadwal.py <folder repo kantong-kiri-narasi> <log job "tulis" dari aksi=daftar video_id=semua> <jadwal.json> [log run tiktok.yml aksi=status]
+    python3 -I dashboard/jadwal.py . - <jadwal.json> [--publik id,id]      # dari isi repo saja, tanpa akses GitHub
+    python3 -I dashboard/jadwal.py . --catat-publik                        # dipakai papan.yml: mencatat video yang sudah publik
+    python3 -I dashboard/jadwal.py <repo> <log job "tulis" aksi=daftar video_id=semua> <jadwal.json> [log tiktok.yml aksi=status]
 
 Hanya membaca. Published hanya kalau YouTube bilang public, atau Buffer bilang sent.
+Cara pertama memakai catatan unggahan. Video yang jamnya sudah lewat dicek ke YouTube tanpa kunci; kalau tidak bisa,
+muncul baris "CEK YOUTUBE": buka alamatnya, lalu ulangi dengan --publik kalau videonya memang publik.
 """
-import glob, json, os, re, sys
-from datetime import datetime, timedelta
+import glob, json, os, re, sys, urllib.error, urllib.request
+from datetime import datetime, timedelta, timezone
 
-repo, log, keluar = sys.argv[1:4]
-log_tt = sys.argv[4] if len(sys.argv) > 4 else None
+arg = sys.argv[1:]
+publik_manual = set()
+if "--publik" in arg:
+    i = arg.index("--publik")
+    publik_manual = set(arg[i + 1].split(","))
+    del arg[i:i + 2]
+repo, log = arg[:2]
+keluar = arg[2] if len(arg) > 2 else None
+log_tt = arg[3] if len(arg) > 3 else None
 sini = os.path.dirname(os.path.abspath(__file__))
 R = json.load(open(os.path.join(sini, "rencana.json"), encoding="utf-8"))
 SAMPUL = json.load(open(os.path.join(sini, "sampul.json"), encoding="utf-8"))
 SAMPAI = "2026-12-31 23:59"  # video lama TikTok sesudah ini hanya tampil kalau sudah disetujui
 wib = lambda z: (datetime.fromisoformat(z.replace("Z", "+00:00")).replace(tzinfo=None) + timedelta(hours=7)).strftime("%Y-%m-%d %H:%M")
+sekarang = (datetime.now(timezone.utc) + timedelta(hours=7)).strftime("%Y-%m-%d %H:%M")
 baris = lambda p: [json.loads(x) for x in open(os.path.join(repo, p), encoding="utf-8") if x.strip()]
 
 # Post TikTok yang sudah disetujui: baris di tiktok/antrean.txt, ditambah isian tangan.
@@ -22,20 +34,67 @@ if os.path.exists(os.path.join(repo, "tiktok/antrean.txt")):
     diizinkan |= {l.split()[0] for l in open(os.path.join(repo, "tiktok/antrean.txt"), encoding="utf-8") if l.strip() and not l.startswith("#")}
 
 folder = dict(R["id_awal"])
+unggahan = {x["id"]: x["tayang"] for x in json.load(open(os.path.join(repo, "youtube/tayang-awal.json"), encoding="utf-8"))}
 for u in baris("youtube/status-unggahan.jsonl"):
     if u["folder"].startswith("unggah/"):
         folder[u["id"]] = u["folder"].split("/", 1)[1]
+    if u.get("publishAt"):
+        unggahan[u["id"]] = wib(u["publishAt"])
+    elif u.get("privacyStatus") == "private":
+        unggahan.pop(u["id"], None)  # dijadikan privat, bukan bagian papan
+
+F_PUBLIK = os.path.join(sini, "publik.json")
+publik = set(json.load(open(F_PUBLIK, encoding="utf-8"))) | publik_manual
+
+
+def sudah_publik(i):
+    """True/False dari YouTube tanpa kunci, None kalau YouTube tidak bisa dihubungi dari sini."""
+    try:
+        with urllib.request.urlopen(f"https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v={i}", timeout=15) as r:
+            return bool(json.load(r).get("title"))
+    except urllib.error.HTTPError as e:
+        return False if e.code in (400, 401, 404) else None
+    except Exception:
+        return None
+
+
+def periksa_publik():
+    for i, w in sorted(unggahan.items(), key=lambda x: x[1]):
+        if w <= sekarang and i not in publik:
+            h = sudah_publik(i)
+            if h:
+                publik.add(i)
+            else:
+                print("CEK YOUTUBE", w, f"https://www.youtube.com/watch?v={i}", "belum publik" if h is False else "tidak bisa dicek dari sini")
+
+
+if log == "--catat-publik":
+    lama = set(publik)
+    periksa_publik()
+    if publik != lama:
+        json.dump(sorted(publik), open(F_PUBLIK, "w", encoding="utf-8"), indent=0)
+    print("publik:", len(publik), "baru:", len(publik - lama))
+    sys.exit()
+
 slot = {(p, s["waktu"]): s for s in R["slot"] for p in s["platform"]}
 
 
 def nama(k, platform="", waktu=""):
     """Nama dan genre: dari daftar, atau dari slot rencana di jam yang sama."""
     s = slot.get((platform, waktu))
-    return R["nama"].get(k) or ([s["video"], s["genre"]] if s else [k, ""])
+    n = re.match(r"s(\d+)-", k)
+    mirip = next((v for x, v in R["nama"].items() if n and x.startswith(f"s{n[1]}-")), None)
+    return R["nama"].get(k) or mirip or ([s["video"], s["genre"]] if s else [k, ""])
 
 
 hasil, dibaca_yt, kini = [], None, None
-for l in open(log, encoding="utf-8", errors="replace"):
+if log == "-":
+    dibaca_yt = sekarang
+    periksa_publik()
+    for i, w in unggahan.items():
+        v, g = nama(folder.get(i, i), "YouTube", w)
+        hasil.append({"platform": "YouTube", "video": v, "genre": g, "waktu": w, "status": "Published" if i in publik else "Terjadwal", "catatan": "", "url": "https://www.youtube.com/watch?v=" + i})
+for l in ([] if log == "-" else open(log, encoding="utf-8", errors="replace")):
     m = re.match(r"\ufeff?(\S+Z) (.*)", l.rstrip("\n"))
     if not m:
         continue
@@ -136,6 +195,28 @@ def tanggal_draf():
     return ada
 
 
+# Video yang belum dijadwalkan: rencana.txt, "tanggal jam | short-NN-topik | keadaan". Keadaannya menentukan kolom.
+GENRE = {"Merek jadul dan nostalgia": "Merek jadul", "Bikin sendiri di rumah": "Bikin sendiri"}
+sudah = {(h["platform"], h["video"]) for h in hasil}
+for l in open(os.path.join(repo, "rencana.txt"), encoding="utf-8"):
+    m = re.match(r"(\d{4}-\d\d-\d\d \d\d:\d\d) \| (short-(\d+)-(\S+)) \| (.+)", l.strip())
+    if not m:
+        continue
+    w, berkas, no, topik, keadaan = m.groups()
+    v, g = nama(f"s{no}-{topik}")
+    if v == f"s{no}-{topik}":  # belum ada di rencana.json: nama dari berkas, genre dari hook.md
+        v = topik.replace("-", " ").capitalize()
+        h = os.path.join(repo, "paket-unggah", berkas, "hook.md")
+        m = re.search(r"^Genre: (.+?)(?: \(|$)", open(h, encoding="utf-8").read(), re.M) if os.path.exists(h) else None
+        g = GENRE.get(m[1], m[1]) if m else ""
+    st = "Siap" if keadaan.startswith("video jadi") else "Produksi" if re.search(r"gambar (sudah )?disetujui|video sedang", keadaan) and "menunggu gambar" not in keadaan else "Draft"
+    for p in ("YouTube", "TikTok"):
+        if (p, v) not in sudah:
+            ct = keadaan[0].upper() + keadaan[1:]
+            if st == "Siap":
+                ct = "Menunggu izinmu" if "diizinkan" not in keadaan or "belum diizinkan" in keadaan else "Menunggu antrean TikTok" if p == "TikTok" else "Menunggu dijadwalkan"
+            hasil.append({"platform": p, "video": v, "genre": g, "waktu": w, "status": st, "catatan": ct, "url": ""})
+
 usulan = tanggal_draf()
 sudah = {(h["platform"], h["video"]) for h in hasil}
 for s in R.get("draf", []):
@@ -153,7 +234,7 @@ dua = {s["video"] for s in R["slot"] if len(s["platform"]) == 2}
 beda = {v for v in dua if len({h["status"] == "Produksi" for h in hasil if h["video"] == v}) > 1}
 assert not beda, f"Produksi tidak sama di dua tab: {beda}"
 json.dump({"rows": hasil, "meta": [
-    {"label": "Sumber YouTube", "value": f"Daftar video dari YouTube, dibaca {dibaca_yt} WIB"},
+    {"label": "Sumber YouTube", "value": ("Catatan unggahan di repo dan cek publik ke YouTube" if log == "-" else "Daftar video dari YouTube") + f", dibaca {dibaca_yt} WIB"},
     {"label": "Sumber TikTok", "value": f"Catatan Buffer di repo, dibaca {dibaca_tt} WIB"},
     {"label": "jadwal.py", "value": open(os.path.abspath(__file__), encoding="utf-8").read(), "type": "code", "lang": "python"}]},
     open(keluar, "w", encoding="utf-8"), ensure_ascii=False, indent=0)

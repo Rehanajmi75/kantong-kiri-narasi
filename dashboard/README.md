@@ -9,14 +9,22 @@ Di akun Claude lain halaman itu tidak bisa dibuka. Buat yang baru dari `index.ht
 | `index.html` | Halamannya. Data dibaca dari penyimpanan artifact: `datasets/jadwal`, `datasets/video`, `datasets/pembacaan` |
 | `rencana.json` | Isian tangan: nama, genre, slot, dan draf |
 | `sampul.json`, `thumb/` | Gambar kartu 180x320. `url` hanya berlaku di halaman yang lama |
-| `segarkan.py`, `jadwal.py` | Mengambil status terbaru dan menyusun `jadwal.json` |
+| `jadwal.py` | Menyusun `jadwal.json` dari isi repo |
+| `publik.json` | Id video YouTube yang sudah dipastikan publik, diisi otomatis |
+| `segarkan.py` | Cara lama lewat workflow, untuk pemeriksaan silang |
 | `parse.py`, `build.py`, `emit.py` | Angka views. Path di dalamnya masih folder kerja lama, sesuaikan dulu |
 | `video.json`, `pembacaan.json` | Angka terakhir, 23 Des 2026 21.21 WIB |
 
 ## Memperbarui papan jadwal
-1. Kalau ada rencana baru, ubah `rencana.json`. Tanggal draf dibaca dari baris `Slot usulan:` di `paket-unggah/short-NN-.../hook.md`.
-2. `python3 -I dashboard/segarkan.py <folder kerja kosong> --tiktok`. Skrip menjalankan `youtube.yml` aksi=daftar dan `tiktok.yml` aksi=status, keduanya hanya membaca. Kalau muncul `BERHENTI`, jangan unggah apa pun.
-3. Unggah `jadwal.json` hasilnya ke artifact, lalu arahkan `datasets/jadwal` ke berkas itu.
+Cukup salinan repo ini. Tidak perlu masuk GitHub, menjalankan workflow, atau folder lain.
+
+1. `git clone --depth 1 https://github.com/Rehanajmi75/kantong-kiri-narasi`, lalu dari dalamnya `python3 -I dashboard/jadwal.py . - <folder kerja>/jadwal.json`.
+2. Kalau muncul `CEK YOUTUBE`, buka alamat itu. Kalau videonya memang publik, ulangi langkah 1 dengan `--publik <id>`. Kalau tidak, biarkan.
+3. Unggah `jadwal.json` ke artifact, lalu `update` dokumen `datasets/jadwal`: `source.url` ke berkas baru, `updated.at` jam sekarang (UTC).
+
+Isi papan datang dari `youtube/status-unggahan.jsonl`, `dashboard/publik.json` (diisi `papan.yml` sesudah jam tayang), `tiktok/status-tiktok.jsonl`, `tiktok/antrean.txt`, dan `rencana.txt`.
+Video baru cukup ditulis di `rencana.txt`. Kolomnya mengikuti keadaan: diawali "video jadi" = Siap, "gambar disetujui" = Produksi, selain itu Draft. Nama pendek yang lebih enak dibaca bisa ditambah di `nama` pada `rencana.json`.
+`segarkan.py` adalah cara lama yang membaca daftar lengkap lewat workflow, untuk pemeriksaan silang.
 
 Raihan meminta pembaruan tiap hari 10 menit setelah jam tayang (12.10, 18.10, 21.10 WIB). Kabari dia hanya kalau ada video yang belum tayang padahal sudah jamnya.
 
@@ -24,5 +32,3 @@ Raihan meminta pembaruan tiap hari 10 menit setelah jam tayang (12.10, 18.10, 21
 - Published hanya kalau YouTube bilang public atau Buffer bilang sent. Terjadwal kalau ada `publishAt` atau post Buffer berstatus scheduled.
 - Produksi harus sama di tab YouTube dan TikTok, karena videonya satu (Raihan, 24 Des).
 - Kartu di satu tab tidak menampilkan status platform lain (Raihan, 24 Des).
-
-Kartu pindah kolom sendiri dari `youtube/status-unggahan.jsonl`, log aksi=daftar, dan `tiktok/status-tiktok.jsonl`. Izin tayang TikTok dibaca dari `tiktok/antrean.txt`. Video baru: tambahkan ke `slot` di `rencana.json` (status Draft, Produksi, atau Siap) dan namanya ke `nama`, dengan kode yang sama seperti nama folder unggahnya.
