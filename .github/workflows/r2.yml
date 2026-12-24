@@ -1,0 +1,51 @@
+name: R2 (arsip dan titipan video)
+
+# Hanya manual. Log-nya publik, jadi alatnya tidak mencetak link, kunci, atau nama titipan.
+on:
+  workflow_dispatch:
+    inputs:
+      aksi:
+        description: "cek = sambungan. arsip = salin yang belum ada. periksa = cocokkan ulang semua video"
+        type: choice
+        options: [cek, arsip, periksa, titip, selesai]
+        default: cek
+      nama:
+        description: "titip: nama branch terenkripsi. selesai: sha256 titipan. Lainnya: kosong"
+        type: string
+        default: ""
+      kunci:
+        description: "Hanya untuk titip: kunci berkas terenkripsi"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: r2
+  cancel-in-progress: false
+
+jobs:
+  r2:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write # hanya untuk menghapus branch kiriman sesudah titip
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Jalankan
+        env:
+          AKSI: ${{ inputs.aksi }}
+          NAMA: ${{ inputs.nama }}
+          GITHUB_TOKEN: ${{ github.token }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: python -u r2/r2.py "$AKSI" "$NAMA"

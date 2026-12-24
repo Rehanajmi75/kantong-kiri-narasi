@@ -1,0 +1,6 @@
+# Bahan yang disalin dari main ke kantong-kiri/bahan/<folder>/ di R2: pola berkas, folder. Dipisah tab.
+audio/*.mp3	suara
+audio-final/*.mp3	suara
+animasi2d/anime/latar/*.png	latar
+panduan/gambar/*.jpg	karakter
+tiktok/sampul/*.jpg	sampul
