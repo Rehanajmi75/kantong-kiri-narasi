@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Kamis 24 Desember 2026, 20.20 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Kamis 24 Desember 2026, 20.25 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -24,7 +24,7 @@ git clone --depth 1 --single-branch https://github.com/Rehanajmi75/kantong-kiri-
 - **Claude:** tema, genre, topik, jadwal, naskah, suara, gambar, video, judul, deskripsi, tag, caption, dan sampul. Dikerjakan sendiri, tanpa bertanya satu per satu.
 - **Raihan:** menilai apakah visualnya oke, memberi masukan, dan membawa ide baru untuk dibahas bersama.
 - **Tayang publik selalu menunggu "ya" dari Raihan**, per video atau per batch. Satu pertanyaan menyebut video, tanggal, dan platformnya sekaligus.
-- Raihan memasang sendiri profil TikTok dan mengunggah sendiri ke Instagram.
+- Raihan memasang sendiri profil TikTok. Reels Instagram ditayangkan lewat Buffer, tidak diunggah dengan tangan.
 - Bicara dengan Raihan dalam bahasa Indonesia, singkat, hasilnya di depan.
 
 ## Aturan yang berlaku
@@ -47,6 +47,7 @@ Rinciannya di [panduan/genre-dan-gaya.md](panduan/genre-dan-gaya.md) dan [pandua
 |---|---|
 | YouTube | 12.00 dan 18.00 tiap hari |
 | TikTok | 12.00 dan 18.00 sama dengan YouTube, 21.00 satu video lama |
+| Instagram | 12.00 dan 18.00 sama dengan YouTube. 21.00 hanya kalau ada video yang belum tayang di sana |
 | TikTok, Kamis 21.00 | Khusus horor. Video lama melewati hari Kamis |
 
 Horor pertama sudah diizinkan Raihan (24 Des) untuk TikTok **Kamis 31 Desember 21.00**. Jangan isi slot itu dengan video lain. Statusnya muncul di tabel TikTok di bawah setelah masuk Buffer.
@@ -57,7 +58,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Kam 24 Des 2026 18.32 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Kam 24 Des 2026 20.19 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -118,24 +119,34 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sel 12 Jan 18.00 | [s44-mesin-atm](tiktok/post/s44-mesin-atm.md) |
 | Jum 15 Jan 12.00 | [s45-kulkas](tiktok/post/s45-kulkas.md) |
 
+### Instagram, sudah diizinkan
+
+| Tayang (WIB) | Reel | Keadaan |
+|---|---|---|
+| - | Tidak ada | |
+
+Sudah tayang di Instagram: 25 Reels. Link-nya di [catatan](instagram/status-instagram.jsonl).
+
+**Berkas Reels yang belum diizinkan Raihan:** s26-maggot (Jum 25 Des 12.00), s27-gunting (Jum 25 Des 18.00), s28-cucisepatu (Sab 26 Des 12.00), s29-guru (Sab 26 Des 18.00), s25-kipas (Min 27 Des 12.00), s32-kopikeliling (Min 27 Des 18.00), s33-pentol (Sen 28 Des 12.00), s34-penjahit (Sen 28 Des 18.00), s35-biopori (Sel 29 Des 12.00), s36-uang-plastik (Sel 29 Des 18.00), s37-indomie (Rab 30 Des 12.00), s38-khong-guan (Rab 30 Des 18.00), s39-lele-ember (Kam 31 Des 12.00), s40-jagung (Kam 31 Des 18.00), s41-wc-rumah (Sab 2 Jan 12.00), s42-rumah-panggung (Sel 5 Jan 18.00), s43-helm (Jum 8 Jan 12.00), s44-mesin-atm (Sel 12 Jan 18.00), s45-kulkas (Jum 15 Jan 12.00).
+
 ### Rencana, belum dijadwalkan
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
 |---|---|---|---|---|---|---|
-| Jum 1 Jan 12.00 | short-46-gaji-pasukan-oranye | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
-| Jum 1 Jan 18.00 | short-47-celengan-majapahit | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
-| Sab 2 Jan 18.00 | short-48-aqua-lebih-mahal-dari-bensin | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
-| Min 3 Jan 12.00 | short-49-jebakan-nyamuk | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
-| Min 3 Jan 18.00 | short-50-ojek-payung | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
-| Sen 4 Jan 12.00 | short-51-sepatu-bata | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
-| Sen 4 Jan 18.00 | short-52-uang-kebon-deli | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
-| Sel 5 Jan 12.00 | short-53-tukang-cukur-garut | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
-| Rab 6 Jan 12.00 | short-54-harga-bensin-dulu | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
-| Rab 6 Jan 18.00 | short-55-bikin-tempe | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
-| Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
-| Kam 7 Jan 18.00 | short-57-konter-pulsa | ada | belum | belum | ada | naskah dan gambar kunci jadi, menunggu gambar disetujui |
-| Sel 12 Jan 18.00 | short-44-mesin-atm | ada | ada | ada | ada | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube) |
-| Jum 15 Jan 12.00 | short-45-kulkas | ada | ada | ada | ada | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube) |
+| Jum 1 Jan 12.00 | short-46-gaji-pasukan-oranye | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Jum 1 Jan 18.00 | short-47-celengan-majapahit | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Sab 2 Jan 18.00 | short-48-aqua-lebih-mahal-dari-bensin | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Min 3 Jan 12.00 | short-49-jebakan-nyamuk | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Min 3 Jan 18.00 | short-50-ojek-payung | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Sen 4 Jan 12.00 | short-51-sepatu-bata | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Sen 4 Jan 18.00 | short-52-uang-kebon-deli | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Sel 5 Jan 12.00 | short-53-tukang-cukur-garut | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Rab 6 Jan 12.00 | short-54-harga-bensin-dulu | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Rab 6 Jan 18.00 | short-55-bikin-tempe | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Kam 7 Jan 18.00 | short-57-konter-pulsa | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Sel 12 Jan 18.00 | short-44-mesin-atm | ada | belum | belum | ada | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube) |
+| Jum 15 Jan 12.00 | short-45-kulkas | ada | belum | belum | ada | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube) |
 
 **Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s16-kopi (Sen 4 Jan 21.00), s19-gorengan (Sel 5 Jan 21.00), s20-ojol (Rab 6 Jan 21.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00).
 
@@ -202,7 +213,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Hal | Keadaan |
 |---|---|
 | Sembilan video lama untuk TikTok 1 sampai 10 Januari 21.00 | Berkas post ada, sampul hook dan izinnya belum |
-| Instagram | Diunggah sendiri oleh Raihan |
+| Instagram | Alatnya siap ([instagram/README.md](instagram/README.md)), izin tayang Reels belum ada. Jangan memposting 25 sampai 27 Des sebelum memastikan videonya tidak muncul sendiri dari jadwal vidIQ lama |
 | Profil TikTok | Foto, latar, dan bio sudah dipilih, dia pasang sendiri. Berkasnya di [profil-tiktok/](profil-tiktok/) |
 | Channel YouTube untuk horor | Belum diputuskan, dipisah atau digabung |
 
@@ -224,6 +235,7 @@ Langkah demi langkah ada di [panduan/produksi.md](panduan/produksi.md): naskah, 
 | Unggah dan jadwalkan YouTube | `youtube.yml` |
 | Simpan video privat di R2, dan rapikan sesuai aturan 7 hari | `r2.yml`, dan `r2-rapikan.yml` yang jalan sendiri |
 | Jadwalkan TikTok | `tiktok.yml`, juga jalan sendiri 12.17, 18.17, 21.17 |
+| Jadwalkan Reels Instagram | `instagram.yml`, juga jalan sendiri 12.27, 18.27, 21.27 |
 | Memperbarui status di berkas ini | `handoff.yml`, jalan sendiri setelah catatan berubah |
 
 ## Secret yang dibutuhkan
@@ -233,7 +245,7 @@ Hanya namanya. Isinya tidak pernah ditulis di repo, chat, atau log. Secret tetap
 | Nama | Tempat | Untuk |
 |---|---|---|
 | `ELEVENLABS_API_KEY` | Settings > Secrets and variables > Actions | Suara |
-| `BUFFER_API_KEY` | Settings > Secrets and variables > Actions | TikTok |
+| `BUFFER_API_KEY` | Settings > Secrets and variables > Actions | TikTok dan Instagram |
 | `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` | Settings > Secrets and variables > Actions | Video privat di R2, bucket `kantong-cerita` |
 | `YOUTUBE_CLIENT_JSON`, `YOUTUBE_TOKEN_JSON` | Settings > Environments > `youtube-unggah` | YouTube |
 

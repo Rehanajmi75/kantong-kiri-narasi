@@ -78,7 +78,7 @@ git fetch origin cek-sementara-46 && git show FETCH_HEAD:cek-46.jpg > cek-46.jpg
 **Merender di komputer atau sesi sendiri** (Linux dengan Node dan Python): `bash animasi2d/anime/rakit/siap.sh 46`, lalu `bash animasi2d/anime/rakit/cek.sh 46 cek.jpg 4 0 5 10 20`. `siap.sh` memasang paket lewat apt, pip, dan npm. Di PC Raihan jangan dijalankan, pakai Actions.
 
 ## 5. Minta izin tayang
-Kirim ke Raihan: videonya, sampulnya, judul, tanggal dan jam, dan platformnya. Satu pertanyaan untuk semuanya, misalnya "Visualnya sudah oke, dan boleh tayang publik Sabtu 2 Januari 12.00 di YouTube dan TikTok?". **Tanpa "ya" darinya, berhenti di sini.**
+Kirim ke Raihan: videonya, sampulnya, judul, tanggal dan jam, dan platformnya. Satu pertanyaan untuk semuanya, misalnya "Visualnya sudah oke, dan boleh tayang publik Sabtu 2 Januari 12.00 di YouTube, TikTok, dan Instagram?". **Tanpa "ya" darinya, berhenti di sini.**
 
 ## 6. Tayang
 
@@ -104,8 +104,12 @@ Rincian: [youtube/README.md](../youtube/README.md).
 
 Batas paket gratis Buffer: 10 post terjadwal. Jangan menjalankan dua run `tiktok.yml` bersamaan. Rincian: [tiktok/README.md](../tiktok/README.md).
 
-### Instagram
-Tidak ada alatnya di repo. Raihan mengunggah sendiri, dengan caption IG dari paket unggah. Reels sebaiknya tayang di jam yang sama.
+### Instagram (@kantongkiriid, lewat Buffer)
+1. Tulis `instagram/post/s46-topik.md`: `Jadwal:` dan `Caption:` dari "Caption IG" di paket unggah. Video dan sampulnya memakai `tiktok/post/s46-topik.md`.
+2. `gh workflow run instagram.yml -f aksi=coba -f nama=s46-topik` mencetak kode.
+3. Setelah "ya" yang menyebut Instagram, tambahkan nama dan kodenya ke `instagram/antrean.txt`.
+
+Rincian: [instagram/README.md](../instagram/README.md).
 
 ## 7. Sesudahnya
 1. Hapus barisnya dari `rencana.txt`.

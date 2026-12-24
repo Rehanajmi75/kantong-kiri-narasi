@@ -5,7 +5,7 @@
     python3 scripts/handoff.py --jam "2026-12-28 13:00"   # untuk uji
 
 Sumber: youtube/status-unggahan.jsonl, youtube/tayang-awal.json, tiktok/status-tiktok.jsonl, tiktok/antrean.txt,
-tiktok/post/*.md, rencana.txt, dan adanya berkas naskah, suara, serta adegan.
+tiktok/post/*.md, berkas yang sama di instagram/, rencana.txt, dan adanya berkas naskah, suara, serta adegan.
 Hanya teks di antara tanda OTOMATIS yang diganti. Tulisan tangan di luar tanda itu tidak pernah disentuh.
 """
 import argparse
@@ -58,13 +58,13 @@ def youtube():
     return ada
 
 
-def tiktok():
+def buffer(p):
     akhir = {}
-    for b in jsonl("tiktok/status-tiktok.jsonl"):
+    for b in jsonl(f"{p}/status-{p}.jsonl"):
         akhir[b["nama"]] = b
-    izin = [m[1] for x in (AKAR / "tiktok/antrean.txt").read_text(encoding="utf-8").splitlines() if (m := re.match(r"([\w-]+)\s+[0-9a-f]{8}\b", x))]
+    izin = [m[1] for x in (AKAR / p / "antrean.txt").read_text(encoding="utf-8").splitlines() if (m := re.match(r"([\w-]+)\s+[0-9a-f]{8}\b", x))]
     antre, belum = [], []
-    for f in sorted((AKAR / "tiktok/post").glob("*.md")):
+    for f in sorted((AKAR / p / "post").glob("*.md")):
         if f.stem in akhir:
             continue
         m = re.search(r"^Jadwal: (\d{4}-\d\d-\d\d \d\d:\d\d)", f.read_text(encoding="utf-8"), re.M)
@@ -90,7 +90,8 @@ def bahan(n):
 
 def susun(kini):
     yt = youtube()
-    akhir, antre, belum = tiktok()
+    akhir, antre, belum = buffer("tiktok")
+    ig, ig_antre, ig_belum = buffer("instagram")
     ren = rencana()
     lewat = sorted(((w, j, i) for i, (j, w) in yt.items() if w <= kini), reverse=True)
     nanti = sorted((w, j, i) for i, (j, w) in yt.items() if w > kini)
@@ -103,6 +104,16 @@ def susun(kini):
     o += [f"| {jam(w)} | [{n}](tiktok/post/{n}.md){' (jamnya sudah lewat, jalankan aksi=status)' if w <= kini else ''} |" for w, n in tt_nanti] or ["| - | Tidak ada |"]
     o += ["", "### TikTok, sudah diizinkan dan menunggu tempat di Buffer", "", "| Tayang (WIB) | Post |", "|---|---|"]
     o += [f"| {jam(w) if w else 'tanpa tanggal'} | [{n}](tiktok/post/{n}.md) |" for w, n in antre] or ["| - | Tidak ada |"]
+    ig_nanti = sorted([(z(b["dueAt"]), n, "di Buffer") for n, b in ig.items() if b["status"] in ("scheduled", "sending")]
+                      + [(w, n, "menunggu tempat di Buffer") for w, n in ig_antre if w])
+    ig_salah = sorted(f"{n} ({b['status']})" for n, b in ig.items() if b["status"] not in ("scheduled", "sending", "sent"))
+    o += ["", "### Instagram, sudah diizinkan", "", "| Tayang (WIB) | Reel | Keadaan |", "|---|---|---|"]
+    o += [f"| {jam(w)} | [{n}](instagram/post/{n}.md) | {k} |" for w, n, k in ig_nanti] or ["| - | Tidak ada | |"]
+    o += ["", f"Sudah tayang di Instagram: {sum(b['status'] == 'sent' for b in ig.values())} Reels. Link-nya di [catatan](instagram/status-instagram.jsonl)."]
+    if ig_belum:
+        o += ["", "**Berkas Reels yang belum diizinkan Raihan:** " + ", ".join(f"{n} ({jam(w)})" if w else n for w, n in ig_belum) + "."]
+    if ig_salah:
+        o += ["", "**Perlu dicek di Instagram:** " + ", ".join(ig_salah)]
     if tt_salah:
         o += ["", "**Perlu dicek di TikTok:** " + ", ".join(f"{n} ({jam(w)}, {s})" for w, n, s in tt_salah)]
     o += ["", "### Rencana, belum dijadwalkan", "", "| Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |", "|---|---|---|---|---|---|---|"]

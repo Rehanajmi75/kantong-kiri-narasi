@@ -4,11 +4,11 @@ name: Perbarui HANDOFF.md
 # Tidak memicu dirinya sendiri: HANDOFF.md tidak ada di daftar paths, dan commit-nya juga memakai GITHUB_TOKEN.
 on:
   workflow_run:
-    workflows: ["YouTube Kantong Kiri (unggah, jadwal, cek status)", "TikTok kantongceritaid (lewat Buffer)"]
+    workflows: ["YouTube Kantong Kiri (unggah, jadwal, cek status)", "TikTok kantongceritaid (lewat Buffer)", "Instagram Reels (lewat Buffer)"]
     types: [completed]
   push:
     branches: [main]
-    paths: ["youtube/status-unggahan.jsonl", "tiktok/status-tiktok.jsonl", "tiktok/antrean.txt", "tiktok/post/**", "rencana.txt", "scripts/handoff.py"]
+    paths: ["youtube/status-unggahan.jsonl", "tiktok/status-tiktok.jsonl", "tiktok/antrean.txt", "tiktok/post/**", "instagram/status-instagram.jsonl", "instagram/antrean.txt", "instagram/post/**", "rencana.txt", "scripts/handoff.py"]
   workflow_dispatch:
 permissions:
   contents: write
