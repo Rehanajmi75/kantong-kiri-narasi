@@ -1,8 +1,8 @@
 name: Video draft akhir tahun
-# Render satu video draft dari kode. Jalan saat animasi2d/anime/rakit/render.txt berubah di cabang draft-akhir-tahun: isi = nomor video. Hasil disimpan di cabang video-sementara-<nomor>, dihapus setelah diambil.
+# Render satu video draft dari kode. Jalan saat animasi2d/anime/rakit/render.txt berubah di cabang benda-sehari-hari: isi = nomor video. Hasil disimpan di cabang video-sementara-<nomor>, dihapus setelah diambil.
 on:
   push:
-    branches: [draft-akhir-tahun]
+    branches: [benda-sehari-hari]
     paths: ["animasi2d/anime/rakit/render.txt"]
 permissions:
   contents: write
