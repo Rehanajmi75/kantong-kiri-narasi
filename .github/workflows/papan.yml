@@ -22,6 +22,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
+      - name: Coba feed angka YouTube
+        continue-on-error: true
+        run: python3 -I dashboard/angka.py . --coba
       - name: Cek dan simpan kalau berubah
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
