@@ -64,7 +64,8 @@ const K1=[[-42,-50],[-8,-66],[28,-58],[43,-26],[38,2],[41,21],[31,44],[13,57],[-
 const RL0=[[-50,16,.02],[-55,-8,.08],[-57,-40,.12],[-40,-68,.1],[-22,-86,-.05],[-14,-78,.1],[6,-90,-.05],[12,-80,.12],[40,-68,.12],[57,-38,.1],[55,-6,.02],[49,16,.05],[45,-4,-.1],[41,-20,.05],[34,-34,.08],[27,-14,-.12],[15,-37,.1],[3,-15,-.12],[-9,-38,.1],[-24,-13,-.12],[-31,-34,.08],[-42,-14,-.05]];
 const RL1=[[-36,24,.04],[-52,18,.1],[-64,-14,.12],[-60,-50,.12],[-40,-78,-.05],[-30,-74,.1],[-8,-93,-.05],[-2,-82,.12],[30,-74,.12],[50,-48,.1],[49,-22,.02],[44,-10,.05],[41,-22,-.1],[36,-32,.05],[33,-36,.08],[27,-14,-.12],[17,-37,.1],[4,-13,-.12],[-7,-37,.1],[-19,-8,-.12],[-24,-24,.08],[-30,-2,-.05]];
 function kepala(c,G,p){const y=p.yaw||0,f=y<0?-1:1,k=cl(Math.abs(y)),t=p.t||0;c.save();c.scale(f,1);const lx=CAHAYA.x;CAHAYA.x*=f;const lk=[(p.look?p.look[0]:0)*f,p.look?p.look[1]:0];
-  const dw=G.dewasa,rambut=runcing(dw?campur(RD0,RD1,k):campur(RL0,RL1,k)),muka=halus(dw?campur(D0,D1,k):campur(K0,K1,k),1,.6);
+  const dw=G.dewasa,rambut=runcing(dw?campur(RD0,RD1,k):campur(...(G.rl||[RL0,RL1]),k)),muka=halus((dw?campur(D0,D1,k):campur(K0,K1,k)).map(q=>[q[0]*(G.mx||1),q[1]*(q[1]>0?G.my||1:1)]),1,.6);
+  if(G.belakang)G.belakang(c,k,t);
   // rambut belakang dan telinga
   if(G.kuncir)for(const s of k>.6?[-1]:[-1,1]){const sw=Math.sin(t*2.2+s)*4;cel(c,runcing([[s*mix(44,54,k),-20,.1*s],[s*78,-26,.2*s],[s*92+sw,20,.25*s],[s*80+sw,52,.1*s],[s*66+sw,24,.1*s]]),G.rambut,null,G.garisK,1.87);el(c,s*mix(50,58,k),-20,8,9,'#c8453c',G.garisK,2)}
   const tel=(x,s)=>{cel(c,halus([[x-7*s,-6],[x+7*s,-5],[x+9*s,8],[x+3*s,23],[x-6*s,22]]),G.kulit,G.kulitB,G.garisK,1.87,4);goresan(c,[[x+4*s,0],[x+1*s,7],[x+3*s,14]],2,G.kulitB)};
@@ -75,13 +76,13 @@ function kepala(c,G,p){const y=p.yaw||0,f=y<0?-1:1,k=cl(Math.abs(y)),t=p.t||0;c.
   // pipi hangat
   c.save();c.clip(muka);for(const s of[-1,1]){const x=mix(s*27,s<0?-6:35,k);c.fillStyle=rg(c,x,27,1,15,[[0,'rgba(214,84,62,.3)'],[1,'rgba(214,84,62,0)']]);c.fillRect(x-20,8,40,40)}c.restore();
   const bl=cl(p.blink||0),br=p.brow||0,sd=p.sedih||0;
-  for(const s of[-1,1]){const x=mix(s*21,s<0?-2.5:29.5,k),ek=dw?.93:1,w=mix(11.6,s<0?11.6:8.3,k)*ek,h=12.6*(dw?.8:1)*(1-.92*bl)*(1-.22*sd),e=dw?8:7;
+  for(const s of[-1,1]){const x=mix(s*21,s<0?-2.5:29.5,k),ek=(dw?.93:1)*(G.mt||1),w=mix(11.6,s<0?11.6:8.3,k)*ek,h=12.6*(G.mt||1)*(dw?.8:1)*(1-.92*bl)*(1-.22*sd),e=dw?8:7;
     const m=new Path2D();m.moveTo(x-w,e+1);m.quadraticCurveTo(x-w*.75,e-h,x,e-h);m.quadraticCurveTo(x+w*.85,e-h,x+w,e+1);m.quadraticCurveTo(x+w*.6,e+h*.62,x,e+h*.64);m.quadraticCurveTo(x-w*.6,e+h*.62,x-w,e+1);
     if(bl<.8){c.fillStyle='#fdf8ee';c.fill(m);c.save();c.clip(m);c.fillStyle='rgba(120,90,110,.28)';c.fillRect(x-w,e-h,2*w,h*.42);
       const ix=x+lk[0]*w*.3+mix(0,1.5,k),iy=e-1+lk[1]*4,rx=w*.68,ry=dw?8.4:9.4;el(c,ix,iy,rx,ry,lg(c,0,iy-ry,0,iy+ry,[[0,'#22120e'],[.45,G.iris],[1,'#a86a3c']]),'#24130e',1.6);el(c,ix,iy-.5,rx*.45,ry*.48,'#170b09');el(c,ix-rx*.38,iy-ry*.42,rx*.36,ry*.27,'#fffdf6');el(c,ix+rx*.35,iy+ry*.45,rx*.18,ry*.13,'rgba(255,240,210,.85)');c.restore()}
     const lash=bl<.8?[[x-w-1.5,e+1],[x-w*.7,e-h*.78],[x,e-h-.6],[x+w*.75,e-h*.74],[x+w+1.5,e]]:[[x-w,e+1],[x,e+5],[x+w,e+1]];goresan(c,lash,4,'#2a1714');
     if(bl<.8){goresan(c,[[x-w*.5,e+h*.62],[x,e+h*.68],[x+w*.5,e+h*.6]],1.7,G.garisK);goresan(c,[[x-w*.7,e-h-4],[x,e-h-6],[x+w*.7,e-h-4.4]],1.5,G.garisK)}
-    const by=e-h-(dw?11:13)-br*4;goresan(c,[[x-w-1,by+3+(s<0?1:-1)*sd*4.5+ (s>0?-1:1)*0],[x,by-2.5-br],[x+w+1,by+2.5+(s<0?-1:1)*sd*4.5]],dw?6.4:5.2,G.rambut);}
+    const by=e-h-(dw?11:13)-br*4;goresan(c,[[x-w-1,by+3+(s<0?1:-1)*sd*4.5+ (s>0?-1:1)*0],[x,by-2.5-br],[x+w+1,by+2.5+(s<0?-1:1)*sd*4.5]],(dw?6.4:5.2)*(G.al||1),G.alisF||G.rambut);}
   // hidung kecil
   const nx=mix(0,24,k);if(dw){goresan(c,[[nx-mix(1,2,k),13],[nx+mix(1.5,5.5,k),22],[nx+mix(.5,3,k),26.5],[nx-mix(5,4,k),27]],2.6,G.garisK,1);
     c.save();c.clip(muka);c.fillStyle='rgba(60,40,44,.10)';c.filter='blur(5px)';c.fill(halus([[-40,36],[-20,38],[mix(0,17,k),35],[34,36],[46,34],[36,66],[0,74],[-34,62]]));c.restore();
