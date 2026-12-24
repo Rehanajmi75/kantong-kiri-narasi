@@ -48,6 +48,8 @@ Rinciannya di [panduan/genre-dan-gaya.md](panduan/genre-dan-gaya.md) dan [pandua
 | TikTok | 12.00 dan 18.00 sama dengan YouTube, 21.00 satu video lama |
 | TikTok, Kamis 21.00 | Khusus horor. Video lama melewati hari Kamis |
 
+Horor pertama sudah diizinkan Raihan (24 Des) untuk TikTok **Kamis 31 Desember 21.00**. Jangan isi slot itu dengan video lain. Statusnya muncul di tabel TikTok di bawah setelah masuk Buffer.
+
 ## Status dan jadwal
 
 Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tiktok/status-tiktok.jsonl), [antrean TikTok](tiktok/antrean.txt), dan [rencana](rencana.txt). Setelah jam tayang, pastikan lagi dengan `youtube.yml` aksi=daftar dan `tiktok.yml` aksi=status.
