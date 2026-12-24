@@ -1,0 +1,253 @@
+# HANDOFF Kantong Kiri
+
+**Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
+
+Bagian tulisan tangan terakhir diperbarui: **Kamis 24 Desember 2026, 16.30 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+
+## Mulai di sesi Claude baru
+
+1. Buka sesi Claude Code (claude.ai/code, aplikasi, atau terminal) dengan repo `Rehanajmi75/kantong-kiri-narasi`. GitHub harus tersambung ke akun Claude itu.
+2. Tempel ini:
+
+```
+Lanjutkan Kantong Kiri dari repo Rehanajmi75/kantong-kiri-narasi. Baca HANDOFF.md sampai habis, lalu panduan/genre-dan-gaya.md dan panduan/produksi.md. Cek dulu apakah status di HANDOFF.md masih cocok dengan catatan terbaru di main. Setelah itu laporkan singkat: apa yang tayang berikutnya, slot mana yang kosong, dan apa yang menunggu aku. Jangan menayangkan apa pun tanpa izinku.
+```
+
+Riwayat repo ini besar. Kalau mengklon sendiri, ambil yang perlu saja:
+
+```
+git clone --depth 1 --single-branch https://github.com/Rehanajmi75/kantong-kiri-narasi
+```
+
+## Pembagian kerja
+
+- **Claude:** tema, genre, topik, jadwal, naskah, suara, gambar, video, judul, deskripsi, tag, caption, dan sampul. Dikerjakan sendiri, tanpa bertanya satu per satu.
+- **Raihan:** menilai apakah visualnya oke, memberi masukan, dan membawa ide baru untuk dibahas bersama.
+- **Tayang publik selalu menunggu "ya" dari Raihan**, per video atau per batch. Satu pertanyaan menyebut video, tanggal, dan platformnya sekaligus.
+- Raihan memasang sendiri profil TikTok dan mengunggah sendiri ke Instagram.
+- Bicara dengan Raihan dalam bahasa Indonesia, singkat, hasilnya di depan.
+
+## Aturan yang berlaku
+
+Rinciannya di [panduan/genre-dan-gaya.md](panduan/genre-dan-gaya.md) dan [panduan/sampul.md](panduan/sampul.md).
+
+- Enam genre. Genre 1 sampai 3 anime 2.5D, genre 4 dan 6 Pak Kantong 2.5D, genre 5 horor di repo lain.
+- Dua tokoh tetap: Pak Kantong, dan Upi yang selalu bertanya "kok bisa?".
+- 13 karakter anime yang disetujui. Wajah dalam satu video harus berbeda.
+- Gambar dulu, baru video, untuk gaya atau tokoh baru. Sekitar 3 latar per video.
+- Suara langsung ElevenLabs, sekali saja setelah naskah final.
+- Sampul berisi hook: benda, angka, pertanyaan. Tanpa pita biru tua.
+- Di genre 6, "selamat" hanya sekali di akhir solusi. Topiknya bergantian.
+- Setiap angka punya sumber yang dibuka sendiri. Omzet bukan untung.
+
+**Jam tayang (WIB):**
+
+| Platform | Jam |
+|---|---|
+| YouTube | 12.00 dan 18.00 tiap hari |
+| TikTok | 12.00 dan 18.00 sama dengan YouTube, 21.00 satu video lama |
+| TikTok, Kamis 21.00 | Khusus horor. Video lama melewati hari Kamis |
+
+## Status dan jadwal
+
+Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tiktok/status-tiktok.jsonl), [antrean TikTok](tiktok/antrean.txt), dan [rencana](rencana.txt). Setelah jam tayang, pastikan lagi dengan `youtube.yml` aksi=daftar dan `tiktok.yml` aksi=status.
+
+<!-- OTOMATIS: jangan diubah tangan -->
+
+*Disusun otomatis Kam 24 Des 2026 16.07 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+
+### Terjadwal di YouTube
+
+| Tayang (WIB) | Video | id |
+|---|---|---|
+| Kam 24 Des 18.00 | Penghasilan Tukang Parkir Minimarket Sehari, Rp2.000 x 100 Motor | `o9oErzJ_T6w` |
+| Jum 25 Des 12.00 | 1 Kilo Maggot Habiskan Sampai 10 Kilo Sampah Sehari | `AUj5_l7JZRk` |
+| Jum 25 Des 18.00 | Uang Digunting Jadi Dua, Kisah Gunting Syafruddin 1950 | `bAmySctZ2Yc` |
+| Sab 26 Des 12.00 | Untung Jasa Cuci Sepatu per Pasang, Modal Rp2 Juta | `0iQHYiMW7xs` |
+| Sab 26 Des 18.00 | Gaji Guru Honorer Ternyata Segini, 1 dari 5 di Bawah Rp500 Ribu | `6YK0Qt36qBE` |
+| Min 27 Des 12.00 | Cara Bersihin Kipas Angin Sampai Tuntas, 7 Langkah | `i9in4Qh3o4Q` |
+| Min 27 Des 18.00 | Untung Starling Kopi Keliling Sehari, Modal Rp3 Juta | `uhpmSr_yhus` |
+| Sen 28 Des 12.00 | Jualan Pentol Modal Rp3,5 Juta, Benar Laku 300 Cup Sehari? | `IQcMz6nIbeU` |
+| Sen 28 Des 18.00 | Penghasilan Tukang Jahit Keliling: Rp50 Ribu Sehari, Kadang Nol | `Zjed67f2qtY` |
+| Sel 29 Des 12.00 | Halaman Becek Tiap Hujan? Bikin Lubang Biopori 1 Meter | `0M7xYnRxqVE` |
+| Sel 29 Des 18.00 | Uang Plastik Rp100 Ribu 1999, Kenapa Balik ke Kertas? | `fjCXdnfq5Qs` |
+| Rab 30 Des 12.00 | Indomie Awalnya Bukan Buatan Indofood, Ini Pembuatnya | `StMr0M40lpU` |
+| Rab 30 Des 18.00 | Kaleng Khong Guan: Kenapa Ayahnya Nggak Ada? | `JOOn26is0jA` |
+| Kam 31 Des 12.00 | Ternak Lele di Ember 80 Liter, Atasnya Panen Kangkung | `dbc9-CgxLQw` |
+| Kam 31 Des 18.00 | Jualan Jagung Tahun Baru: 1 Ton Habis Sehari, Untungnya? | `y6vQn1w7MjM` |
+
+### TikTok, sudah masuk Buffer (10 dari 10 tempat)
+
+| Tayang (WIB) | Post |
+|---|---|
+| Kam 24 Des 18.00 | [s24-parkir](tiktok/post/s24-parkir.md) |
+| Kam 24 Des 21.00 | [s12-esteh](tiktok/post/s12-esteh.md) |
+| Jum 25 Des 12.00 | [s26-maggot](tiktok/post/s26-maggot.md) |
+| Jum 25 Des 18.00 | [s27-gunting](tiktok/post/s27-gunting.md) |
+| Sab 26 Des 12.00 | [s28-cucisepatu](tiktok/post/s28-cucisepatu.md) |
+| Sab 26 Des 18.00 | [s29-guru](tiktok/post/s29-guru.md) |
+| Min 27 Des 12.00 | [s25-kipas](tiktok/post/s25-kipas.md) |
+| Min 27 Des 18.00 | [s32-kopikeliling](tiktok/post/s32-kopikeliling.md) |
+| Sen 28 Des 12.00 | [s33-pentol](tiktok/post/s33-pentol.md) |
+| Sen 28 Des 18.00 | [s34-penjahit](tiktok/post/s34-penjahit.md) |
+
+### TikTok, sudah diizinkan dan menunggu tempat di Buffer
+
+| Tayang (WIB) | Post |
+|---|---|
+| Jum 25 Des 21.00 | [s18-warmindo](tiktok/post/s18-warmindo.md) |
+| Sab 26 Des 21.00 | [s10-sayur-cepat](tiktok/post/s10-sayur-cepat.md) |
+| Min 27 Des 21.00 | [s08-sanering](tiktok/post/s08-sanering.md) |
+| Sen 28 Des 21.00 | [s14-uang](tiktok/post/s14-uang.md) |
+| Sel 29 Des 12.00 | [s35-biopori](tiktok/post/s35-biopori.md) |
+| Sel 29 Des 18.00 | [s36-uang-plastik](tiktok/post/s36-uang-plastik.md) |
+| Sel 29 Des 21.00 | [s03-gaji-bokek](tiktok/post/s03-gaji-bokek.md) |
+| Rab 30 Des 12.00 | [s37-indomie](tiktok/post/s37-indomie.md) |
+| Rab 30 Des 18.00 | [s38-khong-guan](tiktok/post/s38-khong-guan.md) |
+| Rab 30 Des 21.00 | [s15b-kompos-3d](tiktok/post/s15b-kompos-3d.md) |
+| Kam 31 Des 12.00 | [s39-lele-ember](tiktok/post/s39-lele-ember.md) |
+| Kam 31 Des 18.00 | [s40-jagung](tiktok/post/s40-jagung.md) |
+
+### Rencana, belum dijadwalkan
+
+| Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
+|---|---|---|---|---|---|---|
+| Sab 2 Jan 12.00 | short-41-wc-rumah | ada | ada | ada | ada | video sedang dibuat, belum ada izin tayang |
+| Sel 5 Jan 18.00 | short-42-rumah-panggung | ada | ada | ada | ada | video sedang dibuat, belum ada izin tayang |
+| Jum 8 Jan 12.00 | short-43-helm | ada | ada | ada | ada | video sedang dibuat, belum ada izin tayang |
+| Sel 12 Jan 18.00 | short-44-mesin-atm | ada | ada | ada | ada | video sedang dibuat, belum ada izin tayang |
+| Jum 15 Jan 12.00 | short-45-kulkas | ada | ada | belum | ada | adegan belum ditulis, belum ada izin tayang |
+
+**Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s16-kopi (Sen 4 Jan 21.00), s19-gorengan (Sel 5 Jan 21.00), s20-ojol (Rab 6 Jan 21.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00).
+
+### Slot kosong, 14 hari ke depan
+
+| Tanggal | YouTube | TikTok |
+|---|---|---|
+| Kam 31 Des | penuh | 21.00 (khusus horor) |
+| Jum 1 Jan | 12.00, 18.00 | 12.00, 18.00 |
+| Sab 2 Jan | 18.00 | 18.00 |
+| Min 3 Jan | 12.00, 18.00 | 12.00, 18.00 |
+| Sen 4 Jan | 12.00, 18.00 | 12.00, 18.00 |
+| Sel 5 Jan | 12.00 | 12.00 |
+| Rab 6 Jan | 12.00, 18.00 | 12.00, 18.00 |
+
+### Sudah tayang
+
+<details><summary>YouTube, 25 video (menurut jam jadwal di catatan)</summary>
+
+| Tayang (WIB) | Video | id |
+|---|---|---|
+| Kam 24 Des 12.00 | Pisang Keju Rp10 Ribu Laku 700 Porsi Sehari, Dulu Kuli Bata | `sNFJKZVRZ0M` |
+| Rab 23 Des 18.00 | Kurir Paket Dibayar Segini per Paket, Cuma Rp2.000? | `skCXQgsA3k0` |
+| Rab 23 Des 15.00 | Rahasia Gerobak Gorengan Biar Laris Sampai Malam | `whwBxFZjqTE` |
+| Rab 23 Des 12.00 | Koin Rp1.000 Kelapa Sawit Sudah Tidak Berlaku, Masih Bisa Ditukar? | `TDhFXr3w_8k` |
+| Sel 22 Des 18.00 | Penghasilan Ojol Sehari Ternyata Segini, 73% di Bawah Rp100 Ribu | `_AlnPN2DvtA` |
+| Sel 22 Des 12.00 | Omzet Gorengan Sehari Bisa Rp2 Juta dari 1 Gerobak | `v2nuJ9r2l8k` |
+| Sen 21 Des 18.00 | Omzet Warung Madura 150 Juta Sebulan, Untungnya Berapa? | `P_0SWKApRl0` |
+| Sen 21 Des 12.00 | Kopi Susu Rp25 Ribu Tiap Hari = Rp6,6 Juta Setahun | `759X1wGI17o` |
+| Min 20 Des 18.00 | Krismon 1998 dalam 60 Detik | `UubCVOS9x-I` |
+| Min 20 Des 12.00 | Cara Bikin Kolam Terpal Lele, Jangan Lewatkan Ini | `kMOXLO-8dSk` |
+| Sab 19 Des 19.00 | Siapa Bilang Warung Madura Sepi? Ini Hitungan Omzet Aslinya! | `BYykpB1TmMQ` |
+| Sab 19 Des 18.00 | Modal Laundry Kiloan di Bawah Rp4 Juta, Isinya Apa? | `VcrnHNzOeBk` |
+| Sab 19 Des 12.00 | Untung Warmindo Sebulan Ternyata Segini | `7mWGpHJtbkw` |
+| Jum 18 Des 18.00 | Uang Merah vs Uang Putih: Perang Uang 1946 | `8Z-ZbVAq3sE` |
+| Jum 18 Des 12.00 | Cara Bikin Kompos Keranjang dari Sisa Dapur | `erUC75ntWK4` |
+| Kam 17 Des 18.00 | Kenapa Gaji Naik Tapi Tetap Bokek? | `H-w0oYzXZGc` |
+| Kam 17 Des 12.00 | Sayur Paling Cepat Panen di Rumah, Ternyata Ini | `auyZ_ljxFos` |
+| Rab 16 Des 18.00 | Beda Sanering dan Redenominasi dalam 40 Detik | `2Y1usbYp_nk` |
+| Rab 16 Des 15.00 | Untung Es Teh Jumbo: 20 Gelas Pertama Belum Untung | `xg1PSroPF1U` |
+| Sel 15 Des 18.00 | Cara Tanam Sayur di Paralon, 1 Pipa 10 Tanaman | `Kn-imFliBpk` |
+| Sel 15 Des 17.12 | Modal Bakso Rp200 Ribu, Omzet Rp27 Juta Sebulan | `GpGW_gr3rCU` |
+| Sen 14 Des 19.00 | Gaji Penjaga Warung Madura Ternyata Segini | `S_a-xkfAHv4` |
+| Sen 14 Des 13.48 | Kalau Rp1.000 Jadi Rp1, Gaji Kamu Turun? | `MWTKahgVY3A` |
+| Min 13 Des 18.08 | Kenapa Rupiah Punya Banyak Angka Nol? | `Hulh7Kts5Pg` |
+| Min 13 Des 15.10 | Untung Jualan Air Galon Isi Ulang Ternyata Segini | `jIAJ6ZtVKPI` |
+
+</details>
+
+<details><summary>TikTok, 7 video (menurut Buffer)</summary>
+
+| Tayang (WIB) | Post | Link |
+|---|---|---|
+| Kam 24 Des 15.00 | s11-bakso | https://tiktok.com/@kantongceritaid/video/7722777439616634113 |
+| Kam 24 Des 15.00 | s09-paralon | https://tiktok.com/@kantongceritaid/video/7722777410982120756 |
+| Kam 24 Des 15.00 | s06-penjaga-warung | https://tiktok.com/@kantongceritaid/video/7722777430330494260 |
+| Kam 24 Des 12.00 | s23-pisang | https://tiktok.com/@kantongceritaid/video/7722730855680036117 |
+| Rab 23 Des 22.00 | s07-seribu-jadi-satu | https://tiktok.com/@kantongceritaid/video/7722514631528434950 |
+| Rab 23 Des 21.00 | s01-nol-rupiah | https://tiktok.com/@kantongceritaid/video/7722498965077347592 |
+| Rab 23 Des 20.00 | s02-galon | https://tiktok.com/@kantongceritaid/video/7722483517787098420 |
+
+</details>
+
+<!-- /OTOMATIS -->
+
+## Yang menunggu Raihan
+
+| Hal | Keadaan |
+|---|---|
+| Lima video benda sehari-hari (Short 41 sampai 45) | Sedang dibuat. Setelah jadi, minta penilaian visual dan izin tayangnya |
+| Horor pertama, TikTok Kamis 31 Des 21.00 | Tanggalnya sudah dia pilih. Videonya sedang dicek, izin tayangnya belum ada |
+| Sembilan video lama untuk TikTok 1 sampai 10 Januari 21.00 | Berkas post ada, sampul hook dan izinnya belum |
+| Instagram | Diunggah sendiri oleh Raihan |
+| Profil TikTok | Foto, latar, dan bio sudah dipilih, dia pasang sendiri. Berkasnya di [profil-tiktok/](profil-tiktok/) |
+| Channel YouTube untuk horor | Belum diputuskan, dipisah atau digabung |
+
+## Cara kerja
+
+Langkah demi langkah ada di [panduan/produksi.md](panduan/produksi.md): naskah, suara, adegan anime, adegan Pak Kantong, cek, render, izin, YouTube, TikTok, dan sesudahnya.
+
+| Pekerjaan | Workflow di GitHub Actions |
+|---|---|
+| Suara ElevenLabs (memakai kredit) | `narasi.yml` dengan isian `nama` |
+| Cek suara terhadap naskah | `cek-narasi.yml` |
+| Cek frame dan render video baru | `video-draf.yml` |
+| Lukis latar anime | `lukis-latar.yml` |
+| Unggah dan jadwalkan YouTube | `youtube.yml` |
+| Jadwalkan TikTok | `tiktok.yml`, juga jalan sendiri 12.17, 18.17, 21.17 |
+| Memperbarui status di berkas ini | `handoff.yml`, jalan sendiri setelah catatan berubah |
+
+## Secret yang dibutuhkan
+
+Hanya namanya. Isinya tidak pernah ditulis di repo, chat, atau log. Secret tetap ada di repo ini, jadi pindah akun Claude tidak perlu memasangnya lagi.
+
+| Nama | Tempat | Untuk |
+|---|---|---|
+| `ELEVENLABS_API_KEY` | Settings > Secrets and variables > Actions | Suara |
+| `BUFFER_API_KEY` | Settings > Secrets and variables > Actions | TikTok |
+| `YOUTUBE_CLIENT_JSON`, `YOUTUBE_TOKEN_JSON` | Settings > Environments > `youtube-unggah` | YouTube |
+
+Kalau izin YouTube habis, Raihan menjalankan `python youtube/youtube-izin.py --ke-github` di komputernya.
+
+## Yang tidak ada di repo ini
+
+| Apa | Di mana | Kalau hilang |
+|---|---|---|
+| Video final Short 34 sampai 40 | Cabang `video-sementara-34` sampai `40`, dan ruang kerja Claude akun ini. Cabangnya jangan dihapus sebelum semuanya masuk Buffer | Render ulang dengan `video-draf.yml` |
+| Video final Short 1 sampai 33 | Commit lama di cabang `video-sementara` dan cabang `video-yt-...` yang sudah terhapus. GitHub bisa membersihkannya kapan saja | Arsipkan ke PC dengan [ARSIP-PC.md](ARSIP-PC.md) |
+| Gambar video gaya anime 1990-an (sebagian Short 11 sampai 32) | Cabang `gambar-sementara` | Buat ulang dengan `gambar-gratis.yml` |
+| Penyusun video gaya anime 1990-an | Tidak ditemukan. Hilang bersama akun lama | Tidak perlu, gaya itu sudah diganti anime 2.5D |
+| Kode 3D kipas, kolam lele, dan kompos | Tidak ditemukan. Hilang bersama akun lama | Tidak perlu, genre itu sekarang Pak Kantong 2.5D |
+| Kalender dan bank draft lama | Sheet di akun Claude lama | Raihan akan mengambilnya nanti |
+| Halaman dashboard | Akun claude.ai Raihan. Kodenya di [dashboard/](dashboard/) | Buat ulang dari folder itu |
+| Rutin harian (papan jadwal, pembaruan handoff) | Akun Claude ini | Pasang lagi di akun baru. TikTok dan status di berkas ini tetap jalan karena ada di GitHub |
+| Semua soal horor | Repo `kantong-horor` | |
+
+## Cabang
+
+Kerja di `main`. Tarik dulu sebelum push, jangan force-push.
+
+| Cabang | Guna |
+|---|---|
+| `benda-sehari-hari` | Short 41 sampai 45, sedang dikerjakan. Isinya digabung ke `main` berkala |
+| `video-sementara-NN`, `cek-sementara-NN`, `latar-sementara-...` | Hasil sementara dari workflow |
+| `video-yt-...` | Batch unggah YouTube, terhapus otomatis |
+| `gambar-sementara` | Semua gambar AI lama, sekitar 600 MB. Jangan diklon kalau tidak perlu |
+| `anime-lukis-sampel`, `draft-akhir-tahun`, `karakter-anime` | Sudah digabung ke `main` |
+
+## Memperbarui berkas ini
+
+- Bagian status menyusun dirinya sendiri lewat `handoff.yml`. Manual: `python3 scripts/handoff.py`.
+- Bagian lain ditulis tangan dan tidak pernah ditimpa skrip. Perbarui, termasuk tanggal di atas, setiap kali ada aturan, izin, atau keadaan yang berubah.
+- Video baru yang belum dijadwalkan ditulis di `rencana.txt`.
+- Repo ini publik. Jangan menulis percakapan, email, link Drive, atau rencana yang masih rahasia di sini.

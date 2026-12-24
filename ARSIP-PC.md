@@ -10,7 +10,7 @@ Keadaan dibaca **23 Desember 2026, sekitar 13.20 WIB**.
 1. Simpan setiap video Kantong Kiri yang **sudah tayang** ke PC, lalu pastikan salinannya utuh.
 2. Laporkan branch GitHub yang masih berisi video, dan hapus hanya setelah Raihan bilang ya.
 
-**Hanya itu.** Naskah, suara, render, unggah, dan jadwal dikerjakan Claude di tempat lain. Jangan mengerjakan, memperbaiki, atau menjalankan bagian itu, walaupun ada panduannya di `GEMINI.md`.
+**Hanya itu.** Naskah, suara, render, unggah, dan jadwal dikerjakan Claude di tempat lain. Jangan mengerjakan, memperbaiki, atau menjalankan bagian itu, walaupun ada panduannya di repo ini.
 
 Bicara dengan Raihan dalam bahasa Indonesia, singkat, hasilnya di depan.
 
