@@ -8,6 +8,7 @@ Untuk tiap video di arsip.tsv, dibaca dari catatan di repo:
 - sudah tayang, belum 7 hari             -> kantong-kiri/video-jadi/
 - lewat 7 hari dan bisa dibuat ulang     -> dihapus dari R2, bahannya tetap di kantong-kiri/bahan/<video>/
 - lewat 7 hari, tidak bisa dibuat ulang  -> tetap di video-jadi/ (lihat bahan-video.tsv)
+- tercatat di hapus.tsv                  -> langsung dihapus, atas permintaan Raihan
 
 "Sudah tayang" = YouTube terpastikan publik (dashboard/publik.json), TikTok berstatus sent dan punya link, dan
 Instagram berstatus sent kalau videonya punya post di sana. Tujuh hari dihitung dari yang paling akhir.
@@ -191,12 +192,16 @@ def rencana(kini=None):
     cek = selesai_tayang()
     ada = dict(r2.daftar("kantong-kiri/"))
     hasil = []
+    diminta = {b[0]: b[1] for b in r2.baca_tsv("hapus.tsv", 2)}
     for berkas, _, _, ukuran, sha in r2.baca_tsv("arsip.tsv", 5):
         nama = nama_video(berkas)
         t = cek(nama)
         tuju = tempat(nama, berkas, sha, t is not None)
         kini_di = [k for k in ada if k in (JADI + berkas, r2.kunci_titipan(TUNGGU + nama + ".mp4", sha))
                    or k.startswith(RENDER) and f"--{sha[:16]}." in k]
+        if nama in diminta:
+            hasil += [("hapus diminta", nama, sha, k, "", diminta[nama]) for k in kini_di]
+            continue
         kurang = bahan(nama)[1]
         wib = t and t.astimezone(timezone(timedelta(hours=7)))
         if t is None:
@@ -248,17 +253,17 @@ def main():
     for apa, nama, sha, asal, tujuan, alasan in r:
         if apa == "tetap" and terapkan:
             continue
-        print(f"  {apa:12} {nama:26} {alasan}", flush=True)
+        print(f"  {apa:13} {nama:26} {alasan}", flush=True)
         if not terapkan or apa in ("tetap", "belum ada"):
             continue
         try:
             if apa == "pindah":
                 pindahkan(asal, tujuan, sha)
                 continue
-            if hapus >= PALING_BANYAK_HAPUS:
+            if hapus >= PALING_BANYAK_HAPUS and apa != "hapus diminta":
                 print("               ditunda ke run berikutnya, batas hapus per run tercapai")
                 continue
-            if apa == "hapus" and not any(k.endswith("cara-membuat-ulang.txt") for k, _ in r2.daftar(f"{BAHAN}{nama}/")):
+            if apa in ("hapus", "hapus diminta") and not any(k.endswith("cara-membuat-ulang.txt") for k, _ in r2.daftar(f"{BAHAN}{nama}/")):
                 raise Gagal("bahannya belum ada di R2, tidak dihapus")
             r2.minta("DELETE", asal)
             hapus += 1

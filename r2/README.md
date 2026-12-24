@@ -8,6 +8,7 @@ Alatnya hanya jalan di GitHub Actions, karena kuncinya ada di sana. Sesi Claude 
 - **Video disimpan paling lama 7 hari sesudah tayang.** Dihitung dari yang paling akhir: YouTube, TikTok, dan Instagram kalau ada post-nya di sana.
 - **Bahan ringannya tetap ada:** naskah, suara, judul dan deskripsi, sampul, adegan, latar, dan cara membuat ulang.
 - **Video yang tidak bisa dibuat ulang tidak pernah dihapus.** Daftarnya di `bahan-video.tsv`, ditambah semua video di bawah Short 34 yang tidak tercatat di sana.
+- **Pengecualian:** video di `hapus.tsv` dihapus dari R2 saat itu juga, hanya atas permintaan Raihan dan sesudah aslinya di arsip privat dicek.
 - **Jalur gratis dulu.** Jatahnya 10 GB, dan setiap unggahan ditolak kalau hasilnya lewat 9 GB.
 
 ## Susunan
@@ -31,6 +32,7 @@ jangan menghapus tanpa izin Raihan. R2 tidak menyimpan folder kosong, jadi sebua
 |---|---|
 | `arsip.tsv` | Daftar video final: nama, asal, ukuran, sha256. `-` berarti asalnya hasil render di R2 |
 | `bahan-video.tsv` | Video yang tidak memakai `animasi2d/anime/rakit/`: berkas yang wajib ada, atau `-` kalau bahannya hilang |
+| `hapus.tsv` | Video yang diminta Raihan dihapus lebih cepat, dan alasannya |
 | `bahan.tsv` | Bahan bersama yang disalin dari `main` |
 | `rapikan.py` | Aturan simpan di atas, dibaca dari catatan tayang di repo |
 | `pemakaian.json` | Pemakaian terakhir dalam byte, per folder, tanpa nama berkas. Ditulis sesudah tiap unggahan dan tiap hari |
