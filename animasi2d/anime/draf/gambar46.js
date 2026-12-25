@@ -29,7 +29,7 @@ KJ.k46=(c,t)=>{kam();CAHAYA.rim='#ffd9a0';
   // sampah pesta di depan sapu
   datar(c,40,-60,.2,c=>terompet(c,1.05,0,'#6fd0c8'),1);datar(c,-20,-130,1.1,c=>{c.rotate(.6);botolP(c,120,'rgba(190,226,236,.95)','#d2694a')},1);di(c,95,0,-110,c=>{el(c,0,2,34,7,'rgba(40,24,50,.35)');cel(c,J2('M-26 -52 L26 -52 L19 0 Q0 6 -19 0Z'),'#fffaf0','#cdbfae','#5a4438',2.6,6);el(c,0,-52,26,7,'#e9dcc4','#5a4438',2.4)},1);datar(c,-240,-110,-.4,c=>terompet(c,1.0,0,'#e8876a'),1);di(c,-385,0,40,c=>kantong(c,1.25),1)};
 // ---------- 47 celengan Majapahit
-function celengB(c,s=1,o={}){c.save();c.scale(s,s);const f=o.f||'#c4764a',b=o.b||'#8f4c30',g='#4a2014';el(c,0,6,150,18,'rgba(60,30,30,.4)');for(const[x,k]of[[-78,1],[74,1],[-44,0],[44,0]])cel(c,J2(`M${x-20} -50 L${x-17} 2 Q${x} 9 ${x+17} 2 L${x+20} -50Z`),k?f:b,b,g,3,6);
+function celengB(c,s=1,o={}){c.save();c.scale(s,s);const f=o.f||'#c4764a',b=o.b||'#8f4c30',g='#4a2014';if(o.bay!==0)el(c,0,6,150,18,'rgba(60,30,30,.4)');for(const[x,k]of[[-78,1],[74,1],[-44,0],[44,0]])cel(c,J2(`M${x-20} -50 L${x-17} 2 Q${x} 9 ${x+17} 2 L${x+20} -50Z`),k?f:b,b,g,3,6);
   goresan(c,[[136,-118],[158,-140],[150,-162],[136,-150]],7,g);goresan(c,[[136,-118],[158,-140],[150,-162],[136,-150]],4,f);
   const p=halus([[-150,-96],[-138,-148],[-84,-190],[10,-204],[96,-182],[142,-128],[130,-66],[70,-28],[-40,-22],[-116,-44]],1,.95);cel(c,p,f,b,g,3.6,18);c.save();c.clip(p);seed(7);for(let i=0;i<46;i++)el(c,R(-140,140),R(-200,-24),R(3,11),R(2,6),i%2?'rgba(90,40,26,.25)':'rgba(255,214,168,.22)');goresan(c,[[-110,-160],[-40,-188],[50,-188]],7,'rgba(255,224,184,.5)',1);c.restore();
   // retakan yang disambung
