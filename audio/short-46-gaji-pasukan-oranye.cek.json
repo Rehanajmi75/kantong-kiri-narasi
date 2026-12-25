@@ -1,0 +1,636 @@
+{
+ "audio": "audio/short-46-gaji-pasukan-oranye.mp3",
+ "naskah": "naskah/short-46-gaji-pasukan-oranye.txt",
+ "model": "large-v3",
+ "terdengar": "91 ton sampah hilang sebelum subuh. Ini sisa pesta malam tahun baru 2026 di Jakarta. Kok bisa? Ada sekitar 3.800 petugas kebersihan yang dikerahkan. Orang pesta, mereka nyapu. Terus, gajinya berapa? Tahun 2026, petugas kontrak Pemprov Jakarta digaji 5,3 juta sebulan. Padahal upah minimumnya sudah naik jadi 5,7 juta. Selisihnya sekitar 330 ribu sebulan. Aturan buat bayar rapelannya baru keluar akhir Oktober. Coba hitung, 5,7 juta dibagi 26 hari kerja. Sehari sekitar 220 ribu. Itu di Jakarta. Di kota lain bisa beda jauh. Jadi habis pesta, minimal bawa pulang sampahmu sendiri. Semalam kamu tim A, begadang? Atau tim B, tidur duluan? Jawab di komen. Follow kantong kiri buat hitungan gajinya. Sampai jumpa di video lainnya. Sampai jumpa di video lainnya.",
+ "masalah": [
+  {
+   "naskah": "gaji",
+   "terdengar": "gajinya sampai jumpa di video",
+   "detik": 16.04
+  }
+ ],
+ "lolos": false,
+ "kata": [
+  {
+   "kata": "91",
+   "mulai": 0.0,
+   "selesai": 0.54
+  },
+  {
+   "kata": "ton",
+   "mulai": 0.54,
+   "selesai": 1.08
+  },
+  {
+   "kata": "sampah",
+   "mulai": 1.08,
+   "selesai": 1.74
+  },
+  {
+   "kata": "hilang",
+   "mulai": 1.74,
+   "selesai": 2.62
+  },
+  {
+   "kata": "sebelum",
+   "mulai": 2.62,
+   "selesai": 3.0
+  },
+  {
+   "kata": "subuh.",
+   "mulai": 3.0,
+   "selesai": 3.44
+  },
+  {
+   "kata": "Ini",
+   "mulai": 3.61,
+   "selesai": 4.06
+  },
+  {
+   "kata": "sisa",
+   "mulai": 4.06,
+   "selesai": 4.44
+  },
+  {
+   "kata": "pesta",
+   "mulai": 4.44,
+   "selesai": 4.72
+  },
+  {
+   "kata": "malam",
+   "mulai": 4.72,
+   "selesai": 5.06
+  },
+  {
+   "kata": "tahun",
+   "mulai": 5.06,
+   "selesai": 5.2
+  },
+  {
+   "kata": "baru",
+   "mulai": 5.2,
+   "selesai": 5.58
+  },
+  {
+   "kata": "2026",
+   "mulai": 5.58,
+   "selesai": 6.4
+  },
+  {
+   "kata": "di",
+   "mulai": 6.4,
+   "selesai": 6.84
+  },
+  {
+   "kata": "Jakarta.",
+   "mulai": 6.84,
+   "selesai": 7.34
+  },
+  {
+   "kata": "Kok",
+   "mulai": 7.54,
+   "selesai": 8.02
+  },
+  {
+   "kata": "bisa?",
+   "mulai": 8.02,
+   "selesai": 8.3
+  },
+  {
+   "kata": "Ada",
+   "mulai": 8.63,
+   "selesai": 9.08
+  },
+  {
+   "kata": "sekitar",
+   "mulai": 9.08,
+   "selesai": 9.64
+  },
+  {
+   "kata": "3",
+   "mulai": 9.64,
+   "selesai": 9.9
+  },
+  {
+   "kata": ".800",
+   "mulai": 9.9,
+   "selesai": 10.74
+  },
+  {
+   "kata": "petugas",
+   "mulai": 10.74,
+   "selesai": 11.48
+  },
+  {
+   "kata": "kebersihan",
+   "mulai": 11.48,
+   "selesai": 12.06
+  },
+  {
+   "kata": "yang",
+   "mulai": 12.06,
+   "selesai": 12.24
+  },
+  {
+   "kata": "dikerahkan.",
+   "mulai": 12.24,
+   "selesai": 12.7
+  },
+  {
+   "kata": "Orang",
+   "mulai": 13.13,
+   "selesai": 13.58
+  },
+  {
+   "kata": "pesta,",
+   "mulai": 13.58,
+   "selesai": 14.16
+  },
+  {
+   "kata": "mereka",
+   "mulai": 14.18,
+   "selesai": 14.64
+  },
+  {
+   "kata": "nyapu.",
+   "mulai": 14.64,
+   "selesai": 15.18
+  },
+  {
+   "kata": "Terus,",
+   "mulai": 15.59,
+   "selesai": 16.04
+  },
+  {
+   "kata": "gajinya",
+   "mulai": 16.04,
+   "selesai": 16.66
+  },
+  {
+   "kata": "berapa?",
+   "mulai": 16.66,
+   "selesai": 16.98
+  },
+  {
+   "kata": "Tahun",
+   "mulai": 17.22,
+   "selesai": 17.78
+  },
+  {
+   "kata": "2026,",
+   "mulai": 17.78,
+   "selesai": 18.56
+  },
+  {
+   "kata": "petugas",
+   "mulai": 18.92,
+   "selesai": 19.54
+  },
+  {
+   "kata": "kontrak",
+   "mulai": 19.54,
+   "selesai": 19.92
+  },
+  {
+   "kata": "Pemprov",
+   "mulai": 19.92,
+   "selesai": 20.24
+  },
+  {
+   "kata": "Jakarta",
+   "mulai": 20.24,
+   "selesai": 20.7
+  },
+  {
+   "kata": "digaji",
+   "mulai": 20.7,
+   "selesai": 21.3
+  },
+  {
+   "kata": "5",
+   "mulai": 21.3,
+   "selesai": 21.7
+  },
+  {
+   "kata": ",3",
+   "mulai": 21.7,
+   "selesai": 22.34
+  },
+  {
+   "kata": "juta",
+   "mulai": 22.34,
+   "selesai": 22.78
+  },
+  {
+   "kata": "sebulan.",
+   "mulai": 22.78,
+   "selesai": 23.38
+  },
+  {
+   "kata": "Padahal",
+   "mulai": 23.52,
+   "selesai": 24.42
+  },
+  {
+   "kata": "upah",
+   "mulai": 24.42,
+   "selesai": 24.72
+  },
+  {
+   "kata": "minimumnya",
+   "mulai": 24.72,
+   "selesai": 25.34
+  },
+  {
+   "kata": "sudah",
+   "mulai": 25.34,
+   "selesai": 25.52
+  },
+  {
+   "kata": "naik",
+   "mulai": 25.52,
+   "selesai": 26.02
+  },
+  {
+   "kata": "jadi",
+   "mulai": 26.02,
+   "selesai": 26.22
+  },
+  {
+   "kata": "5",
+   "mulai": 26.22,
+   "selesai": 26.62
+  },
+  {
+   "kata": ",7",
+   "mulai": 26.62,
+   "selesai": 27.2
+  },
+  {
+   "kata": "juta.",
+   "mulai": 27.2,
+   "selesai": 27.64
+  },
+  {
+   "kata": "Selisihnya",
+   "mulai": 27.64,
+   "selesai": 28.74
+  },
+  {
+   "kata": "sekitar",
+   "mulai": 28.74,
+   "selesai": 29.32
+  },
+  {
+   "kata": "330",
+   "mulai": 29.32,
+   "selesai": 30.08
+  },
+  {
+   "kata": "ribu",
+   "mulai": 30.08,
+   "selesai": 31.06
+  },
+  {
+   "kata": "sebulan.",
+   "mulai": 31.06,
+   "selesai": 31.52
+  },
+  {
+   "kata": "Aturan",
+   "mulai": 32.08,
+   "selesai": 32.46
+  },
+  {
+   "kata": "buat",
+   "mulai": 32.46,
+   "selesai": 32.66
+  },
+  {
+   "kata": "bayar",
+   "mulai": 32.66,
+   "selesai": 33.0
+  },
+  {
+   "kata": "rapelannya",
+   "mulai": 33.0,
+   "selesai": 33.44
+  },
+  {
+   "kata": "baru",
+   "mulai": 33.44,
+   "selesai": 33.84
+  },
+  {
+   "kata": "keluar",
+   "mulai": 33.84,
+   "selesai": 34.18
+  },
+  {
+   "kata": "akhir",
+   "mulai": 34.18,
+   "selesai": 34.42
+  },
+  {
+   "kata": "Oktober.",
+   "mulai": 34.42,
+   "selesai": 34.94
+  },
+  {
+   "kata": "Coba",
+   "mulai": 35.1,
+   "selesai": 35.62
+  },
+  {
+   "kata": "hitung,",
+   "mulai": 35.62,
+   "selesai": 35.96
+  },
+  {
+   "kata": "5",
+   "mulai": 36.04,
+   "selesai": 36.64
+  },
+  {
+   "kata": ",7",
+   "mulai": 36.64,
+   "selesai": 37.32
+  },
+  {
+   "kata": "juta",
+   "mulai": 37.32,
+   "selesai": 37.72
+  },
+  {
+   "kata": "dibagi",
+   "mulai": 37.72,
+   "selesai": 38.4
+  },
+  {
+   "kata": "26",
+   "mulai": 38.4,
+   "selesai": 38.66
+  },
+  {
+   "kata": "hari",
+   "mulai": 38.66,
+   "selesai": 39.2
+  },
+  {
+   "kata": "kerja.",
+   "mulai": 39.2,
+   "selesai": 39.68
+  },
+  {
+   "kata": "Sehari",
+   "mulai": 39.78,
+   "selesai": 40.54
+  },
+  {
+   "kata": "sekitar",
+   "mulai": 40.54,
+   "selesai": 41.12
+  },
+  {
+   "kata": "220",
+   "mulai": 41.12,
+   "selesai": 41.68
+  },
+  {
+   "kata": "ribu.",
+   "mulai": 41.68,
+   "selesai": 42.52
+  },
+  {
+   "kata": "Itu",
+   "mulai": 42.54,
+   "selesai": 43.12
+  },
+  {
+   "kata": "di",
+   "mulai": 43.12,
+   "selesai": 43.24
+  },
+  {
+   "kata": "Jakarta.",
+   "mulai": 43.24,
+   "selesai": 43.74
+  },
+  {
+   "kata": "Di",
+   "mulai": 43.78,
+   "selesai": 44.24
+  },
+  {
+   "kata": "kota",
+   "mulai": 44.24,
+   "selesai": 44.52
+  },
+  {
+   "kata": "lain",
+   "mulai": 44.52,
+   "selesai": 44.7
+  },
+  {
+   "kata": "bisa",
+   "mulai": 44.7,
+   "selesai": 45.0
+  },
+  {
+   "kata": "beda",
+   "mulai": 45.0,
+   "selesai": 45.32
+  },
+  {
+   "kata": "jauh.",
+   "mulai": 45.32,
+   "selesai": 45.8
+  },
+  {
+   "kata": "Jadi",
+   "mulai": 45.84,
+   "selesai": 46.46
+  },
+  {
+   "kata": "habis",
+   "mulai": 46.46,
+   "selesai": 47.02
+  },
+  {
+   "kata": "pesta,",
+   "mulai": 47.02,
+   "selesai": 47.46
+  },
+  {
+   "kata": "minimal",
+   "mulai": 47.46,
+   "selesai": 48.14
+  },
+  {
+   "kata": "bawa",
+   "mulai": 48.14,
+   "selesai": 48.66
+  },
+  {
+   "kata": "pulang",
+   "mulai": 48.66,
+   "selesai": 49.04
+  },
+  {
+   "kata": "sampahmu",
+   "mulai": 49.04,
+   "selesai": 49.42
+  },
+  {
+   "kata": "sendiri.",
+   "mulai": 49.42,
+   "selesai": 49.66
+  },
+  {
+   "kata": "Semalam",
+   "mulai": 50.14,
+   "selesai": 50.76
+  },
+  {
+   "kata": "kamu",
+   "mulai": 50.76,
+   "selesai": 51.0
+  },
+  {
+   "kata": "tim",
+   "mulai": 51.0,
+   "selesai": 51.24
+  },
+  {
+   "kata": "A,",
+   "mulai": 51.24,
+   "selesai": 51.48
+  },
+  {
+   "kata": "begadang?",
+   "mulai": 51.58,
+   "selesai": 52.24
+  },
+  {
+   "kata": "Atau",
+   "mulai": 52.32,
+   "selesai": 52.96
+  },
+  {
+   "kata": "tim",
+   "mulai": 52.96,
+   "selesai": 53.16
+  },
+  {
+   "kata": "B,",
+   "mulai": 53.16,
+   "selesai": 53.38
+  },
+  {
+   "kata": "tidur",
+   "mulai": 53.48,
+   "selesai": 53.88
+  },
+  {
+   "kata": "duluan?",
+   "mulai": 53.88,
+   "selesai": 54.2
+  },
+  {
+   "kata": "Jawab",
+   "mulai": 54.36,
+   "selesai": 54.88
+  },
+  {
+   "kata": "di",
+   "mulai": 54.88,
+   "selesai": 55.0
+  },
+  {
+   "kata": "komen.",
+   "mulai": 55.0,
+   "selesai": 55.16
+  },
+  {
+   "kata": "Follow",
+   "mulai": 55.42,
+   "selesai": 55.98
+  },
+  {
+   "kata": "kantong",
+   "mulai": 55.98,
+   "selesai": 56.34
+  },
+  {
+   "kata": "kiri",
+   "mulai": 56.34,
+   "selesai": 56.64
+  },
+  {
+   "kata": "buat",
+   "mulai": 56.64,
+   "selesai": 56.88
+  },
+  {
+   "kata": "hitungan",
+   "mulai": 56.88,
+   "selesai": 57.38
+  },
+  {
+   "kata": "gajinya.",
+   "mulai": 57.38,
+   "selesai": 57.62
+  },
+  {
+   "kata": "Sampai",
+   "mulai": 57.64,
+   "selesai": 57.72
+  },
+  {
+   "kata": "jumpa",
+   "mulai": 57.72,
+   "selesai": 57.9
+  },
+  {
+   "kata": "di",
+   "mulai": 57.9,
+   "selesai": 57.9
+  },
+  {
+   "kata": "video",
+   "mulai": 57.9,
+   "selesai": 57.9
+  },
+  {
+   "kata": "lainnya.",
+   "mulai": 57.9,
+   "selesai": 57.98
+  },
+  {
+   "kata": "Sampai",
+   "mulai": 58.14,
+   "selesai": 58.3
+  },
+  {
+   "kata": "jumpa",
+   "mulai": 58.3,
+   "selesai": 58.3
+  },
+  {
+   "kata": "di",
+   "mulai": 58.3,
+   "selesai": 58.3
+  },
+  {
+   "kata": "video",
+   "mulai": 58.3,
+   "selesai": 58.3
+  },
+  {
+   "kata": "lainnya.",
+   "mulai": 58.3,
+   "selesai": 58.3
+  }
+ ]
+}
