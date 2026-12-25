@@ -164,6 +164,8 @@ terompet | anime | benda | terompet kertas tahun baru pesta | PUS.terompet(c,1.6
 topiPesta | anime | benda | topi pesta kerucut lepas | PUS.topiPesta(c,0,0,1.8)
 ikatKepala | anime | pakaian | ikat kepala kuli petani 1900 | psg(c,'damar',X,Z,1.12,{t},PUS.ikatKepala)
 motor | anime | benda | motor bebek kendaraan ojol antre bensin | PUS.motor(c)
+gelasAir | anime | benda | gelas air putih minum bening | PUS.gelasAir(c,120)
+> tinggi, isi 0..1
 gelasTeh | anime | benda | gelas teh minum panas | gelasTeh(c,0,-200,0,t)
 # ===== ANIME: makanan =====
 piringNasi | anime | benda | piring nasi makan sarapan lauk | PUS.piringNasi(c)
@@ -201,6 +203,7 @@ etalaseHP | anime | benda | etalase kaca hp konter depan | PUS.etalaseHP(c)
 rakPajang | anime | benda | rak papan kayu pajangan | PUS.rakPajang(c)
 tumpuan | anime | benda | tumpuan pajangan museum label | PUS.tumpuan(c,330,250,'MAJAPAHIT','abad ke-14')
 meja | anime | benda | meja kayu selebar layar | meja(c,-240)
+> panggil langsung, tanpa di(); menutup bagian bawah layar, jadi gambar sesudah tokohnya
 mejaDepan | anime | benda | meja paling depan selebar layar dekat | PUS.mejaDepan(c,1330)
 bangku | anime | benda | bangku kecil duduk plastik kayu | bangku(c,X,Z,1)
 kursiKayu | anime | benda | kursi kayu sandaran makan | PUS.kursiKayu(c,X,Z)

@@ -26,7 +26,7 @@ SORE=dict(teduh=[.80,.80,.90],terang=[.80,.97,1.10],garis=[[-40,200,.12],[260,12
 KA=dict(teduh=[.90,.91,.92],terang=[.94,1.01,1.05],garis=[[660,130,.14],[860,110,.12]],miring=-420);KI=dict(teduh=[.92,.93,.92],terang=[.96,1.02,1.05],garis=[[120,130,.13],[320,110,.11]],miring=420)
 MLM=dict(teduh=[.84,.78,.82],terang=[.86,.88,.98],garis=[],miring=0);MD=dict(teduh=[.95,.96,.95],terang=[.98,1.02,1.03],garis=[],miring=0)
 SBH=dict(teduh=[.90,.88,.92],terang=[.90,.99,1.08],garis=[[560,220,.10]],miring=300)
-LUAR={'pasar':(842,SIANG,.12),'pasarsore':(840,SORE,.12),'kota99':(836,SIANG,.30),'malam':(836,MLM,.12),'subuh27':(835,SBH,.12)}
+LUAR={'pasar':(842,SIANG,.12),'pasarsore':(840,SORE,.12),'kota99':(836,SIANG,.30),'malam':(836,MLM,.12),'subuh27':(835,SBH,.12),'pom74':(836,SIANG,.12)}
 # dalam ruang: garis lantai, cahaya, lubang jendela [poligon di koordinat 768x1344], tambahan
 DALAM={'dapur72':(866,KA,[[(417,243),(551,243),(551,565),(417,565)],[(559,243),(694,243),(694,565),(559,565)]]),
  'ruangtamu':(866,KI,[[(114,184),(198,184),(198,358),(110,358)],[(209,184),(294,184),(302,358),(209,358)],[(108,368),(198,368),(198,544),(98,544)],[(209,368),(304,368),(310,544),(209,544)]]),
