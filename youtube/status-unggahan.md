@@ -52,3 +52,5 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-24 16:40 | unggah-jadwal | Kenapa Pipa WC Sengaja Dibengkokin? Ini Rahasianya #shorts | BeGLEfROkJ8 | https://youtube.com/shorts/BeGLEfROkJ8 | private | 2027-01-02 12:00 | processed |
 | 2026-12-24 16:41 | unggah-jadwal | Kenapa Tiang Rumah Panggung Nggak Ditanam? #shorts | sO3-0ojLjEM | https://youtube.com/shorts/sO3-0ojLjEM | private | 2027-01-05 18:00 | processed |
 | 2026-12-24 16:43 | unggah-jadwal | Helm Bekas Jatuh Masih Mulus, Kok Harus Diganti? #shorts | mQiI-R3dYho | https://youtube.com/shorts/mQiI-R3dYho | private | 2027-01-08 12:00 | processed |
+| 2026-12-25 15:38 | unggah-jadwal | Gaji Pasukan Oranye: 91 Ton Sampah Tahun Baru Bersih Sebelum Subuh #shorts | mMu__gXhIBU | https://youtube.com/shorts/mMu__gXhIBU | private | 2027-01-01 12:00 | processed |
+| 2026-12-25 15:39 | unggah-jadwal | Kenapa Celengan Bentuknya Babi? Jejaknya Ada di Majapahit #shorts | GdjRnibwasI | https://youtube.com/shorts/GdjRnibwasI | private | 2027-01-01 18:00 | processed |
