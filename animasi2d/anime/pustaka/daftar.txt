@@ -116,6 +116,8 @@ kalenderKerja | anime | kartu | kalender hari kerja gaji harian upah | PUS.kalen
 > n hari terisi, jml jumlah hari, judul, nl nilai uang, s, r
 kalenderSobek | anime | kartu | kalender tanggal hari sobek | PUS.kalenderSobek(c,x,y,'JANUARI','1')
 slipGaji | anime | kartu | slip gaji amplop upah pegawai | PUS.slipGaji(c,420,'Rp5,3 jt')
+capTinta | anime | kartu | cap stempel batal sah lunas | PUS.capTinta(c,'BATAL',1)
+> tulisan, besar 0..2 (untuk gerak: mix(2,1,ss(t,g,g+.14))), warna
 suratResmi | anime | kartu | surat aturan peraturan dokumen cap sah | PUS.suratResmi(c,['ATURAN','BARU'],1)
 majalahTua | anime | kartu | majalah koran tua iklan jadul sobek | PUS.majalahTua(c,'MAJALAH')
 papanArah | anime | kartu | papan penunjuk arah dua pilihan kota jalan | PUS.papanArah(c,[['JAKARTA',1],['KOTA LAIN',-1]])
@@ -206,7 +208,12 @@ meja | anime | benda | meja kayu selebar layar | meja(c,-240)
 > panggil langsung, tanpa di(); menutup bagian bawah layar, jadi gambar sesudah tokohnya
 mejaDepan | anime | benda | meja paling depan selebar layar dekat | PUS.mejaDepan(c,1330)
 bangku | anime | benda | bangku kecil duduk plastik kayu | bangku(c,X,Z,1)
-kursiKayu | anime | benda | kursi kayu sandaran makan | PUS.kursiKayu(c,X,Z)
+kursiKantor | anime | benda | kursi kantor tamu empuk kosong sandaran rapat | PUS.kursiKantor(c)
+> warna depan, warna bayang, warna kayu; menghadap kiri, balik dengan c.scale(-1,1)
+mejaKerja | anime | benda | meja kerja kantor laci rapat | PUS.mejaKerja(c,560,270)
+> lebar, tinggi; surat di atasnya: Y kira-kira -tinggi-100
+kursiKayu | anime | benda | sandaran kursi makan di belakang meja | PUS.kursiKayu(c,X,Z)
+> hanya sandaran dan tiang, terlihat seperti tangga kalau kakinya kelihatan; pakai di belakang orang atau meja makan
 kursiCukur | anime | benda | kursi cukur barber salon | PUS.kursiCukur(c)
 orangTidur | anime | benda | kasur tidur ranjang orang selimut malam | PUS.orangTidur(c,t,'mas2')
 guling | anime | benda | guling bantal tidur | PUS.guling(c)
