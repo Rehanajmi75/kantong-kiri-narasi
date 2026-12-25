@@ -161,8 +161,6 @@ Sudah tayang di Instagram: 26 Reels. Link-nya di [catatan](instagram/status-inst
 | Rab 6 Jan 18.00 | short-55-bikin-tempe | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Kam 7 Jan 18.00 | short-57-konter-pulsa | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
-| Sel 12 Jan 18.00 | short-44-mesin-atm | ada | ada | ada | ada | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube) |
-| Jum 15 Jan 12.00 | short-45-kulkas | ada | ada | ada | ada | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube) |
 
 **Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s16-kopi (Sen 4 Jan 21.00), s19-gorengan (Sel 5 Jan 21.00), s20-ojol (Rab 6 Jan 21.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00).
 
@@ -243,8 +241,7 @@ Sudah tayang di Instagram: 26 Reels. Link-nya di [catatan](instagram/status-inst
 
 - **Short 46 sampai 57:** mulai 25 Des buat dua video per hari menurut urutan di tabel rencana (25 Des untuk slot 1 Januari, dan seterusnya), dengan `r2/render.py`. Tunjukkan hasilnya ke Raihan dan tunggu izinnya sebelum dijadwalkan.
 - **Gambar untuk 8 sampai 14 Januari** siap ditunjukkan paling lambat 30 Desember.
-- **Short 44 dan 45** sudah diizinkan tayang (24 Des) untuk YouTube dan TikTok, tapi unggahannya ke YouTube tertahan batas unggah harian channel (`uploadLimitExceeded`). Jalankan lagi **25 Desember sesudah 15.30 WIB**: `youtube.yml` aksi=jadwal, cabang `video-yt-r2-atm-kulkas`, folder `unggah/s44-mesin-atm unggah/s45-kulkas`. Videonya diambil dari R2 dan sudah dicek sama dengan yang disetujui. Jamnya sudah tertulis di dalam folder itu. Kalau keduanya sudah ada di tabel YouTube di atas, langkah ini selesai: hapus catatan ini dan dua barisnya di `rencana.txt`.
-- Post TikTok Short 41 sampai 45 sudah ditulis di `tiktok/post/` dan sudah diizinkan. Videonya diambil dari R2.
+- Post TikTok Short 41 sampai 45 sudah diizinkan dan ada di antrean. Videonya diambil dari R2.
 
 ## Cara kerja
 
@@ -313,7 +310,6 @@ Semua cabang lama yang berisi video sudah dihapus Raihan (24 Des). Jangan membua
 |---|---|
 | `cek-sementara-NN`, `latar-sementara-...` | Lembar frame dan latar dari workflow, tanpa video |
 | `tertutup-render-NN` | Salinan render terkunci, terhapus sendiri setelah sehari |
-| `video-yt-r2-atm-kulkas` | Paket unggah Short 44 dan 45, videonya diambil dari R2 |
 | `video-yt-...` lainnya | Batch unggah YouTube, terhapus otomatis |
 | `gambar-sementara` | Semua gambar AI lama, sekitar 600 MB. Jangan diklon kalau tidak perlu |
 | `anime-lukis-sampel`, `draft-akhir-tahun`, `karakter-anime`, `benda-sehari-hari` | Sudah digabung ke `main` |
