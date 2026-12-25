@@ -31,3 +31,7 @@ s42-rumah-panggung cf118254  # 5 Jan 18.00
 s43-helm           ee10340f  # 8 Jan 12.00
 s44-mesin-atm      e24ebc1d  # 12 Jan 18.00
 s45-kulkas         290e75d5  # 15 Jan 12.00
+
+# Disetujui 25 Des 2026 15.34 ("Ya, tayangkan keduanya")
+s46-gaji-oranye    a9c19f31  # 1 Jan 12.00
+s47-celengan       c60418ce  # 1 Jan 18.00
