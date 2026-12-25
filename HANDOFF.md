@@ -60,13 +60,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Jum 25 Des 2026 15.40 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Jum 25 Des 2026 18.29 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
-| Jum 25 Des 18.00 | Uang Digunting Jadi Dua, Kisah Gunting Syafruddin 1950 | `bAmySctZ2Yc` |
 | Sab 26 Des 12.00 | Untung Jasa Cuci Sepatu per Pasang, Modal Rp2 Juta | `0iQHYiMW7xs` |
 | Sab 26 Des 18.00 | Gaji Guru Honorer Ternyata Segini, 1 dari 5 di Bawah Rp500 Ribu | `6YK0Qt36qBE` |
 | Min 27 Des 12.00 | Cara Bersihin Kipas Angin Sampai Tuntas, 7 Langkah | `i9in4Qh3o4Q` |
@@ -89,7 +88,6 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Jum 25 Des 18.00 | [s27-gunting](tiktok/post/s27-gunting.md) |
 | Jum 25 Des 21.00 | [s18-warmindo](tiktok/post/s18-warmindo.md) |
 | Sab 26 Des 12.00 | [s28-cucisepatu](tiktok/post/s28-cucisepatu.md) |
 | Sab 26 Des 18.00 | [s29-guru](tiktok/post/s29-guru.md) |
@@ -99,12 +97,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Min 27 Des 21.00 | [s08-sanering](tiktok/post/s08-sanering.md) |
 | Sen 28 Des 12.00 | [s33-pentol](tiktok/post/s33-pentol.md) |
 | Sen 28 Des 18.00 | [s34-penjahit](tiktok/post/s34-penjahit.md) |
+| Sen 28 Des 21.00 | [s14-uang](tiktok/post/s14-uang.md) |
 
 ### TikTok, sudah diizinkan dan menunggu tempat di Buffer
 
 | Tayang (WIB) | Post |
 |---|---|
-| Sen 28 Des 21.00 | [s14-uang](tiktok/post/s14-uang.md) |
 | Sel 29 Des 12.00 | [s35-biopori](tiktok/post/s35-biopori.md) |
 | Sel 29 Des 18.00 | [s36-uang-plastik](tiktok/post/s36-uang-plastik.md) |
 | Sel 29 Des 21.00 | [s03-gaji-bokek](tiktok/post/s03-gaji-bokek.md) |
@@ -174,10 +172,11 @@ Sudah tayang di Instagram: 26 Reels. Link-nya di [catatan](instagram/status-inst
 
 ### Sudah tayang
 
-<details><summary>YouTube, 27 video (menurut jam jadwal di catatan)</summary>
+<details><summary>YouTube, 28 video (menurut jam jadwal di catatan)</summary>
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
+| Jum 25 Des 18.00 | Uang Digunting Jadi Dua, Kisah Gunting Syafruddin 1950 | `bAmySctZ2Yc` |
 | Jum 25 Des 12.00 | 1 Kilo Maggot Habiskan Sampai 10 Kilo Sampah Sehari | `AUj5_l7JZRk` |
 | Kam 24 Des 18.00 | Penghasilan Tukang Parkir Minimarket Sehari, Rp2.000 x 100 Motor | `o9oErzJ_T6w` |
 | Kam 24 Des 12.00 | Pisang Keju Rp10 Ribu Laku 700 Porsi Sehari, Dulu Kuli Bata | `sNFJKZVRZ0M` |
@@ -208,10 +207,11 @@ Sudah tayang di Instagram: 26 Reels. Link-nya di [catatan](instagram/status-inst
 
 </details>
 
-<details><summary>TikTok, 10 video (menurut Buffer)</summary>
+<details><summary>TikTok, 11 video (menurut Buffer)</summary>
 
 | Tayang (WIB) | Post | Link |
 |---|---|---|
+| Jum 25 Des 18.00 | s27-gunting | https://tiktok.com/@kantongceritaid/video/7723195482180242709 |
 | Jum 25 Des 12.00 | s26-maggot | https://tiktok.com/@kantongceritaid/video/7723102240470355221 |
 | Kam 24 Des 21.00 | s12-esteh | https://tiktok.com/@kantongceritaid/video/7722870409103772929 |
 | Kam 24 Des 18.00 | s24-parkir | https://tiktok.com/@kantongceritaid/video/7722824044197793042 |
