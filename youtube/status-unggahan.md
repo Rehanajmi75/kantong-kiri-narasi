@@ -54,3 +54,5 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-24 16:43 | unggah-jadwal | Helm Bekas Jatuh Masih Mulus, Kok Harus Diganti? #shorts | mQiI-R3dYho | https://youtube.com/shorts/mQiI-R3dYho | private | 2027-01-08 12:00 | processed |
 | 2026-12-25 15:38 | unggah-jadwal | Gaji Pasukan Oranye: 91 Ton Sampah Tahun Baru Bersih Sebelum Subuh #shorts | mMu__gXhIBU | https://youtube.com/shorts/mMu__gXhIBU | private | 2027-01-01 12:00 | processed |
 | 2026-12-25 15:39 | unggah-jadwal | Kenapa Celengan Bentuknya Babi? Jejaknya Ada di Majapahit #shorts | GdjRnibwasI | https://youtube.com/shorts/GdjRnibwasI | private | 2027-01-01 18:00 | processed |
+| 2026-12-25 18:28 | unggah-jadwal | Mesin ATM Pertama Belum Pakai Kartu, Terus Pakai Apa? #shorts | BUkVznkFFzs | https://youtube.com/shorts/BUkVznkFFzs | private | 2027-01-12 18:00 | processed |
+| 2026-12-25 18:30 | unggah-jadwal | Kenapa Karet Pintu Kulkas Ada Magnetnya? #shorts | LDjnuOq-kY8 | https://youtube.com/shorts/LDjnuOq-kY8 | private | 2027-01-15 12:00 | processed |
