@@ -1,0 +1,11 @@
+// Pemuat bersama untuk periksa.js: daftar + mesin gambar tiap gaya
+const fs=require('fs'),path=require('path');const X=path.join(__dirname,'..'),D=path.join(X,'..');
+exports.X=X;
+exports.baca=()=>fs.readFileSync(__dirname+'/daftar.txt','utf8').split('\n').filter(q=>q.trim()&&!'#>'.includes(q[0])).map(q=>{const a=q.split('|').map(s=>s.trim());return{nama:a[0],gaya:a[1],jenis:a[2],tag:a[3],panggil:a.slice(4).join('|').trim(),n:a.length}});
+exports.mesin=async gaya=>{const K=process.env.KERJA||'/tmp/kerja',{GlobalFonts}=require((process.env.NM||K+'/node_modules')+'/@napi-rs/canvas');if(fs.existsSync(K+'/baloo.ttf'))GlobalFonts.registerFromPath(K+'/baloo.ttf','Baloo');
+ const J=require('../draf/jalan.js');let j;
+ if(gaya=='anime')j=J([D,X,path.join(X,'draf'),path.join(X,'karakter'),path.join(X,'rakit')],['lib.js','world25.js','tokoh.js','dunia.js','pentol.js','lukis.js','dua.js','pentol33.js','gambar.js','alat.js','karakter.js','pemain.js','wajah.js','gambar46.js','pustaka/anime.js']);
+ else{j=J([D,path.join(X,'draf'),path.join(X,'rakit')],['lib.js','art.js','film.js','world25.js','gorengan25.js','pk.js','alatpk.js','orang25.js','orang25b.js','kopi25-diam.js','alatbenda.js','anime/pustaka/pk.js']);await j.ev('init25()');
+  // plane() asli menahan salinan pola tiap baris sampai kanvasnya diganti (10 GB per tanah di @napi-rs/canvas 0.1). Di sini digambar per 15 baris lewat kanvas sementara
+  j.ev(`{let Q;plane=function(c,key,x0,z0,far){const T=TILE[key],s=Math.sin(CAM.a),co=Math.cos(CAM.a),Hh=-CAM.y,st=4,y0=Math.max(0,Math.floor(CAM.hz+Hh*CAM.f/far)),M=c.getTransform(),K=c.canvas||MAIN;for(let a=y0;a<H;a+=60){Q=Q||cv(1,1);Q.width=K.width;Q.height=K.height;const g=Q.getContext('2d');g.setTransform(M);for(let y=a;y<Math.min(H,a+60);y+=st){const ym=y+st/2,d=Hh*CAM.f/(ym-CAM.hz);if(d<=0)continue;const k=CAM.f/d,v=Hh*CAM.f/(d*d),L=cl(Math.round(Math.log2(Math.max(T.tp/k,coc(d)*T.tp/k/1.6,1))),0,5),q=(1<<L)/T.tp;g.save();g.beginPath();g.rect(0,y,W,st+.6);g.clip();g.transform(k*co,-v*s,-k*s,-v*co,540-k*(CAM.x*co-CAM.z*s),ym+v*(d+CAM.x*s+CAM.z*co));g.translate(x0,z0);g.scale(q,q);g.fillStyle=T['p'+L]||(T['p'+L]=g.createPattern(T.m[L],'repeat'));g.fillRect(-9000/q,-9000/q,18000/q,18000/q);g.restore()}c.save();c.setTransform(1,0,0,1,0,0);c.drawImage(Q,0,0);c.restore()}}}`)}
+ j.ev('KATA=[["a",-9,9]];MULAI=[0,9];NS=0');return j};

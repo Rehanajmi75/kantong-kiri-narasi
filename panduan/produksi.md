@@ -30,8 +30,20 @@ python3 animasi2d/anime/rakit/rapat.py audio-final/short-46-elevenlabs-asli.mp3 
 
 Commit ketiga berkas itu.
 
+## 3. Cari dulu gambar yang sudah ada (Short 48 ke atas)
+Hampir semua benda, latar, pose, ekspresi, dan baju dari Short 34 sampai 47 sudah punya nama dan label, juga gambar Pak Kantong. Cari sebelum menggambar, dan jangan membaca ulang berkas video lama:
+
+```
+node animasi2d/anime/pustaka/cari.js "pasar pagi, payung, kucing" --anime
+node animasi2d/anime/pustaka/cari.js "kulkas, meja, menunjuk" --pk
+```
+
+Yang tercetak hanya yang cocok beserta cara panggilnya, dan bisa langsung dipakai di `v<nomor>.js`. Semua pilihan: [pustaka/README.md](../animasi2d/anime/pustaka/README.md).
+
+**Aturan: gambar baru yang mungkin dipakai lagi harus masuk daftar**, di commit yang sama dengan videonya. Salin fungsinya ke `pustaka/anime.js` atau `pustaka/pk.js`, tambah satu baris di `pustaka/daftar.txt`, lalu jalankan `node animasi2d/anime/pustaka/periksa.js <nama>`.
+
 ## 3a. Adegan video anime
-Dua berkas di `animasi2d/anime/rakit/`. Salin yang paling mirip: `v40` (usaha, malam), `v38` (dalam rumah, 1970-an), `v36` (jalan kota dan bank).
+Dua berkas di `animasi2d/anime/rakit/`. Untuk susunannya cukup lihat satu contoh pendek: `v46.py`, dan dua atau tiga adegan pertama di `v46.js`.
 
 **`v46.py`, pengaturan:**
 
@@ -45,16 +57,17 @@ Dua berkas di `animasi2d/anime/rakit/`. Salin yang paling mirip: `v40` (usaha, m
 
 **`v46.js`, gambar:** isi `ADEGAN[n]=(c,t)=>{...}` untuk tiap adegan. Tokoh dipanggil dengan `psg(c,'upi',X,Z,1.1,{...})`, waktu kata dengan `w('frasa')`. Cara memakai karakter: [CARA-PAKAI.md](../animasi2d/anime/karakter/CARA-PAKAI.md).
 
-**Latar yang sudah ada** di `animasi2d/anime/latar/`: pasar, pasarsore, kota99, malam, dapur72, ruangtamu, bank99, pabrik, kantor84, studio72.
+**Latar yang sudah ada** (18): `node animasi2d/anime/pustaka/cari.js --latar --anime`.
 
 **Latar baru:**
 1. Tulis komposisinya sebagai `L_<nama>` di `animasi2d/anime/draf/latar.js`, lalu buat acuannya dengan `node animasi2d/anime/draf/latar_run.js <folder> <nama>` dan simpan di `gambar-prompt/acuan-draf/<nama>.png` (768x1344).
 2. Tambahkan isinya di `animasi2d/anime/latar/isi.txt`, commit, lalu `gh workflow run lukis-latar.yml -f nama=<nama>`. Gratis, sekitar 25 menit.
 3. Ambil dari cabang `latar-sementara-<nama>`, pilih satu, simpan di `animasi2d/anime/latar/<nama>-<ragam>.png`, tambahkan di `rakit/latar.txt`.
 4. Daftarkan garis lantai dan jendelanya di `LUAR` atau `DALAM` dalam `rakit/potong.py`. Latar luar ruang juga perlu masuk ke daftar di `rakit/masker.js`.
+5. Tambahkan satu baris di `pustaka/daftar.txt`.
 
 ## 3b. Adegan video Pak Kantong
-Tempatnya sama, tapi `v46.py` berisi `PK=1` dan `ADEGAN` hanya berisi frasanya. Semua latar dan benda digambar dari kode di `v46.js`. Contoh: `v35` (halaman), `v39` (ember lele), `v41` (rumah terpotong). Benda bersama untuk genre 6 ada di `alatbenda.js`, dan dimuat otomatis mulai nomor 41.
+Tempatnya sama, tapi `v46.py` berisi `PK=1` dan `ADEGAN` hanya berisi frasanya. Semua latar dan benda digambar dari kode di `v46.js`. Contoh: `v35` (halaman), `v39` (ember lele), `v41` (rumah terpotong). Benda bersama untuk genre 6 ada di `alatbenda.js`, dan dimuat otomatis mulai nomor 41. Tempat dan benda dari Short 35 sampai 45 ada di pustaka (`cari.js ... --pk`), dimuat otomatis mulai nomor 48.
 
 - Tanah di Y=0, ke atas negatif, Z menjauh dari kamera.
 - Pak Kantong menoleh paling banyak sekitar 30 derajat. Tidak ada benda atau tangan yang menutupi wajahnya, dan dia tidak pernah diam total.

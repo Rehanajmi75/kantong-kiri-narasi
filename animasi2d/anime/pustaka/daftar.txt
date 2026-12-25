@@ -1,0 +1,421 @@
+# nama | gaya | jenis | tag | cara panggil.  Jangan dibaca utuh: `node cari.js <kata>`. Cara panggil dijalankan apa adanya oleh periksa.js. Baris '>' = pilihan untuk gambar di atasnya.
+# ===== ANIME: latar lukisan (kolom kedua ADEGAN di v<N>.py; akhiran '-' = dicerminkan) =====
+pasar | anime | latar | pasar pagi siang kios warung toko pinggir jalan ruko langit biru | 'pasar'
+pasarsore | anime | latar | pasar sore senja kios tutup jalan sepi jingga | 'pasarsore'
+kota99 | anime | latar | kota lama 1990 siang ruko jalan aspal jadul kampung | 'kota99'
+dapur72 | anime | latar | dapur warung kayu 1970 pagi desa jadul jendela kebun | 'dapur72'
+ruangtamu | anime | latar | rumah ruang tamu 1970 pagi jendela jam dinding jadul keluarga | 'ruangtamu'
+malam | anime | latar | malam tahun baru kembang api kampung bintang pesta | 'malam'
+bank99 | anime | latar | bank kantor teller loket uang 1999 | 'bank99'
+kantor84 | anime | latar | kantor direktur bos 1980 rak buku karpet jakarta | 'kantor84'
+pabrik | anime | latar | pabrik mesin gudang produksi 1970 | 'pabrik'
+studio72 | anime | latar | studio lukis seni kanvas cat 1970 | 'studio72'
+hujankota | anime | latar | hujan sore kota trotoar halte gedung basah mendung | 'hujankota'
+kebun | anime | latar | kebun tembakau gudang sumatra 1900 belanda bukit desa sawah | 'kebun'
+museum | anime | latar | museum sejarah relief majapahit terakota | 'museum'
+pangkas | anime | latar | tukang cukur barbershop salon cermin | 'pangkas'
+pom74 | anime | latar | pom bensin spbu 1970 siang jalan | 'pom74'
+subuh27 | anime | latar | subuh pagi fajar kota jalan besar gedung sepi | 'subuh27'
+tokosepatu | anime | latar | toko sepatu rak dagangan dalam ruangan | 'tokosepatu'
+tenun | anime | latar | rumah kayu buton laut kain tenun jendela | 'tenun'
+# ===== ANIME: orang. Sifat dan umur: ../karakter/CARA-PAKAI.md. Satu wajah untuk satu orang per adegan =====
+upi | anime | orang | pemuda kota 25 penasaran tokoh tetap hoodie headphone | psg(c,'upi',X,Z,1.12,{t,blink:kedip(t),talk:omong(t)})
+> pose dan ekspresi: {t,...EKSPRESI.x,...POSE.y(t),yaw -1..1,by,talk,look:[x,y],blink:kedip(t)}. Bayangan: bck(c,X,Z,1.12) sebelum psg
+damar | anime | orang | pemuda gondrong barista ojol 24 | psg(c,'damar',X,Z,1.12,{t,blink:kedip(t)})
+jaya | anime | orang | bapak botak kumis pedagang juragan warung 48 | psg(c,'jaya',X,Z,1.12,{t,blink:kedip(t)})
+karso | anime | orang | kakek peci jenggot petani pensiunan 72 | psg(c,'karso',X,Z,1.12,{t,blink:kedip(t)})
+ratna | anime | orang | ibu kerudung penjual kue rumah tangga 41 | psg(c,'ratna',X,Z,1.12,{t,blink:kedip(t)})
+mira | anime | orang | perempuan muda kacamata pegawai kasir 26 | psg(c,'mira',X,Z,1.12,{t,blink:kedip(t)})
+elsa | anime | orang | perempuan ikal dokter guru pegawai bank 31 | psg(c,'elsa',X,Z,1.12,{t,blink:kedip(t)})
+rio | anime | orang | laki kekar montir sopir pelatih 35 | psg(c,'rio',X,Z,1.12,{t,blink:kedip(t)})
+hendra | anime | orang | bapak beruban kacamata guru pegawai apoteker bos 56 | psg(c,'hendra',X,Z,1.12,{t,blink:kedip(t)})
+sum | anime | orang | nenek sanggul penjual jamu 68 | psg(c,'sum',X,Z,1.12,{t,blink:kedip(t)})
+wati | anime | orang | ibu caping petani penjual sayur 53 | psg(c,'wati',X,Z,1.12,{t,blink:kedip(t)})
+dodo | anime | orang | anak laki sd ompong 9 | psg(c,'dodo',X,Z,1.12,{t,blink:kedip(t)})
+nia | anime | orang | anak perempuan sd kepang kakak 11 | psg(c,'nia',X,Z,1.12,{t,blink:kedip(t)})
+# ===== ANIME: baju. ganti(asal, nama baru, BAJU.x) sekali di atas berkas, lalu pakai nama barunya di psg =====
+oranye | anime | baju | seragam petugas kebersihan pasukan oranye penyapu | ganti('rio','rioOr',BAJU.oranye)
+kerjaPutih | anime | baju | kemeja putih kantor pegawai pejabat guru | ganti('hendra','hendraKp',BAJU.kerjaPutih)
+jas | anime | baju | jas dasi direktur bos kantor bank (tambahkan PUS.jas() di argumen akhir psg) | ganti('hendra','hendraJ',BAJU.jas)
+kaosBiruAnak | anime | baju | kaos anak main rumah tanpa seragam | ganti('dodo','dodoKb',BAJU.kaosBiruAnak)
+kuliKebun | anime | baju | kuli buruh kebun petani 1900 jadul lusuh | ganti('damar','damarKk',BAJU.kuliKebun)
+mandor | anime | baju | mandor tuan belanda 1900 putih juragan | ganti('jaya','jayaM',BAJU.mandor)
+tukangCukur | anime | baju | tukang cukur barber kemeja putih | ganti('jaya','jayaTc',BAJU.tukangCukur)
+toska | anime | baju | kaos hijau toska tanpa alas kaki ojek payung | ganti('rio','rioTo',BAJU.toska)
+merah | anime | baju | kaos merah konter penjual | ganti('jaya','jayaMe',BAJU.merah)
+rompiPantul | anime | pakaian | rompi garis pantul petugas proyek jalan | psg(c,'rio',X,Z,1.12,{t},PUS.rompiPantul(1.2))
+jasDasi | anime | pakaian | jas dasi kerah bos kantor formal | psg(c,'hendra',X,Z,1.12,{t},PUS.jas('#c8483a'))
+kerahKemeja | anime | pakaian | kerah kancing kemeja seragam | psg(c,'rio',X,Z,1.12,{t},PUS.kerahKemeja('#f4d28a'))
+pakaiTopiPesta | anime | pakaian | topi pesta kerucut ulang tahun baru dipakai | psg(c,'upi',X,Z,1.12,{t},PUS.pakaiTopiPesta)
+gulunganJas | anime | pakaian | jas hujan digulung di bahu ojek payung | psg(c,'rio',X,Z,1.12,{t},PUS.gulunganJas)
+kainCukur | anime | pakaian | kain cukur salon rambut dipotong duduk | psg(c,'damar',X,Z,1.12,{t,...POSE.duduk()},PUS.kainCukur)
+meteran | anime | pakaian | pita meteran penjahit di leher | psg(c,'jaya',X,Z,1.12,{t},meteran)
+# ===== ANIME: pose tangan dan badan. psg(c,nama,X,Z,1.12,{t,...POSE.x(t),...EKSPRESI.y}). Argumen s: 1 tangan kanan gambar, -1 kiri. isi = (c,w)=>{gambar di tangan, w = titik tangan} =====
+diam | anime | pose | berdiri biasa santai tangan turun | POSE.diam()
+santaiSatu | anime | pose | satu tangan turun gabungkan dengan pose lain | POSE.santai(1)
+lambai | anime | pose | melambai halo dadah sapa penutup | POSE.lambai(t)
+tunjukAtas | anime | pose | menunjuk ke atas jelaskan ide angka tulisan | POSE.tunjukAtas(t)
+tunjukBenda | anime | pose | menunjuk ke samping benda papan | POSE.tunjukBenda(t)
+telapak | anime | pose | tangan terbuka menjelaskan bicara | POSE.telapak(t)
+dagu | anime | pose | pegang dagu berpikir bertanya mikir | POSE.dagu(t)
+pinggang | anime | pose | tangan di pinggang bos marah bangga | POSE.pinggang()
+sodor | anime | pose | menyodorkan memberi uang kertas surat | POSE.sodor(t,1,(c,w)=>nota(c,w[0]+30,w[1]-20,110,-.2,100))
+angkat | anime | pose | mengangkat benda satu tangan pamer | POSE.angkat(t,1,(c,w)=>{c.save();c.translate(w[0]+6,w[1]-34);PUS.terompet(c,1,-1.1);c.restore()})
+pegangTegak | anime | pose | memegang gagang tongkat sapu berdiri | POSE.pegangTegak(1,(c,w)=>PUS.sapuLidi(c,[w[0]+14,w[1]-170],[w[0]-6,w[1]+262]))
+pegangDepan | anime | pose | dua tangan memegang di depan perut dompet kotak | POSE.pegangDepan()
+bentang | anime | pose | dua tangan membentang kain koran peta | POSE.bentang()
+sorak | anime | pose | bersorak dua tangan ke atas pesta menang hore | POSE.sorak(t)
+kagetTangan | anime | pose | kaget dua tangan naik terkejut | POSE.kagetTangan()
+bukaDua | anime | pose | dua tangan terbuka lebar menjelaskan ajak | POSE.bukaDua(t)
+angkatBahu | anime | pose | angkat bahu tidak tahu bingung entah | POSE.angkatBahu()
+jabat | anime | pose | jabat tangan salaman sepakat | POSE.jabat(t)
+suap | anime | pose | makan menyuap sarapan | POSE.suap(t)
+nyapu | anime | pose | menyapu jalan membersihkan sapu lidi | POSE.nyapu(t)
+jalan | anime | pose | berjalan kaki lewat | POSE.jalan(t,1)
+lari | anime | pose | berlari dikejar buru-buru | POSE.lari(t,1)
+lompat | anime | pose | melompat senang anak | POSE.lompat(t)
+duduk | anime | pose | duduk di kursi bangku | POSE.duduk()
+dudukLesu | anime | pose | duduk lesu sedih capek bokek | POSE.dudukLesu()
+# ===== ANIME: ekspresi =====
+penasaran | anime | ekspresi | penasaran bertanya kok bisa mata lebar | EKSPRESI.penasaran
+paham | anime | ekspresi | paham oh gitu mengerti lega | EKSPRESI.paham
+mikir | anime | ekspresi | berpikir ragu menghitung | EKSPRESI.mikir
+senang | anime | ekspresi | senang senyum bahagia | EKSPRESI.senang
+ramah | anime | ekspresi | ramah senyum tipis biasa | EKSPRESI.ramah
+girang | anime | ekspresi | girang sorak pesta tertawa | EKSPRESI.girang
+kaget | anime | ekspresi | kaget terkejut melongo mahal | EKSPRESI.kaget
+bingung | anime | ekspresi | bingung heran aneh | EKSPRESI.bingung
+ragu | anime | ekspresi | ragu tidak yakin | EKSPRESI.ragu
+curiga | anime | ekspresi | curiga melirik sinis | EKSPRESI.curiga
+sedih | anime | ekspresi | sedih kecewa | EKSPRESI.sedih
+lesu | anime | ekspresi | lesu capek bokek putus asa | EKSPRESI.lesu
+panik | anime | ekspresi | panik takut keringat | EKSPRESI.panik
+ngantuk | anime | ekspresi | ngantuk tidur capek | EKSPRESI.ngantuk
+serius | anime | ekspresi | serius tegas marah ringan | EKSPRESI.serius
+# ===== ANIME: uang =====
+nota | anime | uang | uang kertas lembar rupiah 100 50 20 10 5 2 ribu | nota(c,x,y,220,-.1,100)
+uangKertas | anime | uang | uang kertas besar lama sejarah merah tulisan bebas | PUS.uangKertas(c,700,'100.000','KERTAS')
+uangPlastik | anime | uang | uang plastik polimer melengkung 1999 | uangPlastik(c,760,.3)
+menaraUang | anime | uang | tumpukan uang batang perbandingan omzet untung gaji | PUS.menaraUang(c,x,y,240,420,100,1)
+> PUS.menaraUang(c,x,y dasar,lebar,tinggi,nilai uang,tumbuh 0..1), mengembalikan y puncak
+kipasUang | anime | uang | kipas uang segepok kaya di tangan | PUS.kipasUang(c,t)
+hujanUang | anime | uang | hujan uang jatuh kaya untung | PUS.hujanUang(c,t)
+koin | anime | uang | koin logam receh kuno emas | PUS.koin(c,x,y,60)
+celengan | anime | uang | celengan babi tanah liat menabung majapahit | PUS.celengan(c,1.1)
+> PUS.celengan(c,besar,{f,b warna, retak:0, bay:0 tanpa bayangan})
+celengHutan | anime | uang | babi hutan celeng celengan binatang | PUS.celengHutan(c,1.1,t)
+neraca | anime | uang | timbangan neraca adil bandingkan dua hal uang | PUS.neraca(c,.1,c=>nota(c,0,-30,150,0),c=>PUS.koin(c,0,-40,40))
+tokenSegitiga | anime | uang | token segitiga koin kebun uang perusahaan 1900 | PUS.tokenSegitiga(c,140)
+# ===== ANIME: kartu dan tulisan =====
+kar | anime | kartu | kartu tulisan judul angka harga di layar | kar(c,540,470,pop(t,0),-.03,[['HARGANYA',72,C_],['Rp5.000',120,M_]])
+kartuJudul | anime | kartu | kartu nama judul isi besar | PUS.kartuJudul(c,x,y,'JUDUL','ISI KARTU')
+stempel | anime | kartu | cap stempel sah lunas ditolak salah | PUS.stempel(c,x,y,'LUNAS')
+lencana | anime | kartu | lencana huruf pilihan a b tim | lencana(c,x,y,pop(t,0),'A','#c8483a')
+pikir | anime | kartu | gelembung pikiran membayangkan ingin | pikir(c,x,y,1,230,170,c=>nota(c,0,0,200,-.1,100))
+kalenderKerja | anime | kartu | kalender hari kerja gaji harian upah | PUS.kalenderKerja(c,x,y,{n:12})
+> n hari terisi, jml jumlah hari, judul, nl nilai uang, s, r
+kalenderSobek | anime | kartu | kalender tanggal hari sobek | PUS.kalenderSobek(c,x,y,'JANUARI','1')
+slipGaji | anime | kartu | slip gaji amplop upah pegawai | PUS.slipGaji(c,420,'Rp5,3 jt')
+suratResmi | anime | kartu | surat aturan peraturan dokumen cap sah | PUS.suratResmi(c,['ATURAN','BARU'],1)
+majalahTua | anime | kartu | majalah koran tua iklan jadul sobek | PUS.majalahTua(c,'MAJALAH')
+papanArah | anime | kartu | papan penunjuk arah dua pilihan kota jalan | PUS.papanArah(c,[['JAKARTA',1],['KOTA LAIN',-1]])
+papan | anime | kartu | papan harga tulisan warung gantung | PUS.papan(c,X,-300,Z,300,150,'#fff6e0',c=>huruf(c,'BUKA',0,20,70,M_))
+diagramLingkar | anime | kartu | diagram lingkaran persen pembagian biaya kue | PUS.diagramLingkar(c,[[.6,'#d9604e','60%'],[.4,'#3f8f86','40%']])
+> [[bagian,warna,tulisan,tumbuh 0..1],...], {r}
+petaJawa | anime | kartu | peta pulau jawa lokasi kota asal | PUS.petaJawa(c,860,{pin:[112.6,-7.5]})
+> pin:[bujur,lintang], k 0..1 pin jatuh
+pinPeta | anime | kartu | pin lokasi peta tanda tempat | PUS.pinPeta(c,1)
+bingkai | anime | kartu | bingkai foto pigura dinding | PUS.bingkai(c,284,156)
+# ===== ANIME: alat, mesin, elektronik =====
+kalkulator | anime | benda | kalkulator tangan hitung kecil | kalkulator(c,x,y,1.6,-.04,'50 rb',t)
+kalkulatorBesar | anime | benda | kalkulator besar hitung layar penuh tombol | PUS.kalkulatorBesar(c,t,'= Rp220.000',{pencet:1})
+ponsel | anime | benda | hp ponsel saldo transfer layar | PUS.ponsel(c)
+ponselKecil | anime | benda | hp ponsel kecil dijual konter | PUS.ponselKecil(c)
+komputerJadul | anime | benda | komputer tabung 1999 error jadul | PUS.komputerJadul(c,t,{teks:'1999'})
+> teks, bawah, error:1 layar merah bergetar
+mesinATM | anime | benda | mesin atm bank tarik tunai error | PUS.mesinATM(c,{teks:'100.000'})
+> teks, bawah, error:1
+mesinCetak | anime | benda | mesin cetak uang percetakan roda | PUS.mesinCetak(c,t)
+mesinPabrik | anime | benda | mesin pabrik industri lampu uap | PUS.mesinPabrik(c,t,'1972')
+banBerjalan | anime | benda | ban berjalan konveyor pabrik produksi | PUS.banBerjalan(c,t,(c,x,i)=>PUS.bungkusMie(c,0,-60,.7))
+pompaBensin | anime | benda | pompa bensin spbu dispenser harga | PUS.pompaBensin(c,{a:'Rp46',ua:50,k:'seliter',n:'BENSIN',sisi:1})
+> a angka, k keterangan, n nama, ua ukuran angka, sisi 1 atau -1, f b warna
+mesinJahit | anime | benda | mesin jahit penjahit | mesin(c,t*4)
+mejaJahit | anime | benda | meja jahit penjahit permak lengkap | PUS.mejaJahit(c,t)
+gerobakJahit | anime | benda | gerobak jahit keliling permak | gerobakJahit(c,t)
+benang | anime | benda | gulungan benang jahit warna | PUS.benang(c,'#d9493a')
+gunting | anime | benda | gunting potong rambut kain | PUS.gunting(c,0,2)
+sisir | anime | benda | sisir rambut cukur | PUS.sisir(c)
+palu | anime | benda | palu tukang pukul pecah | PUS.palu(c)
+kacaPembesar | anime | benda | kaca pembesar lup periksa cari detail | PUS.kacaPembesar(c)
+gembok | anime | benda | gembok kunci terkunci aman dilarang | PUS.gembok(c)
+sapuLidi | anime | benda | sapu lidi bersih menyapu | PUS.sapuLidi(c,[-60,-300],[40,0])
+kantongSampah | anime | benda | kantong plastik sampah hitam trash | PUS.kantongSampah(c,1.2)
+kantongBelanja | anime | benda | tas kertas belanja baru toko | PUS.kantongBelanja(c,'BARU')
+botolPlastik | anime | benda | botol plastik air mineral aqua sampah | PUS.botolPlastik(c,220)
+botolKaca | anime | benda | botol kaca air jadul 1974 | PUS.botolKaca(c,260)
+kaleng | anime | benda | kaleng polos wadah | kaleng0(c)
+koper | anime | benda | koper pergi merantau pulang | PUS.koper(c)
+amplop | anime | benda | amplop surat gaji uang | PUS.amplop(c)
+dusSepatu | anime | benda | dus kotak sepatu kardus | PUS.dusSepatu(c,240,110,'#c8553d','42')
+sepatu | anime | benda | sepatu pantofel hitam kulit sekolah | PUS.sepatu(c,1.6)
+payung | anime | benda | payung hujan ojek besar | PUS.payung(c,0,-400,270)
+terompet | anime | benda | terompet kertas tahun baru pesta | PUS.terompet(c,1.6)
+topiPesta | anime | benda | topi pesta kerucut lepas | PUS.topiPesta(c,0,0,1.8)
+ikatKepala | anime | pakaian | ikat kepala kuli petani 1900 | psg(c,'damar',X,Z,1.12,{t},PUS.ikatKepala)
+motor | anime | benda | motor bebek kendaraan ojol antre bensin | PUS.motor(c)
+gelasTeh | anime | benda | gelas teh minum panas | gelasTeh(c,0,-200,0,t)
+# ===== ANIME: makanan =====
+piringNasi | anime | benda | piring nasi makan sarapan lauk | PUS.piringNasi(c)
+bungkusMie | anime | benda | bungkus mi instan indomie kemasan | PUS.bungkusMie(c,0,-130,1)
+bungkusMi | anime | benda | bungkus mi jadul 1972 polos kemasan | bungkusMi(c,180,220)
+mangkukMi | anime | benda | mangkuk mi kuah panas makan | mangkuk(c,t)
+mieGoreng | anime | benda | mi goreng piring telur | PUS.mieGoreng(c)
+pahaAyam | anime | benda | paha ayam goreng rasa | PUS.pahaAyam(c)
+udang | anime | benda | udang seafood rasa kaldu | PUS.udang(c)
+rengginang | anime | benda | rengginang kerupuk lebaran | PUS.rengginang(c)
+biskuit | anime | benda | biskuit kue kering khong guan | PUS.biskuit(c)
+kalengBiskuit | anime | benda | kaleng biskuit khong guan lebaran isi | PUS.kalengBiskuit(c,{buka:1,isi:1})
+> buka:1, isi 0..1, biskuit:1 (kalau tidak, isinya rengginang)
+gambarKeluarga | anime | benda | gambar keluarga makan ilustrasi kaleng | PUS.gambarKeluarga(c,1)
+kelapaMuda | anime | benda | kelapa muda es minum | PUS.kelapaMuda(c)
+jagung | anime | benda | jagung manis bakar | jagung(c,1.6,0,.1,1)
+tomat | anime | benda | tomat sayur merah | PUS.tomat(c)
+wortel | anime | benda | wortel sayur | PUS.wortel(c)
+terong | anime | benda | terong sayur ungu | PUS.terong(c)
+telur | anime | benda | telur ayam | PUS.telur(c)
+cup | anime | benda | gelas cup plastik pentol es minuman | cup(c,x,y,2)
+# ===== ANIME: lapak, warung, perabot =====
+lapak | anime | benda | meja lapak kios pasar jualan pedagang jagung | PUS.geser(X,()=>PUS.lapak(c,{nama:'JAGUNG MANIS',harga:'Rp5.000'}))
+> nama, harga, f empat warna (misal PUS.LAPAK_HIJAU)
+lapakSayur | anime | benda | lapak hijau sayur pasar pagi penjual | PUS.geser(X,()=>{PUS.lapak(c,{nama:'SAYUR SEGAR',f:PUS.LAPAK_HIJAU});PUS.sayurLapak(c,t)})
+tumpukJagung | anime | benda | tumpukan jagung di lapak stok | PUS.geser(X,()=>PUS.tumpukJagung(c,1))
+timbangan | anime | benda | timbangan pasar kilo berat | PUS.timbangan(c,1)
+karung | anime | benda | karung goni jagung beras hasil panen | PUS.karung(c,'JAGUNG')
+bakul | anime | benda | bakul keranjang bambu | PUS.bakul(c,190,86)
+panggangan | anime | benda | panggangan arang api bakar jagung sate | PUS.panggangan(c,t)
+mejaBotol | anime | benda | meja jualan botol air harga | PUS.mejaBotol(c,['AIR','Rp75'])
+pondokWarung | anime | benda | warung pondok kayu kebon atap | PUS.pondokWarung(c,'WARUNG KEBON')
+konter | anime | benda | konter pulsa hp toko rak kartu | PUS.konter(c,'PULSA + KUOTA')
+etalaseHP | anime | benda | etalase kaca hp konter depan | PUS.etalaseHP(c)
+rakPajang | anime | benda | rak papan kayu pajangan | PUS.rakPajang(c)
+tumpuan | anime | benda | tumpuan pajangan museum label | PUS.tumpuan(c,330,250,'MAJAPAHIT','abad ke-14')
+meja | anime | benda | meja kayu selebar layar | meja(c,-240)
+mejaDepan | anime | benda | meja paling depan selebar layar dekat | PUS.mejaDepan(c,1330)
+bangku | anime | benda | bangku kecil duduk plastik kayu | bangku(c,X,Z,1)
+kursiKayu | anime | benda | kursi kayu sandaran makan | PUS.kursiKayu(c,X,Z)
+kursiCukur | anime | benda | kursi cukur barber salon | PUS.kursiCukur(c)
+orangTidur | anime | benda | kasur tidur ranjang orang selimut malam | PUS.orangTidur(c,t,'mas2')
+guling | anime | benda | guling bantal tidur | PUS.guling(c)
+zzz | anime | efek | tidur ngantuk huruf z | PUS.zzz(c,x,y,t+.6)
+kanvasLukis | anime | benda | kanvas lukisan easel pelukis gambar | PUS.kanvasLukis(c,X,Z,c=>PUS.gambarKeluarga(c))
+kuasLukis | anime | benda | kuas cat lukis | PUS.kuasLukis(c)
+palet | anime | benda | palet cat pelukis warna | PUS.palet(c)
+alatTenun | anime | benda | alat tenun kain benang buton | PUS.alatTenun(c)
+kainTenun | anime | benda | kain tenun kampua uang kain buton | PUS.kainTenun(c,360,200)
+celanaJins | anime | benda | celana jins levis sobek permak | jins(c)
+kemeja | anime | benda | kemeja baju lipat jahit | kemeja(c,'#f3e6cc','#cdb8a0','#6a5040')
+rumahKecil | anime | benda | rumah kecil ikon kontrakan sewa | PUS.rumahKecil(c)
+padi | anime | benda | padi beras petani sawah | PUS.padi(c,300,t)
+pecahanLiat | anime | benda | pecahan tembikar tanah liat | PUS.pecahanLiat(c,0,2)
+gundukPecahan | anime | benda | tumpukan pecahan tembikar sejarah gali | PUS.gundukPecahan(c)
+kucing | anime | benda | kucing oren binatang lewat | kucing(c,X,Z,t)
+sangkar | anime | benda | sangkar burung gantung | sangkar(c,x,y,1.4,t)
+bendera | anime | benda | bendera merah putih | bendera(c,x,y,1.4,t)
+# ===== ANIME: efek dan tanda =====
+pesta | anime | efek | kembang api tahun baru malam meriah | pesta(c,t+.6,1,5)
+konfetiJatuh | anime | efek | konfeti jatuh pesta menang | PUS.konfetiJatuh(c,t)
+konfetiLantai | anime | efek | sisa konfeti di jalan sampah pesta | PUS.konfetiLantai(c,1)
+hujan | anime | efek | hujan deras air garis | hujanL(c,t,1)
+cipratHujan | anime | efek | cipratan hujan di tanah genangan | PUS.cipratHujan(c,26,4)
+awanHujan | anime | benda | awan mendung hujan tulisan masalah | PUS.awanHujan(c,'HUJAN')
+petir | anime | efek | petir kilat listrik | PUS.petir(c,x,y)
+uap | anime | efek | uap asap panas masakan | uap(c,x,y,3,t+.6)
+hawaPanas | anime | efek | hawa panas gelombang gerah | PUS.hawaPanas(c,x,y,3,t)
+silang | anime | efek | tanda silang salah tidak boleh | PUS.silang(c,x,y)
+panahNaik | anime | efek | panah naik mahal harga untung | PUS.panahNaik(c,x,y)
+tandaTanya | anime | efek | tanda tanya besar misteri | PUS.tandaTanya(c,x,y)
+siluetTanya | anime | benda | siluet orang tanda tanya misterius siapa penemu | PUS.siluetTanya(c,'SIAPA?')
+kilau | anime | efek | kilau garis sinar baru bersih | PUS.kilau(c,x,y,60,60,.3)
+ledakan | anime | efek | ledakan pecah kejut bintang | PUS.ledakan(c,x,y)
+cahayaBelakang | anime | benda | cahaya di belakang benda istimewa | PUS.cahayaBelakang(c)
+gelapkan | anime | efek | gelapkan latar fokus sedih | PUS.gelapkan(c,.3)
+# ===== PAK KANTONG (pk): tempat. Panggil paling awal di adegan, fungsi ini juga mengatur kamera. o.pk = pose Pak Kantong di dalamnya =====
+halaman | pk | latar | halaman rumah desa kebun siang rumput pohon pisang | halaman(c,t);foreG(c,t,-100)
+potongTanah | pk | latar | potongan tanah penampang lubang biopori air dalam | PUS.potongTanah(c,t,{pk:{bicara:1},isi:{k:.6,g:.2}})
+> d kedalaman 0..1, isi:{k penuh,g gelap}, airT muka air 0..1, basah 0..1, ukur 0..1, mdg mendung, semen:0, pk, pak:0 tanpa Pak, dalam/atas/bawah:(c)=>{}. Ukuran: PUS.TANAH
+kamarMandi | pk | latar | kamar mandi wc toilet kloset pipa septic tank penampang | PUS.kamarMandi(c,t,{air:1,pk:{bicara:1}})
+> pk, px, fx fy k zum, u 0 lurus..1 leher angsa, air 0..1, kosong, tk tangki 0..1, ud pipa udara 0..1, lum isi tangki, gas, gasud, kloset:0, pipa:(c,P)=>{} di jalur pipa, atas/belakang. Jalur: PUS.PIPA_ANGSA, PUS.PIPA_LURUS
+sumurResapan | pk | latar | sumur air tanah resapan septic tank tercemar penampang | PUS.sumurResapan(c,t,{rx:760,kotor:.4,pk:{bicara:1}})
+> rx letak resapan (wajib, 500..900), kotor 0..1, pk, px, atas:(c,GY)=>{}
+sungai | pk | latar | sungai banjir rumah panggung desa kampung air naik | PUS.sungai(c,t,{air:.5,pk:{bicara:1}})
+> h rumah terangkat 0..1, air 0..1, gy goyang gempa, tg tangga 0..1, mlm malam 0..1, a ox d kamera, pk px pz, kolong/depan:(c)=>{}
+tiangTanah | pk | latar | tiang rumah batu umpak gempa pondasi dekat | PUS.tiangTanah(c,t,{batu:1,pk:{bicara:1}})
+> batu 0..1 umpak, atau tanam 0..1 tiang di tanah, lubang 0..1, g goyang: PUS.getar(t,mulai,selesai), pk, atas:(c,GY,TX)=>{}
+sambungKayu | pk | latar | sambungan kayu pasak paku gempa dekat | PUS.sambungKayu(c,t,{lub:1,pasak:1})
+> lub 1 atau 2, pasak 0..1, paku 0..1 copot, g goyang, atas
+jalanKota | pk | latar | jalan kota siang aspal ruko gedung pohon | PUS.jalanKota(c,t,{})
+> ox geser jalan, a sudut, hz
+mejaJalan | pk | latar | meja di pinggir jalan kota motor parkir jualan demo | PUS.mejaJalan(c,t,{pk:{}})
+> fx fy k zum, a, polos:1 tanpa motor, pk px, isi:(c)=>{} benda di meja pada [X,Y,Z,besar]=PUS.DI_MEJA, atas
+naikMotor | pk | latar | naik motor berkendara jalan ngebut pak kantong | PUS.naikMotor(c,t,{})
+> v laju (0 berhenti), ox0, mx, fx fy k zum, pk, sem:(c,mx,z,g)=>{} boncengan, blk/dpn, tenang:1
+malamKota | pk | latar | malam kota sepi bulan bintang jalan (pg:1 = pagi) | PUS.malamKota(c,t,{})
+> pg 0 malam..1 pagi, ox a kamera, lx pusat cahaya
+layarBesar | pk | latar | layar atm dekat tombol pin mesin | PUS.layarBesar(c,t,c=>hrf(c,'PIN ANDA',540,560,110,'#14506a'))
+dapur | pk | latar | dapur modern rumah ubin jendela masak | PUS.dapur(c,t,{})
+> lama:1 kayu, pol:1 tanpa rak dan jendela, jx letak jendela, ox a
+dapurLama | pk | latar | dapur kayu jadul zaman es lama | PUS.dapur(c,t,{lama:1})
+belakangKulkas | pk | latar | pipa kulkas belakang freon kompresor penampang | PUS.belakangKulkas(c,t,{pompa:1,jalan:1})
+> pj warna isi pipa, pompa 0..1, jalan:1 bergetar, isi:(c,P)=>{} P = jalur pipa
+karetPintu | pk | latar | karet pintu kulkas magnet rapat dekat | PUS.karetPintu(c,t,.4,{mg:1})
+> angka ke-3: 0 renggang..1 rapat; mg magnet 0..1
+# ===== PAK KANTONG: badan, pose, ekspresi. pak = di luar, pki = dalam ruangan, PUS.pakBicara = mulut selalu ikut suara =====
+pak | pk | orang | pak kantong maskot kuning berdiri bicara luar halaman | pak(c,t,X,Z,1,{bicara:1})
+> pak(c,t,X,Z,besar,{bicara:1,yaw,tilt,lift,brow,look:[x,y],round,R:kR(x,y,sudut,'open|point|grip'),L:kL(...)}); siku tangan sekitar x 230, y -150 atas..20 bawah
+pakDalam | pk | orang | pak kantong dalam ruangan lantai tanpa bayangan panjang | pki(c,t,X,Z,1,{bicara:1})
+pakBicara | pk | orang | pak kantong mulut selalu ikut suara | PUS.pakBicara(c,t,X,Z,1)
+santai | pk | pose | tangan turun biasa | POSE.santai()
+jelaskan | pk | pose | menjelaskan bicara tangan kiri terbuka | POSE.jelaskan(t)
+jelaskanKanan | pk | pose | menjelaskan bicara tangan kanan terbuka | POSE.jelaskanKanan(t)
+bukaDua | pk | pose | dua tangan terbuka mengajak | POSE.bukaDua(t)
+lambai | pk | pose | melambai halo sapa penutup dadah | POSE.lambai(t)
+tunjukKiri | pk | pose | menunjuk benda di kiri | POSE.tunjukKiri()
+tunjukBawah | pk | pose | menunjuk ke bawah tanah lantai | POSE.tunjukBawah()
+tunjukAtas | pk | pose | menunjuk ke atas tulisan | POSE.tunjukAtas(t)
+sorak | pk | pose | sorak senang berhasil hore | POSE.sorak(t)
+panik | pk | pose | panik takut kaget tangan naik | POSE.panik(t)
+pegang | pk | pose | memegang alat dua tangan menggenggam bor | POSE.pegang()
+lompat | pk | pose | melompat senang girang | POSE.lompat(t)
+senang | pk | ekspresi | senang tertawa | EKSPRESI.senang
+kaget | pk | ekspresi | kaget terkejut mulut bulat | EKSPRESI.kaget
+cemas | pk | ekspresi | cemas takut khawatir marah | EKSPRESI.cemas
+melirik | pk | ekspresi | melirik benda di kiri | EKSPRESI.melirik
+bekerja | pk | ekspresi | sedang bekerja fokus melihat tangan | EKSPRESI.bekerja
+merem | pk | ekspresi | merem tidur tenang | EKSPRESI.merem
+kedipSebelah | pk | ekspresi | kedip sebelah mata bercanda | EKSPRESI.kedipSebelah
+# ===== PAK KANTONG: benda di dunia. taruh(c,kunci,X,Y,Z,besar,ax,ay) =====
+gundukanTanah | pk | benda | gundukan tanah galian tumpukan | PUS.gundukanTanah(c,X,Z)
+mulutLubang | pk | benda | mulut lubang biopori semen tanah | PUS.mulutLubang(c,X,Z)
+borTanah | pk | benda | bor tanah alat melubangi biopori | PUS.borTanah(c,X,Z,-470,.1)
+borPotongan | pk | benda | bor di penampang tanah (dalam potongTanah) | PUS.borPotongan(c,1300,.1)
+terowonganCacing | pk | benda | terowongan cacing air meresap (dalam potongTanah) | PUS.terowonganCacing(c,1,1,t)
+cacing | pk | benda | cacing tanah kompos | PUS.cacing(c,[[300,900],[500,960],[700,900]],2,t)
+sampahJatuh | pk | efek | sampah dapur daun jatuh kompos | PUS.sampahJatuh(c,t,.9,8,540,500,1100,120)
+daunGugur | pk | benda | daun kering gugur | PUS.daunGugur(c,540,900,.3,'#c9782c',3)
+genang | pk | benda | genangan air becek banjir | genang(c,X,Z,240,120,t,3)
+emberLele | pk | benda | ember biru lele kolam budidaya ikan air | PUS.emberLele(c,t,{X,Z,ikan:5,tutup:1})
+> s besar, air 0..1, keruh 0..1, ikan jumlah, akar 0..1, kotor:1, jendela 0..1, tutup:1 dengan gelas 0..1 dan tumbuh 0..1
+gelasKangkung | pk | benda | gelas kangkung tanaman sayur hidroponik | PUS.gelasKangkung(c,t,1,1)
+kangkung | pk | benda | kangkung sayur tanaman | kangkung(c,1,t,4)
+ikan | pk | benda | ikan lele berenang | fish3(c,'big',{X:0,Y:-300,Z:0,s:.5,yaw:.1,ph:t*8,amp:60})
+kloset | pk | benda | kloset penampang leher angsa wc toilet | taruh(c,'kloset',X,0,Z,1,.5,.99)
+klosetDuduk | pk | benda | kloset duduk wc toilet | taruh(c,'duduk',X,0,Z,1,.5,.98)
+klosetJongkok | pk | benda | kloset jongkok wc toilet | taruh(c,'jongkok',X,0,Z,1,.5,.97)
+gayung | pk | benda | ember gayung mandi air | taruh(c,'embergayung',X,0,Z,.9,.5,.98)
+rakMandi | pk | benda | rak kamar mandi cermin sabun sikat gigi | taruh(c,'rakwc',X,-400,Z,1,.5,.5)
+jendelaMandi | pk | benda | jendela kecil nako kamar mandi | taruh(c,'jendelaKM',X,-600,Z,1,.5,.5)
+trukSedot | pk | benda | truk sedot wc tinja tangki | taruh(c,'truk',X,0,Z,1,.5,.97)
+tangkiSeptik | pk | benda | septic tank tangki penampang gas bakteri | PUS.tangkiSeptik(c,t,.5,1)
+lubangWC | pk | benda | lubang cubluk wc zaman dulu papan | PUS.lubangWC(c,t)
+pagarBambu | pk | benda | pagar bambu tiang kebun | PUS.pagarBambu(c,t)
+kotoran | pk | benda | kotoran tinja lucu | PUS.kotoran(c,540,900,3)
+kotoranMengalir | pk | efek | kotoran mengalir di pipa | PUS.kotoranMengalir(c,[[200,900],[540,1000],[900,900]],t)
+angsa | pk | benda | angsa leher putih burung | PUS.angsa(c,300,700,1,t)
+bau | pk | efek | bau gas asap hijau busuk | bauA(c,x,y,160,t)
+rumahPanggung | pk | benda | rumah panggung kayu adat atap | taruh(c,'rumah',X,0,Z,.7,.5,.935)
+tiangRumah | pk | benda | tiang rumah kayu di atas batu | taruh(c,'tiang',X,0,Z,1,.5,.985)
+tiangBesar | pk | benda | tiang kayu besar balok dekat | taruh(c,'tiangbesar',X,0,Z,1,.5,1)
+batuUmpak | pk | benda | batu umpak pondasi batu datar | taruh(c,'batu',X,0,Z,1,.5,.98)
+batuKali | pk | benda | batu kali bulat | taruh(c,'batukali',X,0,Z,.8,.5,.95)
+tanggaKayu | pk | benda | tangga kayu rumah | taruh(c,'tanggakayu',X,0,Z,1,.5,.985)
+kayuBakar | pk | benda | kayu bakar tumpukan gelondongan | taruh(c,'kayubakar',X,0,Z,1,.5,.95)
+ayam | pk | benda | ayam jago ternak desa | taruh(c,'ayam',X,0,Z,1,.5,.95)
+biawak | pk | benda | biawak kadal binatang liar | taruh(c,'biawak',X,0,Z,1,.5,.95)
+ular | pk | benda | ular hijau binatang liar | PUS.ular(c,t,X,Z,1.4)
+rumahTingkat | pk | benda | rumah tingkat ruko gedung kecil | taruh(c,'tingkat',X,0,Z,1,.5,.98)
+bukit | pk | benda | bukit gunung siluet malam | taruh(c,'bukit',X,0,Z+900,1,.5,.98)
+retakTanah | pk | efek | retak tanah gempa (dalam tiangTanah) | PUS.retakTanah(c,1000)
+gelombangGetar | pk | efek | gelombang getaran gempa suara | PUS.gelombangGetar(c,540,1400,t)
+airNaik | pk | benda | permukaan air banjir sungai | PUS.air(c,t,-90,760)
+helm | pk | benda | helm motor pengaman visor tali semangka di dalam | PUS.helm(c,t,X,0,Z,.9,{eps:1,tali:1,visor:0,sm:{m:'biasa'}})
+> shell:0, eps 0..1 gabus, dent 0..1 penyok, retak:1, tali 0 lepas..1 terkunci, visor 0 buka..1 tutup, vent, dy sdy geser, r putar, sm:{pilihan semangka}, atas
+helmFull | pk | benda | helm full face tertutup merah | taruh(c,'hfull',X,0,Z,.9,.5,.95)
+helmHalf | pk | benda | helm half face setengah biru | taruh(c,'hhalf',X,0,Z,.9,.5,.95)
+semangka | pk | benda | semangka bermuka kepala lucu helm | PUS.semangkaMuka(c,t,540,900,200,{m:'biasa',topi:1})
+> m: biasa kaget pusing sipit panas; topi:1, plester:1, look:[x,y], r putar
+topi | pk | benda | topi baseball merah | taruh(c,'topim',X,0,Z,1,.5,.95)
+palu | pk | benda | palu tukang pukul | PUS.palu(c,.4,300,900)
+ledakan | pk | efek | ledakan duk benturan bintang | PUS.ledakan(c,540,900,1.5)
+bintangPusing | pk | efek | bintang pusing di kepala | PUS.bintangPusing(c,t,540,900,160)
+tongSampah | pk | benda | tong sampah ember besar | taruh(c,'tong',X,0,Z,.9,.5,.98)
+meja | pk | benda | meja kayu panjang luar | taruh(c,'meja',X,0,Z,.72,.5,.975)
+motor | pk | benda | motor bebek kendaraan biru | taruh(c,'motor2',X,0,Z,.86,.5,.965)
+mesinATM | pk | benda | mesin atm bank tarik tunai (pintu:0..1 = brankas) | PUS.mesinATM(c,t,X,Z,.8,{})
+> layar:(c)=>{} dalam kotak 148,254,364,234; pintu 0..1, roda putaran, r miring, atas
+mesinATMbuka | pk | benda | brankas atm isi uang pintu terbuka | PUS.mesinATM(c,t,X,Z,.8,{pintu:1})
+mesinUang67 | pk | benda | mesin uang tua 1967 atm pertama | taruh(c,'mesin67',X,0,Z,.9,.5,.98)
+kartuATM | pk | benda | kartu atm debit chip bank | taruh(c,'kartuATM',X,-500,Z,1.4,.5,.5)
+kartuATMlama | pk | benda | kartu atm lama tanpa chip | taruh(c,'kartuATMlama',X,-500,Z,1.4,.5,.5)
+kartuATMbelakang | pk | benda | kartu atm belakang pita magnet | taruh(c,'kartuATMbelakang',X,-500,Z,1.4,.5,.5)
+cek | pk | benda | cek kertas bank tanda tangan | taruh(c,'cek',X,-500,Z,1.2,.5,.5)
+kotakUang | pk | benda | kardus kotak penuh uang | taruh(c,'kotakuang',X,0,Z,.9,.5,.97)
+uangLembar | pk | benda | uang kertas selembar terbang | PUS.uangLembar(c,540,900,3,-.2,0)
+tikusMaling | pk | benda | tikus maling pencuri rampok topeng | PUS.tikusMaling(c,t,X,0,Z,1,{})
+> look, sedih:1, marah:1, lari:1, flip:1, lyg:1 melayang, R:[x,y] L:[x,y] tangan, pegang:(c,x,y)=>{}
+linggis | pk | benda | linggis maling bongkar besi | PUS.linggis(c,540,900,-.4,1.4)
+kotakPin | pk | benda | kotak angka pin sandi | PUS.kotakPin(c,540,900,1.6,'7')
+istri | pk | benda | perempuan wajah istri penemu bulat | taruh(c,'istri',X,-400,Z,1,.5,.5)
+gedungLondon | pk | benda | dinding bata london bank 1967 | taruh(c,'lon',X,0,Z+600,1,.5,.98)
+kulkas | pk | benda | kulkas lemari es terbuka isi makanan (b:0 tutup, 1 buka) | PUS.kulkas(c,t,{X,Z,b:1})
+> b buka 0..1, isi:(c,X,Z)=>{}, panas 0..1, kait 0..1 kunci lama; mengembalikan {X0,X1,ex,ez}
+kulkasTutup | pk | benda | kulkas tertutup lemari es | PUS.kulkas(c,t,{X,Z,b:0})
+kotakEs | pk | benda | kotak es zaman dulu balok es | PUS.kotakEs(c,t,X,Z,{tt:1,nampan:1,air:1})
+> es sisa 0..1, jt geser es, tt:1 menetes, dingin:1, nampan:1 dengan air 0..1
+balokEs | pk | benda | balok es batu dingin | taruh(c,'balok',X,0,Z,1,.5,.95)
+kompresor | pk | benda | kompresor kulkas mesin pompa freon | taruh(c,'kompres',X,0,Z,1,.5,.95)
+rakDapur | pk | benda | rak dapur bumbu toples dinding | taruh(c,'rakd',X,-600,Z,1,.5,.5)
+jendelaDapur | pk | benda | jendela dapur kebun gorden | taruh(c,'jendelad',X,-600,Z,1,.5,.5)
+kucing | pk | benda | kucing oren duduk | taruh(c,'kucingDuduk',X,0,Z,1,.5,.96)
+gelasAir | pk | benda | gelas air minum | taruh(c,'gelasAir',X,0,Z,1,.5,.96)
+magnet | pk | benda | magnet tapal kuda | PUS.magnet(c,540,900,2,.3)
+tetesAir | pk | efek | tetes air menetes | PUS.tetesAir(c,540,900,3)
+butirPanas | pk | benda | butir panas dingin partikel muka gas | PUS.butirPanas(c,540,900,60,1,t,0)
+nyamuk | pk | benda | nyamuk demam berdarah serangga | PUS.nyamuk(c,540,900,2.4)
+jentik | pk | benda | jentik nyamuk larva air | PUS.jentik(c,540,900,4,.2)
+jebakNyamuk | pk | benda | jebakan nyamuk botol plastik ragi gula | taruh(c,'jebakNyamuk',X,0,Z,.9,.5,.99)
+mejaKecil | pk | benda | meja kecil kayu teras | taruh(c,'mejaKecil',X,0,Z,.86,.5,.95)
+mejaDapur | pk | benda | meja dapur kayu masak | taruh(c,'mejaDapur',X,0,Z,.86,.5,.97)
+tempe | pk | benda | tempe kedelai daun pisang potong | taruh(c,'tempe',X,0,Z,.9,.5,.95)
+kedelaiPlastik | pk | benda | kedelai dalam plastik calon tempe | taruh(c,'kedelaiPlastik',X,0,Z,.9,.5,.93)
+mangkokKedelai | pk | benda | mangkok kedelai rebus | taruh(c,'mangkokKedelai',X,0,Z,1,.5,.96)
+ragi | pk | benda | bungkus ragi tempe tape | taruh(c,'ragi',X,0,Z,1,.5,.96)
+rumahDesa | pk | benda | rumah desa genteng latar | taruh(c,'house',X,0,Z,.6,.5,.95)
+pohon | pk | benda | pohon rindang | taruh(c,'tree',X,0,Z,.8,.5,.98)
+pisang | pk | benda | pohon pisang kebun | taruh(c,'banana',X,0,Z,.8,.5,.867)
+potTanaman | pk | benda | pot tanaman bunga teras | taruh(c,'pot',X,0,Z,1,.5,.95)
+batuKecil | pk | benda | batu kecil kerikil | taruh(c,'rock0',X,0,Z,1,.5,.95)
+koinRp | pk | benda | koin uang logam emas | taruh(c,'coin',X,-300,Z,1,.5,.5)
+bakwan | pk | benda | bakwan gorengan (bakwanP = mentah) | taruh(c,'bakwan',X,-300,Z,2,.5,.5)
+tahuGoreng | pk | benda | tahu isi goreng gorengan | taruh(c,'tahu',X,-300,Z,2,.5,.5)
+pisangGoreng | pk | benda | pisang goreng gorengan | taruh(c,'pisang',X,-300,Z,2,.5,.5)
+gorenganLemas | pk | benda | gorengan lembek lemas dingin | taruh(c,'lemas',X,-300,Z,2,.5,.5)
+jerigen | pk | benda | jerigen minyak goreng | taruh(c,'jerigen',X,0,Z,1,.5,.95)
+botolSaus | pk | benda | botol saus kecap gerobak | taruh(c,'botol',X,0,Z,1,.5,.95)
+jamDinding | pk | benda | jam dinding waktu | taruh(c,'jam',X,-500,Z,1,.5,.5)
+roda | pk | benda | roda gerobak | taruh(c,'wheel',X,-200,Z,1,.5,.5)
+pembeli | pk | orang | orang pembeli antre belakang (p1 sampai p4) | taruh(c,'p1',X,0,Z,1,.5,.98)
+# ===== PAK KANTONG: tulisan, tanda, efek =====
+kar | pk | kartu | kartu tulisan judul angka | kar(c,540,470,pop(t,0),-.03,[['HARGANYA',72,C_],['Rp5.000',120,M_]])
+nama | pk | kartu | kartu nama benda kuning ini namanya | nama(c,t,0,[['INI NAMANYA',60,C_],['EPS',130,H_]])
+gelembung | pk | kartu | gelembung bicara tulisan | gelembung(c,540,700,1,c=>hrf(c,'HALO',0,40,100,M_))
+lencana | pk | kartu | lencana tim a b pilihan | lenc(c,540,900,1,'A','#c8483a')
+panah | pk | kartu | panah kuning tunjuk arah | panah(c,540,900,0,1.4)
+ukuran | pk | kartu | garis ukuran panjang jarak meter | ukuran(c,[300,900],[780,900],1)
+silang | pk | efek | tanda silang salah tidak boleh | silang(c,540,900,1)
+hati | pk | efek | hati suka cinta | hati(c,540,900,4,'#e0483a')
+konfeti | pk | efek | konfeti berhasil hore | konfeti(c,t,.4)
+hujan | pk | efek | hujan air deras | hujan(c,t,1)
+mendung | pk | efek | mendung gelap langit | mendung(c,1)
+gelapkan | pk | efek | gelapkan latar fokus | gelapkan(c,.4)
+hawaPanas | pk | efek | hawa panas uap gelombang | wavy(c,540,900,200,'#ff7a32',14)

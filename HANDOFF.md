@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Jumat 25 Desember 2026, 15.40 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Jumat 25 Desember 2026, 18.56 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -246,6 +246,8 @@ Sudah tayang di Instagram: 26 Reels. Link-nya di [catatan](instagram/status-inst
 ## Cara kerja
 
 Langkah demi langkah ada di [panduan/produksi.md](panduan/produksi.md): naskah, suara, adegan anime, adegan Pak Kantong, cek, render, izin, YouTube, TikTok, dan sesudahnya.
+
+**Sebelum menggambar apa pun, cari di daftar gambar:** `node animasi2d/anime/pustaka/cari.js "pasar pagi, payung"`. Benda, latar, pose, ekspresi, dan baju dari video lama tinggal dipanggil namanya mulai Short 48, jadi tidak perlu membaca ulang kode video lama. Gambar baru yang bisa dipakai lagi wajib masuk daftar itu, caranya di [pustaka/README.md](animasi2d/anime/pustaka/README.md).
 
 | Pekerjaan | Workflow di GitHub Actions |
 |---|---|
