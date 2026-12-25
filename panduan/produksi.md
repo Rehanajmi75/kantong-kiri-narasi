@@ -108,7 +108,7 @@ Rincian: [youtube/README.md](../youtube/README.md).
 ### TikTok (@kantongceritaid, lewat Buffer)
 1. Sesudah videonya terunggah ke YouTube, tulis `tiktok/post/s46-topik.md`: `Sumber: r2 <sha256>`, `YouTube: unggah/s46-topik`, `Jadwal:`, `Sampul: gambar`, `Caption:`.
 2. `gh workflow run tiktok.yml -f aksi=coba -f nama=s46-topik` mencetak kode 8 huruf.
-3. Setelah "ya", tambahkan nama dan kodenya ke `tiktok/antrean.txt`. Workflow mengisi tempat kosong di Buffer sendiri pada 12.17, 18.17, dan 21.17 WIB.
+3. Setelah "ya", tambahkan nama dan kodenya ke `tiktok/antrean.txt`. Workflow mengisi tempat kosong di Buffer sendiri beberapa kali sehari. Jamnya sering terlambat, dan itu tidak menunda tayang.
 4. Sesudah tayang, jalankan `aksi=status` dan pastikan ada link-nya.
 
 Batas paket gratis Buffer: 10 post terjadwal. Jangan menjalankan dua run `tiktok.yml` bersamaan. Rincian: [tiktok/README.md](../tiktok/README.md).

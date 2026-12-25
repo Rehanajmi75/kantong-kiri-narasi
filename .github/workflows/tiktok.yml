@@ -4,9 +4,11 @@ name: TikTok kantongceritaid (lewat Buffer)
 # Keduanya butuh kode dari "coba", jadi yang terkirim persis yang sudah disetujui Raihan.
 on:
   schedule:
-    # Aksi antrean sesudah jam tayang harian: 12.17, 18.17, 21.17 WIB, lalu diulang 12.47, 18.47, 21.47.
-    # Jadwal GitHub bisa terlambat atau terlewat; mengulang aman karena post yang sudah dikirim dilewati.
-    - cron: "17,47 5,11,14 * * *"
+    # Aksi antrean: 12.17, 18.17, 21.17 WIB sesudah jam tayang, lalu 00.17, 04.17, 07.17 sebagai susulan.
+    # Jadwal GitHub sering terlambat berjam-jam atau terlewat (24-25 Des 2026: yang 21.17 atau 21.47 baru jalan 00.56).
+    # Itu tidak menunda tayang: Buffer sudah memegang sekitar 3 hari ke depan, jadi satu run sehari pun cukup.
+    # Mengulang aman karena post yang sudah dikirim dilewati. Jangan ditambah banyak: jatah API Buffer 1.000 sebulan.
+    - cron: "17 5,11,14,17,21,0 * * *"
   workflow_dispatch:
     inputs:
       aksi:

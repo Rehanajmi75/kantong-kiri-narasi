@@ -252,7 +252,7 @@ Langkah demi langkah ada di [panduan/produksi.md](panduan/produksi.md): naskah, 
 | Lukis latar anime | `lukis-latar.yml` |
 | Unggah dan jadwalkan YouTube | `youtube.yml` |
 | Simpan video privat di R2, dan rapikan sesuai aturan 7 hari | `r2.yml`, dan `r2-rapikan.yml` yang jalan sendiri |
-| Jadwalkan TikTok | `tiktok.yml`, juga jalan sendiri 12.17, 18.17, 21.17, dan diulang 30 menit kemudian |
+| Jadwalkan TikTok | `tiktok.yml`, juga jalan sendiri enam kali sehari, tapi GitHub sering terlambat berjam-jam. Tayangnya tidak ikut telat, karena Buffer memegang sekitar 3 hari ke depan |
 | Jadwalkan Reels Instagram | `instagram.yml`, juga jalan sendiri 12.27, 18.27, 21.27 |
 | Memperbarui status di berkas ini | `handoff.yml`, jalan sendiri setelah catatan berubah |
 
