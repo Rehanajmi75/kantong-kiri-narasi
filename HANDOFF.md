@@ -60,7 +60,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Jum 25 Des 2026 18.30 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Jum 25 Des 2026 19.30 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -143,15 +143,15 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sel 12 Jan 18.00 | [s44-mesin-atm](instagram/post/s44-mesin-atm.md) | menunggu tempat di Buffer |
 | Jum 15 Jan 12.00 | [s45-kulkas](instagram/post/s45-kulkas.md) | menunggu tempat di Buffer |
 
-Sudah tayang di Instagram: 26 Reels. Link-nya di [catatan](instagram/status-instagram.jsonl).
+Sudah tayang di Instagram: 27 Reels. Link-nya di [catatan](instagram/status-instagram.jsonl).
 
-**Reels yang diizinkan dengan syarat:** s27-gunting (Jum 25 Des 18.00), s28-cucisepatu (Sab 26 Des 12.00), s29-guru (Sab 26 Des 18.00), s25-kipas (Min 27 Des 12.00), s32-kopikeliling (Min 27 Des 18.00). Kemungkinan besar tayang sendiri dari jadwal vidIQ lama. Posting hanya setelah Raihan melihat profilnya dan bilang belum ada; Buffer tidak menampilkan Reels dari luar tepat waktu.
+**Reels yang diizinkan dengan syarat:** s28-cucisepatu (Sab 26 Des 12.00), s29-guru (Sab 26 Des 18.00), s25-kipas (Min 27 Des 12.00), s32-kopikeliling (Min 27 Des 18.00). Kemungkinan besar tayang sendiri dari jadwal vidIQ lama. Posting hanya setelah Raihan melihat profilnya dan bilang belum ada; Buffer tidak menampilkan Reels dari luar tepat waktu.
 
 ### Rencana, belum dijadwalkan
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
 |---|---|---|---|---|---|---|
-| Sab 2 Jan 18.00 | short-48-aqua-lebih-mahal-dari-bensin | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Sab 2 Jan 18.00 | short-48-aqua-lebih-mahal-dari-bensin | ada | ada | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Min 3 Jan 12.00 | short-49-jebakan-nyamuk | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Min 3 Jan 18.00 | short-50-ojek-payung | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Sen 4 Jan 12.00 | short-51-sepatu-bata | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
