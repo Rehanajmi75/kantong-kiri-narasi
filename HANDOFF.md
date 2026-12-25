@@ -60,7 +60,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Jum 25 Des 2026 18.29 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Jum 25 Des 2026 18.30 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -83,6 +83,8 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sab 2 Jan 12.00 | Kenapa Pipa WC Sengaja Dibengkokin? Ini Rahasianya | `BeGLEfROkJ8` |
 | Sel 5 Jan 18.00 | Kenapa Tiang Rumah Panggung Nggak Ditanam? | `sO3-0ojLjEM` |
 | Jum 8 Jan 12.00 | Helm Bekas Jatuh Masih Mulus, Kok Harus Diganti? | `mQiI-R3dYho` |
+| Sel 12 Jan 18.00 | Mesin ATM Pertama Belum Pakai Kartu, Terus Pakai Apa? | `BUkVznkFFzs` |
+| Jum 15 Jan 12.00 | Kenapa Karet Pintu Kulkas Ada Magnetnya? | `LDjnuOq-kY8` |
 
 ### TikTok, sudah masuk Buffer (10 dari 10 tempat)
 
