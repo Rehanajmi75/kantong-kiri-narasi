@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Jumat 25 Desember 2026, 18.56 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Jumat 25 Desember 2026, 21.55 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -24,6 +24,7 @@ git clone --depth 1 --single-branch https://github.com/Rehanajmi75/kantong-kiri-
 - **Claude:** tema, genre, topik, jadwal, naskah, suara, gambar, video, judul, deskripsi, tag, caption, dan sampul. Dikerjakan sendiri, tanpa bertanya satu per satu.
 - **Raihan:** menilai apakah visualnya oke, memberi masukan, dan membawa ide baru untuk dibahas bersama.
 - **Tayang publik selalu menunggu "ya" dari Raihan**, per video atau per batch. Satu pertanyaan menyebut video, tanggal, dan platformnya sekaligus.
+- **Jangan mengunggah atau menjadwalkan video, termasuk ke YouTube, tanpa izin tayang dari Raihan untuk video itu.** Pastikan izinnya sudah ada sebelum menjalankan workflow unggah.
 - Raihan memasang sendiri profil TikTok. Reels Instagram ditayangkan lewat Buffer, tidak diunggah dengan tangan.
 - Bicara dengan Raihan dalam bahasa Indonesia, singkat, hasilnya di depan.
 
@@ -60,7 +61,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Jum 25 Des 2026 19.30 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Jum 25 Des 2026 21.52 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -90,7 +91,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Jum 25 Des 21.00 | [s18-warmindo](tiktok/post/s18-warmindo.md) |
+| Jum 25 Des 21.00 | [s18-warmindo](tiktok/post/s18-warmindo.md) (jamnya sudah lewat, jalankan aksi=status) |
 | Sab 26 Des 12.00 | [s28-cucisepatu](tiktok/post/s28-cucisepatu.md) |
 | Sab 26 Des 18.00 | [s29-guru](tiktok/post/s29-guru.md) |
 | Sab 26 Des 21.00 | [s10-sayur-cepat](tiktok/post/s10-sayur-cepat.md) |
@@ -151,7 +152,7 @@ Sudah tayang di Instagram: 27 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
 |---|---|---|---|---|---|---|
-| Sab 2 Jan 18.00 | short-48-aqua-lebih-mahal-dari-bensin | ada | ada | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Sab 2 Jan 18.00 | short-48-aqua-lebih-mahal-dari-bensin | ada | ada | ada | ada | video jadi (render 25 Des), menunggu izin tayang Raihan |
 | Min 3 Jan 12.00 | short-49-jebakan-nyamuk | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Min 3 Jan 18.00 | short-50-ojek-payung | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Sen 4 Jan 12.00 | short-51-sepatu-bata | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
@@ -232,14 +233,17 @@ Sudah tayang di Instagram: 27 Reels. Link-nya di [catatan](instagram/status-inst
 | Hal | Keadaan |
 |---|---|
 | Sembilan video lama untuk TikTok 1 sampai 10 Januari 21.00 | Berkas post ada, sampul hook dan izinnya belum |
-| Instagram | Reels 28 Des sampai 15 Jan sudah diizinkan dan masuk antrean. Enam Reels 25 sampai 27 Des diizinkan **hanya kalau tidak muncul sendiri** dari jadwal vidIQ lama: maggot sudah tayang sendiri, jadi lima lainnya kemungkinan sama. Buffer tidak menampilkannya, jadi posting hanya setelah Raihan melihat profilnya dan bilang belum ada ([instagram/README.md](instagram/README.md)) |
-| Video jadi Short 46 sampai 57 (slot 1 sampai 7 Januari) | Gambarnya sudah disetujui. Videonya dibuat dua per hari mulai 25 Des, sekitar 7 hari sebelum tayang. **Izin tayangnya belum ada**, ditanyakan setelah videonya jadi |
+| Instagram | Reels 28 Des sampai 15 Jan yang ada di tabel Instagram di atas sudah diizinkan dan masuk antrean. Enam Reels 25 sampai 27 Des diizinkan **hanya kalau tidak muncul sendiri** dari jadwal vidIQ lama: maggot dan gunting sudah tayang sendiri, jadi empat lainnya kemungkinan sama. Buffer tidak menampilkannya, jadi posting hanya setelah Raihan melihat profilnya dan bilang belum ada ([instagram/README.md](instagram/README.md)) |
+| Izin tayang Short 48 (cerita Aqua), slot Sabtu 2 Januari 18.00 | Videonya sudah jadi (25 Des). **Izinnya belum ada**, jadi jangan diunggah atau dijadwalkan dulu |
+| Izin tayang Short 49 sampai 57 (slot 3 sampai 7 Januari) | Gambarnya sudah disetujui, videonya belum dibuat. Izinnya ditanyakan setelah videonya jadi |
 | Profil TikTok | Foto, latar, dan bio sudah dipilih, dia pasang sendiri. Berkasnya di [profil-tiktok/](profil-tiktok/) |
 | Channel YouTube untuk horor | Belum diputuskan, dipisah atau digabung |
 
 ## Yang harus dilanjutkan
 
-- **Short 46 sampai 57:** mulai 25 Des buat dua video per hari menurut urutan di tabel rencana (25 Des untuk slot 1 Januari, dan seterusnya), dengan `r2/render.py`. Tunjukkan hasilnya ke Raihan dan tunggu izinnya sebelum dijadwalkan.
+- **Short 46 dan 47** (gaji pasukan oranye, celengan Majapahit) sudah diizinkan (25 Des) untuk 1 Januari 12.00 dan 18.00 di YouTube, TikTok, dan Instagram. YouTube sudah terjadwal. TikTok dan Instagram ada di antrean dan masuk Buffer sendiri begitu ada tempat.
+- **Short 48** (cerita Aqua) sudah jadi. Setelah Raihan mengizinkan, jadwalkan untuk 2 Januari 18.00.
+- **Short 49 sampai 57:** buat dua video per hari menurut urutan di tabel rencana, dengan daftar gambar dan `r2/render.py`. Tunjukkan hasilnya ke Raihan dan tunggu izinnya sebelum dijadwalkan.
 - **Gambar untuk 8 sampai 14 Januari** siap ditunjukkan paling lambat 30 Desember.
 - Post TikTok Short 41 sampai 45 sudah diizinkan dan ada di antrean. Videonya diambil dari R2.
 
@@ -247,7 +251,7 @@ Sudah tayang di Instagram: 27 Reels. Link-nya di [catatan](instagram/status-inst
 
 Langkah demi langkah ada di [panduan/produksi.md](panduan/produksi.md): naskah, suara, adegan anime, adegan Pak Kantong, cek, render, izin, YouTube, TikTok, dan sesudahnya.
 
-**Sebelum menggambar apa pun, cari di daftar gambar:** `node animasi2d/anime/pustaka/cari.js "pasar pagi, payung"`. Benda, latar, pose, ekspresi, dan baju dari video lama tinggal dipanggil namanya mulai Short 48, jadi tidak perlu membaca ulang kode video lama. Gambar baru yang bisa dipakai lagi wajib masuk daftar itu, caranya di [pustaka/README.md](animasi2d/anime/pustaka/README.md).
+**Sebelum menggambar apa pun, cari di daftar gambar:** `node animasi2d/anime/pustaka/cari.js "pasar pagi, payung"`. Benda, latar, pose, ekspresi, dan baju dari video lama tinggal dipanggil namanya mulai Short 48, jadi tidak perlu membaca ulang kode video lama. Short 48 sudah dibuat utuh dengan cara ini, dan video berikutnya mengikutinya. Gambar baru yang bisa dipakai lagi wajib masuk daftar itu, caranya di [pustaka/README.md](animasi2d/anime/pustaka/README.md).
 
 | Pekerjaan | Workflow di GitHub Actions |
 |---|---|
@@ -279,7 +283,7 @@ Kalau izin YouTube habis, Raihan menjalankan `python youtube/youtube-izin.py --k
 | Apa | Di mana | Kalau hilang |
 |---|---|---|
 | Video final Short 34 sampai 40 | R2 dan arsip privat Raihan | Render ulang dengan `video-draf.yml` |
-| Video final Short 41 sampai 45 | R2 | Render ulang dengan `video-draf.yml` |
+| Video final Short 41 dan seterusnya | R2 | Render ulang dengan `video-draf.yml` |
 | Video final Short 1 sampai 33 | Arsip privat Raihan (sebagian juga di R2, yang sudah tayang di mana-mana dihapus dari sana), lengkap kecuali Short 4 (tidak ditemukan) dan Short 30 (tidak pernah tayang). Commit lama di cabang yang sudah terhapus bisa dibersihkan GitHub kapan saja | Unduh dari YouTube Studio, atau arsipkan ke PC dengan [ARSIP-PC.md](ARSIP-PC.md) |
 | Gambar video gaya anime 1990-an (sebagian Short 11 sampai 32) | Cabang `gambar-sementara` | Buat ulang dengan `gambar-gratis.yml` |
 | Penyusun video gaya anime 1990-an | Tidak ditemukan. Hilang bersama akun lama | Tidak perlu, gaya itu sudah diganti anime 2.5D |
