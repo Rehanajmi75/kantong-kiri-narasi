@@ -149,8 +149,8 @@ Sudah tayang di Instagram: 26 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
 |---|---|---|---|---|---|---|
-| Jum 1 Jan 12.00 | short-46-gaji-pasukan-oranye | ada | belum | belum | ada | video jadi (render 25 Des), menunggu izin tayang Raihan |
-| Jum 1 Jan 18.00 | short-47-celengan-majapahit | ada | belum | belum | ada | video jadi (render 25 Des), menunggu izin tayang Raihan |
+| Jum 1 Jan 12.00 | short-46-gaji-pasukan-oranye | ada | ada | ada | ada | video jadi (render 25 Des), menunggu izin tayang Raihan |
+| Jum 1 Jan 18.00 | short-47-celengan-majapahit | ada | ada | ada | ada | video jadi (render 25 Des), menunggu izin tayang Raihan |
 | Sab 2 Jan 18.00 | short-48-aqua-lebih-mahal-dari-bensin | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Min 3 Jan 12.00 | short-49-jebakan-nyamuk | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Min 3 Jan 18.00 | short-50-ojek-payung | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
@@ -161,8 +161,8 @@ Sudah tayang di Instagram: 26 Reels. Link-nya di [catatan](instagram/status-inst
 | Rab 6 Jan 18.00 | short-55-bikin-tempe | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Kam 7 Jan 18.00 | short-57-konter-pulsa | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
-| Sel 12 Jan 18.00 | short-44-mesin-atm | ada | belum | belum | ada | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube) |
-| Jum 15 Jan 12.00 | short-45-kulkas | ada | belum | belum | ada | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube) |
+| Sel 12 Jan 18.00 | short-44-mesin-atm | ada | ada | ada | ada | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube) |
+| Jum 15 Jan 12.00 | short-45-kulkas | ada | ada | ada | ada | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube) |
 
 **Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s16-kopi (Sen 4 Jan 21.00), s19-gorengan (Sel 5 Jan 21.00), s20-ojol (Rab 6 Jan 21.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00).
 
