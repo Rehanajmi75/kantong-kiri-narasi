@@ -1,0 +1,696 @@
+{
+ "audio": "audio/short-47-celengan-majapahit.mp3",
+ "naskah": "naskah/short-47-celengan-majapahit.txt",
+ "model": "large-v3",
+ "terdengar": "Kenapa celengan bentuknya babi? Jawabannya mungkin ada di Trawulan, Jawa Timur, bekas pusat kerajaan Majapahit. Di sana ditemukan banyak celengan tanah liat berbentuk babi gemuk, umurnya sekitar 600 tahun. Dalam bahasa Jawa, celeng artinya babi hutan. Makanya banyak yang bilang dari situlah kata celengan. Tapi hati-hati, ada peneliti yang belum yakin dua kata itu berhubungan. Terus kenapa babi? Ada yang mengaitkannya dengan lambang rejeki dan kesuburan. Yang menarik, celah koinnya cuma satu, di punggung. Nggak ada lubang buat ngambil. Mau uangnya? Ya dipecahin. Makanya yang utuh jarang ditemukan. Celengan babi yang terkenal di Museum Nasional pun disusun lagi dari pecahannya. Jadi dari dulu rumusnya sama, tabungan itu awet kalau susah diambil. Tahun baru ini, kamu nabung tim A di celengan atau tim B di rekening? Jawab di komen. Follow Kantong Kiri buat sejarah uang lainnya.",
+ "masalah": [
+  {
+   "naskah": "rezeki",
+   "terdengar": "rejeki",
+   "detik": 31.22
+  }
+ ],
+ "lolos": false,
+ "kata": [
+  {
+   "kata": "Kenapa",
+   "mulai": 0.0,
+   "selesai": 0.34
+  },
+  {
+   "kata": "celengan",
+   "mulai": 0.34,
+   "selesai": 0.8
+  },
+  {
+   "kata": "bentuknya",
+   "mulai": 0.8,
+   "selesai": 1.26
+  },
+  {
+   "kata": "babi?",
+   "mulai": 1.26,
+   "selesai": 1.76
+  },
+  {
+   "kata": "Jawabannya",
+   "mulai": 2.04,
+   "selesai": 2.88
+  },
+  {
+   "kata": "mungkin",
+   "mulai": 2.88,
+   "selesai": 3.32
+  },
+  {
+   "kata": "ada",
+   "mulai": 3.32,
+   "selesai": 3.76
+  },
+  {
+   "kata": "di",
+   "mulai": 3.76,
+   "selesai": 3.96
+  },
+  {
+   "kata": "Trawulan,",
+   "mulai": 3.96,
+   "selesai": 4.42
+  },
+  {
+   "kata": "Jawa",
+   "mulai": 4.58,
+   "selesai": 4.86
+  },
+  {
+   "kata": "Timur,",
+   "mulai": 4.86,
+   "selesai": 5.34
+  },
+  {
+   "kata": "bekas",
+   "mulai": 5.38,
+   "selesai": 6.08
+  },
+  {
+   "kata": "pusat",
+   "mulai": 6.08,
+   "selesai": 6.4
+  },
+  {
+   "kata": "kerajaan",
+   "mulai": 6.4,
+   "selesai": 6.96
+  },
+  {
+   "kata": "Majapahit.",
+   "mulai": 6.96,
+   "selesai": 7.5
+  },
+  {
+   "kata": "Di",
+   "mulai": 7.62,
+   "selesai": 8.08
+  },
+  {
+   "kata": "sana",
+   "mulai": 8.08,
+   "selesai": 8.34
+  },
+  {
+   "kata": "ditemukan",
+   "mulai": 8.34,
+   "selesai": 9.06
+  },
+  {
+   "kata": "banyak",
+   "mulai": 9.06,
+   "selesai": 9.48
+  },
+  {
+   "kata": "celengan",
+   "mulai": 9.48,
+   "selesai": 10.12
+  },
+  {
+   "kata": "tanah",
+   "mulai": 10.12,
+   "selesai": 10.48
+  },
+  {
+   "kata": "liat",
+   "mulai": 10.48,
+   "selesai": 10.72
+  },
+  {
+   "kata": "berbentuk",
+   "mulai": 10.72,
+   "selesai": 11.24
+  },
+  {
+   "kata": "babi",
+   "mulai": 11.24,
+   "selesai": 11.7
+  },
+  {
+   "kata": "gemuk,",
+   "mulai": 11.7,
+   "selesai": 12.12
+  },
+  {
+   "kata": "umurnya",
+   "mulai": 12.16,
+   "selesai": 13.16
+  },
+  {
+   "kata": "sekitar",
+   "mulai": 13.16,
+   "selesai": 13.56
+  },
+  {
+   "kata": "600",
+   "mulai": 13.56,
+   "selesai": 13.98
+  },
+  {
+   "kata": "tahun.",
+   "mulai": 13.98,
+   "selesai": 14.52
+  },
+  {
+   "kata": "Dalam",
+   "mulai": 15.16,
+   "selesai": 15.58
+  },
+  {
+   "kata": "bahasa",
+   "mulai": 15.58,
+   "selesai": 15.84
+  },
+  {
+   "kata": "Jawa,",
+   "mulai": 15.84,
+   "selesai": 16.32
+  },
+  {
+   "kata": "celeng",
+   "mulai": 16.38,
+   "selesai": 17.0
+  },
+  {
+   "kata": "artinya",
+   "mulai": 17.0,
+   "selesai": 17.6
+  },
+  {
+   "kata": "babi",
+   "mulai": 17.6,
+   "selesai": 18.14
+  },
+  {
+   "kata": "hutan.",
+   "mulai": 18.14,
+   "selesai": 18.46
+  },
+  {
+   "kata": "Makanya",
+   "mulai": 19.1,
+   "selesai": 19.52
+  },
+  {
+   "kata": "banyak",
+   "mulai": 19.52,
+   "selesai": 19.92
+  },
+  {
+   "kata": "yang",
+   "mulai": 19.92,
+   "selesai": 20.14
+  },
+  {
+   "kata": "bilang",
+   "mulai": 20.14,
+   "selesai": 20.48
+  },
+  {
+   "kata": "dari",
+   "mulai": 20.48,
+   "selesai": 21.02
+  },
+  {
+   "kata": "situlah",
+   "mulai": 21.02,
+   "selesai": 21.58
+  },
+  {
+   "kata": "kata",
+   "mulai": 21.58,
+   "selesai": 21.86
+  },
+  {
+   "kata": "celengan.",
+   "mulai": 21.86,
+   "selesai": 22.32
+  },
+  {
+   "kata": "Tapi",
+   "mulai": 22.76,
+   "selesai": 23.18
+  },
+  {
+   "kata": "hati",
+   "mulai": 23.18,
+   "selesai": 23.58
+  },
+  {
+   "kata": "-hati,",
+   "mulai": 23.58,
+   "selesai": 23.86
+  },
+  {
+   "kata": "ada",
+   "mulai": 23.96,
+   "selesai": 24.52
+  },
+  {
+   "kata": "peneliti",
+   "mulai": 24.52,
+   "selesai": 25.14
+  },
+  {
+   "kata": "yang",
+   "mulai": 25.14,
+   "selesai": 25.28
+  },
+  {
+   "kata": "belum",
+   "mulai": 25.28,
+   "selesai": 25.5
+  },
+  {
+   "kata": "yakin",
+   "mulai": 25.5,
+   "selesai": 26.02
+  },
+  {
+   "kata": "dua",
+   "mulai": 26.02,
+   "selesai": 26.18
+  },
+  {
+   "kata": "kata",
+   "mulai": 26.18,
+   "selesai": 26.5
+  },
+  {
+   "kata": "itu",
+   "mulai": 26.5,
+   "selesai": 26.66
+  },
+  {
+   "kata": "berhubungan.",
+   "mulai": 26.66,
+   "selesai": 27.3
+  },
+  {
+   "kata": "Terus",
+   "mulai": 27.44,
+   "selesai": 28.26
+  },
+  {
+   "kata": "kenapa",
+   "mulai": 28.26,
+   "selesai": 28.7
+  },
+  {
+   "kata": "babi?",
+   "mulai": 28.7,
+   "selesai": 29.14
+  },
+  {
+   "kata": "Ada",
+   "mulai": 29.14,
+   "selesai": 29.66
+  },
+  {
+   "kata": "yang",
+   "mulai": 29.66,
+   "selesai": 29.9
+  },
+  {
+   "kata": "mengaitkannya",
+   "mulai": 29.9,
+   "selesai": 30.52
+  },
+  {
+   "kata": "dengan",
+   "mulai": 30.52,
+   "selesai": 30.78
+  },
+  {
+   "kata": "lambang",
+   "mulai": 30.78,
+   "selesai": 31.22
+  },
+  {
+   "kata": "rejeki",
+   "mulai": 31.22,
+   "selesai": 31.62
+  },
+  {
+   "kata": "dan",
+   "mulai": 31.62,
+   "selesai": 31.92
+  },
+  {
+   "kata": "kesuburan.",
+   "mulai": 31.92,
+   "selesai": 32.5
+  },
+  {
+   "kata": "Yang",
+   "mulai": 32.95,
+   "selesai": 33.32
+  },
+  {
+   "kata": "menarik,",
+   "mulai": 33.32,
+   "selesai": 33.86
+  },
+  {
+   "kata": "celah",
+   "mulai": 33.88,
+   "selesai": 34.42
+  },
+  {
+   "kata": "koinnya",
+   "mulai": 34.42,
+   "selesai": 34.82
+  },
+  {
+   "kata": "cuma",
+   "mulai": 34.82,
+   "selesai": 35.0
+  },
+  {
+   "kata": "satu,",
+   "mulai": 35.0,
+   "selesai": 35.46
+  },
+  {
+   "kata": "di",
+   "mulai": 35.6,
+   "selesai": 35.86
+  },
+  {
+   "kata": "punggung.",
+   "mulai": 35.86,
+   "selesai": 36.48
+  },
+  {
+   "kata": "Nggak",
+   "mulai": 36.54,
+   "selesai": 37.08
+  },
+  {
+   "kata": "ada",
+   "mulai": 37.08,
+   "selesai": 37.24
+  },
+  {
+   "kata": "lubang",
+   "mulai": 37.24,
+   "selesai": 37.68
+  },
+  {
+   "kata": "buat",
+   "mulai": 37.68,
+   "selesai": 37.82
+  },
+  {
+   "kata": "ngambil.",
+   "mulai": 37.82,
+   "selesai": 38.36
+  },
+  {
+   "kata": "Mau",
+   "mulai": 38.4,
+   "selesai": 38.86
+  },
+  {
+   "kata": "uangnya?",
+   "mulai": 38.86,
+   "selesai": 39.32
+  },
+  {
+   "kata": "Ya",
+   "mulai": 39.42,
+   "selesai": 39.76
+  },
+  {
+   "kata": "dipecahin.",
+   "mulai": 39.76,
+   "selesai": 40.42
+  },
+  {
+   "kata": "Makanya",
+   "mulai": 40.82,
+   "selesai": 41.56
+  },
+  {
+   "kata": "yang",
+   "mulai": 41.56,
+   "selesai": 41.9
+  },
+  {
+   "kata": "utuh",
+   "mulai": 41.9,
+   "selesai": 42.36
+  },
+  {
+   "kata": "jarang",
+   "mulai": 42.36,
+   "selesai": 42.86
+  },
+  {
+   "kata": "ditemukan.",
+   "mulai": 42.86,
+   "selesai": 43.34
+  },
+  {
+   "kata": "Celengan",
+   "mulai": 43.78,
+   "selesai": 44.34
+  },
+  {
+   "kata": "babi",
+   "mulai": 44.34,
+   "selesai": 44.72
+  },
+  {
+   "kata": "yang",
+   "mulai": 44.72,
+   "selesai": 44.8
+  },
+  {
+   "kata": "terkenal",
+   "mulai": 44.8,
+   "selesai": 45.26
+  },
+  {
+   "kata": "di",
+   "mulai": 45.26,
+   "selesai": 45.38
+  },
+  {
+   "kata": "Museum",
+   "mulai": 45.38,
+   "selesai": 45.62
+  },
+  {
+   "kata": "Nasional",
+   "mulai": 45.62,
+   "selesai": 46.14
+  },
+  {
+   "kata": "pun",
+   "mulai": 46.14,
+   "selesai": 46.42
+  },
+  {
+   "kata": "disusun",
+   "mulai": 46.42,
+   "selesai": 47.08
+  },
+  {
+   "kata": "lagi",
+   "mulai": 47.08,
+   "selesai": 47.26
+  },
+  {
+   "kata": "dari",
+   "mulai": 47.26,
+   "selesai": 47.54
+  },
+  {
+   "kata": "pecahannya.",
+   "mulai": 47.54,
+   "selesai": 48.08
+  },
+  {
+   "kata": "Jadi",
+   "mulai": 48.77,
+   "selesai": 49.14
+  },
+  {
+   "kata": "dari",
+   "mulai": 49.14,
+   "selesai": 49.5
+  },
+  {
+   "kata": "dulu",
+   "mulai": 49.5,
+   "selesai": 49.88
+  },
+  {
+   "kata": "rumusnya",
+   "mulai": 49.88,
+   "selesai": 50.34
+  },
+  {
+   "kata": "sama,",
+   "mulai": 50.34,
+   "selesai": 50.64
+  },
+  {
+   "kata": "tabungan",
+   "mulai": 50.94,
+   "selesai": 51.66
+  },
+  {
+   "kata": "itu",
+   "mulai": 51.66,
+   "selesai": 51.82
+  },
+  {
+   "kata": "awet",
+   "mulai": 51.82,
+   "selesai": 52.44
+  },
+  {
+   "kata": "kalau",
+   "mulai": 52.44,
+   "selesai": 52.58
+  },
+  {
+   "kata": "susah",
+   "mulai": 52.58,
+   "selesai": 52.96
+  },
+  {
+   "kata": "diambil.",
+   "mulai": 52.96,
+   "selesai": 53.48
+  },
+  {
+   "kata": "Tahun",
+   "mulai": 53.58,
+   "selesai": 54.3
+  },
+  {
+   "kata": "baru",
+   "mulai": 54.3,
+   "selesai": 54.5
+  },
+  {
+   "kata": "ini,",
+   "mulai": 54.5,
+   "selesai": 54.72
+  },
+  {
+   "kata": "kamu",
+   "mulai": 54.78,
+   "selesai": 55.14
+  },
+  {
+   "kata": "nabung",
+   "mulai": 55.14,
+   "selesai": 55.54
+  },
+  {
+   "kata": "tim",
+   "mulai": 55.54,
+   "selesai": 55.68
+  },
+  {
+   "kata": "A",
+   "mulai": 55.68,
+   "selesai": 56.0
+  },
+  {
+   "kata": "di",
+   "mulai": 56.0,
+   "selesai": 56.36
+  },
+  {
+   "kata": "celengan",
+   "mulai": 56.36,
+   "selesai": 56.9
+  },
+  {
+   "kata": "atau",
+   "mulai": 56.9,
+   "selesai": 57.44
+  },
+  {
+   "kata": "tim",
+   "mulai": 57.44,
+   "selesai": 57.68
+  },
+  {
+   "kata": "B",
+   "mulai": 57.68,
+   "selesai": 57.94
+  },
+  {
+   "kata": "di",
+   "mulai": 57.94,
+   "selesai": 58.26
+  },
+  {
+   "kata": "rekening?",
+   "mulai": 58.26,
+   "selesai": 58.68
+  },
+  {
+   "kata": "Jawab",
+   "mulai": 59.14,
+   "selesai": 59.48
+  },
+  {
+   "kata": "di",
+   "mulai": 59.48,
+   "selesai": 59.56
+  },
+  {
+   "kata": "komen.",
+   "mulai": 59.56,
+   "selesai": 59.78
+  },
+  {
+   "kata": "Follow",
+   "mulai": 60.08,
+   "selesai": 60.6
+  },
+  {
+   "kata": "Kantong",
+   "mulai": 60.6,
+   "selesai": 61.0
+  },
+  {
+   "kata": "Kiri",
+   "mulai": 61.0,
+   "selesai": 61.3
+  },
+  {
+   "kata": "buat",
+   "mulai": 61.3,
+   "selesai": 61.5
+  },
+  {
+   "kata": "sejarah",
+   "mulai": 61.5,
+   "selesai": 62.04
+  },
+  {
+   "kata": "uang",
+   "mulai": 62.04,
+   "selesai": 62.26
+  },
+  {
+   "kata": "lainnya.",
+   "mulai": 62.26,
+   "selesai": 62.66
+  }
+ ]
+}
