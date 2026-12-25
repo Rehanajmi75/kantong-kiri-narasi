@@ -61,7 +61,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Jum 25 Des 2026 21.52 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sab 26 Des 2026 00.51 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -91,7 +91,6 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Jum 25 Des 21.00 | [s18-warmindo](tiktok/post/s18-warmindo.md) (jamnya sudah lewat, jalankan aksi=status) |
 | Sab 26 Des 12.00 | [s28-cucisepatu](tiktok/post/s28-cucisepatu.md) |
 | Sab 26 Des 18.00 | [s29-guru](tiktok/post/s29-guru.md) |
 | Sab 26 Des 21.00 | [s10-sayur-cepat](tiktok/post/s10-sayur-cepat.md) |
@@ -101,12 +100,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sen 28 Des 12.00 | [s33-pentol](tiktok/post/s33-pentol.md) |
 | Sen 28 Des 18.00 | [s34-penjahit](tiktok/post/s34-penjahit.md) |
 | Sen 28 Des 21.00 | [s14-uang](tiktok/post/s14-uang.md) |
+| Sel 29 Des 12.00 | [s35-biopori](tiktok/post/s35-biopori.md) |
 
 ### TikTok, sudah diizinkan dan menunggu tempat di Buffer
 
 | Tayang (WIB) | Post |
 |---|---|
-| Sel 29 Des 12.00 | [s35-biopori](tiktok/post/s35-biopori.md) |
 | Sel 29 Des 18.00 | [s36-uang-plastik](tiktok/post/s36-uang-plastik.md) |
 | Sel 29 Des 21.00 | [s03-gaji-bokek](tiktok/post/s03-gaji-bokek.md) |
 | Rab 30 Des 12.00 | [s37-indomie](tiktok/post/s37-indomie.md) |
@@ -169,7 +168,7 @@ Sudah tayang di Instagram: 27 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Tanggal | YouTube | TikTok |
 |---|---|---|
-| - | penuh | penuh |
+| Jum 8 Jan | 18.00 | 18.00 |
 
 ### Sudah tayang
 
@@ -208,10 +207,11 @@ Sudah tayang di Instagram: 27 Reels. Link-nya di [catatan](instagram/status-inst
 
 </details>
 
-<details><summary>TikTok, 11 video (menurut Buffer)</summary>
+<details><summary>TikTok, 12 video (menurut Buffer)</summary>
 
 | Tayang (WIB) | Post | Link |
 |---|---|---|
+| Jum 25 Des 21.00 | s18-warmindo | https://tiktok.com/@kantongceritaid/video/7723241946931531029 |
 | Jum 25 Des 18.00 | s27-gunting | https://tiktok.com/@kantongceritaid/video/7723195482180242709 |
 | Jum 25 Des 12.00 | s26-maggot | https://tiktok.com/@kantongceritaid/video/7723102240470355221 |
 | Kam 24 Des 21.00 | s12-esteh | https://tiktok.com/@kantongceritaid/video/7722870409103772929 |
