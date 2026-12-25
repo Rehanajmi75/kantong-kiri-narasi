@@ -60,13 +60,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Kam 24 Des 2026 21.53 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Jum 25 Des 2026 12.36 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
-| Jum 25 Des 12.00 | 1 Kilo Maggot Habiskan Sampai 10 Kilo Sampah Sehari | `AUj5_l7JZRk` |
 | Jum 25 Des 18.00 | Uang Digunting Jadi Dua, Kisah Gunting Syafruddin 1950 | `bAmySctZ2Yc` |
 | Sab 26 Des 12.00 | Untung Jasa Cuci Sepatu per Pasang, Modal Rp2 Juta | `0iQHYiMW7xs` |
 | Sab 26 Des 18.00 | Gaji Guru Honorer Ternyata Segini, 1 dari 5 di Bawah Rp500 Ribu | `6YK0Qt36qBE` |
@@ -88,7 +87,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Jum 25 Des 12.00 | [s26-maggot](tiktok/post/s26-maggot.md) |
+| Jum 25 Des 12.00 | [s26-maggot](tiktok/post/s26-maggot.md) (jamnya sudah lewat, jalankan aksi=status) |
 | Jum 25 Des 18.00 | [s27-gunting](tiktok/post/s27-gunting.md) |
 | Jum 25 Des 21.00 | [s18-warmindo](tiktok/post/s18-warmindo.md) |
 | Sab 26 Des 12.00 | [s28-cucisepatu](tiktok/post/s28-cucisepatu.md) |
@@ -147,8 +146,8 @@ Sudah tayang di Instagram: 25 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
 |---|---|---|---|---|---|---|
-| Jum 1 Jan 12.00 | short-46-gaji-pasukan-oranye | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
-| Jum 1 Jan 18.00 | short-47-celengan-majapahit | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Jum 1 Jan 12.00 | short-46-gaji-pasukan-oranye | ada | ada | ada | ada | video jadi (render 25 Des), menunggu izin tayang Raihan |
+| Jum 1 Jan 18.00 | short-47-celengan-majapahit | ada | ada | ada | ada | video jadi (render 25 Des), menunggu izin tayang Raihan |
 | Sab 2 Jan 18.00 | short-48-aqua-lebih-mahal-dari-bensin | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Min 3 Jan 12.00 | short-49-jebakan-nyamuk | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Min 3 Jan 18.00 | short-50-ojek-payung | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
@@ -172,10 +171,11 @@ Sudah tayang di Instagram: 25 Reels. Link-nya di [catatan](instagram/status-inst
 
 ### Sudah tayang
 
-<details><summary>YouTube, 26 video (menurut jam jadwal di catatan)</summary>
+<details><summary>YouTube, 27 video (menurut jam jadwal di catatan)</summary>
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
+| Jum 25 Des 12.00 | 1 Kilo Maggot Habiskan Sampai 10 Kilo Sampah Sehari | `AUj5_l7JZRk` |
 | Kam 24 Des 18.00 | Penghasilan Tukang Parkir Minimarket Sehari, Rp2.000 x 100 Motor | `o9oErzJ_T6w` |
 | Kam 24 Des 12.00 | Pisang Keju Rp10 Ribu Laku 700 Porsi Sehari, Dulu Kuli Bata | `sNFJKZVRZ0M` |
 | Rab 23 Des 18.00 | Kurir Paket Dibayar Segini per Paket, Cuma Rp2.000? | `skCXQgsA3k0` |
