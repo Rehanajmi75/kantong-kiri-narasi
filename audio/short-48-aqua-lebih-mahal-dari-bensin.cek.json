@@ -1,0 +1,686 @@
+{
+ "audio": "audio/short-48-aqua-lebih-mahal-dari-bensin.mp3",
+ "naskah": "naskah/short-48-aqua-lebih-mahal-dari-bensin.txt",
+ "model": "large-v3",
+ "terdengar": "Dulu, sebotol air putih ini lebih mahal dari seliter bensin. Ceritanya mulai tahun 70-an. Tirta Utomo kerja di Pertamina. Suatu hari, rapatnya dengan tamu Amerika gagal karena istri tamunya sakit perut habis minum air di sini. Tirta kepikiran, kenapa nggak jual air bersih dalam botol? Orang-orang bilang itu ide gila. Air kok dijual? Apalagi lihat harganya. Botol kaca 950 mili, 75 rupiah. Bensin waktu itu 46 rupiah seliter. Merknya pun awalnya bukan aqua, tapi puritas. Pembelinya kebanyakan orang asing. Baru tahun 78, usahanya balik modal. Tahun 98, Danone dari Perancis masuk jadi pemegang saham. Sekarang, orang bilang beli aqua, walaupun yang dikasih merk lain. Kamu tim A beli botolan atau tim B? Bawa botol sendiri? Jawab di komen. Follow kantong kiri buat cerita merk jadul lainnya. Sampai jumpa di video selanjutnya.",
+ "masalah": [
+  {
+   "naskah": "tirto",
+   "terdengar": "tirta",
+   "detik": 6.7
+  },
+  {
+   "naskah": "tirto",
+   "terdengar": "tirta",
+   "detik": 6.7
+  }
+ ],
+ "lolos": false,
+ "kata": [
+  {
+   "kata": "Dulu,",
+   "mulai": 0.0,
+   "selesai": 0.3
+  },
+  {
+   "kata": "sebotol",
+   "mulai": 0.42,
+   "selesai": 1.1
+  },
+  {
+   "kata": "air",
+   "mulai": 1.1,
+   "selesai": 1.26
+  },
+  {
+   "kata": "putih",
+   "mulai": 1.26,
+   "selesai": 1.62
+  },
+  {
+   "kata": "ini",
+   "mulai": 1.62,
+   "selesai": 1.86
+  },
+  {
+   "kata": "lebih",
+   "mulai": 1.86,
+   "selesai": 2.22
+  },
+  {
+   "kata": "mahal",
+   "mulai": 2.22,
+   "selesai": 2.94
+  },
+  {
+   "kata": "dari",
+   "mulai": 2.94,
+   "selesai": 3.12
+  },
+  {
+   "kata": "seliter",
+   "mulai": 3.12,
+   "selesai": 3.48
+  },
+  {
+   "kata": "bensin.",
+   "mulai": 3.48,
+   "selesai": 3.96
+  },
+  {
+   "kata": "Ceritanya",
+   "mulai": 4.36,
+   "selesai": 5.08
+  },
+  {
+   "kata": "mulai",
+   "mulai": 5.08,
+   "selesai": 5.5
+  },
+  {
+   "kata": "tahun",
+   "mulai": 5.5,
+   "selesai": 5.66
+  },
+  {
+   "kata": "70",
+   "mulai": 5.66,
+   "selesai": 6.18
+  },
+  {
+   "kata": "-an.",
+   "mulai": 6.18,
+   "selesai": 6.58
+  },
+  {
+   "kata": "Tirta",
+   "mulai": 6.7,
+   "selesai": 7.32
+  },
+  {
+   "kata": "Utomo",
+   "mulai": 7.32,
+   "selesai": 7.74
+  },
+  {
+   "kata": "kerja",
+   "mulai": 7.74,
+   "selesai": 8.34
+  },
+  {
+   "kata": "di",
+   "mulai": 8.34,
+   "selesai": 8.46
+  },
+  {
+   "kata": "Pertamina.",
+   "mulai": 8.46,
+   "selesai": 8.94
+  },
+  {
+   "kata": "Suatu",
+   "mulai": 9.48,
+   "selesai": 9.84
+  },
+  {
+   "kata": "hari,",
+   "mulai": 9.84,
+   "selesai": 10.22
+  },
+  {
+   "kata": "rapatnya",
+   "mulai": 10.32,
+   "selesai": 10.98
+  },
+  {
+   "kata": "dengan",
+   "mulai": 10.98,
+   "selesai": 11.2
+  },
+  {
+   "kata": "tamu",
+   "mulai": 11.2,
+   "selesai": 11.58
+  },
+  {
+   "kata": "Amerika",
+   "mulai": 11.58,
+   "selesai": 11.84
+  },
+  {
+   "kata": "gagal",
+   "mulai": 11.84,
+   "selesai": 12.72
+  },
+  {
+   "kata": "karena",
+   "mulai": 12.72,
+   "selesai": 13.16
+  },
+  {
+   "kata": "istri",
+   "mulai": 13.16,
+   "selesai": 13.66
+  },
+  {
+   "kata": "tamunya",
+   "mulai": 13.66,
+   "selesai": 14.02
+  },
+  {
+   "kata": "sakit",
+   "mulai": 14.02,
+   "selesai": 14.44
+  },
+  {
+   "kata": "perut",
+   "mulai": 14.44,
+   "selesai": 14.82
+  },
+  {
+   "kata": "habis",
+   "mulai": 14.82,
+   "selesai": 15.18
+  },
+  {
+   "kata": "minum",
+   "mulai": 15.18,
+   "selesai": 15.4
+  },
+  {
+   "kata": "air",
+   "mulai": 15.4,
+   "selesai": 15.62
+  },
+  {
+   "kata": "di",
+   "mulai": 15.62,
+   "selesai": 15.84
+  },
+  {
+   "kata": "sini.",
+   "mulai": 15.84,
+   "selesai": 16.04
+  },
+  {
+   "kata": "Tirta",
+   "mulai": 16.74,
+   "selesai": 17.1
+  },
+  {
+   "kata": "kepikiran,",
+   "mulai": 17.1,
+   "selesai": 17.74
+  },
+  {
+   "kata": "kenapa",
+   "mulai": 17.84,
+   "selesai": 18.54
+  },
+  {
+   "kata": "nggak",
+   "mulai": 18.54,
+   "selesai": 18.66
+  },
+  {
+   "kata": "jual",
+   "mulai": 18.66,
+   "selesai": 18.98
+  },
+  {
+   "kata": "air",
+   "mulai": 18.98,
+   "selesai": 19.18
+  },
+  {
+   "kata": "bersih",
+   "mulai": 19.18,
+   "selesai": 19.58
+  },
+  {
+   "kata": "dalam",
+   "mulai": 19.58,
+   "selesai": 19.72
+  },
+  {
+   "kata": "botol?",
+   "mulai": 19.72,
+   "selesai": 20.24
+  },
+  {
+   "kata": "Orang",
+   "mulai": 20.68,
+   "selesai": 21.04
+  },
+  {
+   "kata": "-orang",
+   "mulai": 21.04,
+   "selesai": 21.28
+  },
+  {
+   "kata": "bilang",
+   "mulai": 21.28,
+   "selesai": 21.54
+  },
+  {
+   "kata": "itu",
+   "mulai": 21.54,
+   "selesai": 21.92
+  },
+  {
+   "kata": "ide",
+   "mulai": 21.92,
+   "selesai": 22.2
+  },
+  {
+   "kata": "gila.",
+   "mulai": 22.2,
+   "selesai": 22.76
+  },
+  {
+   "kata": "Air",
+   "mulai": 22.82,
+   "selesai": 23.42
+  },
+  {
+   "kata": "kok",
+   "mulai": 23.42,
+   "selesai": 23.6
+  },
+  {
+   "kata": "dijual?",
+   "mulai": 23.6,
+   "selesai": 24.2
+  },
+  {
+   "kata": "Apalagi",
+   "mulai": 24.42,
+   "selesai": 25.14
+  },
+  {
+   "kata": "lihat",
+   "mulai": 25.14,
+   "selesai": 25.32
+  },
+  {
+   "kata": "harganya.",
+   "mulai": 25.32,
+   "selesai": 25.92
+  },
+  {
+   "kata": "Botol",
+   "mulai": 25.92,
+   "selesai": 26.76
+  },
+  {
+   "kata": "kaca",
+   "mulai": 26.76,
+   "selesai": 27.14
+  },
+  {
+   "kata": "950",
+   "mulai": 27.14,
+   "selesai": 28.12
+  },
+  {
+   "kata": "mili,",
+   "mulai": 28.12,
+   "selesai": 28.82
+  },
+  {
+   "kata": "75",
+   "mulai": 28.82,
+   "selesai": 29.52
+  },
+  {
+   "kata": "rupiah.",
+   "mulai": 29.52,
+   "selesai": 30.46
+  },
+  {
+   "kata": "Bensin",
+   "mulai": 30.62,
+   "selesai": 31.4
+  },
+  {
+   "kata": "waktu",
+   "mulai": 31.4,
+   "selesai": 31.58
+  },
+  {
+   "kata": "itu",
+   "mulai": 31.58,
+   "selesai": 31.92
+  },
+  {
+   "kata": "46",
+   "mulai": 31.92,
+   "selesai": 32.56
+  },
+  {
+   "kata": "rupiah",
+   "mulai": 32.56,
+   "selesai": 33.34
+  },
+  {
+   "kata": "seliter.",
+   "mulai": 33.34,
+   "selesai": 33.7
+  },
+  {
+   "kata": "Merknya",
+   "mulai": 34.0,
+   "selesai": 34.78
+  },
+  {
+   "kata": "pun",
+   "mulai": 34.78,
+   "selesai": 35.0
+  },
+  {
+   "kata": "awalnya",
+   "mulai": 35.0,
+   "selesai": 35.46
+  },
+  {
+   "kata": "bukan",
+   "mulai": 35.46,
+   "selesai": 35.66
+  },
+  {
+   "kata": "aqua,",
+   "mulai": 35.66,
+   "selesai": 36.3
+  },
+  {
+   "kata": "tapi",
+   "mulai": 36.3,
+   "selesai": 36.74
+  },
+  {
+   "kata": "puritas.",
+   "mulai": 36.74,
+   "selesai": 37.4
+  },
+  {
+   "kata": "Pembelinya",
+   "mulai": 37.84,
+   "selesai": 38.62
+  },
+  {
+   "kata": "kebanyakan",
+   "mulai": 38.62,
+   "selesai": 39.2
+  },
+  {
+   "kata": "orang",
+   "mulai": 39.2,
+   "selesai": 39.4
+  },
+  {
+   "kata": "asing.",
+   "mulai": 39.4,
+   "selesai": 39.9
+  },
+  {
+   "kata": "Baru",
+   "mulai": 40.33,
+   "selesai": 40.72
+  },
+  {
+   "kata": "tahun",
+   "mulai": 40.72,
+   "selesai": 40.9
+  },
+  {
+   "kata": "78,",
+   "mulai": 40.9,
+   "selesai": 41.48
+  },
+  {
+   "kata": "usahanya",
+   "mulai": 41.86,
+   "selesai": 42.52
+  },
+  {
+   "kata": "balik",
+   "mulai": 42.52,
+   "selesai": 42.88
+  },
+  {
+   "kata": "modal.",
+   "mulai": 42.88,
+   "selesai": 43.1
+  },
+  {
+   "kata": "Tahun",
+   "mulai": 43.44,
+   "selesai": 43.98
+  },
+  {
+   "kata": "98,",
+   "mulai": 43.98,
+   "selesai": 44.48
+  },
+  {
+   "kata": "Danone",
+   "mulai": 44.96,
+   "selesai": 45.64
+  },
+  {
+   "kata": "dari",
+   "mulai": 45.64,
+   "selesai": 45.86
+  },
+  {
+   "kata": "Perancis",
+   "mulai": 45.86,
+   "selesai": 46.44
+  },
+  {
+   "kata": "masuk",
+   "mulai": 46.44,
+   "selesai": 46.82
+  },
+  {
+   "kata": "jadi",
+   "mulai": 46.82,
+   "selesai": 47.08
+  },
+  {
+   "kata": "pemegang",
+   "mulai": 47.08,
+   "selesai": 47.56
+  },
+  {
+   "kata": "saham.",
+   "mulai": 47.56,
+   "selesai": 47.92
+  },
+  {
+   "kata": "Sekarang,",
+   "mulai": 48.18,
+   "selesai": 48.96
+  },
+  {
+   "kata": "orang",
+   "mulai": 48.96,
+   "selesai": 49.2
+  },
+  {
+   "kata": "bilang",
+   "mulai": 49.2,
+   "selesai": 49.54
+  },
+  {
+   "kata": "beli",
+   "mulai": 49.54,
+   "selesai": 49.88
+  },
+  {
+   "kata": "aqua,",
+   "mulai": 49.88,
+   "selesai": 50.38
+  },
+  {
+   "kata": "walaupun",
+   "mulai": 50.38,
+   "selesai": 50.98
+  },
+  {
+   "kata": "yang",
+   "mulai": 50.98,
+   "selesai": 51.18
+  },
+  {
+   "kata": "dikasih",
+   "mulai": 51.18,
+   "selesai": 51.56
+  },
+  {
+   "kata": "merk",
+   "mulai": 51.56,
+   "selesai": 51.7
+  },
+  {
+   "kata": "lain.",
+   "mulai": 51.7,
+   "selesai": 51.96
+  },
+  {
+   "kata": "Kamu",
+   "mulai": 52.3,
+   "selesai": 52.98
+  },
+  {
+   "kata": "tim",
+   "mulai": 52.98,
+   "selesai": 53.1
+  },
+  {
+   "kata": "A",
+   "mulai": 53.1,
+   "selesai": 53.38
+  },
+  {
+   "kata": "beli",
+   "mulai": 53.38,
+   "selesai": 53.9
+  },
+  {
+   "kata": "botolan",
+   "mulai": 53.9,
+   "selesai": 54.3
+  },
+  {
+   "kata": "atau",
+   "mulai": 54.3,
+   "selesai": 54.84
+  },
+  {
+   "kata": "tim",
+   "mulai": 54.84,
+   "selesai": 55.32
+  },
+  {
+   "kata": "B?",
+   "mulai": 55.32,
+   "selesai": 55.58
+  },
+  {
+   "kata": "Bawa",
+   "mulai": 55.92,
+   "selesai": 56.06
+  },
+  {
+   "kata": "botol",
+   "mulai": 56.06,
+   "selesai": 56.34
+  },
+  {
+   "kata": "sendiri?",
+   "mulai": 56.34,
+   "selesai": 56.5
+  },
+  {
+   "kata": "Jawab",
+   "mulai": 56.9,
+   "selesai": 57.42
+  },
+  {
+   "kata": "di",
+   "mulai": 57.42,
+   "selesai": 57.48
+  },
+  {
+   "kata": "komen.",
+   "mulai": 57.48,
+   "selesai": 57.68
+  },
+  {
+   "kata": "Follow",
+   "mulai": 57.94,
+   "selesai": 58.46
+  },
+  {
+   "kata": "kantong",
+   "mulai": 58.46,
+   "selesai": 58.86
+  },
+  {
+   "kata": "kiri",
+   "mulai": 58.86,
+   "selesai": 59.12
+  },
+  {
+   "kata": "buat",
+   "mulai": 59.12,
+   "selesai": 59.36
+  },
+  {
+   "kata": "cerita",
+   "mulai": 59.36,
+   "selesai": 59.78
+  },
+  {
+   "kata": "merk",
+   "mulai": 59.78,
+   "selesai": 59.94
+  },
+  {
+   "kata": "jadul",
+   "mulai": 59.94,
+   "selesai": 60.38
+  },
+  {
+   "kata": "lainnya.",
+   "mulai": 60.38,
+   "selesai": 60.72
+  },
+  {
+   "kata": "Sampai",
+   "mulai": 60.72,
+   "selesai": 60.72
+  },
+  {
+   "kata": "jumpa",
+   "mulai": 60.72,
+   "selesai": 60.74
+  },
+  {
+   "kata": "di",
+   "mulai": 60.74,
+   "selesai": 60.84
+  },
+  {
+   "kata": "video",
+   "mulai": 60.84,
+   "selesai": 60.84
+  },
+  {
+   "kata": "selanjutnya.",
+   "mulai": 60.84,
+   "selesai": 61.02
+  }
+ ]
+}
