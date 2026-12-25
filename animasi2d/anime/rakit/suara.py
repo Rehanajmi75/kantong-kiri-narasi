@@ -67,7 +67,8 @@ def main(a,j,d=None):
     elif j=='kaleng':add(sfx,a,sum(np.sin(2*np.pi*f*tt(.5))*np.exp(-tt(.5)*9) for f in(620,1430,2210)),.08);add(sfx,a,kertas(.1),.12)
     else:raise SystemExit('jenis '+j)
 for q in C.SFX:main(w(q[0],q[1])-.03,q[2],q[3] if len(q)>3 else None)
-naik(w(NA-1,'Follow'));add(sfx,T-.9,sum(pluck(f,.9,3) for f in(261.63,392,523.25,659.26)),.07)
+if 'follow' in A:naik(w(NA-1,'Follow')) # cuplikan contoh tidak punya kata itu
+add(sfx,T-.9,sum(pluck(f,.9,3) for f in(261.63,392,523.25,659.26)),.07)
 B=60/C.TEMPO;ch=[(261.63,329.63,392),(220,261.63,329.63),(174.61,220,261.63),(196,246.94,293.66)];sd=[(220,261.63,329.63),(174.61,220,261.63)];pat=[0,1,2,1,0,2,1,2]
 for k in range(int(T/(B/2))):
     a=k*B/2
