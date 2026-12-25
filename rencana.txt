@@ -3,8 +3,8 @@
 # Format: tanggal jam (WIB) | nama naskah | keadaan sekarang. Hapus barisnya kalau sudah ada di catatan unggahan.
 2027-01-12 18:00 | short-44-mesin-atm | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube)
 2027-01-15 12:00 | short-45-kulkas | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube)
-2027-01-01 12:00 | short-46-gaji-pasukan-oranye | video sedang dibuat (gambar disetujui 24 Des)
-2027-01-01 18:00 | short-47-celengan-majapahit | video sedang dibuat (gambar disetujui 24 Des)
+2027-01-01 12:00 | short-46-gaji-pasukan-oranye | video jadi (render 25 Des), menunggu izin tayang Raihan
+2027-01-01 18:00 | short-47-celengan-majapahit | video jadi (render 25 Des), menunggu izin tayang Raihan
 2027-01-02 18:00 | short-48-aqua-lebih-mahal-dari-bensin | gambar disetujui, video dibuat 2 per hari mulai 25 Des
 2027-01-03 12:00 | short-49-jebakan-nyamuk | gambar disetujui, video dibuat 2 per hari mulai 25 Des
 2027-01-03 18:00 | short-50-ojek-payung | gambar disetujui, video dibuat 2 per hari mulai 25 Des
