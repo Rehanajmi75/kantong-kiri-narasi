@@ -35,7 +35,7 @@ yt = tb.yt
 AKUN = "kantongkiriid"
 SISAKAN = 1  # tempat di Buffer yang tidak diisi aksi antrean, supaya aksi jadwal selalu bisa menyusulkan satu Reel
 MAKS_MBPS = 25  # batas bitrate video Reels lewat API Instagram
-baca_post_tiktok, tempel_sampul_tiktok = tb.baca_post, tb.tempel_sampul
+baca_post_tiktok, tempel_sampul_tiktok, perbarui_catatan_tiktok = tb.baca_post, tb.tempel_sampul, tb.perbarui_catatan
 
 
 # ---------- yang khusus Instagram ----------
@@ -153,12 +153,19 @@ def buat_post(org, channel, post):
         print("PERINGATAN: Buffer tidak menyimpannya sebagai tayang otomatis")
 
 
+def perbarui_catatan(kini, *lain):
+    """Baris ber-id "dilihat-..." dicatat dari profil Instagram, bukan dari Buffer, jadi jangan dianggap hilang di Buffer."""
+    tetap = {i: {"status": b["status"], "externalLink": b["url"], "dueAt": b["dueAt"], "error": None}
+             for i, b in tb.keadaan_terakhir().items() if i.startswith("dilihat-")}
+    return perbarui_catatan_tiktok({**kini, **tetap}, *lain)
+
+
 tb.AKUN = AKUN
 tb.CATATAN = os.path.join(AKAR, "instagram", "status-instagram.jsonl")
 tb.ASET = os.path.join(AKAR, "instagram", "aset-buffer.jsonl")
 tb.ANTREAN = os.path.join(AKAR, "instagram", "antrean.txt")
 tb.cari_akun, tb.baca_post, tb.siapkan = cari_akun, baca_post, siapkan
-tb.tempel_sampul, tb.buat_post = tempel_sampul, buat_post
+tb.tempel_sampul, tb.buat_post, tb.perbarui_catatan = tempel_sampul, buat_post, perbarui_catatan
 
 
 # ---------- aksi ----------

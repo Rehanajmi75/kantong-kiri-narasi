@@ -119,7 +119,7 @@ def susun(kini):
     o += [f"| {jam(w)} | [{n}](instagram/post/{n}.md) | {k} |" for w, n, k in ig_nanti] or ["| - | Tidak ada | |"]
     o += ["", f"Sudah tayang di Instagram: {sum(b['status'] == 'sent' for b in ig.values())} Reels. Link-nya di [catatan](instagram/status-instagram.jsonl)."]
     if ig_syarat:
-        o += ["", "**Reels yang diizinkan dengan syarat:** " + ", ".join(f"{n} ({jam(w)})" if w else n for w, n in ig_syarat) + ". Cek Instagram 30 menit sesudah jam tayang, dan jadwalkan lewat Buffer hanya kalau belum muncul sendiri."]
+        o += ["", "**Reels yang diizinkan dengan syarat:** " + ", ".join(f"{n} ({jam(w)})" if w else n for w, n in ig_syarat) + ". Kemungkinan besar tayang sendiri dari jadwal vidIQ lama. Posting hanya setelah Raihan melihat profilnya dan bilang belum ada; Buffer tidak menampilkan Reels dari luar tepat waktu."]
     if ig_belum:
         o += ["", "**Berkas Reels yang belum diizinkan Raihan:** " + ", ".join(f"{n} ({jam(w)})" if w else n for w, n in ig_belum) + "."]
     if ig_salah:

@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Kamis 24 Desember 2026, 23.05 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Jumat 25 Desember 2026, 15.40 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -60,7 +60,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Jum 25 Des 2026 13.00 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Jum 25 Des 2026 15.36 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -137,16 +137,16 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sel 12 Jan 18.00 | [s44-mesin-atm](instagram/post/s44-mesin-atm.md) | menunggu tempat di Buffer |
 | Jum 15 Jan 12.00 | [s45-kulkas](instagram/post/s45-kulkas.md) | menunggu tempat di Buffer |
 
-Sudah tayang di Instagram: 25 Reels. Link-nya di [catatan](instagram/status-instagram.jsonl).
+Sudah tayang di Instagram: 26 Reels. Link-nya di [catatan](instagram/status-instagram.jsonl).
 
-**Reels yang diizinkan dengan syarat:** s26-maggot (Jum 25 Des 12.00), s27-gunting (Jum 25 Des 18.00), s28-cucisepatu (Sab 26 Des 12.00), s29-guru (Sab 26 Des 18.00), s25-kipas (Min 27 Des 12.00), s32-kopikeliling (Min 27 Des 18.00). Cek Instagram 30 menit sesudah jam tayang, dan jadwalkan lewat Buffer hanya kalau belum muncul sendiri.
+**Reels yang diizinkan dengan syarat:** s27-gunting (Jum 25 Des 18.00), s28-cucisepatu (Sab 26 Des 12.00), s29-guru (Sab 26 Des 18.00), s25-kipas (Min 27 Des 12.00), s32-kopikeliling (Min 27 Des 18.00). Kemungkinan besar tayang sendiri dari jadwal vidIQ lama. Posting hanya setelah Raihan melihat profilnya dan bilang belum ada; Buffer tidak menampilkan Reels dari luar tepat waktu.
 
 ### Rencana, belum dijadwalkan
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
 |---|---|---|---|---|---|---|
-| Jum 1 Jan 12.00 | short-46-gaji-pasukan-oranye | ada | ada | ada | ada | video jadi (render 25 Des), menunggu izin tayang Raihan |
-| Jum 1 Jan 18.00 | short-47-celengan-majapahit | ada | ada | ada | ada | video jadi (render 25 Des), menunggu izin tayang Raihan |
+| Jum 1 Jan 12.00 | short-46-gaji-pasukan-oranye | ada | belum | belum | ada | video jadi (render 25 Des), menunggu izin tayang Raihan |
+| Jum 1 Jan 18.00 | short-47-celengan-majapahit | ada | belum | belum | ada | video jadi (render 25 Des), menunggu izin tayang Raihan |
 | Sab 2 Jan 18.00 | short-48-aqua-lebih-mahal-dari-bensin | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Min 3 Jan 12.00 | short-49-jebakan-nyamuk | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Min 3 Jan 18.00 | short-50-ojek-payung | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
@@ -157,8 +157,8 @@ Sudah tayang di Instagram: 25 Reels. Link-nya di [catatan](instagram/status-inst
 | Rab 6 Jan 18.00 | short-55-bikin-tempe | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Kam 7 Jan 18.00 | short-57-konter-pulsa | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
-| Sel 12 Jan 18.00 | short-44-mesin-atm | ada | ada | ada | ada | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube) |
-| Jum 15 Jan 12.00 | short-45-kulkas | ada | ada | ada | ada | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube) |
+| Sel 12 Jan 18.00 | short-44-mesin-atm | ada | belum | belum | ada | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube) |
+| Jum 15 Jan 12.00 | short-45-kulkas | ada | belum | belum | ada | video jadi dan sudah diizinkan; unggah ulang 25 Des sesudah 15.30 (batas harian YouTube) |
 
 **Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s16-kopi (Sen 4 Jan 21.00), s19-gorengan (Sel 5 Jan 21.00), s20-ojol (Rab 6 Jan 21.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00).
 
@@ -228,7 +228,7 @@ Sudah tayang di Instagram: 25 Reels. Link-nya di [catatan](instagram/status-inst
 | Hal | Keadaan |
 |---|---|
 | Sembilan video lama untuk TikTok 1 sampai 10 Januari 21.00 | Berkas post ada, sampul hook dan izinnya belum |
-| Instagram | Reels 28 Des sampai 15 Jan sudah diizinkan dan masuk antrean. Enam Reels 25 sampai 27 Des diizinkan **hanya kalau tidak muncul sendiri** dari jadwal vidIQ lama: cek 30 menit sesudah jam tayang, lalu `instagram.yml` aksi=jadwal kalau belum ada ([instagram/README.md](instagram/README.md)) |
+| Instagram | Reels 28 Des sampai 15 Jan sudah diizinkan dan masuk antrean. Enam Reels 25 sampai 27 Des diizinkan **hanya kalau tidak muncul sendiri** dari jadwal vidIQ lama: maggot sudah tayang sendiri, jadi lima lainnya kemungkinan sama. Buffer tidak menampilkannya, jadi posting hanya setelah Raihan melihat profilnya dan bilang belum ada ([instagram/README.md](instagram/README.md)) |
 | Video jadi Short 46 sampai 57 (slot 1 sampai 7 Januari) | Gambarnya sudah disetujui. Videonya dibuat dua per hari mulai 25 Des, sekitar 7 hari sebelum tayang. **Izin tayangnya belum ada**, ditanyakan setelah videonya jadi |
 | Profil TikTok | Foto, latar, dan bio sudah dipilih, dia pasang sendiri. Berkasnya di [profil-tiktok/](profil-tiktok/) |
 | Channel YouTube untuk horor | Belum diputuskan, dipisah atau digabung |
@@ -293,7 +293,7 @@ Dijalankan akun Claude ini, di luar GitHub Actions.
 | 09.19 | Membuat dua video untuk tujuh hari ke depan |
 | 09.40 | Mengecek pemakaian R2, memberi peringatan mulai 8 GB |
 | 12.10, 18.10, 21.10 | Memperbarui papan jadwal dan ukuran R2 di dashboard |
-| 12.30, 18.30 (hanya 25 sampai 27 Des) | Mengecek apakah Reels sudah muncul di Instagram, dan menjadwalkannya hanya kalau belum |
+| 12.30, 18.30 (hanya 25 sampai 27 Des) | Mengecek Reels yang tayang dari jadwal vidIQ lama. Tidak memposting tanpa konfirmasi Raihan |
 | Sesudah tiap jam tayang, sampai 1 Januari | Mengecek antrean TikTok terisi ke Buffer |
 | 21.51 | Mencocokkan berkas ini dengan keadaan terbaru |
 

@@ -28,7 +28,9 @@ Mengubah atau membatalkan Reel yang sudah terjadwal: dari buffer.com.
 
 - Reel tidak bisa tayang sebelum jam YouTube-nya. Semua diberi label konten AI dan masuk grid profil.
 - Batas: 10 Reels terjadwal (aksi `antrean` hanya mengisi 9, satu tempat disisakan untuk `jadwal`), 5 tagar, 25 Mbps, 300 MB, dan 1.000 permintaan API Buffer sebulan per channel.
-- **Jangan tayang dua kali.** Reels sampai 24 Des 2026 tayang lewat vidIQ dari akun Claude lama, dan jadwal vidIQ untuk
-  25 sampai 27 Des mungkin masih ada. Alat ini menolak caption yang mirip dengan yang sudah terlihat di Buffer, tapi belum
-  diketahui secepat apa Buffer melihat post dari luar. Halaman profil Instagram tidak bisa dibuka tanpa login.
+- **Jangan tayang dua kali.** Reels sampai 24 Des 2026 dan maggot 25 Des tayang dari jadwal lama vidIQ, jadi gunting, cuci
+  sepatu, guru, kipas, dan kopi keliling (sampai 27 Des) kemungkinan besar juga tayang sendiri. Maggot tetap tidak terlihat di Buffer
+  3,5 jam sesudah tayang, jadi **"tidak ada di Buffer" bukan bukti belum tayang**. Halaman profil Instagram tidak bisa
+  dibuka tanpa login. Posting salah satunya hanya setelah Raihan melihat profilnya dan bilang belum ada.
+- Reel yang diketahui tayang tapi tidak terlihat di Buffer dicatat dengan id `dilihat-<nama>`, supaya alat menolak mengirimnya.
 - Horor belum diputuskan untuk Instagram.
