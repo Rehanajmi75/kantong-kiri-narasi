@@ -61,7 +61,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sab 26 Des 2026 09.26 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sab 26 Des 2026 09.31 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -82,6 +82,9 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Jum 1 Jan 12.00 | Gaji Pasukan Oranye: 91 Ton Sampah Tahun Baru Bersih Sebelum Subuh | `mMu__gXhIBU` |
 | Jum 1 Jan 18.00 | Kenapa Celengan Bentuknya Babi? Jejaknya Ada di Majapahit | `GdjRnibwasI` |
 | Sab 2 Jan 12.00 | Kenapa Pipa WC Sengaja Dibengkokin? Ini Rahasianya | `BeGLEfROkJ8` |
+| Sab 2 Jan 18.00 | Aqua Dulu Lebih Mahal dari Bensin, Kok Bisa Laku? | `Fg0lrpejdN8` |
+| Min 3 Jan 12.00 | Jebakan Nyamuk dari Botol Bekas, Jangan Lupa Langkah Terakhir | `LHdi4tJf2H8` |
+| Min 3 Jan 18.00 | Ojek Payung Pernah Dibayar Rp250 Ribu, Biasanya Berapa? | `vwtLiIUd1lo` |
 | Sel 5 Jan 18.00 | Kenapa Tiang Rumah Panggung Nggak Ditanam? | `sO3-0ojLjEM` |
 | Jum 8 Jan 12.00 | Helm Bekas Jatuh Masih Mulus, Kok Harus Diganti? | `mQiI-R3dYho` |
 | Sel 12 Jan 18.00 | Mesin ATM Pertama Belum Pakai Kartu, Terus Pakai Apa? | `BUkVznkFFzs` |
