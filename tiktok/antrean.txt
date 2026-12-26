@@ -35,3 +35,8 @@ s45-kulkas         290e75d5  # 15 Jan 12.00
 # Disetujui 25 Des 2026 15.34 ("Ya, tayangkan keduanya")
 s46-gaji-oranye    a9c19f31  # 1 Jan 12.00
 s47-celengan       c60418ce  # 1 Jan 18.00
+
+# Disetujui 26 Des 2026 09.24 ("Oke tayang")
+s48-aqua           99d487dd  # 2 Jan 18.00
+s49-jebakan-nyamuk 832f8612  # 3 Jan 12.00
+s50-ojek-payung    e3b2030a  # 3 Jan 18.00
