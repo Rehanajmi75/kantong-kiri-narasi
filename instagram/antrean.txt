@@ -23,3 +23,8 @@ s45-kulkas         908aec17  # 2027-01-15 12:00
 # Disetujui 25 Des 2026 15.34, jam sama dengan YouTube. Baru bisa terkirim setelah videonya diunggah ke YouTube
 s46-gaji-oranye    aab6b9c9  # 2027-01-01 12:00
 s47-celengan       80d04c4e  # 2027-01-01 18:00
+
+# Disetujui 26 Des 2026 09.24, jam sama dengan YouTube
+s48-aqua           30bab093  # 2027-01-02 18:00
+s49-jebakan-nyamuk e2422a04  # 2027-01-03 12:00
+s50-ojek-payung    fd8ba3ae  # 2027-01-03 18:00

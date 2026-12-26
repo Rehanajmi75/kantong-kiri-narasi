@@ -127,6 +127,11 @@ def tempel_sampul(post):
     return berkas
 
 
+def folder_catatan(post):
+    """Folder unggahan YouTube-nya kalau ada; untuk Sumber: r2, "folder" cuma berisi sha256."""
+    return post.get("youtube") or post["folder"]
+
+
 def mirip(a, b):
     rapi = lambda t: re.sub(r"\W+", " ", t.lower()).strip()[:300]
     return difflib.SequenceMatcher(None, rapi(a), rapi(b), autojunk=False).ratio()
@@ -146,7 +151,7 @@ def buat_post(org, channel, post):
     if not r.get("post"):
         raise yt.Gagal(f"Buffer menolak post ({r['__typename']}): {r.get('message')}")
     p = r["post"]
-    tb.catat(aksi="jadwal", nama=post["nama"], folder=post["folder"], id=p["id"], status=p["status"], dueAt=p["dueAt"],
+    tb.catat(aksi="jadwal", nama=post["nama"], folder=folder_catatan(post), id=p["id"], status=p["status"], dueAt=p["dueAt"],
              url=None, galat=None, kode=post["kode"])
     print(f"Terjadwal di Buffer: {yt.ke_lokal(p['dueAt'])} WIB, {p['status']}, {p['schedulingType']}")
     if p["schedulingType"] != "automatic":
@@ -190,7 +195,7 @@ def catat_dari_luar():
             continue
         nilai, nama = max(((mirip(p["text"], t), n) for n, t in kenal.items()), default=(0, None))
         nama = nama if nilai > 0.7 else None
-        tb.catat(aksi="luar", nama=nama, folder=baca_post_tiktok(nama)["folder"] if nama else None, id=p["id"], status="sent", dueAt=p["sentAt"] or p["dueAt"],
+        tb.catat(aksi="luar", nama=nama, folder=folder_catatan(baca_post_tiktok(nama)) if nama else None, id=p["id"], status="sent", dueAt=p["sentAt"] or p["dueAt"],
                  url=p["externalLink"], galat=None, kode=None)
         print(f"Tercatat dari luar: {nama or 'TIDAK DIKENAL'} {yt.ke_lokal(p['sentAt'])} WIB {p['externalLink']} {p['text'][:70]!r}")
 

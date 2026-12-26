@@ -61,7 +61,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sab 26 Des 2026 09.31 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sab 26 Des 2026 09.32 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -141,6 +141,9 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Jum 1 Jan 12.00 | [s46-gaji-oranye](instagram/post/s46-gaji-oranye.md) | menunggu tempat di Buffer |
 | Jum 1 Jan 18.00 | [s47-celengan](instagram/post/s47-celengan.md) | menunggu tempat di Buffer |
 | Sab 2 Jan 12.00 | [s41-wc-rumah](instagram/post/s41-wc-rumah.md) | di Buffer |
+| Sab 2 Jan 18.00 | [s48-aqua](instagram/post/s48-aqua.md) | menunggu tempat di Buffer |
+| Min 3 Jan 12.00 | [s49-jebakan-nyamuk](instagram/post/s49-jebakan-nyamuk.md) | menunggu tempat di Buffer |
+| Min 3 Jan 18.00 | [s50-ojek-payung](instagram/post/s50-ojek-payung.md) | menunggu tempat di Buffer |
 | Sel 5 Jan 18.00 | [s42-rumah-panggung](instagram/post/s42-rumah-panggung.md) | menunggu tempat di Buffer |
 | Jum 8 Jan 12.00 | [s43-helm](instagram/post/s43-helm.md) | menunggu tempat di Buffer |
 | Sel 12 Jan 18.00 | [s44-mesin-atm](instagram/post/s44-mesin-atm.md) | menunggu tempat di Buffer |
@@ -150,15 +153,10 @@ Sudah tayang di Instagram: 27 Reels. Link-nya di [catatan](instagram/status-inst
 
 **Reels yang diizinkan dengan syarat:** s28-cucisepatu (Sab 26 Des 12.00), s29-guru (Sab 26 Des 18.00), s25-kipas (Min 27 Des 12.00), s32-kopikeliling (Min 27 Des 18.00). Kemungkinan besar tayang sendiri dari jadwal vidIQ lama. Posting hanya setelah Raihan melihat profilnya dan bilang belum ada; Buffer tidak menampilkan Reels dari luar tepat waktu.
 
-**Berkas Reels yang belum diizinkan Raihan:** s48-aqua (Sab 2 Jan 18.00), s49-jebakan-nyamuk (Min 3 Jan 12.00), s50-ojek-payung (Min 3 Jan 18.00).
-
 ### Rencana, belum dijadwalkan
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
 |---|---|---|---|---|---|---|
-| Sab 2 Jan 18.00 | short-48-aqua-lebih-mahal-dari-bensin | ada | ada | ada | ada | video jadi (render 25 Des), menunggu izin tayang Raihan |
-| Min 3 Jan 12.00 | short-49-jebakan-nyamuk | ada | ada | ada | ada | video jadi (render 26 Des), menunggu izin tayang Raihan |
-| Min 3 Jan 18.00 | short-50-ojek-payung | ada | ada | ada | ada | video jadi (render 26 Des), menunggu izin tayang Raihan |
 | Sen 4 Jan 12.00 | short-51-sepatu-bata | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Sen 4 Jan 18.00 | short-52-uang-kebon-deli | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Sel 5 Jan 12.00 | short-53-tukang-cukur-garut | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
