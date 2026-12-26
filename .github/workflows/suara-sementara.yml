@@ -3,7 +3,7 @@ on:
   push:
     branches: [suara-sementara]
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: suara-sementara
   cancel-in-progress: false
@@ -25,11 +25,11 @@ jobs:
           openssl pkeyutl -encrypt -pubin -inkey pub.pem -pkeyopt rsa_padding_mode:oaep -pkeyopt rsa_oaep_md:sha256 -in sandi -out sandi.enc
           openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass file:sandi -in hasil.tgz -out hasil.enc
           rm -f sandi hasil.tgz
-      - uses: actions/upload-artifact@v4
+      - name: Taruh salinan terkunci di cabang sementara
         if: always()
-        with:
-          name: terkunci
-          path: |
-            hasil.enc
-            sandi.enc
-          retention-days: 1
+        env:
+          T: ${{ github.token }}
+        run: |
+          mkdir k && mv hasil.enc sandi.enc k/ && cd k && git init -q && git checkout -q --orphan suara-sementara-hasil && git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898283+github-actions[bot]@users.noreply.github.com" commit -qm "Salinan terkunci, sementara"
+          git push -qf "https://x-access-token:$T@github.com/$GITHUB_REPOSITORY" HEAD:refs/heads/suara-sementara-hasil
