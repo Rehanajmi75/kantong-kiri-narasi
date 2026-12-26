@@ -1,3 +1,14 @@
 [
- {"nama":"tombol","jenis":"efek","detik":0.5,"teks":"Single soft wooden tap, cozy mobile game button press, short, warm, dry, no reverb"}
+ {"nama":"suasana-burung","jenis":"efek","detik":24,"ulang":true,"teks":"Calm sunny morning ambience in a small tropical village, several small songbirds chirping at varied distances, soft leaves rustling in a light breeze, sparse and relaxing, natural field recording, no music, no voices, no traffic"},
+ {"nama":"suasana-gang","jenis":"efek","detik":20,"ulang":true,"teks":"Quiet neighborhood alley ambience in the daytime, distant children playing and laughing far away, faint unintelligible neighbors chatting, occasional sandal footsteps on paving stones, gentle and distant, natural field recording, no music"},
+ {"nama":"ayam","jenis":"efek","detik":3,"teks":"One rooster crowing in the distance in a village, once, natural outdoor, soft"},
+ {"nama":"es-gelas","jenis":"efek","detik":1.5,"teks":"A few ice cubes dropped into a tall glass, bright clean clinks, close, dry"},
+ {"nama":"tuang","jenis":"efek","detik":2,"teks":"Iced tea poured into a glass with ice, short smooth pour, close, dry"},
+ {"nama":"uang","jenis":"efek","detik":1,"teks":"Two or three coins dropped into a small wooden cash drawer, warm, cheerful, short, dry"},
+ {"nama":"senang","jenis":"efek","detik":1,"teks":"Tiny cheerful two-note marimba chime going up, happy customer reaction in a cozy game, soft, short"},
+ {"nama":"kecewa","jenis":"efek","detik":1,"teks":"Tiny soft two-note marimba going down, mild disappointment in a cozy game, gentle, short, not harsh"},
+ {"nama":"gerobak","jenis":"efek","detik":4,"teks":"Wooden food cart with spoked wheels pushed slowly over paving stones, light rattling of glass jars, close"},
+ {"nama":"hari-selesai","jenis":"efek","detik":3.5,"teks":"Short warm end of day jingle, ukulele strum and marimba, happy resolved ending, cozy game"},
+ {"nama":"musik-a","jenis":"musik","detik":64,"teks":"Original cozy instrumental background music for a relaxing street food stall simulation game set in a sunny Indonesian neighborhood. Light plucked ukulele in a gentle kroncong-inspired rhythm, warm nylon guitar, soft marimba melody, bamboo angklung accents, light shaker, round upright bass. 92 BPM, C major, cheerful but calm, simple memorable melody, steady energy from start to end, no intro build, no big ending, no drums fill, not dramatic."},
+ {"nama":"musik-b","jenis":"musik","detik":64,"teks":"Original slow cozy instrumental background music for a relaxing cooking and shop game on a warm late afternoon. Mellow electric piano chords, soft bamboo flute melody, fingerpicked acoustic guitar, light brushed drums, warm bass. 76 BPM, F major, peaceful, nostalgic, lots of space, steady energy from start to end, no intro build, no big ending, not dramatic."}
 ]
