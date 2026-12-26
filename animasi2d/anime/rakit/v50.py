@@ -1,0 +1,9 @@
+NAMA='short-50-ojek-payung'
+ADEGAN=[('Satu orang','hujankota',-14,16,0,.05,0,0),('Ini cerita','hujankota-',18,-14,.02,.07,0,0),('Penumpangnya polisi','hujankota',-30,30,0,.05,0,0),('Tapi jangan','hujankota-',12,-14,.03,.09,0,0),('Biasanya yang','hujankota',-16,14,0,.05,0,0),('Saeful sebenarnya','hujankota-',16,-16,0,.05,0,0),('Hari itu','kota99',-14,14,0,.05,0,0),('Harga jas','kota99-',14,-14,.02,.07,0,0),('Kalau dagangannya','hujankota',-18,18,0,.05,0,0),
+ ('Malamnya','ruangtamu',14,-14,0,.05,0,0),('Terkumpul','ruangtamu-',-12,14,.02,.08,0,0),('Tapi itu','ruangtamu',14,-12,0,.06,0,0),('Dan syaratnya','hujankota-',-14,14,0,.05,0,0),('Kalau langit','kota99',16,-14,0,.05,0,0),('Rezekinya turun','hujankota',-14,16,0,.06,0,0),('Kalau kehujanan','hujankota-',14,-14,0,.05,0,0),('Jawab di','hujankota',-14,14,0,.05,0,0)]
+GANTI={'dua ratus lima puluh ribu':'Rp250 ribu','dua ribu dua puluh lima':'2025','lima ribu':'Rp5 ribu','sepuluh ribu':'Rp10 ribu','dua puluh empat jas hujan':'24 jas hujan','sepuluh sampai dua puluh ribu':'Rp10-20 ribu','tujuh ratus ribu':'Rp700 ribu'}
+KUNCI={'payung','saeful','semanggi','polisi','iri','langka','jualan','habis','istrinya','masuk','modal','hujan','syaratnya','cerah','nganggur','rezekinya','air','tim','neduh','terobos','komen'}
+TEMPO=100
+MURUNG={11,13}
+SFX=[(0,.1,'hujan',4),(0,'dua ratus','koin'),(1,'Saeful','pop'),(2,.1,'hujan',4),(2,'polisi','pop'),(2,'gedung','geser'),(3,'langka','thud'),(4,'lima','koin'),(4,'sepuluh','koin'),(5,'jualan','kertas'),(6,'dua puluh','geser'),(6,'satu','pop'),(7,'sepuluh','pop'),(8,'habis','turun'),(8,'ojek','naik'),
+ (9,'hitung','kertas'),(10,'tujuh','hujankoin'),(11,'belum','error'),(12,.1,'hujan',4),(12,'harus','thud'),(13,'nganggur','turun'),(14,.1,'hujan',3),(14,'Rezekinya','hujankoin'),(15,'tim A','pop'),(15,'tim B','pop')]

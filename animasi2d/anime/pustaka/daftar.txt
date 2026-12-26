@@ -170,6 +170,11 @@ botolMerek | anime | benda | botol kaca air merek nama label | PUS.botolMerek(c,
 > tinggi, nama, baris kecil (misalnya '950 ml')
 tumbler | anime | benda | tumbler botol minum isi ulang bawa sendiri | PUS.tumbler(c,150)
 > tinggi, warna
+jasLipat | anime | benda | jas hujan lipat dagangan plastik | PUS.jasLipat(c,1.4)
+> besar, warna, warna bayang
+kanopi | anime | benda | kanopi teras atap neduh toko | PUS.kanopi(c,460)
+> asal di tengah atas, lebar, warna, tinggi tiang sampai tanah
+payungTutup | anime | benda | payung tertutup nganggur lipat | PUS.payungTutup(c,330)
 gelasAir | anime | benda | gelas air putih minum bening | PUS.gelasAir(c,120)
 > tinggi, isi 0..1
 gelasTeh | anime | benda | gelas teh minum panas | gelasTeh(c,0,-200,0,t)
@@ -397,6 +402,20 @@ tetesAir | pk | efek | tetes air menetes | PUS.tetesAir(c,540,900,3)
 butirPanas | pk | benda | butir panas dingin partikel muka gas | PUS.butirPanas(c,540,900,60,1,t,0)
 nyamuk | pk | benda | nyamuk demam berdarah serangga | PUS.nyamuk(c,540,900,2.4)
 jentik | pk | benda | jentik nyamuk larva air | PUS.jentik(c,540,900,4,.2)
+botolBawah | pk | benda | botol plastik bekas dipotong bawah air plastik hitam jebakan | dw(c,X,0,Z,c=>PUS.botolBawah(c,{air:.6}))
+> air 0..1, keruh:1, plastik hitam 0..1, isi:(c)=>{} di dalam; tinggi 380, tengah bawah
+botolAtas | pk | benda | botol plastik bekas dipotong atas corong tutup kasa karet | dw(c,X,-380,Z,c=>PUS.botolAtas(c,{kasa:1,karet:1,tutup:0}))
+> tutup:0 tanpa tutup, kasa 0..1, karet 0..1; asal di garis potong, putar Math.PI jadi corong
+kainKasa | pk | benda | kain kasa saringan jaring | PUS.kainKasa(c,120,80)
+gunting | pk | benda | gunting potong alat | PUS.gunting(c,.3)
+> bukaan 0..0.6; asal di poros, mata gunting ke kiri
+sikatBotol | pk | benda | sikat botol bersih cuci | PUS.sikatBotol(c)
+raketNyamuk | pk | benda | raket listrik nyamuk setrum | dw(c,X,0,Z,c=>PUS.raketNyamuk(c,t))
+obatBakar | pk | benda | obat nyamuk bakar asap | dw(c,X,0,Z,c=>PUS.obatBakar(c,t))
+bakMandi | pk | benda | bak mandi ubin air kuras | dw(c,X,0,Z,c=>PUS.bakMandi(c,{air:1}))
+drumAir | pk | benda | tampungan air drum tong tutup | dw(c,X,0,Z,c=>PUS.drumAir(c,0))
+> angka: tutup terbuka 0..1
+mejaDepan | pk | benda | meja kayu depan layar dekat kerja bikin | PUS.mejaDepan(c,1360)
 jebakNyamuk | pk | benda | jebakan nyamuk botol plastik ragi gula | taruh(c,'jebakNyamuk',X,0,Z,.9,.5,.99)
 mejaKecil | pk | benda | meja kecil kayu teras | taruh(c,'mejaKecil',X,0,Z,.86,.5,.95)
 mejaDapur | pk | benda | meja dapur kayu masak | taruh(c,'mejaDapur',X,0,Z,.86,.5,.97)
