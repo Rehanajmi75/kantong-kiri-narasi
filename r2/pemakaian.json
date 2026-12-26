@@ -1,13 +1,13 @@
 {
- "waktu": "2026-12-26T09:11:23+07:00",
- "total_byte": 2988496607,
+ "waktu": "2026-12-26T09:28:56+07:00",
+ "total_byte": 3003890116,
  "per_folder": {
   "kantong-horor": 0,
   "kantong-horor/menunggu-tayang": 158463716,
   "kantong-kiri": 0,
-  "kantong-kiri/bahan": 131387349,
-  "kantong-kiri/hasil-render": 428365198,
-  "kantong-kiri/menunggu-tayang": 2051236543,
+  "kantong-kiri/bahan": 146780858,
+  "kantong-kiri/hasil-render": 195427119,
+  "kantong-kiri/menunggu-tayang": 2284174622,
   "kantong-kiri/video-jadi": 219043801,
   "unggahan-belum-selesai": 0
  }
