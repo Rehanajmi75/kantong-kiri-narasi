@@ -1,8 +1,14 @@
 [
- {
-  "nama": "musik-b",
-  "jenis": "musik",
-  "detik": 64,
-  "teks": "Original slow cozy instrumental background music for a relaxing cooking and shop game on a warm late afternoon. Mellow electric piano chords, soft bamboo flute melody, fingerpicked acoustic guitar, light brushed drums, warm bass. 76 BPM, F major, peaceful, nostalgic, lots of space, steady energy from start to end, no intro build, no big ending, not dramatic."
- }
+ {"nama":"musik-keroncong","jenis":"musik","detik":76,"teks":"Original slow instrumental Indonesian keroncong, traditional acoustic ensemble, as cozy background music for a relaxing shop game. Small cuk and cak ukuleles strumming and plucking in the characteristic interlocking off-beat pattern, plucked pizzicato cello playing syncopated drum-like rhythm, soft upright bass, nylon guitar with flowing broken-chord runs, a gentle violin and bamboo flute trading a simple sweet nostalgic melody. 66 BPM, 4/4, F major, warm late afternoon mood, calm, intimate, lots of space, steady energy from start to end, no intro build, no big ending, no drum kit, no electronic sounds, not dramatic."},
+ {"nama":"suasana-sekolah","jenis":"efek","detik":22,"ulang":true,"teks":"Elementary school yard ambience during break time heard from outside the gate, many children playing and laughing at medium distance, light running footsteps, a few small birds, warm sunny day, unintelligible voices, natural field recording, no music, no screaming"},
+ {"nama":"suasana-pasar","jenis":"efek","detik":22,"ulang":true,"teks":"Traditional open-air market ambience in a small Indonesian town, gentle crowd murmur, unintelligible sellers and buyers talking, plastic bags rustling, occasional baskets and scales clinking, warm and relaxed, natural field recording, no music, no engines"},
+ {"nama":"suasana-hujan","jenis":"efek","detik":24,"ulang":true,"teks":"Steady gentle tropical rain falling on clay roof tiles and leaves with water dripping into puddles, cozy and calming, no thunder, no wind gusts, natural field recording"},
+ {"nama":"guntur","jenis":"efek","detik":4,"teks":"One soft distant thunder rumble, low and gentle, fading out, not scary"},
+ {"nama":"belanja","jenis":"efek","detik":1,"teks":"Small paper grocery bag set down on a wooden table with a light rustle, short, close, dry"},
+ {"nama":"tidak-bisa","jenis":"efek","detik":0.5,"teks":"Two very soft low wooden knocks, gentle not allowed sound in a cozy mobile game, short, dry"},
+ {"nama":"naik-kelas","jenis":"efek","detik":2.5,"teks":"Short warm upgrade fanfare for a cozy game, rising marimba arpeggio with a small bell sparkle and ukulele strum, happy, soft ending"},
+ {"nama":"buka-jualan","jenis":"efek","detik":1.5,"teks":"Small brass hand bell rung gently two times by a street food seller, friendly, close, short"},
+ {"nama":"buka-kertas","jenis":"efek","detik":0.6,"teks":"One page of a small paper notebook turned, soft, close, dry"},
+ {"nama":"seruput","jenis":"efek","detik":1,"teks":"One short happy sip through a drinking straw from an iced drink, cute, close, dry, not gross"},
+ {"nama":"tuang-kopi","jenis":"efek","detik":2,"teks":"Hot coffee poured from a thermos into a small cup, short smooth pour, close, dry"}
 ]

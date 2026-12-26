@@ -1,12 +1,12 @@
 """Buat contoh musik dan efek. Berhenti pada penolakan pertama atau kalau perkiraan biaya melewati BATAS."""
 import json, os, pathlib, sys, urllib.request, urllib.error
-A = "https://api.elevenlabs.io"; K = os.environ["ELEVENLABS_API_KEY"]; BATAS = 4000
+A = "https://api.elevenlabs.io"; K = os.environ["ELEVENLABS_API_KEY"]; BATAS = 2500
 H = pathlib.Path("hasil"); H.mkdir(exist_ok=True)
 daftar = json.load(open("daftar.json")); catat = []; kira = 0
 for d in daftar:
     if d["jenis"] == "efek":
         b = {"text": d["teks"], "duration_seconds": d["detik"], "loop": d.get("ulang", False), "prompt_influence": d.get("patuh", 0.4), "model_id": "eleven_text_to_sound_v3"}
-        p = "/v1/sound-generation?output_format=mp3_44100_192"; harga = 40 * d["detik"]
+        p = "/v1/sound-generation?output_format=mp3_44100_192"; harga = 10 * d["detik"]
     else:
         b = {"prompt": d["teks"], "music_length_ms": int(d["detik"] * 1000), "force_instrumental": True, "model_id": "music_v2_5"}
         p = "/v1/music?output_format=mp3_48000_192"; harga = 900 * d["detik"] / 60
