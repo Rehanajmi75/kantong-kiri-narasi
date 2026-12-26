@@ -1,0 +1,746 @@
+{
+ "audio": "audio/short-49-jebakan-nyamuk.mp3",
+ "naskah": "naskah/short-49-jebakan-nyamuk.txt",
+ "model": "large-v3",
+ "terdengar": "Nyamuk di rumahmu jangan cuma diusir, jebak! Modalnya satu botol bekas, potong botolnya jadi dua. Mulut botolnya ditutup kain kasa, ikat pakai karet. Terus bagian atasnya dibalik, masukin ke bagian bawah. Bungkus luarnya pakai plastik hitam, soalnya nyamuk demam berdarah suka tempat gelap buat bertelur. Isi air sampai kasanya kerendam. Ini namanya ovitrap, jebakan telur nyamuk. Taruh di pojok yang gelap dan lembab. Nyamuk datang, telurnya netas, jentiknya turun lewat kasa. Begitu gede, dia nggak bisa keluar lagi. Tapi ini yang paling penting. Airnya wajib dibuang dan botolnya disikat, seminggu sekali. Soalnya dari telur jadi nyamuk cuma butuh 7-10 hari. Kalau kelupaan, kamu malah ternak nyamuk. Dan ini cuma tambahan. Bak mandi tetap dikuras, tampungan air tetap ditutup. Lawan nyamuk kamu tim A, raket listrik, atau tim B, obat nyamuk? Jawab di komen. Follow Kantong Kiri buat bikin sendiri lainnya. Sampai jumpa di video selanjutnya.",
+ "masalah": [
+  {
+   "naskah": "lembap",
+   "terdengar": "lembab",
+   "detik": 27.02
+  }
+ ],
+ "lolos": false,
+ "kata": [
+  {
+   "kata": "Nyamuk",
+   "mulai": 0.0,
+   "selesai": 0.3
+  },
+  {
+   "kata": "di",
+   "mulai": 0.3,
+   "selesai": 0.42
+  },
+  {
+   "kata": "rumahmu",
+   "mulai": 0.42,
+   "selesai": 0.96
+  },
+  {
+   "kata": "jangan",
+   "mulai": 0.96,
+   "selesai": 1.26
+  },
+  {
+   "kata": "cuma",
+   "mulai": 1.26,
+   "selesai": 1.54
+  },
+  {
+   "kata": "diusir,",
+   "mulai": 1.54,
+   "selesai": 2.32
+  },
+  {
+   "kata": "jebak!",
+   "mulai": 2.38,
+   "selesai": 3.14
+  },
+  {
+   "kata": "Modalnya",
+   "mulai": 3.42,
+   "selesai": 4.18
+  },
+  {
+   "kata": "satu",
+   "mulai": 4.18,
+   "selesai": 4.58
+  },
+  {
+   "kata": "botol",
+   "mulai": 4.58,
+   "selesai": 5.02
+  },
+  {
+   "kata": "bekas,",
+   "mulai": 5.02,
+   "selesai": 5.5
+  },
+  {
+   "kata": "potong",
+   "mulai": 5.54,
+   "selesai": 6.2
+  },
+  {
+   "kata": "botolnya",
+   "mulai": 6.2,
+   "selesai": 6.58
+  },
+  {
+   "kata": "jadi",
+   "mulai": 6.58,
+   "selesai": 6.76
+  },
+  {
+   "kata": "dua.",
+   "mulai": 6.76,
+   "selesai": 7.02
+  },
+  {
+   "kata": "Mulut",
+   "mulai": 7.24,
+   "selesai": 7.84
+  },
+  {
+   "kata": "botolnya",
+   "mulai": 7.84,
+   "selesai": 8.28
+  },
+  {
+   "kata": "ditutup",
+   "mulai": 8.28,
+   "selesai": 8.76
+  },
+  {
+   "kata": "kain",
+   "mulai": 8.76,
+   "selesai": 9.02
+  },
+  {
+   "kata": "kasa,",
+   "mulai": 9.02,
+   "selesai": 9.34
+  },
+  {
+   "kata": "ikat",
+   "mulai": 9.5,
+   "selesai": 10.1
+  },
+  {
+   "kata": "pakai",
+   "mulai": 10.1,
+   "selesai": 10.24
+  },
+  {
+   "kata": "karet.",
+   "mulai": 10.24,
+   "selesai": 10.64
+  },
+  {
+   "kata": "Terus",
+   "mulai": 10.72,
+   "selesai": 11.28
+  },
+  {
+   "kata": "bagian",
+   "mulai": 11.28,
+   "selesai": 11.64
+  },
+  {
+   "kata": "atasnya",
+   "mulai": 11.64,
+   "selesai": 12.08
+  },
+  {
+   "kata": "dibalik,",
+   "mulai": 12.08,
+   "selesai": 12.68
+  },
+  {
+   "kata": "masukin",
+   "mulai": 12.68,
+   "selesai": 13.32
+  },
+  {
+   "kata": "ke",
+   "mulai": 13.32,
+   "selesai": 13.42
+  },
+  {
+   "kata": "bagian",
+   "mulai": 13.42,
+   "selesai": 13.74
+  },
+  {
+   "kata": "bawah.",
+   "mulai": 13.74,
+   "selesai": 14.12
+  },
+  {
+   "kata": "Bungkus",
+   "mulai": 14.2,
+   "selesai": 14.7
+  },
+  {
+   "kata": "luarnya",
+   "mulai": 14.7,
+   "selesai": 15.08
+  },
+  {
+   "kata": "pakai",
+   "mulai": 15.08,
+   "selesai": 15.36
+  },
+  {
+   "kata": "plastik",
+   "mulai": 15.36,
+   "selesai": 15.8
+  },
+  {
+   "kata": "hitam,",
+   "mulai": 15.8,
+   "selesai": 16.24
+  },
+  {
+   "kata": "soalnya",
+   "mulai": 16.26,
+   "selesai": 16.88
+  },
+  {
+   "kata": "nyamuk",
+   "mulai": 16.88,
+   "selesai": 17.5
+  },
+  {
+   "kata": "demam",
+   "mulai": 17.5,
+   "selesai": 17.78
+  },
+  {
+   "kata": "berdarah",
+   "mulai": 17.78,
+   "selesai": 18.34
+  },
+  {
+   "kata": "suka",
+   "mulai": 18.34,
+   "selesai": 18.54
+  },
+  {
+   "kata": "tempat",
+   "mulai": 18.54,
+   "selesai": 18.98
+  },
+  {
+   "kata": "gelap",
+   "mulai": 18.98,
+   "selesai": 19.38
+  },
+  {
+   "kata": "buat",
+   "mulai": 19.38,
+   "selesai": 19.5
+  },
+  {
+   "kata": "bertelur.",
+   "mulai": 19.5,
+   "selesai": 20.06
+  },
+  {
+   "kata": "Isi",
+   "mulai": 20.16,
+   "selesai": 20.62
+  },
+  {
+   "kata": "air",
+   "mulai": 20.62,
+   "selesai": 20.9
+  },
+  {
+   "kata": "sampai",
+   "mulai": 20.9,
+   "selesai": 21.22
+  },
+  {
+   "kata": "kasanya",
+   "mulai": 21.22,
+   "selesai": 21.64
+  },
+  {
+   "kata": "kerendam.",
+   "mulai": 21.64,
+   "selesai": 22.1
+  },
+  {
+   "kata": "Ini",
+   "mulai": 22.22,
+   "selesai": 22.66
+  },
+  {
+   "kata": "namanya",
+   "mulai": 22.66,
+   "selesai": 23.2
+  },
+  {
+   "kata": "ovitrap,",
+   "mulai": 23.2,
+   "selesai": 23.8
+  },
+  {
+   "kata": "jebakan",
+   "mulai": 23.96,
+   "selesai": 24.52
+  },
+  {
+   "kata": "telur",
+   "mulai": 24.52,
+   "selesai": 24.94
+  },
+  {
+   "kata": "nyamuk.",
+   "mulai": 24.94,
+   "selesai": 25.36
+  },
+  {
+   "kata": "Taruh",
+   "mulai": 25.4,
+   "selesai": 25.86
+  },
+  {
+   "kata": "di",
+   "mulai": 25.86,
+   "selesai": 25.98
+  },
+  {
+   "kata": "pojok",
+   "mulai": 25.98,
+   "selesai": 26.32
+  },
+  {
+   "kata": "yang",
+   "mulai": 26.32,
+   "selesai": 26.46
+  },
+  {
+   "kata": "gelap",
+   "mulai": 26.46,
+   "selesai": 26.92
+  },
+  {
+   "kata": "dan",
+   "mulai": 26.92,
+   "selesai": 27.02
+  },
+  {
+   "kata": "lembab.",
+   "mulai": 27.02,
+   "selesai": 27.42
+  },
+  {
+   "kata": "Nyamuk",
+   "mulai": 27.42,
+   "selesai": 28.02
+  },
+  {
+   "kata": "datang,",
+   "mulai": 28.02,
+   "selesai": 28.58
+  },
+  {
+   "kata": "telurnya",
+   "mulai": 28.6,
+   "selesai": 29.14
+  },
+  {
+   "kata": "netas,",
+   "mulai": 29.14,
+   "selesai": 29.6
+  },
+  {
+   "kata": "jentiknya",
+   "mulai": 29.66,
+   "selesai": 30.28
+  },
+  {
+   "kata": "turun",
+   "mulai": 30.28,
+   "selesai": 30.82
+  },
+  {
+   "kata": "lewat",
+   "mulai": 30.82,
+   "selesai": 31.06
+  },
+  {
+   "kata": "kasa.",
+   "mulai": 31.06,
+   "selesai": 31.34
+  },
+  {
+   "kata": "Begitu",
+   "mulai": 31.46,
+   "selesai": 31.98
+  },
+  {
+   "kata": "gede,",
+   "mulai": 31.98,
+   "selesai": 32.38
+  },
+  {
+   "kata": "dia",
+   "mulai": 32.42,
+   "selesai": 32.74
+  },
+  {
+   "kata": "nggak",
+   "mulai": 32.74,
+   "selesai": 32.92
+  },
+  {
+   "kata": "bisa",
+   "mulai": 32.92,
+   "selesai": 33.12
+  },
+  {
+   "kata": "keluar",
+   "mulai": 33.12,
+   "selesai": 33.38
+  },
+  {
+   "kata": "lagi.",
+   "mulai": 33.38,
+   "selesai": 33.62
+  },
+  {
+   "kata": "Tapi",
+   "mulai": 33.94,
+   "selesai": 34.36
+  },
+  {
+   "kata": "ini",
+   "mulai": 34.36,
+   "selesai": 34.7
+  },
+  {
+   "kata": "yang",
+   "mulai": 34.7,
+   "selesai": 34.92
+  },
+  {
+   "kata": "paling",
+   "mulai": 34.92,
+   "selesai": 35.12
+  },
+  {
+   "kata": "penting.",
+   "mulai": 35.12,
+   "selesai": 35.54
+  },
+  {
+   "kata": "Airnya",
+   "mulai": 35.64,
+   "selesai": 36.18
+  },
+  {
+   "kata": "wajib",
+   "mulai": 36.18,
+   "selesai": 36.82
+  },
+  {
+   "kata": "dibuang",
+   "mulai": 36.82,
+   "selesai": 37.34
+  },
+  {
+   "kata": "dan",
+   "mulai": 37.34,
+   "selesai": 37.52
+  },
+  {
+   "kata": "botolnya",
+   "mulai": 37.52,
+   "selesai": 38.06
+  },
+  {
+   "kata": "disikat,",
+   "mulai": 38.06,
+   "selesai": 38.56
+  },
+  {
+   "kata": "seminggu",
+   "mulai": 38.64,
+   "selesai": 39.3
+  },
+  {
+   "kata": "sekali.",
+   "mulai": 39.3,
+   "selesai": 39.4
+  },
+  {
+   "kata": "Soalnya",
+   "mulai": 39.74,
+   "selesai": 40.3
+  },
+  {
+   "kata": "dari",
+   "mulai": 40.3,
+   "selesai": 40.64
+  },
+  {
+   "kata": "telur",
+   "mulai": 40.64,
+   "selesai": 41.2
+  },
+  {
+   "kata": "jadi",
+   "mulai": 41.2,
+   "selesai": 41.34
+  },
+  {
+   "kata": "nyamuk",
+   "mulai": 41.34,
+   "selesai": 41.82
+  },
+  {
+   "kata": "cuma",
+   "mulai": 41.82,
+   "selesai": 42.06
+  },
+  {
+   "kata": "butuh",
+   "mulai": 42.06,
+   "selesai": 42.5
+  },
+  {
+   "kata": "7",
+   "mulai": 42.5,
+   "selesai": 42.84
+  },
+  {
+   "kata": "-10",
+   "mulai": 42.84,
+   "selesai": 43.32
+  },
+  {
+   "kata": "hari.",
+   "mulai": 43.32,
+   "selesai": 43.72
+  },
+  {
+   "kata": "Kalau",
+   "mulai": 43.92,
+   "selesai": 44.26
+  },
+  {
+   "kata": "kelupaan,",
+   "mulai": 44.26,
+   "selesai": 44.92
+  },
+  {
+   "kata": "kamu",
+   "mulai": 44.98,
+   "selesai": 45.38
+  },
+  {
+   "kata": "malah",
+   "mulai": 45.38,
+   "selesai": 45.74
+  },
+  {
+   "kata": "ternak",
+   "mulai": 45.74,
+   "selesai": 46.06
+  },
+  {
+   "kata": "nyamuk.",
+   "mulai": 46.06,
+   "selesai": 46.46
+  },
+  {
+   "kata": "Dan",
+   "mulai": 46.56,
+   "selesai": 46.88
+  },
+  {
+   "kata": "ini",
+   "mulai": 46.88,
+   "selesai": 47.12
+  },
+  {
+   "kata": "cuma",
+   "mulai": 47.12,
+   "selesai": 47.32
+  },
+  {
+   "kata": "tambahan.",
+   "mulai": 47.32,
+   "selesai": 47.78
+  },
+  {
+   "kata": "Bak",
+   "mulai": 48.06,
+   "selesai": 48.28
+  },
+  {
+   "kata": "mandi",
+   "mulai": 48.28,
+   "selesai": 48.76
+  },
+  {
+   "kata": "tetap",
+   "mulai": 48.76,
+   "selesai": 49.18
+  },
+  {
+   "kata": "dikuras,",
+   "mulai": 49.18,
+   "selesai": 49.6
+  },
+  {
+   "kata": "tampungan",
+   "mulai": 49.82,
+   "selesai": 50.34
+  },
+  {
+   "kata": "air",
+   "mulai": 50.34,
+   "selesai": 50.58
+  },
+  {
+   "kata": "tetap",
+   "mulai": 50.58,
+   "selesai": 51.18
+  },
+  {
+   "kata": "ditutup.",
+   "mulai": 51.18,
+   "selesai": 51.58
+  },
+  {
+   "kata": "Lawan",
+   "mulai": 51.68,
+   "selesai": 52.12
+  },
+  {
+   "kata": "nyamuk",
+   "mulai": 52.12,
+   "selesai": 52.38
+  },
+  {
+   "kata": "kamu",
+   "mulai": 52.38,
+   "selesai": 52.6
+  },
+  {
+   "kata": "tim",
+   "mulai": 52.6,
+   "selesai": 52.94
+  },
+  {
+   "kata": "A,",
+   "mulai": 52.94,
+   "selesai": 53.3
+  },
+  {
+   "kata": "raket",
+   "mulai": 53.42,
+   "selesai": 53.86
+  },
+  {
+   "kata": "listrik,",
+   "mulai": 53.86,
+   "selesai": 54.3
+  },
+  {
+   "kata": "atau",
+   "mulai": 54.3,
+   "selesai": 54.68
+  },
+  {
+   "kata": "tim",
+   "mulai": 54.68,
+   "selesai": 54.88
+  },
+  {
+   "kata": "B,",
+   "mulai": 54.88,
+   "selesai": 55.12
+  },
+  {
+   "kata": "obat",
+   "mulai": 55.24,
+   "selesai": 55.62
+  },
+  {
+   "kata": "nyamuk?",
+   "mulai": 55.62,
+   "selesai": 55.94
+  },
+  {
+   "kata": "Jawab",
+   "mulai": 55.96,
+   "selesai": 56.44
+  },
+  {
+   "kata": "di",
+   "mulai": 56.44,
+   "selesai": 56.56
+  },
+  {
+   "kata": "komen.",
+   "mulai": 56.56,
+   "selesai": 56.74
+  },
+  {
+   "kata": "Follow",
+   "mulai": 56.74,
+   "selesai": 57.2
+  },
+  {
+   "kata": "Kantong",
+   "mulai": 57.2,
+   "selesai": 57.7
+  },
+  {
+   "kata": "Kiri",
+   "mulai": 57.7,
+   "selesai": 58.0
+  },
+  {
+   "kata": "buat",
+   "mulai": 58.0,
+   "selesai": 58.22
+  },
+  {
+   "kata": "bikin",
+   "mulai": 58.22,
+   "selesai": 58.68
+  },
+  {
+   "kata": "sendiri",
+   "mulai": 58.68,
+   "selesai": 58.88
+  },
+  {
+   "kata": "lainnya.",
+   "mulai": 58.88,
+   "selesai": 59.36
+  },
+  {
+   "kata": "Sampai",
+   "mulai": 59.36,
+   "selesai": 59.36
+  },
+  {
+   "kata": "jumpa",
+   "mulai": 59.36,
+   "selesai": 59.4
+  },
+  {
+   "kata": "di",
+   "mulai": 59.4,
+   "selesai": 59.44
+  },
+  {
+   "kata": "video",
+   "mulai": 59.44,
+   "selesai": 59.44
+  },
+  {
+   "kata": "selanjutnya.",
+   "mulai": 59.44,
+   "selesai": 59.66
+  }
+ ]
+}
