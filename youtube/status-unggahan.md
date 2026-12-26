@@ -56,3 +56,6 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-25 15:39 | unggah-jadwal | Kenapa Celengan Bentuknya Babi? Jejaknya Ada di Majapahit #shorts | GdjRnibwasI | https://youtube.com/shorts/GdjRnibwasI | private | 2027-01-01 18:00 | processed |
 | 2026-12-25 18:28 | unggah-jadwal | Mesin ATM Pertama Belum Pakai Kartu, Terus Pakai Apa? #shorts | BUkVznkFFzs | https://youtube.com/shorts/BUkVznkFFzs | private | 2027-01-12 18:00 | processed |
 | 2026-12-25 18:30 | unggah-jadwal | Kenapa Karet Pintu Kulkas Ada Magnetnya? #shorts | LDjnuOq-kY8 | https://youtube.com/shorts/LDjnuOq-kY8 | private | 2027-01-15 12:00 | processed |
+| 2026-12-26 09:28 | unggah-jadwal | Aqua Dulu Lebih Mahal dari Bensin, Kok Bisa Laku? #shorts | Fg0lrpejdN8 | https://youtube.com/shorts/Fg0lrpejdN8 | private | 2027-01-02 18:00 | processed |
+| 2026-12-26 09:29 | unggah-jadwal | Jebakan Nyamuk dari Botol Bekas, Jangan Lupa Langkah Terakhir #shorts | LHdi4tJf2H8 | https://youtube.com/shorts/LHdi4tJf2H8 | private | 2027-01-03 12:00 | processed |
+| 2026-12-26 09:31 | unggah-jadwal | Ojek Payung Pernah Dibayar Rp250 Ribu, Biasanya Berapa? #shorts | vwtLiIUd1lo | https://youtube.com/shorts/vwtLiIUd1lo | private | 2027-01-03 18:00 | processed |
