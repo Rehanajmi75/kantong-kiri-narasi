@@ -1,0 +1,35 @@
+name: Suara sementara (cabang terpisah)
+on:
+  push:
+    branches: [suara-sementara]
+permissions:
+  contents: read
+concurrency:
+  group: suara-sementara
+  cancel-in-progress: false
+jobs:
+  suara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Jalankan
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 buat.py
+      - name: Kunci hasilnya
+        if: always()
+        run: |
+          tar -czf hasil.tgz -C hasil .
+          openssl rand -hex 32 > sandi
+          openssl pkeyutl -encrypt -pubin -inkey pub.pem -pkeyopt rsa_padding_mode:oaep -pkeyopt rsa_oaep_md:sha256 -in sandi -out sandi.enc
+          openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass file:sandi -in hasil.tgz -out hasil.enc
+          rm -f sandi hasil.tgz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: terkunci
+          path: |
+            hasil.enc
+            sandi.enc
+          retention-days: 1
