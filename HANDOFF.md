@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Jumat 25 Desember 2026, 21.55 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Sabtu 26 Desember 2026, 21.55 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -23,7 +23,7 @@ git clone --depth 1 --single-branch https://github.com/Rehanajmi75/kantong-kiri-
 
 - **Claude:** tema, genre, topik, jadwal, naskah, suara, gambar, video, judul, deskripsi, tag, caption, dan sampul. Dikerjakan sendiri, tanpa bertanya satu per satu.
 - **Raihan:** menilai apakah visualnya oke, memberi masukan, dan membawa ide baru untuk dibahas bersama.
-- **Tayang publik selalu menunggu "ya" dari Raihan**, per video atau per batch. Satu pertanyaan menyebut video, tanggal, dan platformnya sekaligus.
+- **Tayang publik selalu menunggu "ya" dari Raihan.** Izinnya diminta **sekali sehari untuk semua video hari itu**, tidak satu per satu (aturan Raihan, 26 Des). Satu pesan itu menyebut tiap video, tanggal, jam, dan platformnya, sekalian gambar yang perlu dinilai hari itu.
 - **Jangan mengunggah atau menjadwalkan video, termasuk ke YouTube, tanpa izin tayang dari Raihan untuk video itu.** Pastikan izinnya sudah ada sebelum menjalankan workflow unggah.
 - Raihan memasang sendiri profil TikTok. Reels Instagram ditayangkan lewat Buffer, tidak diunggah dengan tangan.
 - Bicara dengan Raihan dalam bahasa Indonesia, singkat, hasilnya di depan.
@@ -61,7 +61,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sab 26 Des 2026 18.47 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sab 26 Des 2026 21.52 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -92,7 +92,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Sab 26 Des 21.00 | [s10-sayur-cepat](tiktok/post/s10-sayur-cepat.md) |
+| Sab 26 Des 21.00 | [s10-sayur-cepat](tiktok/post/s10-sayur-cepat.md) (jamnya sudah lewat, jalankan aksi=status) |
 | Min 27 Des 12.00 | [s25-kipas](tiktok/post/s25-kipas.md) |
 | Min 27 Des 18.00 | [s32-kopikeliling](tiktok/post/s32-kopikeliling.md) |
 | Min 27 Des 21.00 | [s08-sanering](tiktok/post/s08-sanering.md) |
@@ -239,17 +239,20 @@ Sudah tayang di Instagram: 27 Reels. Link-nya di [catatan](instagram/status-inst
 | Hal | Keadaan |
 |---|---|
 | Sembilan video lama untuk TikTok 1 sampai 10 Januari 21.00 | Berkas post ada, sampul hook dan izinnya belum |
-| Instagram | Reels 28 Des sampai 15 Jan yang ada di tabel Instagram di atas sudah diizinkan dan masuk antrean. Enam Reels 25 sampai 27 Des diizinkan **hanya kalau tidak muncul sendiri** dari jadwal vidIQ lama: maggot dan gunting sudah tayang sendiri, jadi empat lainnya kemungkinan sama. Buffer tidak menampilkannya, jadi posting hanya setelah Raihan melihat profilnya dan bilang belum ada ([instagram/README.md](instagram/README.md)) |
-| Izin tayang Short 48 (cerita Aqua), slot Sabtu 2 Januari 18.00 | Videonya sudah jadi (25 Des). **Izinnya belum ada**, jadi jangan diunggah atau dijadwalkan dulu |
-| Izin tayang Short 49 sampai 57 (slot 3 sampai 7 Januari) | Gambarnya sudah disetujui, videonya belum dibuat. Izinnya ditanyakan setelah videonya jadi |
+| Instagram | Reels 28 Des sampai 15 Jan yang ada di tabel Instagram di atas sudah diizinkan dan masuk antrean. Enam Reels 25 sampai 27 Des diizinkan **hanya kalau tidak muncul sendiri** dari jadwal vidIQ lama: maggot dan gunting sudah tayang sendiri, jadi empat lainnya kemungkinan sama. Buffer baru menampilkannya berjam-jam kemudian, jadi posting hanya setelah Raihan melihat profilnya dan bilang belum ada ([instagram/README.md](instagram/README.md)) |
+| Izin tayang Short 51 sampai 57 (slot 4 sampai 7 Januari) | Gambarnya sudah disetujui, videonya belum dibuat. Izinnya diminta setelah videonya jadi, digabung per hari |
 | Profil TikTok | Foto, latar, dan bio sudah dipilih, dia pasang sendiri. Berkasnya di [profil-tiktok/](profil-tiktok/) |
 | Channel YouTube untuk horor | Belum diputuskan, dipisah atau digabung |
 
 ## Yang harus dilanjutkan
 
-- **Short 46 dan 47** (gaji pasukan oranye, celengan Majapahit) sudah diizinkan (25 Des) untuk 1 Januari 12.00 dan 18.00 di YouTube, TikTok, dan Instagram. YouTube sudah terjadwal. TikTok dan Instagram ada di antrean dan masuk Buffer sendiri begitu ada tempat.
-- **Short 48** (cerita Aqua) sudah jadi. Setelah Raihan mengizinkan, jadwalkan untuk 2 Januari 18.00.
-- **Short 49 sampai 57:** buat dua video per hari menurut urutan di tabel rencana, dengan daftar gambar dan `r2/render.py`. Tunjukkan hasilnya ke Raihan dan tunggu izinnya sebelum dijadwalkan.
+- **Short 46 sampai 50** sudah diizinkan (46 dan 47 pada 25 Des, 48 sampai 50 pada 26 Des) untuk YouTube, TikTok, dan Instagram. YouTube sudah terjadwal. TikTok dan Instagram masih di antrean dan masuk Buffer sendiri begitu ada tempat:
+  - 46 gaji pasukan oranye, Jumat 1 Januari 12.00
+  - 47 celengan Majapahit, Jumat 1 Januari 18.00
+  - 48 cerita Aqua, Sabtu 2 Januari 18.00
+  - 49 jebakan nyamuk, Minggu 3 Januari 12.00
+  - 50 ojek payung, Minggu 3 Januari 18.00
+- **Short 51 sampai 57:** buat dua video per hari menurut urutan di tabel rencana, dengan daftar gambar dan `r2/render.py`. Tunjukkan semua hasil hari itu ke Raihan sekaligus dan tunggu izinnya sebelum dijadwalkan.
 - **Gambar untuk 8 sampai 14 Januari** siap ditunjukkan paling lambat 30 Desember.
 - Post TikTok Short 41 sampai 45 sudah diizinkan dan ada di antrean. Videonya diambil dari R2.
 

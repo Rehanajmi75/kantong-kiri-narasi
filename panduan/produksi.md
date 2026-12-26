@@ -100,6 +100,8 @@ python3 r2/render.py ambil 46
 **Merender di komputer atau sesi sendiri** (Linux dengan Node dan Python): `bash animasi2d/anime/rakit/siap.sh 46`, lalu `bash animasi2d/anime/rakit/cek.sh 46 cek.jpg 4 0 5 10 20`. `siap.sh` memasang paket lewat apt, pip, dan npm. Di PC Raihan jangan dijalankan, pakai Actions.
 
 ## 5. Minta izin tayang
+**Sekali sehari untuk semua video hari itu, tidak satu per satu.** Tunggu sampai semua video hari itu jadi, lalu kirim bersama.
+
 Kirim ke Raihan: videonya, sampulnya, judul, tanggal dan jam, dan platformnya. Satu pertanyaan untuk semuanya, misalnya "Visualnya sudah oke, dan boleh tayang publik Sabtu 2 Januari 12.00 di YouTube, TikTok, dan Instagram?". **Tanpa "ya" darinya, berhenti di sini.**
 
 ## 6. Tayang
