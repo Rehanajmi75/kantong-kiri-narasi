@@ -175,6 +175,15 @@ jasLipat | anime | benda | jas hujan lipat dagangan plastik | PUS.jasLipat(c,1.4
 kanopi | anime | benda | kanopi teras atap neduh toko | PUS.kanopi(c,460)
 > asal di tengah atas, lebar, warna, tinggi tiang sampai tanah
 payungTutup | anime | benda | payung tertutup nganggur lipat | PUS.payungTutup(c,330)
+bataMerah | anime | benda | batu bata merah bangunan | PUS.bataMerah(c,1.2)
+kartuPos | anime | kartu | kartu pos bergambar foto bingkai luar negeri kota | PUS.kartuPos(c,x,y,1,-.03,'JUDUL',(c,w,h)=>PUS.gambarKapal(c,w,h,t))
+> besar, putar, teks bawah, isi(c,lebar,tinggi) dari pojok kiri atas
+gambarKapal | anime | kartu | kapal uap laut pelabuhan (isi kartuPos) | PUS.gambarKapal(c,560,400,t)
+gambarKotaPabrik | anime | kartu | kota pabrik eropa cerobong rumah (isi kartuPos) | PUS.gambarKotaPabrik(c,560,400,t)
+tokenBulat | anime | uang | token kebon bulat koin perkebunan logam | PUS.tokenBulat(c,100,'5','perak')
+> jari-jari, angka, 'perak' atau 'logam'; asal di tengah
+tokenKertas | anime | uang | token kebon kertas perkebunan uang | PUS.tokenKertas(c,300,'25')
+pohonKaret | anime | benda | pohon karet kebun getah sadap | PUS.pohonKaret(c,1,t)
 gelasAir | anime | benda | gelas air putih minum bening | PUS.gelasAir(c,120)
 > tinggi, isi 0..1
 gelasTeh | anime | benda | gelas teh minum panas | gelasTeh(c,0,-200,0,t)
