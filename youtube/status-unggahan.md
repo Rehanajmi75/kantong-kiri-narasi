@@ -59,3 +59,5 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-26 09:28 | unggah-jadwal | Aqua Dulu Lebih Mahal dari Bensin, Kok Bisa Laku? #shorts | Fg0lrpejdN8 | https://youtube.com/shorts/Fg0lrpejdN8 | private | 2027-01-02 18:00 | processed |
 | 2026-12-26 09:29 | unggah-jadwal | Jebakan Nyamuk dari Botol Bekas, Jangan Lupa Langkah Terakhir #shorts | LHdi4tJf2H8 | https://youtube.com/shorts/LHdi4tJf2H8 | private | 2027-01-03 12:00 | processed |
 | 2026-12-26 09:31 | unggah-jadwal | Ojek Payung Pernah Dibayar Rp250 Ribu, Biasanya Berapa? #shorts | vwtLiIUd1lo | https://youtube.com/shorts/vwtLiIUd1lo | private | 2027-01-03 18:00 | processed |
+| 2026-12-27 09:51 | unggah-jadwal | Sepatu Bata Bukan Merek Indonesia? Ini Asal Namanya #shorts | -VNMkWJsRVI | https://youtube.com/shorts/-VNMkWJsRVI | private | 2027-01-04 12:00 | processed |
+| 2026-12-27 09:52 | unggah-jadwal | Uang Kebon: Gaji Kuli Zaman Belanda yang Cuma Laku di Satu Warung #shorts | AgOPU2mUcdQ | https://youtube.com/shorts/AgOPU2mUcdQ | private | 2027-01-04 18:00 | processed |
