@@ -147,3 +147,16 @@ function L_tenun(c){c.fillStyle='#9a6a42';c.fillRect(0,0,W,H);for(let i=0;i<13;i
   // kain bergaris tergantung
   const kn=(x,w,P)=>{for(let i=0;i<P.length;i++){c.fillStyle=P[i];c.fillRect(x+i*w/P.length,240,w/P.length+1,560)}c.fillStyle='rgba(50,24,30,.2)';for(let i=0;i<3;i++)c.fillRect(x+w*(.2+i*.3),240,w*.07,560);c.fillStyle='#4a2c20';c.fillRect(x-16,226,w+32,18)};kn(60,220,['#b5483e','#e2b45c','#b5483e','#3f5f7a','#e8d9b4','#3f5f7a','#b5483e','#e2b45c']);kn(820,220,['#3f7f6a','#e8d9b4','#3f7f6a','#8a3f5a','#e2b45c','#8a3f5a','#3f7f6a','#e8d9b4']);
   kotak(c,0,1100,W,140,'#7a4e32',['#94623f','#5a3826']);c.fillStyle='#a87246';c.fillRect(0,1230,W,H);for(let i=0;i<9;i++){const y=1230+Math.pow(i/9,1.5)*690;c.fillStyle=i%2?'#b8804f':'#9c683e';c.fillRect(0,y,W,140);c.fillStyle='rgba(60,34,26,.4)';c.fillRect(0,y,W,5)}B_(c,[[390,1240],[740,1240],[900,1800],[260,1800]],'rgba(255,236,170,.18)')}
+
+// 19. jalan kampung siang, dua rumah kecil dan pos ronda (cerita lele ketua RT)
+function L_kampung(c){c.drawImage(langit([[0,'#3f97d2'],[.35,'#86c8e6'],[.6,'#cfeae4'],[1,'#fbf2cc']],0,5),-200,-420,1500,1500);c.drawImage(awan(760,560,gumpal(380,430,640,430,22,71),AW_SIANG),200,110,860,640);
+  B_(c,[[0,980],[240,860],[520,950],[820,840],[1080,930],[1080,1200],[0,1200]],'#8fb89a');kelapa(c,470,1180,1.15,9);kelapa(c,640,1190,.9,14);semakL(c,HIJAU);
+  const rumah=(x,w,d,p,j)=>{const y=1190,h=300;kotak(c,x,y-h,w,h,d,['#fff6de','#c9ac84']);kotak(c,x,y-62,w,62,p,null);c.fillStyle='#7a4c30';c.fillRect(x+w*.4,y-220,w*.2,220);c.fillStyle='#96623e';c.fillRect(x+w*.42,y-206,w*.16,200);
+    for(const u of[.1,.68]){c.fillStyle='#fbf4e2';c.fillRect(x+w*u-8,y-218,w*.22+16,124);c.fillStyle=j;c.fillRect(x+w*u,y-210,w*.22,108);c.fillStyle='rgba(20,30,50,.3)';c.fillRect(x+w*(u+.105),y-210,6,108);c.fillRect(x+w*u,y-160,w*.22,6)}
+    c.fillStyle='rgba(60,40,80,.28)';c.fillRect(x,y-h,w,30);genteng(c,[[x+w*.16,y-h-150],[x+w*.84,y-h-150],[x+w+34,y-h+8],[x-34,y-h+8]],GT,6);c.fillStyle='#7f3426';c.fillRect(x+w*.15,y-h-160,w*.7,16)};
+  rumah(-90,470,'#f3e2b8','#4f8f86','#8fc0cc');rumah(760,470,'#cfe0cf','#b5583e','#8fc0cc');
+  // pos ronda kayu dengan kentongan
+  {const x=470,y=1190;c.fillStyle='#5f3b28';for(const u of[0,170])c.fillRect(x+u,y-250,16,250);kotak(c,x+4,y-90,178,60,'#a8744a',['#c08c58','#805434']);kotak(c,x+16,y-200,154,110,'#c79a64',['#d9b07a','#a87a48']);genteng(c,[[x+46,y-340],[x+140,y-340],[x+222,y-240],[x-36,y-240]],GT,4);c.fillStyle='#6a4430';rr(c,x-22,y-222,24,84,10,'#8a5c3c')}
+  // pagar bambu dan pisang
+  c.fillStyle='#c9a468';for(let i=0;i<5;i++){c.fillRect(384+i*20,1090,10,104);c.fillRect(672+i*20,1090,10,104)}c.fillRect(378,1112,100,9);c.fillRect(666,1112,100,9);pisang(c,715,1100,.8,4);tiangL(c,400,1185,860);
+  tanahL(c,1190,['#9a9aa2','#b4b4b8','#cbc9c6','#87878f'],6);c.fillStyle='#e9dfc8';c.fillRect(0,1190,W,22);c.fillStyle='rgba(80,60,90,.3)';c.fillRect(0,1212,W,9)}
