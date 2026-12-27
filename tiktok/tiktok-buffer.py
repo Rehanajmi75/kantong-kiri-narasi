@@ -735,7 +735,7 @@ def perbarui_catatan(kini, cetak=lambda b, baru: True):
         if beda:
             catat(**{**{k: v for k, v in b.items() if k not in ("waktu", "run")}, **baru, "aksi": "status"})
         if cetak(b, beda):
-            print(f"{b['nama']}: {baru['status']}, {yt.ke_lokal(b.get('dueAt'))} WIB, "
+            print(f"{b['nama']}: {baru['status']}, {yt.ke_lokal(baru.get('dueAt') or b.get('dueAt'))} WIB, "
                   f"{baru.get('url') or '-'} {baru.get('galat') or ''}")
 
 
