@@ -61,7 +61,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Min 27 Des 2026 09.54 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Min 27 Des 2026 11.36 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -109,23 +109,23 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Rab 30 Des 18.00 | [s38-khong-guan](tiktok/post/s38-khong-guan.md) |
+| Rab 30 Des 17.00 | [s38-khong-guan](tiktok/post/s38-khong-guan.md) |
 | Rab 30 Des 21.00 | [s15b-kompos-3d](tiktok/post/s15b-kompos-3d.md) |
 | Kam 31 Des 12.00 | [s39-lele-ember](tiktok/post/s39-lele-ember.md) |
-| Kam 31 Des 18.00 | [s40-jagung](tiktok/post/s40-jagung.md) |
+| Kam 31 Des 17.00 | [s40-jagung](tiktok/post/s40-jagung.md) |
 | Kam 31 Des 21.00 | [h01-palasik](tiktok/post/h01-palasik.md) |
 | Jum 1 Jan 12.00 | [s46-gaji-oranye](tiktok/post/s46-gaji-oranye.md) |
-| Jum 1 Jan 18.00 | [s47-celengan](tiktok/post/s47-celengan.md) |
+| Jum 1 Jan 17.00 | [s47-celengan](tiktok/post/s47-celengan.md) |
 | Sab 2 Jan 12.00 | [s41-wc-rumah](tiktok/post/s41-wc-rumah.md) |
-| Sab 2 Jan 18.00 | [s48-aqua](tiktok/post/s48-aqua.md) |
+| Sab 2 Jan 17.00 | [s48-aqua](tiktok/post/s48-aqua.md) |
 | Min 3 Jan 12.00 | [s49-jebakan-nyamuk](tiktok/post/s49-jebakan-nyamuk.md) |
-| Min 3 Jan 18.00 | [s50-ojek-payung](tiktok/post/s50-ojek-payung.md) |
+| Min 3 Jan 17.00 | [s50-ojek-payung](tiktok/post/s50-ojek-payung.md) |
 | Sen 4 Jan 12.00 | [s51-sepatu-bata](tiktok/post/s51-sepatu-bata.md) |
-| Sen 4 Jan 18.00 | [s52-uang-kebon](tiktok/post/s52-uang-kebon.md) |
-| Sel 5 Jan 18.00 | [s42-rumah-panggung](tiktok/post/s42-rumah-panggung.md) |
+| Sen 4 Jan 17.00 | [s52-uang-kebon](tiktok/post/s52-uang-kebon.md) |
+| Sel 5 Jan 17.00 | [s42-rumah-panggung](tiktok/post/s42-rumah-panggung.md) |
 | Kam 7 Jan 21.00 | [h02](tiktok/post/h02.md) |
 | Jum 8 Jan 12.00 | [s43-helm](tiktok/post/s43-helm.md) |
-| Sel 12 Jan 18.00 | [s44-mesin-atm](tiktok/post/s44-mesin-atm.md) |
+| Sel 12 Jan 17.00 | [s44-mesin-atm](tiktok/post/s44-mesin-atm.md) |
 | Jum 15 Jan 12.00 | [s45-kulkas](tiktok/post/s45-kulkas.md) |
 
 ### Instagram, sudah diizinkan
@@ -141,16 +141,16 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Kam 31 Des 12.00 | [s39-lele-ember](instagram/post/s39-lele-ember.md) | di Buffer |
 | Kam 31 Des 18.00 | [s40-jagung](instagram/post/s40-jagung.md) | di Buffer |
 | Jum 1 Jan 12.00 | [s46-gaji-oranye](instagram/post/s46-gaji-oranye.md) | menunggu tempat di Buffer |
-| Jum 1 Jan 18.00 | [s47-celengan](instagram/post/s47-celengan.md) | menunggu tempat di Buffer |
+| Jum 1 Jan 17.00 | [s47-celengan](instagram/post/s47-celengan.md) | menunggu tempat di Buffer |
 | Sab 2 Jan 12.00 | [s41-wc-rumah](instagram/post/s41-wc-rumah.md) | di Buffer |
-| Sab 2 Jan 18.00 | [s48-aqua](instagram/post/s48-aqua.md) | menunggu tempat di Buffer |
+| Sab 2 Jan 17.00 | [s48-aqua](instagram/post/s48-aqua.md) | menunggu tempat di Buffer |
 | Min 3 Jan 12.00 | [s49-jebakan-nyamuk](instagram/post/s49-jebakan-nyamuk.md) | menunggu tempat di Buffer |
-| Min 3 Jan 18.00 | [s50-ojek-payung](instagram/post/s50-ojek-payung.md) | menunggu tempat di Buffer |
+| Min 3 Jan 17.00 | [s50-ojek-payung](instagram/post/s50-ojek-payung.md) | menunggu tempat di Buffer |
 | Sen 4 Jan 12.00 | [s51-sepatu-bata](instagram/post/s51-sepatu-bata.md) | menunggu tempat di Buffer |
-| Sen 4 Jan 18.00 | [s52-uang-kebon](instagram/post/s52-uang-kebon.md) | menunggu tempat di Buffer |
-| Sel 5 Jan 18.00 | [s42-rumah-panggung](instagram/post/s42-rumah-panggung.md) | menunggu tempat di Buffer |
+| Sen 4 Jan 17.00 | [s52-uang-kebon](instagram/post/s52-uang-kebon.md) | menunggu tempat di Buffer |
+| Sel 5 Jan 17.00 | [s42-rumah-panggung](instagram/post/s42-rumah-panggung.md) | menunggu tempat di Buffer |
 | Jum 8 Jan 12.00 | [s43-helm](instagram/post/s43-helm.md) | menunggu tempat di Buffer |
-| Sel 12 Jan 18.00 | [s44-mesin-atm](instagram/post/s44-mesin-atm.md) | menunggu tempat di Buffer |
+| Sel 12 Jan 17.00 | [s44-mesin-atm](instagram/post/s44-mesin-atm.md) | menunggu tempat di Buffer |
 | Jum 15 Jan 12.00 | [s45-kulkas](instagram/post/s45-kulkas.md) | menunggu tempat di Buffer |
 
 Sudah tayang di Instagram: 29 Reels. Link-nya di [catatan](instagram/status-instagram.jsonl).
@@ -173,8 +173,20 @@ Sudah tayang di Instagram: 29 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Tanggal | YouTube | TikTok |
 |---|---|---|
-| Jum 8 Jan | 18.00 | 18.00 |
-| Sab 9 Jan | 12.00, 18.00 | 12.00, 18.00 |
+| Min 27 Des | 17.00 | 17.00 |
+| Sen 28 Des | 17.00 | 17.00 |
+| Sel 29 Des | 17.00 | 17.00 |
+| Rab 30 Des | 17.00 | penuh |
+| Kam 31 Des | 17.00 | penuh |
+| Jum 1 Jan | 17.00 | penuh |
+| Sab 2 Jan | 17.00 | penuh |
+| Min 3 Jan | 17.00 | penuh |
+| Sen 4 Jan | 17.00 | penuh |
+| Sel 5 Jan | 17.00 | penuh |
+| Rab 6 Jan | 17.00 | 17.00 |
+| Kam 7 Jan | 17.00 | 17.00 |
+| Jum 8 Jan | 17.00 | 17.00 |
+| Sab 9 Jan | 12.00, 17.00 | 12.00, 17.00 |
 
 ### Sudah tayang
 
