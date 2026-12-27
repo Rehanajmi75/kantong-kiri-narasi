@@ -61,7 +61,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Min 27 Des 2026 09.49 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Min 27 Des 2026 09.52 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -83,6 +83,8 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sab 2 Jan 18.00 | Aqua Dulu Lebih Mahal dari Bensin, Kok Bisa Laku? | `Fg0lrpejdN8` |
 | Min 3 Jan 12.00 | Jebakan Nyamuk dari Botol Bekas, Jangan Lupa Langkah Terakhir | `LHdi4tJf2H8` |
 | Min 3 Jan 18.00 | Ojek Payung Pernah Dibayar Rp250 Ribu, Biasanya Berapa? | `vwtLiIUd1lo` |
+| Sen 4 Jan 12.00 | Sepatu Bata Bukan Merek Indonesia? Ini Asal Namanya | `-VNMkWJsRVI` |
+| Sen 4 Jan 18.00 | Uang Kebon: Gaji Kuli Zaman Belanda yang Cuma Laku di Satu Warung | `AgOPU2mUcdQ` |
 | Sel 5 Jan 18.00 | Kenapa Tiang Rumah Panggung Nggak Ditanam? | `sO3-0ojLjEM` |
 | Jum 8 Jan 12.00 | Helm Bekas Jatuh Masih Mulus, Kok Harus Diganti? | `mQiI-R3dYho` |
 | Sel 12 Jan 18.00 | Mesin ATM Pertama Belum Pakai Kartu, Terus Pakai Apa? | `BUkVznkFFzs` |
