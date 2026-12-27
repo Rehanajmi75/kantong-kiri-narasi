@@ -61,3 +61,4 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-26 09:31 | unggah-jadwal | Ojek Payung Pernah Dibayar Rp250 Ribu, Biasanya Berapa? #shorts | vwtLiIUd1lo | https://youtube.com/shorts/vwtLiIUd1lo | private | 2027-01-03 18:00 | processed |
 | 2026-12-27 09:51 | unggah-jadwal | Sepatu Bata Bukan Merek Indonesia? Ini Asal Namanya #shorts | -VNMkWJsRVI | https://youtube.com/shorts/-VNMkWJsRVI | private | 2027-01-04 12:00 | processed |
 | 2026-12-27 09:52 | unggah-jadwal | Uang Kebon: Gaji Kuli Zaman Belanda yang Cuma Laku di Satu Warung #shorts | AgOPU2mUcdQ | https://youtube.com/shorts/AgOPU2mUcdQ | private | 2027-01-04 18:00 | processed |
+| 2026-12-27 11:38 | ganti-jam | Untung Starling Kopi Keliling Sehari, Modal Rp3 Juta #shorts | uhpmSr_yhus | https://youtube.com/shorts/uhpmSr_yhus | private | 2026-12-27 17:00 | processed |
