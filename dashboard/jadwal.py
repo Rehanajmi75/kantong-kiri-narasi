@@ -34,11 +34,14 @@ if os.path.exists(os.path.join(repo, "tiktok/antrean.txt")):
     diizinkan |= {l.split()[0] for l in open(os.path.join(repo, "tiktok/antrean.txt"), encoding="utf-8") if l.strip() and not l.startswith("#")}
 
 folder = dict(R["id_awal"])
+jam_lama = []  # (id, jam) sebelum jadwalnya diganti: Reels dari jadwal lama masih tayang di jam itu
 unggahan = {x["id"]: x["tayang"] for x in json.load(open(os.path.join(repo, "youtube/tayang-awal.json"), encoding="utf-8"))}
 for u in baris("youtube/status-unggahan.jsonl"):
     if u["folder"].startswith("unggah/"):
         folder[u["id"]] = u["folder"].split("/", 1)[1]
     if u.get("publishAt"):
+        if unggahan.get(u["id"], wib(u["publishAt"])) != wib(u["publishAt"]):
+            jam_lama.append((u["id"], unggahan[u["id"]]))
         unggahan[u["id"]] = wib(u["publishAt"])
     elif u.get("privacyStatus") == "private":
         unggahan.pop(u["id"], None)  # dijadikan privat, bukan bagian papan
@@ -242,7 +245,7 @@ def kode_reels(b):
         return b["nama"], ""
     if b.get("url") in kode_url:
         return kode_url[b["url"]], ""
-    dekat = [(abs((menit(w) - menit(b["jam"])).total_seconds()), folder[i]) for i, w in unggahan.items() if i in folder]
+    dekat = [(abs((menit(w) - menit(b["jam"])).total_seconds()), folder[i]) for i, w in [*unggahan.items(), *jam_lama] if i in folder]
     if dekat and min(dekat)[0] <= 1200:
         return min(dekat)[1], "Dicocokkan dari jam tayangnya"
     return "Reels tanpa nama " + b["jam"], "Dipasang di luar alat kita, perlu dicek"

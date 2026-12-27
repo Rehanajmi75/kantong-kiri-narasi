@@ -3,6 +3,6 @@
 # Format: tanggal jam (WIB) | nama naskah | keadaan sekarang. Hapus barisnya kalau sudah ada di catatan unggahan.
 2027-01-05 12:00 | short-53-tukang-cukur-garut | gambar disetujui, video dibuat 2 per hari mulai 25 Des
 2027-01-06 12:00 | short-54-harga-bensin-dulu | gambar disetujui, video dibuat 2 per hari mulai 25 Des
-2027-01-06 18:00 | short-55-bikin-tempe | gambar disetujui, video dibuat 2 per hari mulai 25 Des
+2027-01-06 17:00 | short-55-bikin-tempe | gambar disetujui, video dibuat 2 per hari mulai 25 Des
 2027-01-07 12:00 | short-56-uang-kain-buton | gambar disetujui, video dibuat 2 per hari mulai 25 Des
-2027-01-07 18:00 | short-57-konter-pulsa | gambar disetujui, video dibuat 2 per hari mulai 25 Des
+2027-01-07 17:00 | short-57-konter-pulsa | gambar disetujui, video dibuat 2 per hari mulai 25 Des

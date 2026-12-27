@@ -1,4 +1,4 @@
-Slot usulan: Kam 7 Jan 18.00
+Slot usulan: Kam 7 Jan 17.00
 Genre: Uang dan bisnis (Anime 2.5D)
 
 Kandidat hook (nilai dari 12):

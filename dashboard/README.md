@@ -31,7 +31,7 @@ Video baru cukup ditulis di `rencana.txt`. Kolomnya mengikuti keadaan: diawali "
 Tab Instagram terisi sendiri: 25 Reels pertama dari `instagram-awal.jsonl`, sesudahnya dari `instagram/status-instagram.jsonl` (satu baris JSON per kejadian seperti catatan TikTok: `waktu`, `nama`, `status`, `dueAt`, `url`; baris terakhir per `nama` yang berlaku). Reels tanpa `nama` dikenali dari link atau jam tayangnya. Selama catatan itu belum menyebut sebuah video, kartunya mengikuti Draft atau Produksi di YouTube, atau Siap dengan alasannya. Jam dan izinnya dibaca dari `instagram/post/*.md` dan `instagram/antrean.txt`. Tidak pernah ditulis Terjadwal tanpa catatan.
 `segarkan.py` adalah cara lama yang membaca daftar lengkap lewat workflow, untuk pemeriksaan silang.
 
-Raihan meminta pembaruan tiap hari 10 menit setelah jam tayang (12.10, 18.10, 21.10 WIB). Kabari dia hanya kalau ada video yang belum tayang padahal sudah jamnya.
+Raihan meminta pembaruan tiap hari 10 menit setelah jam tayang (12.10, 17.10, 21.10 WIB; slot 18.00 pindah ke 17.00 sejak 27 Des 2026). Kabari dia hanya kalau ada video yang belum tayang padahal sudah jamnya.
 
 ## Memperbarui tab Rapor views
 Sesudah langkah 1 di atas, dari folder yang sama:

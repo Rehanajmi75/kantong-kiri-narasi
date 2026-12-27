@@ -48,8 +48,8 @@ Rinciannya di [panduan/genre-dan-gaya.md](panduan/genre-dan-gaya.md) dan [pandua
 
 | Platform | Jam |
 |---|---|
-| YouTube | 12.00 dan 18.00 tiap hari |
-| TikTok | 12.00 dan 18.00 sama dengan YouTube, 21.00 satu video lama |
+| YouTube | 12.00 dan 17.00 tiap hari (sebelum 27 Des: 18.00) |
+| TikTok | 12.00 dan 17.00 sama dengan YouTube, 21.00 satu video lama |
 | Instagram | 12.00 dan 17.00 (sebelum 28 Des: 18.00) sama dengan YouTube. 21.00 hanya kalau ada video yang belum tayang di sana |
 | TikTok, Kamis 21.00 | Khusus horor. Video lama melewati hari Kamis |
 
@@ -258,10 +258,10 @@ Sudah tayang di Instagram: 29 Reels. Link-nya di [catatan](instagram/status-inst
 
 - **Short 46 sampai 50** sudah diizinkan (46 dan 47 pada 25 Des, 48 sampai 50 pada 26 Des) untuk YouTube, TikTok, dan Instagram. YouTube sudah terjadwal. TikTok dan Instagram masih di antrean dan masuk Buffer sendiri begitu ada tempat:
   - 46 gaji pasukan oranye, Jumat 1 Januari 12.00
-  - 47 celengan Majapahit, Jumat 1 Januari 18.00
-  - 48 cerita Aqua, Sabtu 2 Januari 18.00
+  - 47 celengan Majapahit, Jumat 1 Januari 17.00
+  - 48 cerita Aqua, Sabtu 2 Januari 17.00
   - 49 jebakan nyamuk, Minggu 3 Januari 12.00
-  - 50 ojek payung, Minggu 3 Januari 18.00
+  - 50 ojek payung, Minggu 3 Januari 17.00
 - **Short 51 sampai 57:** buat dua video per hari menurut urutan di tabel rencana, dengan daftar gambar dan `r2/render.py`. Tunjukkan semua hasil hari itu ke Raihan sekaligus dan tunggu izinnya sebelum dijadwalkan.
 - **Gambar untuk 8 sampai 14 Januari** siap ditunjukkan paling lambat 30 Desember.
 - Post TikTok Short 41 sampai 45 sudah diizinkan dan ada di antrean. Videonya diambil dari R2.

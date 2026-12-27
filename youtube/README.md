@@ -26,7 +26,7 @@ unggah/s17-laundry/
   caption.txt                         (opsional, menggantikan Deskripsi)
 ```
 
-`Jadwal: 2026-12-19 18:00` dibaca sebagai WIB. Semua video diberi label "bukan untuk anak"
+`Jadwal: 2027-01-08 17:00` dibaca sebagai WIB. Semua video diberi label "bukan untuk anak"
 dan "berisi konten sintetis/AI", kategori bawaan 27 (Education), bahasa Indonesia.
 
 ## Setup sekali saja (dikerjakan Raihan)
@@ -88,6 +88,7 @@ GitHub > **Actions > YouTube Kantong Kiri > Run workflow**, pilih `aksi`:
 | `daftar` | Cek status video | Ya |
 | `jadikan-publik` | Ubah video privat jadi publik | Ya |
 | `jadikan-privat` | Jadikan privat dan batalkan jadwal tayang (video tidak dihapus) | Ya |
+| `ganti-jam` | Ganti jam tayang video yang masih privat dan terjadwal: `video_id` boleh beberapa, `jadwal` = `17:00` (tanggal tetap). Tanpa unggah ulang, dibaca ulang dari YouTube, lalu dicatat. Untuk memindah tanggal: `YYYY-MM-DD HH:MM`, satu video | Ya |
 
 Satu run bisa berisi satu batch (beberapa folder). Semua folder dicek dulu; kalau satu salah, tidak ada yang diunggah.
 Sesudah semua berhasil, branch video dihapus dan `status-unggahan.md` diperbarui di `main`.

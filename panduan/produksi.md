@@ -115,7 +115,7 @@ python3 youtube/kirim_batch.py --item s46-topik r2:<sha256>:<byte> paket-unggah/
 ```
 
 2. Setelah "ya", jalankan perintah `aksi=jadwal` yang dicetak skrip itu.
-3. `git pull`, lalu cek baris terakhir `youtube/status-unggahan.jsonl`. `publishAt` ditulis dalam UTC: 05:00Z = 12.00 WIB, 11:00Z = 18.00 WIB.
+3. `git pull`, lalu cek baris terakhir `youtube/status-unggahan.jsonl`. `publishAt` ditulis dalam UTC: 05:00Z = 12.00 WIB, 10:00Z = 17.00 WIB. Slot harian: 12.00 dan 17.00 WIB (sebelum 27 Des 2026 slot kedua 18.00). Jam video yang sudah terjadwal diganti dengan `aksi=ganti-jam`, tanpa unggah ulang ([youtube/README.md](../youtube/README.md)).
 4. Kalau muncul "refresh token ditolak", Raihan menjalankan `python youtube/youtube-izin.py --ke-github` sendiri di komputernya.
 
 Rincian: [youtube/README.md](../youtube/README.md).

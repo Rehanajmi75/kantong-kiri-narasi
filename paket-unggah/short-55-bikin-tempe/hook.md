@@ -1,4 +1,4 @@
-Slot usulan: Rab 6 Jan 18.00
+Slot usulan: Rab 6 Jan 17.00
 Genre: Bikin sendiri di rumah (Pak Kantong 2.5D)
 
 Kandidat hook (nilai dari 12):
