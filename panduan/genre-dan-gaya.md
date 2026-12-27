@@ -48,6 +48,7 @@ Baris bertanda **[usulan]** ditulis Claude dan belum dicek Raihan satu per satu.
 - **Sekitar 3 latar per video**, supaya hemat.
 - Topik bergantian. Jangan dua video berurutan dengan benda atau tema yang sama.
 - Naskah 110 sampai 160 kata, minimal 40 detik, semua angka ditulis dengan huruf. Hook selesai dalam 3 detik pertama.
+- **Percobaan mulai 5 Januari 2027:** khusus slot 12.00, videonya 30 sampai 40 detik dan naskahnya dipendekkan mengikuti itu. Slot 17.00 tetap sekitar 1 menit.
 - Ditutup pertanyaan tim A atau tim B, "Jawab di komen.", lalu "Follow Kantong Kiri buat ...".
 - 1080x1920, 60 fps, semua benda bergerak halus. Teks 1 sampai 4 kata, kata kunci kuning, tidak menutupi wajah. Jangan ada benda ramai di belakang teks.
 - Frame pertama sudah penuh isinya, karena TikTok bisa memakainya sebagai sampul.

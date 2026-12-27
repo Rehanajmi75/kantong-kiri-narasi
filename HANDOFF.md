@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Sabtu 26 Desember 2026, 21.55 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Minggu 27 Desember 2026, 22.00 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -53,6 +53,10 @@ Rinciannya di [panduan/genre-dan-gaya.md](panduan/genre-dan-gaya.md) dan [pandua
 | Instagram | 12.00 dan 17.00 (sebelum 28 Des: 18.00) sama dengan YouTube. 21.00 hanya kalau ada video yang belum tayang di sana |
 | TikTok, Kamis 21.00 | Khusus horor. Video lama melewati hari Kamis |
 
+Slot kedua dipindah dari 18.00 ke 17.00 di semua platform atas permintaan Raihan (27 Des). Jadwal dan antrean yang sudah ada ikut dipindah.
+
+**Percobaan panjang video, mulai Selasa 5 Januari:** video slot 12.00 dibuat 30 sampai 40 detik, slot 17.00 tetap sekitar 1 menit. Raihan menyetujui percobaan di satu slot per hari; tanggal mulai dan panjang detiknya ditentukan Claude dan sudah disampaikan ke Raihan. Sesudah sekitar seminggu, bandingkan angkanya dengan video slot 12.00 sebelumnya. Short 43 (8 Januari) dan 45 (15 Januari) sudah jadi sebelum percobaan ini, jadi panjangnya tidak diubah.
+
 Horor pertama sudah diizinkan Raihan (24 Des) untuk TikTok **Kamis 31 Desember 21.00**. Jangan isi slot itu dengan video lain. Horor kedua (`h02`) juga sudah boleh tayang di TikTok, **Kamis 7 Januari 21.00**. Status keduanya muncul di tabel TikTok di bawah setelah masuk Buffer.
 
 ## Status dan jadwal
@@ -61,7 +65,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Min 27 Des 2026 18.48 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Min 27 Des 2026 21.53 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -92,7 +96,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Min 27 Des 21.00 | [s08-sanering](tiktok/post/s08-sanering.md) |
+| Min 27 Des 21.00 | [s08-sanering](tiktok/post/s08-sanering.md) (jamnya sudah lewat, jalankan aksi=status) |
 | Sen 28 Des 12.00 | [s33-pentol](tiktok/post/s33-pentol.md) |
 | Sen 28 Des 17.00 | [s34-penjahit](tiktok/post/s34-penjahit.md) |
 | Sen 28 Des 21.00 | [s14-uang](tiktok/post/s14-uang.md) |
@@ -244,20 +248,22 @@ Sudah tayang di Instagram: 29 Reels. Link-nya di [catatan](instagram/status-inst
 | Hal | Keadaan |
 |---|---|
 | Sembilan video lama untuk TikTok 1 sampai 10 Januari 21.00 | Berkas post ada, sampul hook dan izinnya belum |
-| Instagram | Reels 28 Des sampai 15 Jan yang ada di tabel Instagram di atas sudah diizinkan dan masuk antrean. Enam Reels 25 sampai 27 Des diizinkan **hanya kalau tidak muncul sendiri** dari jadwal vidIQ lama: maggot dan gunting sudah tayang sendiri, jadi empat lainnya kemungkinan sama. Buffer baru menampilkannya berjam-jam kemudian, jadi posting hanya setelah Raihan melihat profilnya dan bilang belum ada ([instagram/README.md](instagram/README.md)) |
-| Izin tayang Short 51 sampai 57 (slot 4 sampai 7 Januari) | Gambarnya sudah disetujui, videonya belum dibuat. Izinnya diminta setelah videonya jadi, digabung per hari |
+| Instagram | Reels 28 Des sampai 15 Jan yang ada di tabel Instagram di atas sudah diizinkan dan masuk antrean. Enam Reels 25 sampai 27 Des diizinkan **hanya kalau tidak muncul sendiri** dari jadwal vidIQ lama: maggot, gunting, cuci sepatu, dan guru honorer sudah tayang sendiri, jadi kipas dan kopi keliling kemungkinan sama. Buffer baru menampilkannya berjam-jam kemudian, jadi posting hanya setelah Raihan melihat profilnya dan bilang belum ada ([instagram/README.md](instagram/README.md)) |
+| Izin tayang Short 53 sampai 57 (slot 5 sampai 7 Januari) | Gambarnya sudah disetujui, videonya belum dibuat. Izinnya diminta setelah videonya jadi, digabung per hari |
 | Profil TikTok | Foto, latar, dan bio sudah dipilih, dia pasang sendiri. Berkasnya di [profil-tiktok/](profil-tiktok/) |
 | Channel YouTube untuk horor | Belum diputuskan, dipisah atau digabung |
 
 ## Yang harus dilanjutkan
 
-- **Short 46 sampai 50** sudah diizinkan (46 dan 47 pada 25 Des, 48 sampai 50 pada 26 Des) untuk YouTube, TikTok, dan Instagram. YouTube sudah terjadwal. TikTok dan Instagram masih di antrean dan masuk Buffer sendiri begitu ada tempat:
+- **Short 46 sampai 52** sudah diizinkan (46 dan 47 pada 25 Des, 48 sampai 50 pada 26 Des, 51 dan 52 pada 27 Des) untuk YouTube, TikTok, dan Instagram. YouTube sudah terjadwal. TikTok dan Instagram masih di antrean dan masuk Buffer sendiri begitu ada tempat:
   - 46 gaji pasukan oranye, Jumat 1 Januari 12.00
   - 47 celengan Majapahit, Jumat 1 Januari 17.00
   - 48 cerita Aqua, Sabtu 2 Januari 17.00
   - 49 jebakan nyamuk, Minggu 3 Januari 12.00
   - 50 ojek payung, Minggu 3 Januari 17.00
-- **Short 51 sampai 57:** buat dua video per hari menurut urutan di tabel rencana, dengan daftar gambar dan `r2/render.py`. Tunjukkan semua hasil hari itu ke Raihan sekaligus dan tunggu izinnya sebelum dijadwalkan.
+  - 51 sepatu Bata, Senin 4 Januari 12.00
+  - 52 uang Kebon Deli, Senin 4 Januari 17.00
+- **Short 53 sampai 57:** buat menurut urutan di tabel rencana, paling banyak dua video per hari (28 Des hanya Short 53, karena slot 5 Januari 17.00 sudah terisi). Yang slot 12.00 ikut percobaan 30 sampai 40 detik. Kerjakan dengan daftar gambar dan `r2/render.py`. Tunjukkan semua hasil hari itu ke Raihan sekaligus dan tunggu izinnya sebelum dijadwalkan.
 - **Gambar untuk 8 sampai 14 Januari** siap ditunjukkan paling lambat 30 Desember.
 - Post TikTok Short 41 sampai 45 sudah diizinkan dan ada di antrean. Videonya diambil dari R2.
 
@@ -315,9 +321,9 @@ Dijalankan akun Claude ini, di luar GitHub Actions.
 |---|---|
 | 09.19 | Membuat dua video untuk tujuh hari ke depan |
 | 09.40 | Mengecek pemakaian R2, memberi peringatan mulai 8 GB |
-| 12.10, 18.10, 21.10 | Memperbarui papan jadwal dan ukuran R2 di dashboard |
-| 12.30, 18.30 (hanya 25 sampai 27 Des) | Mengecek Reels yang tayang dari jadwal vidIQ lama. Tidak memposting tanpa konfirmasi Raihan |
-| Sesudah tiap jam tayang, sampai 1 Januari | Mengecek antrean TikTok terisi ke Buffer |
+| 12.10, 17.10, 21.10 | Memperbarui papan jadwal, angka YouTube, dan ukuran R2 di dashboard |
+| 12.56, 17.56, 21.56 | Mengecek antrean TikTok terisi ke Buffer, dan memperbarui papan jadwal sekali lagi |
+| Senin 28 Des 12.41, sekali saja | Mengecek Reels yang tayang dari jadwal vidIQ lama. Tidak memposting tanpa konfirmasi Raihan |
 | 21.51 | Mencocokkan berkas ini dengan keadaan terbaru |
 
 ## Cabang
