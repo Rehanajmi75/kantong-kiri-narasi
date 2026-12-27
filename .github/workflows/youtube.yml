@@ -8,7 +8,7 @@ on:
       aksi:
         description: "coba = cek metadata saja (tanpa kunci YouTube, tanpa persetujuan)"
         type: choice
-        options: [coba, privat, jadwal, publik, daftar, jadikan-publik, jadikan-privat, thumbnail, tambah-deskripsi]
+        options: [coba, privat, jadwal, publik, daftar, jadikan-publik, jadikan-privat, ganti-jam, thumbnail, tambah-deskripsi]
         default: coba
       cabang:
         description: "Branch sementara berisi folder video (harus diawali video- atau tmp-)"
@@ -19,11 +19,11 @@ on:
         type: string
         default: ""
       jadwal:
-        description: 'Opsional, hanya untuk satu folder: "YYYY-MM-DD HH:MM" WIB. Kosong = baris Jadwal: di info.md'
+        description: 'Opsional, hanya untuk satu folder: "YYYY-MM-DD HH:MM" WIB. Kosong = baris Jadwal: di info.md. Untuk ganti-jam: "HH:MM" (tanggal tetap)'
         type: string
         default: ""
       video_id:
-        description: "Untuk daftar / jadikan-publik / jadikan-privat / thumbnail: id video dipisah spasi (daftar kosong = 10 terakhir)"
+        description: "Untuk daftar / jadikan-publik / jadikan-privat / ganti-jam / thumbnail: id video dipisah spasi (daftar kosong = 10 terakhir)"
         type: string
         default: ""
       bukan_shorts:
