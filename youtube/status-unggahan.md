@@ -62,3 +62,13 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-27 09:51 | unggah-jadwal | Sepatu Bata Bukan Merek Indonesia? Ini Asal Namanya #shorts | -VNMkWJsRVI | https://youtube.com/shorts/-VNMkWJsRVI | private | 2027-01-04 12:00 | processed |
 | 2026-12-27 09:52 | unggah-jadwal | Uang Kebon: Gaji Kuli Zaman Belanda yang Cuma Laku di Satu Warung #shorts | AgOPU2mUcdQ | https://youtube.com/shorts/AgOPU2mUcdQ | private | 2027-01-04 18:00 | processed |
 | 2026-12-27 11:38 | ganti-jam | Untung Starling Kopi Keliling Sehari, Modal Rp3 Juta #shorts | uhpmSr_yhus | https://youtube.com/shorts/uhpmSr_yhus | private | 2026-12-27 17:00 | processed |
+| 2026-12-27 11:39 | ganti-jam | Penghasilan Tukang Jahit Keliling: Rp50 Ribu Sehari, Kadang Nol #shorts | Zjed67f2qtY | https://youtube.com/shorts/Zjed67f2qtY | private | 2026-12-28 17:00 | processed |
+| 2026-12-27 11:39 | ganti-jam | Uang Plastik Rp100 Ribu 1999, Kenapa Balik ke Kertas? #shorts | fjCXdnfq5Qs | https://youtube.com/shorts/fjCXdnfq5Qs | private | 2026-12-29 17:00 | processed |
+| 2026-12-27 11:39 | ganti-jam | Kaleng Khong Guan: Kenapa Ayahnya Nggak Ada? #shorts | JOOn26is0jA | https://youtube.com/shorts/JOOn26is0jA | private | 2026-12-30 17:00 | processed |
+| 2026-12-27 11:39 | ganti-jam | Jualan Jagung Tahun Baru: 1 Ton Habis Sehari, Untungnya? #shorts | y6vQn1w7MjM | https://youtube.com/shorts/y6vQn1w7MjM | private | 2026-12-31 17:00 | processed |
+| 2026-12-27 11:39 | ganti-jam | Kenapa Celengan Bentuknya Babi? Jejaknya Ada di Majapahit #shorts | GdjRnibwasI | https://youtube.com/shorts/GdjRnibwasI | private | 2027-01-01 17:00 | processed |
+| 2026-12-27 11:39 | ganti-jam | Aqua Dulu Lebih Mahal dari Bensin, Kok Bisa Laku? #shorts | Fg0lrpejdN8 | https://youtube.com/shorts/Fg0lrpejdN8 | private | 2027-01-02 17:00 | processed |
+| 2026-12-27 11:39 | ganti-jam | Ojek Payung Pernah Dibayar Rp250 Ribu, Biasanya Berapa? #shorts | vwtLiIUd1lo | https://youtube.com/shorts/vwtLiIUd1lo | private | 2027-01-03 17:00 | processed |
+| 2026-12-27 11:39 | ganti-jam | Uang Kebon: Gaji Kuli Zaman Belanda yang Cuma Laku di Satu Warung #shorts | AgOPU2mUcdQ | https://youtube.com/shorts/AgOPU2mUcdQ | private | 2027-01-04 17:00 | processed |
+| 2026-12-27 11:39 | ganti-jam | Kenapa Tiang Rumah Panggung Nggak Ditanam? #shorts | sO3-0ojLjEM | https://youtube.com/shorts/sO3-0ojLjEM | private | 2027-01-05 17:00 | processed |
+| 2026-12-27 11:39 | ganti-jam | Mesin ATM Pertama Belum Pakai Kartu, Terus Pakai Apa? #shorts | BUkVznkFFzs | https://youtube.com/shorts/BUkVznkFFzs | private | 2027-01-12 17:00 | processed |
