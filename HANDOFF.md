@@ -61,7 +61,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Min 27 Des 2026 11.41 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Min 27 Des 2026 11.44 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -95,13 +95,13 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Tayang (WIB) | Post |
 |---|---|
 | Min 27 Des 12.00 | [s25-kipas](tiktok/post/s25-kipas.md) |
-| Min 27 Des 18.00 | [s32-kopikeliling](tiktok/post/s32-kopikeliling.md) |
+| Min 27 Des 17.00 | [s32-kopikeliling](tiktok/post/s32-kopikeliling.md) |
 | Min 27 Des 21.00 | [s08-sanering](tiktok/post/s08-sanering.md) |
 | Sen 28 Des 12.00 | [s33-pentol](tiktok/post/s33-pentol.md) |
-| Sen 28 Des 18.00 | [s34-penjahit](tiktok/post/s34-penjahit.md) |
+| Sen 28 Des 17.00 | [s34-penjahit](tiktok/post/s34-penjahit.md) |
 | Sen 28 Des 21.00 | [s14-uang](tiktok/post/s14-uang.md) |
 | Sel 29 Des 12.00 | [s35-biopori](tiktok/post/s35-biopori.md) |
-| Sel 29 Des 18.00 | [s36-uang-plastik](tiktok/post/s36-uang-plastik.md) |
+| Sel 29 Des 17.00 | [s36-uang-plastik](tiktok/post/s36-uang-plastik.md) |
 | Sel 29 Des 21.00 | [s03-gaji-bokek](tiktok/post/s03-gaji-bokek.md) |
 | Rab 30 Des 12.00 | [s37-indomie](tiktok/post/s37-indomie.md) |
 
@@ -173,9 +173,6 @@ Sudah tayang di Instagram: 29 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Tanggal | YouTube | TikTok |
 |---|---|---|
-| Min 27 Des | penuh | 17.00 |
-| Sen 28 Des | penuh | 17.00 |
-| Sel 29 Des | penuh | 17.00 |
 | Jum 8 Jan | 17.00 | 17.00 |
 | Sab 9 Jan | 12.00, 17.00 | 12.00, 17.00 |
 
