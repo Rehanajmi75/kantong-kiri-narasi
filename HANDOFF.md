@@ -61,14 +61,14 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Min 27 Des 2026 11.36 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Min 27 Des 2026 11.38 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
 | Min 27 Des 12.00 | Cara Bersihin Kipas Angin Sampai Tuntas, 7 Langkah | `i9in4Qh3o4Q` |
-| Min 27 Des 18.00 | Untung Starling Kopi Keliling Sehari, Modal Rp3 Juta | `uhpmSr_yhus` |
+| Min 27 Des 17.00 | Untung Starling Kopi Keliling Sehari, Modal Rp3 Juta | `uhpmSr_yhus` |
 | Sen 28 Des 12.00 | Jualan Pentol Modal Rp3,5 Juta, Benar Laku 300 Cup Sehari? | `IQcMz6nIbeU` |
 | Sen 28 Des 18.00 | Penghasilan Tukang Jahit Keliling: Rp50 Ribu Sehari, Kadang Nol | `Zjed67f2qtY` |
 | Sel 29 Des 12.00 | Halaman Becek Tiap Hujan? Bikin Lubang Biopori 1 Meter | `0M7xYnRxqVE` |
@@ -133,13 +133,13 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Tayang (WIB) | Reel | Keadaan |
 |---|---|---|
 | Sen 28 Des 12.00 | [s33-pentol](instagram/post/s33-pentol.md) | di Buffer |
-| Sen 28 Des 18.00 | [s34-penjahit](instagram/post/s34-penjahit.md) | di Buffer |
+| Sen 28 Des 17.00 | [s34-penjahit](instagram/post/s34-penjahit.md) | di Buffer |
 | Sel 29 Des 12.00 | [s35-biopori](instagram/post/s35-biopori.md) | di Buffer |
-| Sel 29 Des 18.00 | [s36-uang-plastik](instagram/post/s36-uang-plastik.md) | di Buffer |
+| Sel 29 Des 17.00 | [s36-uang-plastik](instagram/post/s36-uang-plastik.md) | di Buffer |
 | Rab 30 Des 12.00 | [s37-indomie](instagram/post/s37-indomie.md) | di Buffer |
-| Rab 30 Des 18.00 | [s38-khong-guan](instagram/post/s38-khong-guan.md) | di Buffer |
+| Rab 30 Des 17.00 | [s38-khong-guan](instagram/post/s38-khong-guan.md) | di Buffer |
 | Kam 31 Des 12.00 | [s39-lele-ember](instagram/post/s39-lele-ember.md) | di Buffer |
-| Kam 31 Des 18.00 | [s40-jagung](instagram/post/s40-jagung.md) | di Buffer |
+| Kam 31 Des 17.00 | [s40-jagung](instagram/post/s40-jagung.md) | di Buffer |
 | Jum 1 Jan 12.00 | [s46-gaji-oranye](instagram/post/s46-gaji-oranye.md) | menunggu tempat di Buffer |
 | Jum 1 Jan 17.00 | [s47-celengan](instagram/post/s47-celengan.md) | menunggu tempat di Buffer |
 | Sab 2 Jan 12.00 | [s41-wc-rumah](instagram/post/s41-wc-rumah.md) | di Buffer |
@@ -173,7 +173,7 @@ Sudah tayang di Instagram: 29 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Tanggal | YouTube | TikTok |
 |---|---|---|
-| Min 27 Des | 17.00 | 17.00 |
+| Min 27 Des | penuh | 17.00 |
 | Sen 28 Des | 17.00 | 17.00 |
 | Sel 29 Des | 17.00 | 17.00 |
 | Rab 30 Des | 17.00 | penuh |
