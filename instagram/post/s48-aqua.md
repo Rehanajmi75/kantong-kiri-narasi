@@ -1,4 +1,4 @@
-Jadwal: 2027-01-02 18:00
+Jadwal: 2027-01-02 17:00
 Caption:
 Dulu sebotol air putih ini Rp75, padahal bensin cuma Rp46 seliter. Orang bilang jualan air itu ide gila.
 

@@ -4,6 +4,7 @@
     python instagram/instagram-buffer.py coba "<nama> <nama>"       # tanpa key, tanpa posting; mencetak kode
     python instagram/instagram-buffer.py uji-unggah <nama>          # unggah file ke Buffer saja, tidak dijadwalkan
     python instagram/instagram-buffer.py jadwal "<nama>" --kode XXXXXXXX     # tayang otomatis, PUBLIK
+    python instagram/instagram-buffer.py geser "<nama> <nama>" [--kode X]    # pindah ke jam di berkas post; tanpa kode: cek saja
     python instagram/instagram-buffer.py antrean                    # isi tempat kosong dari instagram/antrean.txt, PUBLIK
     python instagram/instagram-buffer.py status                     # baca hasil tayang dari Buffer, perbarui catatan
 
@@ -33,6 +34,7 @@ _spek.loader.exec_module(tb)
 yt = tb.yt
 
 AKUN = "kantongkiriid"
+META = {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}
 SISAKAN = 1  # tempat di Buffer yang tidak diisi aksi antrean, supaya aksi jadwal selalu bisa menyusulkan satu Reel
 MAKS_MBPS = 25  # batas bitrate video Reels lewat API Instagram
 baca_post_tiktok, tempel_sampul_tiktok, perbarui_catatan_tiktok = tb.baca_post, tb.tempel_sampul, tb.perbarui_catatan
@@ -146,7 +148,7 @@ def buat_post(org, channel, post):
                "{ id status dueAt schedulingType } } ... on MutationError { message } } }",
                {"i": {"channelId": channel, "text": post["caption"], "schedulingType": "automatic",
                       "mode": "customScheduled", "dueAt": post["dueAt"], "assets": [{"video": tb.aset_video(org, post)}],
-                      "metadata": {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}}}}
+                      "metadata": {"instagram": META}}}
                )["createPost"]
     if not r.get("post"):
         raise yt.Gagal(f"Buffer menolak post ({r['__typename']}): {r.get('message')}")
@@ -200,6 +202,43 @@ def catat_dari_luar():
         print(f"Tercatat dari luar: {nama or 'TIDAK DIKENAL'} {yt.ke_lokal(p['sentAt'])} WIB {p['externalLink']} {p['text'][:70]!r}")
 
 
+def geser(nama, kode):
+    """Pindahkan Reels yang masih terjadwal ke jam di baris Jadwal: berkas post. Video, sampul, dan caption tetap."""
+    daftar = nama.split()
+    if not daftar or len(set(daftar)) != len(daftar):
+        raise yt.Gagal("nama kosong atau ada yang dobel")
+    catatan = {b["nama"]: b for b in tb.keadaan_terakhir().values()}
+    org, c, _ = cari_akun()
+    kini = {p["id"]: p for p in tb.post_di_buffer(org, c["id"])}
+    semua = []
+    for n in daftar:
+        post, b = baca_post(n), catatan.get(n)
+        p = kini.get(b["id"]) if b else None
+        if not p or p["status"] != "scheduled" or p["text"].strip() != post["caption"]:
+            raise yt.Gagal(f"{n} tidak terjadwal di Buffer atau captionnya berbeda ({p and p['status']})")
+        baru = tb.jam_utc(post["jadwal"])
+        print(f"{n}: {yt.ke_lokal(p['dueAt'])} -> {yt.ke_lokal(baru)} WIB")
+        semua.append((post, b, baru))
+    benar = hashlib.sha256(json.dumps([AKUN, [[p["nama"], b["id"], p["caption"], j] for p, b, j in semua]]).encode()).hexdigest()[:8]
+    print(f"Kode       : {benar}")
+    if not kode:
+        print("Belum ada yang dipindah. Jalankan lagi dengan kode ini.")
+        return
+    if kode.strip().lower() != benar:
+        raise yt.Gagal("kode tidak cocok")
+    for post, b, baru in semua:
+        r = tb.gql("mutation($i: EditPostInput!) { editPost(input: $i) { __typename ... on PostActionSuccess { post "
+                   "{ id status dueAt schedulingType text } } ... on MutationError { message } } }",
+                   {"i": {"id": b["id"], "mode": "customScheduled", "dueAt": baru, "metadata": {"instagram": META}}})["editPost"]
+        if not r.get("post"):
+            raise yt.Gagal(f"Buffer menolak {post['nama']} ({r['__typename']}): {r.get('message')}")
+        p = r["post"]
+        tb.catat(aksi="geser", nama=post["nama"], folder=folder_catatan(post), id=p["id"], status=p["status"],
+                 dueAt=p["dueAt"], url=None, galat=None, kode=benar)
+        print(f"Dipindah: {post['nama']} {yt.ke_lokal(p['dueAt'])} WIB, {p['status']}, {p['schedulingType']}, "
+              f"caption {'sama' if p['text'].strip() == post['caption'] else 'BERUBAH'}")
+
+
 def baca_ulang(org, channel):
     """Baca ulang Reels yang masih terjadwal: jenis, grid, label AI, lalu video dan sampulnya. Hanya membaca."""
     d = tb.gql("query($o: OrganizationId!, $c: [ChannelId!]) { posts(first: 50, input: {organizationId: $o, filter: "
@@ -214,7 +253,7 @@ def baca_ulang(org, channel):
 
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    a.add_argument("aksi", choices=["cek-akun", "coba", "uji-unggah", "jadwal", "antrean", "status"])
+    a.add_argument("aksi", choices=["cek-akun", "coba", "uji-unggah", "jadwal", "geser", "antrean", "status"])
     a.add_argument("nama", nargs="?", default="")
     a.add_argument("--jadwal", default="", metavar='"YYYY-MM-DD HH:MM"')
     a.add_argument("--kode", default="")
@@ -231,6 +270,8 @@ def main():
             catat_dari_luar()
             tb.cari_akun = lambda: (lambda o, c, batas: (o, c, batas - SISAKAN))(*cari_akun())
             tb.antrean()
+        elif a.aksi == "geser":
+            geser(a.nama, a.kode)
         elif a.aksi == "jadwal":
             tb.jadwalkan(a.nama, a.jadwal, a.kode)
         else:

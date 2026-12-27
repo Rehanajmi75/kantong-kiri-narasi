@@ -1,4 +1,4 @@
-Jadwal: 2027-01-12 18:00
+Jadwal: 2027-01-12 17:00
 Caption:
 Mesin ATM pertama Barclays dibuka di Enfield, London utara, pada 27 Juni 1967. Orang memasukkan cek khusus ke laci mesin, lalu mengetik PIN. Awalnya PIN mau dibuat enam angka, tapi istri John Shepherd-Barron cuma kuat mengingat empat. Di Indonesia, PIN kartu ATM sekarang minimal enam angka.
 

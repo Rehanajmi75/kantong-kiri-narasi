@@ -1,4 +1,4 @@
-Jadwal: 2027-01-03 18:00
+Jadwal: 2027-01-03 17:00
 Caption:
 Satu orang, satu payung, pernah dibayar Rp250 ribu. Tapi jangan iri dulu, biasanya cuma Rp5 ribu, kadang Rp10 ribu. Ini cerita Saeful di Semanggi.
 

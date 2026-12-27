@@ -1,4 +1,4 @@
-Jadwal: 2026-12-28 18:00
+Jadwal: 2026-12-28 17:00
 Caption:
 Rp50 ribu sehari, kadang malah nol. Ini penghasilan Heri, tukang jahit di Jagakarsa. Sebelum pandemi, sehari bisa Rp200 ribu sampai Rp300 ribu.
 

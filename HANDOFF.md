@@ -50,7 +50,7 @@ Rinciannya di [panduan/genre-dan-gaya.md](panduan/genre-dan-gaya.md) dan [pandua
 |---|---|
 | YouTube | 12.00 dan 18.00 tiap hari |
 | TikTok | 12.00 dan 18.00 sama dengan YouTube, 21.00 satu video lama |
-| Instagram | 12.00 dan 18.00 sama dengan YouTube. 21.00 hanya kalau ada video yang belum tayang di sana |
+| Instagram | 12.00 dan 17.00 (sebelum 28 Des: 18.00) sama dengan YouTube. 21.00 hanya kalau ada video yang belum tayang di sana |
 | TikTok, Kamis 21.00 | Khusus horor. Video lama melewati hari Kamis |
 
 Horor pertama sudah diizinkan Raihan (24 Des) untuk TikTok **Kamis 31 Desember 21.00**. Jangan isi slot itu dengan video lain. Horor kedua (`h02`) juga sudah boleh tayang di TikTok, **Kamis 7 Januari 21.00**. Status keduanya muncul di tabel TikTok di bawah setelah masuk Buffer.

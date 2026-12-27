@@ -1,4 +1,4 @@
-Jadwal: 2026-12-30 18:00
+Jadwal: 2026-12-30 17:00
 Caption:
 Ayahnya ke mana? Pelukis kaleng Khong Guan sudah pernah menjawab: bapaknya nggak penting, karena yang belanja ibunya.
 

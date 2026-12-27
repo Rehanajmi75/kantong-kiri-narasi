@@ -14,12 +14,14 @@ jam, **dan Instagram**. Izin untuk YouTube dan TikTok tidak otomatis berlaku unt
 
 ## Cara pakai
 
-**Actions > Instagram Reels (lewat Buffer) > Run workflow**: `cek-akun`, `coba`, `uji-unggah`, `jadwal`, `antrean`, `status`.
+**Actions > Instagram Reels (lewat Buffer) > Run workflow**: `cek-akun`, `coba`, `uji-unggah`, `jadwal`, `geser`, `antrean`, `status`.
 Artinya sama dengan di [tiktok/README.md](../tiktok/README.md).
 
 1. Tulis `post/<nama>.md`, dengan caption dari bagian "Caption IG" di paket unggah.
 2. `coba` mencetak kode. Tunjukkan video, sampul, caption, dan jam ke Raihan, lalu minta ya.
 3. Tambahkan nama dan kode ke `antrean.txt`, atau jalankan `jadwal`.
+
+Mau memajukan atau memundurkan Reels yang sudah di Buffer: ubah baris `Jadwal:` di berkas post, jalankan `geser` tanpa kode untuk cek, lalu sekali lagi dengan kodenya.
 4. Sesudah jam tayang, jalankan `status` dan pastikan ada link-nya.
 
 Mengubah atau membatalkan Reel yang sudah terjadwal: dari buffer.com.

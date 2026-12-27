@@ -1,4 +1,4 @@
-Jadwal: 2027-01-04 18:00
+Jadwal: 2027-01-04 17:00
 Caption:
 Digaji tiap bulan, tapi uangnya cuma laku di warung kebun. Namanya uang kebon, dipakai buat membayar kuli zaman Belanda.
 

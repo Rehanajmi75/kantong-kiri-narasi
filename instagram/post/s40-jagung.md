@@ -1,4 +1,4 @@
-Jadwal: 2026-12-31 18:00
+Jadwal: 2026-12-31 17:00
 Caption:
 Satu ton jagung habis dalam sehari, uang masuknya Rp10 juta. Tapi itu omzet. Untungnya tergantung dua hal: habis, dan nggak hujan.
 

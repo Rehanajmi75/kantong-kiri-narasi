@@ -1,4 +1,4 @@
-Jadwal: 2027-01-05 18:00
+Jadwal: 2027-01-05 17:00
 Caption:
 Di beberapa rumah tradisional Indonesia, tiangnya tidak ditanam, tapi ditumpangkan di atas batu yang disebut umpak. Getaran gempa jadi tidak langsung diteruskan ke rumah. Lantainya yang tinggi menghindarkan penghuni dari banjir, dan kolongnya dipakai buat menyimpan kayu atau memelihara ternak.
 

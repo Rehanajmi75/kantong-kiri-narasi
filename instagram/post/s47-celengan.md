@@ -1,4 +1,4 @@
-Jadwal: 2027-01-01 18:00
+Jadwal: 2027-01-01 17:00
 Caption:
 Kenapa celengan bentuknya babi? Jejaknya sampai ke Majapahit, sekitar 600 tahun lalu. Dan dulu, kalau mau uangnya, ya dipecahin.
 

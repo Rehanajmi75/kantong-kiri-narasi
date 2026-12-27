@@ -1,4 +1,4 @@
-Jadwal: 2026-12-29 18:00
+Jadwal: 2026-12-29 17:00
 Caption:
 Uang Rp100 ribu ini bisa mengerut kena panas, soalnya bahannya plastik. Terbit 1999, dicetak di Australia, lalu balik lagi ke kertas.
 
