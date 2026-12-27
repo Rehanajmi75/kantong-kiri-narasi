@@ -28,3 +28,7 @@ s47-celengan       80d04c4e  # 2027-01-01 18:00
 s48-aqua           30bab093  # 2027-01-02 18:00
 s49-jebakan-nyamuk e2422a04  # 2027-01-03 12:00
 s50-ojek-payung    fd8ba3ae  # 2027-01-03 18:00
+
+# Disetujui 27 Des 2026 09.47, jam sama dengan YouTube
+s51-sepatu-bata    a02faf30  # 2027-01-04 12:00
+s52-uang-kebon     67f8d5ba  # 2027-01-04 18:00
