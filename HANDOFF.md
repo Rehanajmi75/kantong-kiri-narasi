@@ -61,7 +61,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Min 27 Des 2026 09.53 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Min 27 Des 2026 09.54 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -120,6 +120,8 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sab 2 Jan 18.00 | [s48-aqua](tiktok/post/s48-aqua.md) |
 | Min 3 Jan 12.00 | [s49-jebakan-nyamuk](tiktok/post/s49-jebakan-nyamuk.md) |
 | Min 3 Jan 18.00 | [s50-ojek-payung](tiktok/post/s50-ojek-payung.md) |
+| Sen 4 Jan 12.00 | [s51-sepatu-bata](tiktok/post/s51-sepatu-bata.md) |
+| Sen 4 Jan 18.00 | [s52-uang-kebon](tiktok/post/s52-uang-kebon.md) |
 | Sel 5 Jan 18.00 | [s42-rumah-panggung](tiktok/post/s42-rumah-panggung.md) |
 | Kam 7 Jan 21.00 | [h02](tiktok/post/h02.md) |
 | Jum 8 Jan 12.00 | [s43-helm](tiktok/post/s43-helm.md) |
@@ -165,7 +167,7 @@ Sudah tayang di Instagram: 29 Reels. Link-nya di [catatan](instagram/status-inst
 | Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Kam 7 Jan 18.00 | short-57-konter-pulsa | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 
-**Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s51-sepatu-bata (Sen 4 Jan 12.00), s52-uang-kebon (Sen 4 Jan 18.00), s16-kopi (Sen 4 Jan 21.00), s19-gorengan (Sel 5 Jan 21.00), s20-ojol (Rab 6 Jan 21.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00).
+**Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s16-kopi (Sen 4 Jan 21.00), s19-gorengan (Sel 5 Jan 21.00), s20-ojol (Rab 6 Jan 21.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00).
 
 ### Slot kosong, 14 hari ke depan
 
