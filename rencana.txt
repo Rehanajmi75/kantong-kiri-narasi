@@ -1,8 +1,8 @@
 # Rencana video yang BELUM dijadwalkan. Diisi tangan. Dibaca scripts/handoff.py untuk mengisi HANDOFF.md.
 # Tulis "video sedang dibuat" saat videonya mulai dikerjakan, "video jadi ..." saat selesai: papan jadwal memindahkan kartunya dari situ.
 # Format: tanggal jam (WIB) | nama naskah | keadaan sekarang. Hapus barisnya kalau sudah ada di catatan unggahan.
-2027-01-04 12:00 | short-51-sepatu-bata | video sedang dibuat (gambar disetujui 24 Des)
-2027-01-04 18:00 | short-52-uang-kebon-deli | video sedang dibuat (gambar disetujui 24 Des)
+2027-01-04 12:00 | short-51-sepatu-bata | video jadi (render 27 Des), menunggu izin tayang Raihan
+2027-01-04 18:00 | short-52-uang-kebon-deli | video jadi (render 27 Des), menunggu izin tayang Raihan
 2027-01-05 12:00 | short-53-tukang-cukur-garut | gambar disetujui, video dibuat 2 per hari mulai 25 Des
 2027-01-06 12:00 | short-54-harga-bensin-dulu | gambar disetujui, video dibuat 2 per hari mulai 25 Des
 2027-01-06 18:00 | short-55-bikin-tempe | gambar disetujui, video dibuat 2 per hari mulai 25 Des
