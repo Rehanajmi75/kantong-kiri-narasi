@@ -21,7 +21,7 @@ BUKA, TUTUP = "<!-- OTOMATIS: jangan diubah tangan -->", "<!-- /OTOMATIS -->"
 WIB = timezone(timedelta(hours=7))
 HARI = ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"]
 BULAN = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"]
-SLOT = {"YouTube": ["12:00", "18:00"], "TikTok": ["12:00", "18:00", "21:00"]}
+SLOT = {"YouTube": ["12:00", "17:00"], "TikTok": ["12:00", "17:00", "21:00"]}
 HARI_KE_DEPAN = 14
 
 

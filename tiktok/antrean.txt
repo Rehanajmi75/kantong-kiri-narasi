@@ -1,5 +1,6 @@
 # Post TikTok yang sudah disetujui Raihan dan menunggu tempat di Buffer. Tiap baris: nama, kode dari "coba".
 # Jangan menambah baris sebelum ada izinnya. Urutan kirim mengikuti jam tayang di berkas post.
+# 27 Des 2026: Raihan memajukan slot 18.00 ke 17.00, jadi kode sembilan baris berganti. Yang berubah hanya jamnya.
 
 # Disetujui 24 Des 2026 15.32
 s18-warmindo      2fac0c5e  # 25 Des 21.00
@@ -11,12 +12,12 @@ s15b-kompos-3d    ebfd10f6  # 30 Des 21.00
 
 # Disetujui 24 Des 2026 13.57
 s35-biopori       677f6740  # 29 Des 12.00
-s40-jagung        d7e36059  # 31 Des 18.00
+s40-jagung        acb5c591  # 31 Des 17.00
 
 # Disetujui 24 Des 2026 14.37
-s36-uang-plastik  af055e3e  # 29 Des 18.00
+s36-uang-plastik  e15f1659  # 29 Des 17.00
 s37-indomie       8691a49c  # 30 Des 12.00
-s38-khong-guan    e4046647  # 30 Des 18.00
+s38-khong-guan    3373e144  # 30 Des 17.00
 s39-lele-ember    49906cf2  # 31 Des 12.00
 
 # Disetujui 24 Des 2026 16.15. Videonya tidak ada di repo, lihat README bagian "Video yang belum boleh terlihat"
@@ -27,20 +28,20 @@ h02               8dbbef2c  # 7 Jan 21.00, khusus horor
 
 # Disetujui 24 Des 2026 16.35
 s41-wc-rumah       8d802b11  # 2 Jan 12.00
-s42-rumah-panggung cf118254  # 5 Jan 18.00
+s42-rumah-panggung bdccfd40  # 5 Jan 17.00
 s43-helm           ee10340f  # 8 Jan 12.00
-s44-mesin-atm      e24ebc1d  # 12 Jan 18.00
+s44-mesin-atm      1b5df6b1  # 12 Jan 17.00
 s45-kulkas         290e75d5  # 15 Jan 12.00
 
 # Disetujui 25 Des 2026 15.34
 s46-gaji-oranye    a9c19f31  # 1 Jan 12.00
-s47-celengan       c60418ce  # 1 Jan 18.00
+s47-celengan       67e425c0  # 1 Jan 17.00
 
 # Disetujui 26 Des 2026 09.24
-s48-aqua           99d487dd  # 2 Jan 18.00
+s48-aqua           b2e7fc32  # 2 Jan 17.00
 s49-jebakan-nyamuk 832f8612  # 3 Jan 12.00
-s50-ojek-payung    e3b2030a  # 3 Jan 18.00
+s50-ojek-payung    904732cc  # 3 Jan 17.00
 
 # Disetujui 27 Des 2026 09.47 ("Ya")
 s51-sepatu-bata    a3d2d765  # 4 Jan 12.00
-s52-uang-kebon     be053865  # 4 Jan 18.00
+s52-uang-kebon     168fe2ae  # 4 Jan 17.00

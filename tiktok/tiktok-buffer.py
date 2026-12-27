@@ -6,7 +6,7 @@
     python tiktok/tiktok-buffer.py unggah-tertutup <nama>           # sama, tapi dari berkas terenkripsi (lihat README)
     python tiktok/tiktok-buffer.py jadwal <nama> --jadwal "..." --kode XXXXXXXX     # tayang otomatis, PUBLIK
     python tiktok/tiktok-buffer.py ganti <nama> --kode XXXXXXXX     # ganti video dan sampul post yang masih terjadwal
-    python tiktok/tiktok-buffer.py geser "<nama> <nama>" --jadwal "..."              # tanpa kode: cek dan cetak kode
+    python tiktok/tiktok-buffer.py geser "<nama> <nama>" --jadwal "..."              # tanpa kode: cek dan cetak kode; tanpa --jadwal: jam di tiap berkas
     python tiktok/tiktok-buffer.py geser "<nama> <nama>" --jadwal "..." --kode XXXXXXXX   # pindahkan jam tayangnya
     python tiktok/tiktok-buffer.py antrean                          # isi tempat kosong dari tiktok/antrean.txt, PUBLIK
     python tiktok/tiktok-buffer.py status                           # baca hasil tayang dari Buffer, perbarui catatan
@@ -589,22 +589,27 @@ def ganti(nama, kode):
 
 
 def geser(nama, jadwal, kode):
-    """Pindahkan jam tayang post yang masih terjadwal, satu jam untuk semua nama. Video, sampul, dan caption tetap."""
+    """Pindahkan jam tayang post yang masih terjadwal. Video, sampul, dan caption tetap.
+
+    Jam barunya isian jadwal (satu jam untuk semua nama), atau baris Jadwal: di tiap berkas kalau isian itu kosong.
+    """
     daftar = nama.split()
-    if not daftar or len(set(daftar)) != len(daftar) or not jadwal:
-        raise yt.Gagal("geser butuh nama (tanpa dobel) dan jadwal baru")
-    baru = jam_utc(jadwal)
+    if not daftar or len(set(daftar)) != len(daftar):
+        raise yt.Gagal("geser butuh nama (tanpa dobel)")
     catatan = {b["nama"]: b for b in keadaan_terakhir().values()}
     semua = []
     for n in daftar:
         post, b = baca_post(n), catatan.get(n)
         if not b:
             raise yt.Gagal(f"{n} belum pernah dijadwalkan")
+        if not jadwal and not post["jadwal"]:
+            raise yt.Gagal(f"{n} tidak punya baris Jadwal:")
+        baru = post["dueAt"] = jam_utc(jadwal or post["jadwal"])
         yt_jam = tayang_youtube(post)
         if yt_jam and baru < yt_jam:
             raise yt.Gagal(f"{n} baru tayang di YouTube {yt.ke_lokal(yt_jam)} WIB, TikTok tidak boleh lebih dulu")
         semua.append((post, b))
-    bahan = [AKUN, baru, [[p["nama"], b["id"], p["caption"]] for p, b in semua]]
+    bahan = [AKUN, [[p["nama"], b["id"], p["caption"], p["dueAt"]] for p, b in semua]]
     benar = hashlib.sha256(json.dumps(bahan).encode()).hexdigest()[:8]
     org, c, _ = cari_akun()
     kini = {p["id"]: p for p in post_di_buffer(org, c["id"])}
@@ -612,7 +617,7 @@ def geser(nama, jadwal, kode):
         p = kini.get(b["id"])
         if not p or p["status"] != "scheduled" or p["text"].strip() != post["caption"]:
             raise yt.Gagal(f"{post['nama']} tidak terjadwal di Buffer atau captionnya berbeda ({p and p['status']})")
-        print(f"{post['nama']}: {yt.ke_lokal(p['dueAt'])} -> {yt.ke_lokal(baru)} WIB")
+        print(f"{post['nama']}: {yt.ke_lokal(p['dueAt'])} -> {yt.ke_lokal(post['dueAt'])} WIB")
     print(f"Kode       : {benar}")
     if not kode:
         d = gql('{ __type(name: "EditPostInput") { inputFields { name description type { kind name ofType { name } } } } }')
@@ -625,7 +630,7 @@ def geser(nama, jadwal, kode):
     for post, b in semua:
         r = gql("mutation($i: EditPostInput!) { editPost(input: $i) { __typename ... on PostActionSuccess { post "
                 "{ id status dueAt schedulingType text } } ... on MutationError { message } } }",
-                {"i": {"id": b["id"], "mode": "customScheduled", "dueAt": baru,
+                {"i": {"id": b["id"], "mode": "customScheduled", "dueAt": post["dueAt"],
                        "metadata": {"tiktok": {"isAiGenerated": True}}}})["editPost"]
         if not r.get("post"):
             raise yt.Gagal(f"Buffer menolak {post['nama']} ({r['__typename']}): {r.get('message')}")
