@@ -18,7 +18,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import yt_umum as yt  # noqa: E402
 
 # Isian status yang boleh ditulis. videos.update mengganti seluruh bagian status, jadi semuanya dikirim lagi apa adanya.
-DITULIS = ("selfDeclaredMadeForKids", "containsSyntheticMedia", "embeddable", "publicStatsViewable", "license")
+DITULIS = ("selfDeclaredMadeForKids", "embeddable", "publicStatsViewable", "license")
+# YouTube tidak menyebut label AI waktu videonya dibaca (dicek 27 Des 2026), jadi label itu dikirim lagi seperti waktu
+# diunggah. Tanpa ini labelnya bisa hilang. Karena itu hanya video yang diunggah alat ini yang boleh diganti jamnya.
+LABEL_AI = {"containsSyntheticMedia": True}
 
 
 def folder_unggahan(vid):
@@ -41,6 +44,8 @@ def rencanakan(akses, jam, ids):
             raise yt.Gagal(f"{vid}: tidak ditemukan atau bukan video channel ini")
         if st["privacyStatus"] != "private" or not st.get("publishAt"):
             raise yt.Gagal(f"{vid}: bukan video privat yang terjadwal ({st['privacyStatus']})")
+        if not folder_unggahan(vid):
+            raise yt.Gagal(f"{vid}: tidak diunggah lewat alat ini, label AI-nya tidak diketahui. Tidak diubah")
         hilang = [k for k in DITULIS if k not in st]
         if hilang:
             raise yt.Gagal(f"{vid}: YouTube tidak menyebut {', '.join(hilang)}, jadi bisa ikut terhapus. Tidak diubah")
@@ -55,8 +60,9 @@ def ganti(akses, vid, v, lama, baru):
     if lama == yt.ke_lokal(baru):
         print(f"{vid}  {judul}\n    sudah {lama} WIB")
         return True
-    badan = {k: st[k] for k in DITULIS} | {"privacyStatus": "private", "publishAt": baru}
-    yt.panggil("PUT", f"{yt.API}/videos", akses, badan={"id": vid, "status": badan}, params={"part": "status"})
+    badan = {k: st[k] for k in DITULIS} | LABEL_AI | {"privacyStatus": "private", "publishAt": baru}
+    jawab = yt.panggil("PUT", f"{yt.API}/videos", akses, badan={"id": vid, "status": badan}, params={"part": "status"}).get("status", {})
+    print("    label AI di jawaban YouTube:", jawab.get("containsSyntheticMedia", "tidak disebut"))
     for _ in range(4):
         kini = (yt.daftar_video(akses, [vid]) or [{}])[0].get("status", {})
         if yt.ke_lokal(kini.get("publishAt")) == yt.ke_lokal(baru):
