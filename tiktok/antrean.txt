@@ -40,3 +40,7 @@ s47-celengan       c60418ce  # 1 Jan 18.00
 s48-aqua           99d487dd  # 2 Jan 18.00
 s49-jebakan-nyamuk 832f8612  # 3 Jan 12.00
 s50-ojek-payung    e3b2030a  # 3 Jan 18.00
+
+# Disetujui 27 Des 2026 09.47 ("Ya")
+s51-sepatu-bata    a3d2d765  # 4 Jan 12.00
+s52-uang-kebon     be053865  # 4 Jan 18.00
