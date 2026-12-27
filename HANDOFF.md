@@ -65,7 +65,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Min 27 Des 2026 21.53 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sen 28 Des 2026 01.53 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -96,7 +96,6 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Min 27 Des 21.00 | [s08-sanering](tiktok/post/s08-sanering.md) (jamnya sudah lewat, jalankan aksi=status) |
 | Sen 28 Des 12.00 | [s33-pentol](tiktok/post/s33-pentol.md) |
 | Sen 28 Des 17.00 | [s34-penjahit](tiktok/post/s34-penjahit.md) |
 | Sen 28 Des 21.00 | [s14-uang](tiktok/post/s14-uang.md) |
@@ -106,12 +105,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Rab 30 Des 12.00 | [s37-indomie](tiktok/post/s37-indomie.md) |
 | Rab 30 Des 17.00 | [s38-khong-guan](tiktok/post/s38-khong-guan.md) |
 | Rab 30 Des 21.00 | [s15b-kompos-3d](tiktok/post/s15b-kompos-3d.md) |
+| Kam 31 Des 12.00 | [s39-lele-ember](tiktok/post/s39-lele-ember.md) |
 
 ### TikTok, sudah diizinkan dan menunggu tempat di Buffer
 
 | Tayang (WIB) | Post |
 |---|---|
-| Kam 31 Des 12.00 | [s39-lele-ember](tiktok/post/s39-lele-ember.md) |
 | Kam 31 Des 17.00 | [s40-jagung](tiktok/post/s40-jagung.md) |
 | Kam 31 Des 21.00 | [h01-palasik](tiktok/post/h01-palasik.md) |
 | Jum 1 Jan 12.00 | [s46-gaji-oranye](tiktok/post/s46-gaji-oranye.md) |
@@ -175,6 +174,7 @@ Sudah tayang di Instagram: 29 Reels. Link-nya di [catatan](instagram/status-inst
 |---|---|---|
 | Jum 8 Jan | 17.00 | 17.00 |
 | Sab 9 Jan | 12.00, 17.00 | 12.00, 17.00 |
+| Min 10 Jan | 12.00, 17.00 | 12.00, 17.00 |
 
 ### Sudah tayang
 
@@ -217,27 +217,28 @@ Sudah tayang di Instagram: 29 Reels. Link-nya di [catatan](instagram/status-inst
 
 </details>
 
-<details><summary>TikTok, 17 video (menurut Buffer)</summary>
+<details><summary>TikTok, 18 video (menurut Buffer)</summary>
 
 | Tayang (WIB) | Post | Link |
 |---|---|---|
-| Min 27 Des 17.00 | s32-kopikeliling | https://tiktok.com/@kantongceritaid/video/7723922138092129556 |
-| Min 27 Des 12.00 | s25-kipas | https://tiktok.com/@kantongceritaid/video/7723844472932437268 |
-| Sab 26 Des 21.00 | s10-sayur-cepat | https://tiktok.com/@kantongceritaid/video/7723613289954954516 |
-| Sab 26 Des 18.00 | s29-guru | https://tiktok.com/@kantongceritaid/video/7723566735688764673 |
-| Sab 26 Des 12.00 | s28-cucisepatu | https://tiktok.com/@kantongceritaid/video/7723473292346133767 |
-| Jum 25 Des 21.00 | s18-warmindo | https://tiktok.com/@kantongceritaid/video/7723241946931531029 |
-| Jum 25 Des 18.00 | s27-gunting | https://tiktok.com/@kantongceritaid/video/7723195482180242709 |
-| Jum 25 Des 12.00 | s26-maggot | https://tiktok.com/@kantongceritaid/video/7723102240470355221 |
-| Kam 24 Des 21.00 | s12-esteh | https://tiktok.com/@kantongceritaid/video/7722870409103772929 |
-| Kam 24 Des 18.00 | s24-parkir | https://tiktok.com/@kantongceritaid/video/7722824044197793042 |
-| Kam 24 Des 15.00 | s11-bakso | https://tiktok.com/@kantongceritaid/video/7722777439616634113 |
-| Kam 24 Des 15.00 | s09-paralon | https://tiktok.com/@kantongceritaid/video/7722777410982120756 |
-| Kam 24 Des 15.00 | s06-penjaga-warung | https://tiktok.com/@kantongceritaid/video/7722777430330494260 |
-| Kam 24 Des 12.00 | s23-pisang | https://tiktok.com/@kantongceritaid/video/7722730855680036117 |
-| Rab 23 Des 22.00 | s07-seribu-jadi-satu | https://tiktok.com/@kantongceritaid/video/7722514631528434950 |
-| Rab 23 Des 21.00 | s01-nol-rupiah | https://tiktok.com/@kantongceritaid/video/7722498965077347592 |
-| Rab 23 Des 20.00 | s02-galon | https://tiktok.com/@kantongceritaid/video/7722483517787098420 |
+| Min 27 Des 21.00 | s08-sanering | https://www.tiktok.com/@kantongceritaid/video/7723984705183403265?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| Min 27 Des 17.00 | s32-kopikeliling | https://www.tiktok.com/@kantongceritaid/video/7723922138092129556?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| Min 27 Des 12.00 | s25-kipas | https://www.tiktok.com/@kantongceritaid/video/7723844472932437268?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| Sab 26 Des 21.00 | s10-sayur-cepat | https://www.tiktok.com/@kantongceritaid/video/7723613289954954516?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| Sab 26 Des 18.00 | s29-guru | https://www.tiktok.com/@kantongceritaid/video/7723566735688764673?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| Sab 26 Des 12.00 | s28-cucisepatu | https://www.tiktok.com/@kantongceritaid/video/7723473292346133767?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| Jum 25 Des 21.00 | s18-warmindo | https://www.tiktok.com/@kantongceritaid/video/7723241946931531029?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| Jum 25 Des 18.00 | s27-gunting | https://www.tiktok.com/@kantongceritaid/video/7723195482180242709?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| Jum 25 Des 12.00 | s26-maggot | https://www.tiktok.com/@kantongceritaid/video/7723102240470355221?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| Kam 24 Des 21.00 | s12-esteh | https://www.tiktok.com/@kantongceritaid/video/7722870409103772929?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| Kam 24 Des 18.00 | s24-parkir | https://www.tiktok.com/@kantongceritaid/video/7722824044197793042?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| Kam 24 Des 15.00 | s11-bakso | https://www.tiktok.com/@kantongceritaid/video/7722777439616634113?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| Kam 24 Des 15.00 | s09-paralon | https://www.tiktok.com/@kantongceritaid/video/7722777410982120756?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| Kam 24 Des 15.00 | s06-penjaga-warung | https://www.tiktok.com/@kantongceritaid/video/7722777430330494260?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| Kam 24 Des 12.00 | s23-pisang | https://www.tiktok.com/@kantongceritaid/video/7722730855680036117?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| Rab 23 Des 22.00 | s07-seribu-jadi-satu | https://www.tiktok.com/@kantongceritaid/video/7722514631528434950?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| Rab 23 Des 21.00 | s01-nol-rupiah | https://www.tiktok.com/@kantongceritaid/video/7722498965077347592?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| Rab 23 Des 20.00 | s02-galon | https://www.tiktok.com/@kantongceritaid/video/7722483517787098420?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 
 </details>
 
