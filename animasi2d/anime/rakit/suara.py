@@ -25,7 +25,7 @@ def popf(f=520,d=.13):q=tt(d);return np.sin(2*np.pi*(f*q+f*2.2*q*q))*np.sin(np.p
 def koin(f=2300,d=.5):q=tt(d);return sum(np.sin(2*np.pi*f*h*q)*np.exp(-q*(8+5*h)) for h in(1,1.5,2.76))*.35
 ramp=lambda a,c,fa=.25,fb=.25:np.clip((t-a)/fa,0,1)*np.clip((c-t)/fb,0,1)
 L=[c[0].rstrip('-') if c else 'halaman' for c in J['cam']];lat=lambda *x:sum((ramp(M[k] if k else -1,M[k+1]) for k in range(NA) if L[k] in x),np.zeros(N))
-sg,sr,kt,ml,pb,dl=lat('pasar'),lat('pasarsore'),lat('kota99'),lat('malam'),lat('pabrik'),lat('halaman','dapur72','ruangtamu','bank99','kantor84','studio72')
+sg,sr,kt,ml,pb,dl=lat('pasar','kampung'),lat('pasarsore'),lat('kota99'),lat('malam'),lat('pabrik'),lat('halaman','dapur72','ruangtamu','bank99','kantor84','studio72')
 sfx+=bp(noise(T),200,900)*.013*(sg+kt+sr*.6+dl*.35+ml*.6)+bp(noise(T),60,380)*(.5+.5*np.sin(2*np.pi*.23*t))*.03*(sg*.7+kt)+bp(noise(T),500,1500)*(.5+.5*np.sin(2*np.pi*2.3*t)*np.sin(2*np.pi*.7*t))*.014*sg
 sfx+=np.sin(2*np.pi*4300*t)*(.5+.5*np.sign(np.sin(2*np.pi*14*t)))*(.5+.5*np.sin(2*np.pi*.7*t))*.006*(sr+ml*1.4)+bp(noise(T),50,240)*(.6+.4*np.sign(np.sin(2*np.pi*3.1*t)))*.05*pb
 for a in np.arange(.5,T-1,1.9):
@@ -65,6 +65,13 @@ def main(a,j,d=None):
     elif j=='error':
         for k in(0,.18):q=tt(.14);add(sfx,a+k,np.sign(np.sin(2*np.pi*190*q))*np.sin(np.pi*q/.14),.06)
     elif j=='kaleng':add(sfx,a,sum(np.sin(2*np.pi*f*tt(.5))*np.exp(-tt(.5)*9) for f in(620,1430,2210)),.08);add(sfx,a,kertas(.1),.12)
+    elif j=='hap':q=tt(.16);add(sfx,a,np.sin(2*np.pi*(520*q-1300*q*q))*np.sin(np.pi*q/.16)**.6,.3);add(sfx,a+.13,thud(80,.4),.6);add(sfx,a+.2,popf(210,.16),.3)
+    elif j=='ciprat':
+        q=tt(.6);add(sfx,a,bp(noise(.6),500,6500)*np.exp(-q*7)*np.minimum(q/.01,1),.2)
+        for k in range(5):add(sfx,a+.06+k*.06+rng.uniform(0,.03),popf(rng.uniform(500,1100),.06),.07)
+    elif j=='sendawa':x=tt(d or 1.0);D_=d or 1.0;f=95+18*np.sin(2*np.pi*3.1*x)-22*x;p=np.cumsum(f)/SR;g=np.sign(np.sin(2*np.pi*p))*.5+np.sin(2*np.pi*p)*.5;add(sfx,a,bp(g*(.6+.4*np.sin(2*np.pi*27*x)),90,1300)*np.minimum(x/.04,1)*np.clip((D_-x)/.25,0,1),.42)
+    elif j=='motor':x=tt(d or 1.5);D_=d or 1.5;p=np.cumsum(70+25*np.sin(np.pi*x/D_))/SR;add(sfx,a,bp(np.sign(np.sin(2*np.pi*p))+.5*noise(D_),70,900)*np.sin(np.pi*np.clip(x/D_,0,1))**.5,.13)
+    elif j=='sorak':x=tt(d or 1.2);D_=d or 1.2;add(sfx,a,(bp(noise(D_),500,1300)+.7*bp(noise(D_),1500,2900))*(.75+.25*np.sin(2*np.pi*6.3*x))*np.sin(np.pi*x/D_)**.5,.1)
     else:raise SystemExit('jenis '+j)
 for q in C.SFX:main(w(q[0],q[1])-.03,q[2],q[3] if len(q)>3 else None)
 if 'follow' in A:naik(w(NA-1,'Follow')) # cuplikan contoh tidak punya kata itu

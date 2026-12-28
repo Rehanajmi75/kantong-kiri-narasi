@@ -2,6 +2,7 @@
 import json,difflib,re,subprocess,sys,os,importlib
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);R=os.path.join(H,'../../../');K_=os.environ.get('KERJA','/tmp/kerja');v=sys.argv[1];C=importlib.import_module('v'+v);D=.2;O=f'{K_}/v{v}';os.makedirs(O,exist_ok=True)
 AU=os.environ.get('AUDIO',R+'audio');nas=open(R+f'naskah/{C.NAMA}.txt').read().split();den=json.load(open(f'{AU}/{C.NAMA}.cek.json'))['kata']
+if hasattr(C,'TANPA_TEKS'):nas=[x.strip('"') for x in nas] # tanda kutip ada di balon ucapan
 b=lambda k:re.sub(r'[^a-z0-9]','',k.lower());A=[b(x) for x in nas];B=[b(x['kata']) for x in den];t=[None]*len(A)
 for op,i1,i2,j1,j2 in difflib.SequenceMatcher(None,A,B,autojunk=False).get_opcodes():
     if i1==i2 or j1==j2:continue
@@ -56,6 +57,8 @@ for q in G:
         if w and w[-1][1]==x[3]:w[-1][0]+=' '+x[0]
         else:w.append([x[0],x[3]])
     tk.append(dict(a=round(a,3),b=round(e,3),w=w))
+for f in getattr(C,'TANPA_TEKS',[]): # kutipan yang sudah tertulis di balon ucapan tidak ditulis dua kali. Frasa berurutan sesuai naskah
+    i=cari(f,getattr(C,'_dari',0));C._dari=i+1;a,z=K[i][1]-.05,K[i+len(f.split())-1][2]+.05;tk=[q for q in tk if not(a-.02<=q['a']+.04<z)]
 tk[0]['a']=-1;tk[-1]['b']=S[-1]-.4;json.dump(dict(T=S[-1],mulai=S,kata=K,cam=cam,teks=tk),open(O+'/video.json','w'),indent=0)
 if getattr(C,'PK',0): # bukaan mulut dari volume suara, 60 per detik
     import array;q=array.array('f',subprocess.run(['ffmpeg','-v','error','-i',f'{AU}/{C.NAMA}.mp3','-ac','1','-ar','12000','-f','f32le','-'],capture_output=True).stdout);r=[sum(x*x for x in q[i:i+200])**.5 for i in range(0,len(q),200)];mx=sorted(r)[int(len(r)*.95)];e=[0.0]*int(D*60)+[min(1,(x/mx)**1.2) for x in r];e=[round((e[max(0,i-1)]+2*e[i]+e[min(len(e)-1,i+1)])/4,3) for i in range(len(e))];json.dump(e+[0]*240,open(O+'/env.json','w'))

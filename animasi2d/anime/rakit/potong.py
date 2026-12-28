@@ -26,7 +26,7 @@ SORE=dict(teduh=[.80,.80,.90],terang=[.80,.97,1.10],garis=[[-40,200,.12],[260,12
 KA=dict(teduh=[.90,.91,.92],terang=[.94,1.01,1.05],garis=[[660,130,.14],[860,110,.12]],miring=-420);KI=dict(teduh=[.92,.93,.92],terang=[.96,1.02,1.05],garis=[[120,130,.13],[320,110,.11]],miring=420)
 MLM=dict(teduh=[.84,.78,.82],terang=[.86,.88,.98],garis=[],miring=0);MD=dict(teduh=[.95,.96,.95],terang=[.98,1.02,1.03],garis=[],miring=0)
 SBH=dict(teduh=[.90,.88,.92],terang=[.90,.99,1.08],garis=[[560,220,.10]],miring=300)
-LUAR={'pasar':(842,SIANG,.12),'pasarsore':(840,SORE,.12),'kota99':(836,SIANG,.30),'malam':(836,MLM,.12),'subuh27':(835,SBH,.12),'pom74':(836,SIANG,.12),'hujankota':(836,dict(teduh=[.90,.88,.84],terang=[.96,.98,.98],garis=[],miring=0),.12),'kebun':(878,dict(teduh=[.92,.92,.90],terang=[.96,1.02,1.08],garis=[[330,120,.10]],miring=-420),.12)}
+LUAR={'pasar':(842,SIANG,.12),'pasarsore':(840,SORE,.12),'kota99':(836,SIANG,.30),'malam':(836,MLM,.12),'subuh27':(835,SBH,.12),'pom74':(836,SIANG,.12),'hujankota':(836,dict(teduh=[.90,.88,.84],terang=[.96,.98,.98],garis=[],miring=0),.12),'kampung':(836,SIANG,.30),'kampunghujan':(836,dict(teduh=[.90,.88,.84],terang=[.96,.98,.98],garis=[],miring=0),.30),'kebun':(878,dict(teduh=[.92,.92,.90],terang=[.96,1.02,1.08],garis=[[330,120,.10]],miring=-420),.12)}
 # dalam ruang: garis lantai, cahaya, lubang jendela [poligon di koordinat 768x1344], tambahan
 DALAM={'dapur72':(866,KA,[[(417,243),(551,243),(551,565),(417,565)],[(559,243),(694,243),(694,565),(559,565)]]),
  'ruangtamu':(866,KI,[[(114,184),(198,184),(198,358),(110,358)],[(209,184),(294,184),(302,358),(209,358)],[(108,368),(198,368),(198,544),(98,544)],[(209,368),(304,368),(310,544),(209,544)]]),
@@ -39,7 +39,7 @@ if n in LUAR:
     yT,C,pl=LUAR[n];M=cv2.imread(f'{md}/{n}.png',-1)[...,3];M=(M>100).astype(np.uint8)
     if n=='malam':M[:585]=0
     M[yT-4:]=1;fg=cv2.erode(M,E_(9));bg=1-cv2.dilate(M,E_(16));g=np.where(M>0,3,2).astype(np.uint8);g[fg>0]=1;g[bg>0]=0
-    if n=='kota99':g[(cv2.erode(M,E_(4))==0)&(M>0)]=3
+    if n in('kota99','kampung','kampunghujan'):g[(cv2.erode(M,E_(4))==0)&(M>0)]=3
     B0,F0=np.zeros((1,65)),np.zeros((1,65));cv2.grabCut(LB,g,None,B0,F0,6,cv2.GC_INIT_WITH_MASK);K=((g==1)|(g==3)).astype(np.uint8)
     num,lb,st,_=cv2.connectedComponentsWithStats(K)
     for i in range(1,num):
