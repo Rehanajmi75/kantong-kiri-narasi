@@ -72,3 +72,4 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-27 11:39 | ganti-jam | Uang Kebon: Gaji Kuli Zaman Belanda yang Cuma Laku di Satu Warung #shorts | AgOPU2mUcdQ | https://youtube.com/shorts/AgOPU2mUcdQ | private | 2027-01-04 17:00 | processed |
 | 2026-12-27 11:39 | ganti-jam | Kenapa Tiang Rumah Panggung Nggak Ditanam? #shorts | sO3-0ojLjEM | https://youtube.com/shorts/sO3-0ojLjEM | private | 2027-01-05 17:00 | processed |
 | 2026-12-27 11:39 | ganti-jam | Mesin ATM Pertama Belum Pakai Kartu, Terus Pakai Apa? #shorts | BUkVznkFFzs | https://youtube.com/shorts/BUkVznkFFzs | private | 2027-01-12 17:00 | processed |
+| 2026-12-28 23:11 | unggah-jadwal | Penghasilan Tukang Cukur Sehari, dan Kenapa Banyak dari Garut #shorts | aRgw8ho0gaA | https://youtube.com/shorts/aRgw8ho0gaA | private | 2027-01-05 12:00 | processed |
