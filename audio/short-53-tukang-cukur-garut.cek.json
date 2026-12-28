@@ -1,0 +1,471 @@
+{
+ "audio": "audio/short-53-tukang-cukur-garut.mp3",
+ "naskah": "naskah/short-53-tukang-cukur-garut.txt",
+ "model": "large-v3",
+ "terdengar": "Sekali cukur Rp20.000, sehari dapat berapa? Kira-kira Rp200.000-Rp300.000. Ini Andri, perantau Garut yang buka pangkas rambut di Jakarta Timur. Sehari pelanggannya 10-15 orang, kalau sepi banget cuma Rp80.000. Pas libur bisa Rp800.000, tapi itu belum untung bersih ya. Terus kok banyak tukang cukur dari Garut? Salah satu ceritanya, zaman DITII banyak warga mengungsi. Di perantauan, gunting jadi cara bertahan hidup. Ilmunya turun ke anak, terus ke cucu. Makanya ada sebutan Asgar, asli Garut. Kamu tim A, pangkas rambut? Atau tim B, barbershop?",
+ "masalah": [
+  {
+   "naskah": "sampai",
+   "terdengar": "ribu rupiah",
+   "detik": null
+  },
+  {
+   "naskah": "de i te i i",
+   "terdengar": "ditii",
+   "detik": 28.78
+  }
+ ],
+ "lolos": false,
+ "kata": [
+  {
+   "kata": "Sekali",
+   "mulai": 0.0,
+   "selesai": 0.32
+  },
+  {
+   "kata": "cukur",
+   "mulai": 0.32,
+   "selesai": 0.88
+  },
+  {
+   "kata": "Rp20",
+   "mulai": 0.88,
+   "selesai": 1.14
+  },
+  {
+   "kata": ".000,",
+   "mulai": 1.14,
+   "selesai": 1.76
+  },
+  {
+   "kata": "sehari",
+   "mulai": 1.8,
+   "selesai": 2.7
+  },
+  {
+   "kata": "dapat",
+   "mulai": 2.7,
+   "selesai": 2.86
+  },
+  {
+   "kata": "berapa?",
+   "mulai": 2.86,
+   "selesai": 3.3
+  },
+  {
+   "kata": "Kira",
+   "mulai": 3.44,
+   "selesai": 4.2
+  },
+  {
+   "kata": "-kira",
+   "mulai": 4.2,
+   "selesai": 4.66
+  },
+  {
+   "kata": "Rp200",
+   "mulai": 4.66,
+   "selesai": 5.44
+  },
+  {
+   "kata": ".000",
+   "mulai": 5.44,
+   "selesai": 5.8
+  },
+  {
+   "kata": "-Rp300",
+   "mulai": 5.8,
+   "selesai": 6.62
+  },
+  {
+   "kata": ".000.",
+   "mulai": 6.62,
+   "selesai": 7.06
+  },
+  {
+   "kata": "Ini",
+   "mulai": 7.43,
+   "selesai": 7.84
+  },
+  {
+   "kata": "Andri,",
+   "mulai": 7.84,
+   "selesai": 8.28
+  },
+  {
+   "kata": "perantau",
+   "mulai": 8.48,
+   "selesai": 9.18
+  },
+  {
+   "kata": "Garut",
+   "mulai": 9.18,
+   "selesai": 9.58
+  },
+  {
+   "kata": "yang",
+   "mulai": 9.58,
+   "selesai": 9.8
+  },
+  {
+   "kata": "buka",
+   "mulai": 9.8,
+   "selesai": 10.14
+  },
+  {
+   "kata": "pangkas",
+   "mulai": 10.14,
+   "selesai": 10.44
+  },
+  {
+   "kata": "rambut",
+   "mulai": 10.44,
+   "selesai": 10.88
+  },
+  {
+   "kata": "di",
+   "mulai": 10.88,
+   "selesai": 11.0
+  },
+  {
+   "kata": "Jakarta",
+   "mulai": 11.0,
+   "selesai": 11.34
+  },
+  {
+   "kata": "Timur.",
+   "mulai": 11.34,
+   "selesai": 11.8
+  },
+  {
+   "kata": "Sehari",
+   "mulai": 12.14,
+   "selesai": 12.96
+  },
+  {
+   "kata": "pelanggannya",
+   "mulai": 12.96,
+   "selesai": 13.7
+  },
+  {
+   "kata": "10",
+   "mulai": 13.7,
+   "selesai": 14.06
+  },
+  {
+   "kata": "-15",
+   "mulai": 14.06,
+   "selesai": 14.86
+  },
+  {
+   "kata": "orang,",
+   "mulai": 14.86,
+   "selesai": 15.3
+  },
+  {
+   "kata": "kalau",
+   "mulai": 15.6,
+   "selesai": 16.16
+  },
+  {
+   "kata": "sepi",
+   "mulai": 16.16,
+   "selesai": 16.5
+  },
+  {
+   "kata": "banget",
+   "mulai": 16.5,
+   "selesai": 16.8
+  },
+  {
+   "kata": "cuma",
+   "mulai": 16.8,
+   "selesai": 17.26
+  },
+  {
+   "kata": "Rp80",
+   "mulai": 17.26,
+   "selesai": 17.78
+  },
+  {
+   "kata": ".000.",
+   "mulai": 17.78,
+   "selesai": 18.24
+  },
+  {
+   "kata": "Pas",
+   "mulai": 18.24,
+   "selesai": 18.98
+  },
+  {
+   "kata": "libur",
+   "mulai": 18.98,
+   "selesai": 19.5
+  },
+  {
+   "kata": "bisa",
+   "mulai": 19.5,
+   "selesai": 19.88
+  },
+  {
+   "kata": "Rp800",
+   "mulai": 19.88,
+   "selesai": 20.76
+  },
+  {
+   "kata": ".000,",
+   "mulai": 20.76,
+   "selesai": 21.28
+  },
+  {
+   "kata": "tapi",
+   "mulai": 21.36,
+   "selesai": 22.06
+  },
+  {
+   "kata": "itu",
+   "mulai": 22.06,
+   "selesai": 22.52
+  },
+  {
+   "kata": "belum",
+   "mulai": 22.52,
+   "selesai": 22.78
+  },
+  {
+   "kata": "untung",
+   "mulai": 22.78,
+   "selesai": 23.06
+  },
+  {
+   "kata": "bersih",
+   "mulai": 23.06,
+   "selesai": 23.44
+  },
+  {
+   "kata": "ya.",
+   "mulai": 23.44,
+   "selesai": 23.54
+  },
+  {
+   "kata": "Terus",
+   "mulai": 23.96,
+   "selesai": 24.64
+  },
+  {
+   "kata": "kok",
+   "mulai": 24.64,
+   "selesai": 24.94
+  },
+  {
+   "kata": "banyak",
+   "mulai": 24.94,
+   "selesai": 25.28
+  },
+  {
+   "kata": "tukang",
+   "mulai": 25.28,
+   "selesai": 25.64
+  },
+  {
+   "kata": "cukur",
+   "mulai": 25.64,
+   "selesai": 25.94
+  },
+  {
+   "kata": "dari",
+   "mulai": 25.94,
+   "selesai": 26.12
+  },
+  {
+   "kata": "Garut?",
+   "mulai": 26.12,
+   "selesai": 26.54
+  },
+  {
+   "kata": "Salah",
+   "mulai": 26.54,
+   "selesai": 27.3
+  },
+  {
+   "kata": "satu",
+   "mulai": 27.3,
+   "selesai": 27.44
+  },
+  {
+   "kata": "ceritanya,",
+   "mulai": 27.44,
+   "selesai": 28.0
+  },
+  {
+   "kata": "zaman",
+   "mulai": 28.2,
+   "selesai": 28.78
+  },
+  {
+   "kata": "DITII",
+   "mulai": 28.78,
+   "selesai": 29.64
+  },
+  {
+   "kata": "banyak",
+   "mulai": 29.64,
+   "selesai": 30.24
+  },
+  {
+   "kata": "warga",
+   "mulai": 30.24,
+   "selesai": 30.82
+  },
+  {
+   "kata": "mengungsi.",
+   "mulai": 30.82,
+   "selesai": 31.36
+  },
+  {
+   "kata": "Di",
+   "mulai": 31.51,
+   "selesai": 31.92
+  },
+  {
+   "kata": "perantauan,",
+   "mulai": 31.92,
+   "selesai": 32.68
+  },
+  {
+   "kata": "gunting",
+   "mulai": 32.7,
+   "selesai": 33.46
+  },
+  {
+   "kata": "jadi",
+   "mulai": 33.46,
+   "selesai": 33.62
+  },
+  {
+   "kata": "cara",
+   "mulai": 33.62,
+   "selesai": 33.86
+  },
+  {
+   "kata": "bertahan",
+   "mulai": 33.86,
+   "selesai": 34.28
+  },
+  {
+   "kata": "hidup.",
+   "mulai": 34.28,
+   "selesai": 34.7
+  },
+  {
+   "kata": "Ilmunya",
+   "mulai": 34.92,
+   "selesai": 35.74
+  },
+  {
+   "kata": "turun",
+   "mulai": 35.74,
+   "selesai": 36.12
+  },
+  {
+   "kata": "ke",
+   "mulai": 36.12,
+   "selesai": 36.18
+  },
+  {
+   "kata": "anak,",
+   "mulai": 36.18,
+   "selesai": 36.58
+  },
+  {
+   "kata": "terus",
+   "mulai": 36.68,
+   "selesai": 37.1
+  },
+  {
+   "kata": "ke",
+   "mulai": 37.1,
+   "selesai": 37.3
+  },
+  {
+   "kata": "cucu.",
+   "mulai": 37.3,
+   "selesai": 37.74
+  },
+  {
+   "kata": "Makanya",
+   "mulai": 37.78,
+   "selesai": 38.6
+  },
+  {
+   "kata": "ada",
+   "mulai": 38.6,
+   "selesai": 38.96
+  },
+  {
+   "kata": "sebutan",
+   "mulai": 38.96,
+   "selesai": 39.56
+  },
+  {
+   "kata": "Asgar,",
+   "mulai": 39.56,
+   "selesai": 40.24
+  },
+  {
+   "kata": "asli",
+   "mulai": 40.36,
+   "selesai": 41.08
+  },
+  {
+   "kata": "Garut.",
+   "mulai": 41.08,
+   "selesai": 41.4
+  },
+  {
+   "kata": "Kamu",
+   "mulai": 41.87,
+   "selesai": 42.28
+  },
+  {
+   "kata": "tim",
+   "mulai": 42.28,
+   "selesai": 42.4
+  },
+  {
+   "kata": "A,",
+   "mulai": 42.4,
+   "selesai": 42.72
+  },
+  {
+   "kata": "pangkas",
+   "mulai": 42.82,
+   "selesai": 43.28
+  },
+  {
+   "kata": "rambut?",
+   "mulai": 43.28,
+   "selesai": 43.74
+  },
+  {
+   "kata": "Atau",
+   "mulai": 43.74,
+   "selesai": 44.48
+  },
+  {
+   "kata": "tim",
+   "mulai": 44.48,
+   "selesai": 44.64
+  },
+  {
+   "kata": "B,",
+   "mulai": 44.64,
+   "selesai": 44.86
+  },
+  {
+   "kata": "barbershop?",
+   "mulai": 45.0,
+   "selesai": 45.66
+  }
+ ]
+}
