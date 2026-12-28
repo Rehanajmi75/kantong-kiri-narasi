@@ -65,7 +65,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sen 28 Des 2026 21.49 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sen 28 Des 2026 23.09 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -147,6 +147,8 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-instagram.jsonl).
 
+**Berkas Reels yang belum diizinkan Raihan:** s53-tukang-cukur (Sel 5 Jan 12.00).
+
 ### Rencana, belum dijadwalkan
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
@@ -169,7 +171,7 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
 | Kam 14 Jan 12.00 | short-68-kopiko-luar-angkasa | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
 | Kam 14 Jan 17.00 | short-69-bikin-tauge | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
 
-**Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s16-kopi (Sen 4 Jan 21.00), s19-gorengan (Sel 5 Jan 21.00), s20-ojol (Rab 6 Jan 21.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00).
+**Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s16-kopi (Sen 4 Jan 21.00), s53-tukang-cukur (Sel 5 Jan 12.00), s19-gorengan (Sel 5 Jan 21.00), s20-ojol (Rab 6 Jan 21.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00).
 
 ### Slot kosong, 14 hari ke depan
 
