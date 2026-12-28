@@ -65,13 +65,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sen 28 Des 2026 12.44 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sen 28 Des 2026 21.16 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
-| Sen 28 Des 17.00 | Penghasilan Tukang Jahit Keliling: Rp50 Ribu Sehari, Kadang Nol | `Zjed67f2qtY` |
 | Sel 29 Des 12.00 | Halaman Becek Tiap Hujan? Bikin Lubang Biopori 1 Meter | `0M7xYnRxqVE` |
 | Sel 29 Des 17.00 | Uang Plastik Rp100 Ribu 1999, Kenapa Balik ke Kertas? | `fjCXdnfq5Qs` |
 | Rab 30 Des 12.00 | Indomie Awalnya Bukan Buatan Indofood, Ini Pembuatnya | `StMr0M40lpU` |
@@ -95,9 +94,6 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Sen 28 Des 12.00 | [s33-pentol](tiktok/post/s33-pentol.md) (jamnya sudah lewat, jalankan aksi=status) |
-| Sen 28 Des 17.00 | [s34-penjahit](tiktok/post/s34-penjahit.md) |
-| Sen 28 Des 21.00 | [s14-uang](tiktok/post/s14-uang.md) |
 | Sel 29 Des 12.00 | [s35-biopori](tiktok/post/s35-biopori.md) |
 | Sel 29 Des 17.00 | [s36-uang-plastik](tiktok/post/s36-uang-plastik.md) |
 | Sel 29 Des 21.00 | [s03-gaji-bokek](tiktok/post/s03-gaji-bokek.md) |
@@ -105,14 +101,14 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Rab 30 Des 17.00 | [s38-khong-guan](tiktok/post/s38-khong-guan.md) |
 | Rab 30 Des 21.00 | [s15b-kompos-3d](tiktok/post/s15b-kompos-3d.md) |
 | Kam 31 Des 12.00 | [s39-lele-ember](tiktok/post/s39-lele-ember.md) |
+| Kam 31 Des 17.00 | [s40-jagung](tiktok/post/s40-jagung.md) |
+| Kam 31 Des 21.00 | [h01-palasik](tiktok/post/h01-palasik.md) |
+| Jum 1 Jan 12.00 | [s46-gaji-oranye](tiktok/post/s46-gaji-oranye.md) |
 
 ### TikTok, sudah diizinkan dan menunggu tempat di Buffer
 
 | Tayang (WIB) | Post |
 |---|---|
-| Kam 31 Des 17.00 | [s40-jagung](tiktok/post/s40-jagung.md) |
-| Kam 31 Des 21.00 | [h01-palasik](tiktok/post/h01-palasik.md) |
-| Jum 1 Jan 12.00 | [s46-gaji-oranye](tiktok/post/s46-gaji-oranye.md) |
 | Jum 1 Jan 17.00 | [s47-celengan](tiktok/post/s47-celengan.md) |
 | Sab 2 Jan 12.00 | [s41-wc-rumah](tiktok/post/s41-wc-rumah.md) |
 | Sab 2 Jan 17.00 | [s48-aqua](tiktok/post/s48-aqua.md) |
@@ -184,10 +180,11 @@ Sudah tayang di Instagram: 32 Reels. Link-nya di [catatan](instagram/status-inst
 
 ### Sudah tayang
 
-<details><summary>YouTube, 33 video (menurut jam jadwal di catatan)</summary>
+<details><summary>YouTube, 34 video (menurut jam jadwal di catatan)</summary>
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
+| Sen 28 Des 17.00 | Penghasilan Tukang Jahit Keliling: Rp50 Ribu Sehari, Kadang Nol | `Zjed67f2qtY` |
 | Sen 28 Des 12.00 | Jualan Pentol Modal Rp3,5 Juta, Benar Laku 300 Cup Sehari? | `IQcMz6nIbeU` |
 | Min 27 Des 17.00 | Untung Starling Kopi Keliling Sehari, Modal Rp3 Juta | `uhpmSr_yhus` |
 | Min 27 Des 12.00 | Cara Bersihin Kipas Angin Sampai Tuntas, 7 Langkah | `i9in4Qh3o4Q` |
@@ -224,10 +221,13 @@ Sudah tayang di Instagram: 32 Reels. Link-nya di [catatan](instagram/status-inst
 
 </details>
 
-<details><summary>TikTok, 18 video (menurut Buffer)</summary>
+<details><summary>TikTok, 21 video (menurut Buffer)</summary>
 
 | Tayang (WIB) | Post | Link |
 |---|---|---|
+| Sen 28 Des 21.00 | s14-uang | https://tiktok.com/@kantongceritaid/video/7724355853930859794 |
+| Sen 28 Des 17.00 | s34-penjahit | https://tiktok.com/@kantongceritaid/video/7724293401348164870 |
+| Sen 28 Des 12.00 | s33-pentol | https://tiktok.com/@kantongceritaid/video/7724215603401198855 |
 | Min 27 Des 21.00 | s08-sanering | https://www.tiktok.com/@kantongceritaid/video/7723984705183403265?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | Min 27 Des 17.00 | s32-kopikeliling | https://www.tiktok.com/@kantongceritaid/video/7723922138092129556?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | Min 27 Des 12.00 | s25-kipas | https://www.tiktok.com/@kantongceritaid/video/7723844472932437268?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
