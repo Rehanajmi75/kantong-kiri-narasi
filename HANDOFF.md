@@ -65,13 +65,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sen 28 Des 2026 02.00 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sen 28 Des 2026 12.44 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
-| Sen 28 Des 12.00 | Jualan Pentol Modal Rp3,5 Juta, Benar Laku 300 Cup Sehari? | `IQcMz6nIbeU` |
 | Sen 28 Des 17.00 | Penghasilan Tukang Jahit Keliling: Rp50 Ribu Sehari, Kadang Nol | `Zjed67f2qtY` |
 | Sel 29 Des 12.00 | Halaman Becek Tiap Hujan? Bikin Lubang Biopori 1 Meter | `0M7xYnRxqVE` |
 | Sel 29 Des 17.00 | Uang Plastik Rp100 Ribu 1999, Kenapa Balik ke Kertas? | `fjCXdnfq5Qs` |
@@ -96,7 +95,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Sen 28 Des 12.00 | [s33-pentol](tiktok/post/s33-pentol.md) |
+| Sen 28 Des 12.00 | [s33-pentol](tiktok/post/s33-pentol.md) (jamnya sudah lewat, jalankan aksi=status) |
 | Sen 28 Des 17.00 | [s34-penjahit](tiktok/post/s34-penjahit.md) |
 | Sen 28 Des 21.00 | [s14-uang](tiktok/post/s14-uang.md) |
 | Sel 29 Des 12.00 | [s35-biopori](tiktok/post/s35-biopori.md) |
@@ -131,7 +130,6 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Reel | Keadaan |
 |---|---|---|
-| Sen 28 Des 12.00 | [s33-pentol](instagram/post/s33-pentol.md) | di Buffer |
 | Sen 28 Des 17.00 | [s34-penjahit](instagram/post/s34-penjahit.md) | di Buffer |
 | Sel 29 Des 12.00 | [s35-biopori](instagram/post/s35-biopori.md) | di Buffer |
 | Sel 29 Des 17.00 | [s36-uang-plastik](instagram/post/s36-uang-plastik.md) | di Buffer |
@@ -152,17 +150,29 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sel 12 Jan 17.00 | [s44-mesin-atm](instagram/post/s44-mesin-atm.md) | menunggu tempat di Buffer |
 | Jum 15 Jan 12.00 | [s45-kulkas](instagram/post/s45-kulkas.md) | menunggu tempat di Buffer |
 
-Sudah tayang di Instagram: 31 Reels. Link-nya di [catatan](instagram/status-instagram.jsonl).
+Sudah tayang di Instagram: 32 Reels. Link-nya di [catatan](instagram/status-instagram.jsonl).
 
 ### Rencana, belum dijadwalkan
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
 |---|---|---|---|---|---|---|
-| Sel 5 Jan 12.00 | short-53-tukang-cukur-garut | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Sel 5 Jan 12.00 | short-53-tukang-cukur-garut | ada | ada | ada | ada | video jadi (render 28 Des, 39 detik), menunggu izin tayang Raihan |
 | Rab 6 Jan 12.00 | short-54-harga-bensin-dulu | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Rab 6 Jan 17.00 | short-55-bikin-tempe | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Kam 7 Jan 17.00 | short-57-konter-pulsa | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Jum 8 Jan 17.00 | short-58-sol-sepatu | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
+| Sab 9 Jan 12.00 | short-59-odol | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
+| Sab 9 Jan 17.00 | short-60-telur-asin | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
+| Min 10 Jan 12.00 | short-61-cilok-haji | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
+| Min 10 Jan 17.00 | short-62-kapal-api | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
+| Sen 11 Jan 12.00 | short-63-uang-500-orang-utan | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
+| Sen 11 Jan 17.00 | short-64-kerikil-rel | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
+| Sel 12 Jan 12.00 | short-65-kembalian-permen | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
+| Rab 13 Jan 12.00 | short-66-tutup-pulpen | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
+| Rab 13 Jan 17.00 | short-67-uang-pertama-1946 | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
+| Kam 14 Jan 12.00 | short-68-kopiko-luar-angkasa | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
+| Kam 14 Jan 17.00 | short-69-bikin-tauge | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
 
 **Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s16-kopi (Sen 4 Jan 21.00), s19-gorengan (Sel 5 Jan 21.00), s20-ojol (Rab 6 Jan 21.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00).
 
@@ -170,16 +180,15 @@ Sudah tayang di Instagram: 31 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Tanggal | YouTube | TikTok |
 |---|---|---|
-| Jum 8 Jan | 17.00 | 17.00 |
-| Sab 9 Jan | 12.00, 17.00 | 12.00, 17.00 |
-| Min 10 Jan | 12.00, 17.00 | 12.00, 17.00 |
+| - | penuh | penuh |
 
 ### Sudah tayang
 
-<details><summary>YouTube, 32 video (menurut jam jadwal di catatan)</summary>
+<details><summary>YouTube, 33 video (menurut jam jadwal di catatan)</summary>
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
+| Sen 28 Des 12.00 | Jualan Pentol Modal Rp3,5 Juta, Benar Laku 300 Cup Sehari? | `IQcMz6nIbeU` |
 | Min 27 Des 17.00 | Untung Starling Kopi Keliling Sehari, Modal Rp3 Juta | `uhpmSr_yhus` |
 | Min 27 Des 12.00 | Cara Bersihin Kipas Angin Sampai Tuntas, 7 Langkah | `i9in4Qh3o4Q` |
 | Sab 26 Des 18.00 | Gaji Guru Honorer Ternyata Segini, 1 dari 5 di Bawah Rp500 Ribu | `6YK0Qt36qBE` |
