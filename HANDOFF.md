@@ -309,6 +309,7 @@ Hanya namanya. Isinya tidak pernah ditulis di repo, chat, atau log. Secret tetap
 | `BUFFER_API_KEY` | Settings > Secrets and variables > Actions | TikTok dan Instagram |
 | `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` | Settings > Secrets and variables > Actions | Video privat di R2, bucket `kantong-cerita` |
 | `YOUTUBE_CLIENT_JSON`, `YOUTUBE_TOKEN_JSON` | Settings > Environments > `youtube-unggah` | YouTube |
+| `PRIVAT_TOKEN` | Settings > Secrets and variables > Actions | `catat-privat.yml`. Belum dipasang per 29 Des, dan tanpa itu workflow-nya tidak melakukan apa-apa |
 
 Kalau izin YouTube habis, Raihan menjalankan `python youtube/youtube-izin.py --ke-github` di komputernya.
 
@@ -326,6 +327,7 @@ Kalau izin YouTube habis, Raihan menjalankan `python youtube/youtube-izin.py --k
 | Halaman dashboard | Akun claude.ai Raihan. Kodenya di [dashboard/](dashboard/) | Buat ulang dari folder itu |
 | Rutin harian | Akun Claude ini. Daftarnya di [Rutin harian](#rutin-harian) | Pasang lagi di akun baru. Antrean TikTok dan Instagram, perapian R2, dan status di berkas ini tetap jalan karena ada di GitHub |
 | Semua soal horor | Repo `kantong-horor` | |
+| Catatan yang tidak untuk umum | Repo privat terpisah, `kantong-kiri-privat`. Akun baru mulai dari `MULAI.md` di sana | |
 
 ## Rutin harian
 

@@ -1,0 +1,53 @@
+name: Catatan privat (hanya membaca Buffer)
+# Membaca statistik post yang sudah tayang, lalu menyimpannya di repo catatan yang terpisah dan privat.
+# Tidak membuat, mengubah, atau menghapus post, dan tidak mengubah apa pun di repo ini.
+# Butuh secret PRIVAT_TOKEN: fine-grained token GitHub khusus repo catatan itu, izin Contents read and write saja.
+# Tanpa secret itu workflow ini selesai tanpa melakukan apa-apa. Log repo ini publik, jadi yang dicetak hanya jumlah baris.
+on:
+  schedule:
+    # 20.43 WIB. Buffer memperbarui angkanya sekali sehari; tiap run sekitar 4 dari 1.000 permintaan sebulan.
+    - cron: "43 13 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: catat-privat
+  cancel-in-progress: false
+jobs:
+  catat:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      ADA_TOKEN: ${{ secrets.PRIVAT_TOKEN != '' }}
+    steps:
+      - name: Cek token
+        if: env.ADA_TOKEN != 'true'
+        run: echo "::notice::PRIVAT_TOKEN belum dipasang, jadi tidak ada yang dicatat."
+      - uses: actions/checkout@v4
+        if: env.ADA_TOKEN == 'true'
+        with: {ref: main, path: publik}
+      - uses: actions/checkout@v4
+        if: env.ADA_TOKEN == 'true'
+        with:
+          repository: Rehanajmi75/kantong-kiri-privat
+          token: ${{ secrets.PRIVAT_TOKEN }}
+          path: privat
+      - name: Baca Buffer
+        if: env.ADA_TOKEN == 'true'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python3 publik/dashboard/angka-buffer.py coba --gembok "$RUNNER_TEMP/isi.json" > /dev/null
+      - name: Catat dan simpan
+        if: env.ADA_TOKEN == 'true'
+        run: |
+          mkdir -p "$RUNNER_TEMP/kerja"; cd publik
+          python3 -I dashboard/jadwal.py . - "$RUNNER_TEMP/kerja/jadwal.json" > /dev/null
+          python3 -I dashboard/rapor.py . "$RUNNER_TEMP/kerja" > /dev/null
+          python3 -I dashboard/tonton.py "$RUNNER_TEMP/isi.json" "$RUNNER_TEMP/kerja" > /dev/null
+          cd ../privat && python3 -I alat/catat_tonton.py "$RUNNER_TEMP/isi.json" "$RUNNER_TEMP/kerja"
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add angka; if git diff --cached --quiet; then echo "Tidak berubah"; exit 0; fi
+          git commit -qm "Angka: lama tonton"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
