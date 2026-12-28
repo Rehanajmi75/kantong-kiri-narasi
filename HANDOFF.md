@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Senin 28 Desember 2026, 22.00 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Selasa 29 Desember 2026, 02.30 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -336,6 +336,7 @@ Dijalankan akun Claude ini, di luar GitHub Actions.
 | 09.19 | Membuat dua video untuk tujuh hari ke depan |
 | 09.40 | Mengecek pemakaian R2, memberi peringatan mulai 8 GB |
 | 12.10, 17.10, 21.10 | Memperbarui papan jadwal, angka YouTube, dan ukuran R2 di dashboard |
+| (GitHub) 09.13, 20.13 | `angka-buffer.yml` mencatat views, like, dan komentar TikTok dan Instagram dari Buffer. Ikut ke dashboard bersama papan jadwal. Lama tonton tidak ditulis di repo, caranya di [dashboard/README.md](dashboard/README.md) |
 | 12.56, 17.56, 21.56 | Mengecek antrean TikTok terisi ke Buffer, dan memperbarui papan jadwal sekali lagi |
 | 21.51 | Mencocokkan berkas ini dengan keadaan terbaru |
 

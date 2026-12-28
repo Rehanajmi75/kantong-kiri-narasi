@@ -14,6 +14,9 @@ Di akun Claude lain halaman itu tidak bisa dibuka. Buat yang baru dari `index.ht
 | `publik.json` | Id video YouTube yang sudah dipastikan publik, diisi otomatis |
 | `segarkan.py` | Cara lama lewat workflow, untuk pemeriksaan silang |
 | `angka.py` | Dipakai `papan.yml`: mencatat views dan like 15 video terbaru dari feed resmi YouTube (RSS, tanpa kunci) |
+| `angka-buffer.py` | Dipakai `angka-buffer.yml` tiap hari: mencatat views, like, dan komentar TikTok dan Instagram dari Buffer. Hanya membaca |
+| `bacaan-buffer.jsonl` | Bacaan itu, satu baris per platform. Kuncinya nomor video TikTok atau kode Reel |
+| `tonton.py` | Menyusun `tonton.json` untuk kartu lama tonton. Hasilnya tidak ditaruh di repo |
 | `bacaan.jsonl`, `pembacaan-awal.json` | Semua bacaan angka. `feed` = otomatis, `lengkap` = semua video termasuk komentar |
 | `video-info.json` | Isian per video: gaya, durasi, dan nama yang tidak bisa dibaca otomatis |
 | `rapor.py` | Menyusun `video.json` dan `pembacaan.json` untuk tab Rapor views |
@@ -41,8 +44,18 @@ Sesudah langkah 1 di atas, dari folder yang sama:
 3. Kalau muncul `ANGKA BASI`, bacaan otomatisnya lebih dari 30 jam yang lalu: cek run `papan.yml`.
 
 Angkanya otomatis, analisanya tidak. Bagian Analisa, Perbanyak, Tahan dulu, dan Uji di `index.html` ditulis tangan dan punya tanggal. Kalau ditulis ulang, ganti juga tanggalnya dan `ANALISA` di skrip halaman.
-Komentar dan video di luar 15 terbaru hanya berubah lewat bacaan lengkap (`youtube.yml` aksi=daftar, video_id=semua), ditambahkan sebagai baris `lengkap` di `bacaan.jsonl`. Lama tonton dan retensi tidak terbaca, jangan ditebak.
+Komentar dan video di luar 15 terbaru hanya berubah lewat bacaan lengkap (`youtube.yml` aksi=daftar, video_id=semua), ditambahkan sebagai baris `lengkap` di `bacaan.jsonl`. Lama tonton dan retensi YouTube tidak terbaca, jangan ditebak.
 Gaya video baru diisi dari genrenya. Kalau berbeda, atau untuk mencatat durasinya, tambah id-nya di `video-info.json`.
+
+## Angka TikTok dan Instagram
+Dibaca dari Buffer dengan key yang sama dengan penjadwalan (izin baca statistiknya sudah ada), 09.13 dan 20.13 WIB. Hasilnya masuk ke `jadwal.json` lewat `jadwal.py`, jadi ikut pembaruan papan tanpa langkah tambahan. Buffer memperbarui angkanya sekali sehari, sampai 30 hari sesudah tayang. Post yang belum terbaca, atau yang dilaporkan nol views, dibiarkan kosong.
+
+Lama tonton, jangkauan, dan simpan tidak terlihat umum, jadi **tidak ditulis di repo atau log ini**. Kartu "Berapa lama orang menonton" memakai `datasets/tonton`, yang diperbarui dari sesi Claude:
+
+1. Buat kunci sementara: `openssl req -x509 -newkey rsa:2048 -nodes -keyout k.pem -out s.pem -days 2 -subj /CN=baca`.
+2. Jalankan `angka-buffer.yml` dengan `sertifikat` = isi `s.pem` dalam base64. Di log ada baris `TERKUNCI:`.
+3. Buka: isi baris itu di-`base64 -d`, lalu `openssl cms -decrypt -inform DER -inkey k.pem -recip s.pem -out isi.json`.
+4. `python3 -I dashboard/tonton.py isi.json <folder kerja>`, unggah `tonton.json`, lalu `update` dokumen `datasets/tonton`.
 
 ## Aturan papan
 - Published hanya kalau YouTube bilang public atau Buffer bilang sent. Terjadwal kalau ada `publishAt` atau post Buffer berstatus scheduled.

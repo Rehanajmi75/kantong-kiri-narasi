@@ -41,6 +41,8 @@
 .kk-table .kk-g td{padding-top:16px;font-weight:var(--cds-font-weight-medium)}
 .kk-table a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--color-fg-muted)}
 .kk-all{min-width:760px}
+.kk-tiga{min-width:720px}
+.kk-tonton{position:relative;min-height:320px}
 .kk-act{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--cds-gap-lg)}
 .kk ul{margin:8px 0 0;padding-left:18px;display:grid;gap:10px}
 .kk-bar2{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:8px}
@@ -200,6 +202,25 @@ a.kk-jdl{text-underline-offset:3px}
   </ul></div>
 </section>
 
+<section class="kk-card" id="tiga-platform" data-embeddable>
+  <h2>Video yang sama di tiga platform</h2>
+  <p class="kk-sub">TikTok <b data-draw="rp" data-source="ringkas-platform" data-field="nilai" data-where="kunci=tt_views">—</b> views dari <b data-draw="rp" data-source="ringkas-platform" data-field="nilai" data-where="kunci=tt_n">—</b> video, Instagram <b data-draw="rp" data-source="ringkas-platform" data-field="nilai" data-where="kunci=ig_views">—</b> views dari <b data-draw="rp" data-source="ringkas-platform" data-field="nilai" data-where="kunci=ig_n">—</b> Reels. <span data-draw="angka-platform" data-source="jadwal">—</span></p>
+  <p class="kk-sub kk-gap">Ditonton = rata-rata lama tonton dibagi panjang video. Tanda – berarti belum tayang di sana atau angkanya belum terbaca.</p>
+  <div class="kk-scroll"><table class="kk-table kk-tiga" data-source="tiga" data-row-key="video">
+    <thead><tr><th data-field="video">Video</th><th class="kk-r" data-field="youtube">Views YouTube</th><th class="kk-r" data-field="tiktok">Views TikTok</th><th class="kk-r" data-field="instagram">Views Instagram</th><th class="kk-r" data-field="like_tiktok">Like TikTok</th><th class="kk-r" data-field="like_instagram">Like Instagram</th><th class="kk-r" data-field="tonton_tiktok">Ditonton di TikTok, %</th><th class="kk-r" data-field="tonton_instagram">Ditonton di Instagram, %</th></tr></thead>
+    <tbody data-draw="tiga"></tbody>
+  </table></div>
+  <button class="kk-lagi" id="tiga-semua" type="button" aria-expanded="false" style="padding:6px 16px;margin-top:12px"><span data-draw="tiga-label" data-source="tiga">—</span></button>
+</section>
+
+<section class="kk-card" id="lama-tonton" data-embeddable>
+  <h2>Berapa lama orang menonton</h2>
+  <p class="kk-sub">Di Instagram, Reels yang tembus 1.000 views ditonton <b data-draw="rp" data-source="ringkas-platform" data-field="nilai" data-where="kunci=persen_tembus">—</b> persen (nilai tengah dari <b data-draw="rp" data-source="ringkas-platform" data-field="nilai" data-where="kunci=n_tembus">—</b> video), yang belum tembus <b data-draw="rp" data-source="ringkas-platform" data-field="nilai" data-where="kunci=persen_belum">—</b> persen. Paling tinggi <b data-draw="rp" data-source="ringkas-platform" data-field="nilai" data-where="kunci=persen_maks">—</b> persen. Garis putus-putus menandai 80 persen.</p>
+  <p class="kk-sub" style="margin-top:8px">Ditonton lebih lama sejalan dengan views lebih banyak, tapi ini belum bukti sebabnya. Lama tonton YouTube tidak ada di sini. <span data-draw="baca-tonton" data-source="tonton">—</span></p>
+  <div class="kk-legend"><span><i class="kk-key" data-key-main></i>Instagram</span><span><i class="kk-key" data-key-dua></i>TikTok</span><span>Satu titik satu video, minimal 10 views</span></div>
+  <div class="kk-tonton" data-draw="tonton" data-source="tonton"></div>
+</section>
+
 <section class="kk-card" id="jam-penonton" data-embeddable>
   <h2>Kapan penontonmu ada di YouTube</h2>
   <p class="kk-sub kk-gap"><span class="kk-cap">Tangkapan Studio</span> Dari YouTube Studio 25 Des 2026, 28 hari terakhir, WIB. Paling ramai jam 18.00 sampai 21.00, dan Minggu sudah ramai sejak 15.00. Kata YouTube, jam tayang tidak diketahui berpengaruh langsung pada hasil jangka panjang.</p>
@@ -246,7 +267,7 @@ a.kk-jdl{text-underline-offset:3px}
 
 <section class="kk-card" id="belum-terukur">
   <h2>Yang belum bisa diukur</h2>
-  <p class="kk-sub" style="max-width:78ch">Lama orang menonton, berapa yang menggeser, dan dari mana penontonnya datang tidak terbaca otomatis, jadi tidak ditebak di sini. Itu hanya ada di YouTube Studio, bagian Analytics tiap video. Untuk Short, YouTube menghitung satu view tiap kali video mulai diputar. Jadi Short dengan views di bawah sepuluh kemungkinan besar memang hampir tidak pernah muncul di feed, bukan muncul lalu digeser.</p>
+  <p class="kk-sub" style="max-width:78ch">Di YouTube, lama orang menonton, berapa yang menggeser, dan dari mana penontonnya datang tidak terbaca otomatis, jadi tidak ditebak di sini. Itu hanya ada di YouTube Studio, bagian Analytics tiap video. Untuk Short, YouTube menghitung satu view tiap kali video mulai diputar. Jadi Short dengan views di bawah sepuluh kemungkinan besar memang hampir tidak pernah muncul di feed, bukan muncul lalu digeser.</p>
 </section>
 </div>
 </div>
@@ -283,6 +304,25 @@ dash.calc('kelompok', {inputs: ['video'], title: 'Perbandingan per kelompok', de
   return out;
 }});
 
+dash.calc('tiga', {inputs: ['jadwal', 'video', 'tonton'], title: 'Video yang sama di tiga platform', description: 'Views dan like per platform dari papan jadwal, lama tonton dari bacaan Buffer.', fn: (jadwal, video, tonton) => {
+  const m = new Map();
+  for (const j of jadwal) {
+    if (j.status !== 'Published') continue;
+    const r = m.get(j.video) || {video: j.video, tayang: j.waktu, youtube: null, tiktok: null, instagram: null, like_tiktok: null, like_instagram: null, tonton_tiktok: null, tonton_instagram: null};
+    if (j.waktu < r.tayang) r.tayang = j.waktu;
+    if (j.platform === 'YouTube') { const v = video.find((x) => x.id === j.url.slice(-11)); r.youtube = v ? v.views : null; }
+    else { const p = j.platform.toLowerCase(), t = tonton.find((x) => x.platform === j.platform && x.video === j.video && x.views >= 10); r[p] = j.views ?? null; r['like_' + p] = j.likes ?? null; r['tonton_' + p] = t ? t.persen : null; }
+    m.set(j.video, r);
+  }
+  return [...m.values()].sort((a, b) => a.tayang < b.tayang ? 1 : -1);
+}});
+dash.calc('ringkas-platform', {inputs: ['jadwal', 'tonton'], title: 'Ringkasan TikTok dan Instagram', description: 'Jumlah views yang terbaca, dan nilai tengah persen ditonton Reels di atas dan di bawah 1.000 views.', fn: (jadwal, tonton) => {
+  const a = (p) => jadwal.filter((j) => j.platform === p && j.status === 'Published' && j.views != null), sum = (x) => x.reduce((t, j) => t + j.views, 0);
+  const med = (x) => { x = x.map((t) => t.persen).sort((p, q) => p - q); const h = x.length >> 1; return x.length ? (x.length % 2 ? x[h] : (x[h - 1] + x[h]) / 2) : null; };
+  const ig = tonton.filter((t) => t.platform === 'Instagram' && t.views >= 10 && t.persen != null), atas = ig.filter((t) => t.views >= 1000), tt = a('TikTok'), r = a('Instagram');
+  return Object.entries({tt_views: sum(tt), tt_n: tt.length, ig_views: sum(r), ig_n: r.length, persen_tembus: med(atas), n_tembus: atas.length, persen_belum: med(ig.filter((t) => t.views < 1000)), persen_maks: ig.length ? Math.max(...ig.map((t) => t.persen)) : null}).map(([kunci, nilai]) => ({kunci, nilai}));
+}});
+
 dash.calc('hitung', {inputs: ['jadwal'], title: 'Jumlah post per status', description: 'Satu video di tiga platform dihitung tiga post.', fn: (jadwal) => ['Draft', 'Produksi', 'Siap', 'Terjadwal', 'Published'].map((status) => {
   const a = jadwal.filter((j) => j.status === status);
   return {status, jumlah: a.length, youtube: a.filter((j) => j.platform === 'YouTube').length, tiktok: a.filter((j) => j.platform === 'TikTok').length, instagram: a.filter((j) => j.platform === 'Instagram').length};
@@ -296,6 +336,8 @@ const epoch = (s) => Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10
 const mk = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
 const main = dash.colors[0];
 document.querySelectorAll('.kk [data-key-main]').forEach((e) => { e.style.background = main; });
+const dua = dash.colors[1];
+document.querySelectorAll('.kk [data-key-dua]').forEach((e) => { e.style.background = dua; });
 const warna = (v) => v.keadaan === 'Tidak jalan' ? 'var(--cds-chart-status-critical)' : main;
 const gagal = (el, d) => { if (d.status === 'ok') return false; el.replaceChildren(...(d.status === 'error' ? [mk('p', 'kk-sub', 'Data tidak bisa dimuat.')] : [])); return true; };
 
@@ -441,6 +483,31 @@ dash.draw('strip', (el) => {
     svg.append('g').selectAll('circle').data(a.filter((v) => v.gaya === g.kelompok)).join('circle').attr('cx', (v) => x(v.like_per_1000)).attr('cy', y).attr('r', 6).style('fill', main).style('stroke', 'var(--color-panel)').attr('stroke-width', 2);
     svg.append('g').selectAll('circle').data(a.filter((v) => v.gaya === g.kelompok)).join('circle').attr('cx', (v) => x(v.like_per_1000)).attr('cy', y).attr('r', 13).attr('fill', 'transparent').on('pointerenter pointerdown', (e, v) => T.show(x(v.like_per_1000), y, [v.nama, v.likes + ' like dari ' + nf.format(v.views) + ' views'])).on('pointerleave', () => T.hide());
   });
+});
+
+dash.draw('rp', (el) => { const k = (el.dataset.where || '').split('=')[1], d = dash.data('ringkas-platform'), r = d.status === 'ok' && d.data.find((x) => x.kunci === k); el.textContent = r && r.nilai != null ? nf.format(r.nilai) : '—'; });
+dash.draw('angka-platform', (el) => { const d = dash.data('jadwal'), w = d.status === 'ok' && d.data.map((j) => j.angka_dibaca).filter(Boolean).sort().at(-1); el.textContent = w ? 'Views dan like dibaca otomatis tiap hari, terakhir ' + tgl(w) + ' jam ' + jamT(w) + ' WIB.' : ''; });
+dash.draw('baca-tonton', (el) => { const d = dash.data('tonton'), w = d.status === 'ok' && d.data.map((t) => t.dibaca).sort().at(-1); el.textContent = w ? 'Dibaca ' + tgl(w) + ' jam ' + jamT(w) + ' WIB, belum diperbarui otomatis.' : '—'; });
+let tigaSemua = false;
+document.querySelectorAll('#tiga-semua').forEach((b) => b.addEventListener('click', () => { tigaSemua = !tigaSemua; b.setAttribute('aria-expanded', tigaSemua); dash.draw('tiga'); dash.draw('tiga-label'); }));
+dash.draw('tiga-label', (el) => { const d = dash.data('tiga'); el.textContent = d.status !== 'ok' ? '—' : tigaSemua ? 'Tampilkan 10 terbaru' : 'Lihat semua ' + d.data.length + ' video'; });
+dash.draw('tiga', (el) => {
+  const d = dash.data('tiga'); if (d.status !== 'ok') { el.replaceChildren(); return; }
+  el.replaceChildren(...(tigaSemua ? d.data : d.data.slice(0, 10)).map((r) => { const t = mk('tr'); t.dataset.key = encodeURIComponent(r.video); t.append(mk('td', '', r.video), ...['youtube', 'tiktok', 'instagram', 'like_tiktok', 'like_instagram', 'tonton_tiktok', 'tonton_instagram'].map((f) => mk('td', 'kk-r', r[f] == null ? '–' : nf.format(r[f])))); return t; }));
+});
+dash.draw('tonton', (el) => {
+  const d = dash.data('tonton'); if (gagal(el, d)) return; el.replaceChildren();
+  const a = d.data.filter((t) => t.persen != null && t.views >= 10), W = el.clientWidth, H = 330, m = {t: 26, r: 18, b: 44, l: 46}, BATAS = 80;
+  const x = d3.scaleLinear([0, Math.max(90, d3.max(a, (t) => t.persen) || 0)], [m.l, W - m.r]), y = d3.scaleLinear([0, (d3.max(a, (t) => t.views) || 1000) * 1.05], [H - m.b, m.t]);
+  const svg = d3.select(el).append('svg').attr('height', H).attr('viewBox', [0, 0, W, H]).attr('role', 'img').attr('aria-label', 'Titik persen video yang ditonton melawan views. Reels dengan views terbanyak umumnya ditonton lebih lama.');
+  for (const v of y.ticks(4)) { svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(v)).attr('y2', y(v)).style('stroke', 'var(--cds-chart-grid)'); svg.append('text').attr('x', m.l - 8).attr('y', y(v) + 4).attr('text-anchor', 'end').text(nf.format(v)); }
+  for (const v of [0, 20, 40, 60, 80]) svg.append('text').attr('x', x(v)).attr('y', H - 24).attr('text-anchor', 'middle').text(v + '%');
+  svg.append('text').attr('x', (m.l + W - m.r) / 2).attr('y', H - 5).attr('text-anchor', 'middle').text('Bagian video yang ditonton, rata-rata');
+  svg.append('text').attr('x', 0).attr('y', 13).text('Views');
+  svg.append('line').attr('x1', x(BATAS)).attr('x2', x(BATAS)).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 4');
+  const T = tip(el), w = (t) => t.platform === 'TikTok' ? dua : main;
+  svg.append('g').selectAll('circle').data(a).join('circle').attr('cx', (t) => x(t.persen)).attr('cy', (t) => y(t.views)).attr('r', 5.5).style('fill', w).style('stroke', 'var(--color-panel)').attr('stroke-width', 2);
+  svg.append('g').selectAll('circle').data(a).join('circle').attr('cx', (t) => x(t.persen)).attr('cy', (t) => y(t.views)).attr('r', 12).attr('fill', 'transparent').on('pointerenter pointerdown', (e, t) => T.show(x(t.persen), y(t.views), [t.video, t.platform + ', ' + nf.format(t.views) + ' views', nf.format(t.detik) + ' dari ' + t.durasi + ' detik (' + t.persen + '%)'])).on('pointerleave', () => T.hide());
 });
 
 dash.draw('kelompok', (el) => {
