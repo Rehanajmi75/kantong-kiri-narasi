@@ -59,7 +59,7 @@ for q in G:
     tk.append(dict(a=round(a,3),b=round(e,3),w=w))
 for f in getattr(C,'TANPA_TEKS',[]): # kutipan yang sudah tertulis di balon ucapan tidak ditulis dua kali. Frasa berurutan sesuai naskah
     i=cari(f,getattr(C,'_dari',0));C._dari=i+1;a,z=K[i][1]-.05,K[i+len(f.split())-1][2]+.05;tk=[q for q in tk if not(a-.02<=q['a']+.04<z)]
-tk[0]['a']=-1;tk[-1]['b']=S[-1]-.4;json.dump(dict(T=S[-1],mulai=S,kata=K,cam=cam,teks=tk),open(O+'/video.json','w'),indent=0)
+tk[0]['a']=-1;tk[-1]['b']=tk[-1]['b'] if hasattr(C,'_dari') else S[-1]-.4;json.dump(dict(T=S[-1],mulai=S,kata=K,cam=cam,teks=tk),open(O+'/video.json','w'),indent=0)
 if getattr(C,'PK',0): # bukaan mulut dari volume suara, 60 per detik
     import array;q=array.array('f',subprocess.run(['ffmpeg','-v','error','-i',f'{AU}/{C.NAMA}.mp3','-ac','1','-ar','12000','-f','f32le','-'],capture_output=True).stdout);r=[sum(x*x for x in q[i:i+200])**.5 for i in range(0,len(q),200)];mx=sorted(r)[int(len(r)*.95)];e=[0.0]*int(D*60)+[min(1,(x/mx)**1.2) for x in r];e=[round((e[max(0,i-1)]+2*e[i]+e[min(len(e)-1,i+1)])/4,3) for i in range(len(e))];json.dump(e+[0]*240,open(O+'/env.json','w'))
 print('T',S[-1],'adegan',[round(y-x,1) for x,y in zip(S,S[1:])]);print(' / '.join(' '.join(('*' if s else '')+z for z,s in q['w']) for q in tk))

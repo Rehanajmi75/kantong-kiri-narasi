@@ -28,8 +28,8 @@ const tumpengT=(c,h)=>{c.save();c.translate(h[0]-20,h[1]-20);c.scale(.95,.95);L.
 ADEGAN=[
 // 0 jalan bolong
 c=>{km(2350);const a=w('bolong');L.lubang(c,0,30,370,200,{});kejut(c,0,-20,30,a-.05,330);
- og(c,'nia',265,400,{yaw:-.4,by:-.2,...(t>a?E_.kaget:E_.ramah),nod:.4,look:[-.4,.6],...(t>a?O.kagetTangan():O.diam())},1.1);
- og(c,'upi',-190,340,{yaw:.3,by:.2,...(t>a?E_.kaget:E_.senang),nod:.5,look:[.3,.6],lean:t>a?10:0,...(t>a?{...kiri([-104,-374],[-112,-456+goy(t,6)*4],'buka'),...kanan([104,-360],[136,-300],'buka')}:O.diam())},1.1)},
+ og(c,'nia',265,400,{yaw:-.4,by:-.2,...(t>a?E_.kaget:E_.ramah),nod:.4,look:[-.4,.6],...(t>a?O.kagetTangan():O.pinggang())},1.1);
+ og(c,'upi',-190,340,{yaw:.3,by:.2,...(t>a?E_.kaget:E_.senang),nod:.5,look:[.3,.6],lean:t>a?10:0,...(t>a?{...kiri([-104,-374],[-112,-456+goy(t,6)*4],'buka'),...kanan([104,-360],[136,-300],'buka')}:{...O.santai(-1),...kanan([104,-360],[134,-304+goy(t,5)*5],'buka')}),talk:0},1.1)},
 // 1 dilaporin tiga kali
 c=>{km(2350);const a=w('Dilaporin'),b=w('Kami'),z=b+1.5;L.lubang(c,-60,-20,350,190,{});
  og(c,'upi',-285,310,{yaw:.5,by:.35,...E_.lesu,talk:0,look:[.6,0],...O.telapak(t,1),...O.santai(-1)},1.1);
