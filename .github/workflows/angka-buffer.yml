@@ -1,0 +1,35 @@
+name: Angka TikTok dan Instagram (hanya membaca Buffer)
+# Hanya membaca statistik post yang sudah tayang. Tidak membuat, mengubah, atau menghapus post.
+# Isi lengkapnya cuma keluar kalau diberi sertifikat, dan dikunci dengan itu sebelum keluar dari runner, karena log repo ini publik.
+on:
+  workflow_dispatch:
+    inputs:
+      sertifikat:
+        description: "Sertifikat publik (PEM, base64) untuk mengunci isi lengkap. Kosong = hanya jenis angkanya"
+        type: string
+        default: ""
+permissions:
+  contents: read
+concurrency:
+  group: angka-buffer
+  cancel-in-progress: false
+jobs:
+  baca:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      SERTIFIKAT: ${{ inputs.sertifikat }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - name: Baca
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python3 dashboard/angka-buffer.py coba --gembok "$RUNNER_TEMP/isi.json"
+      - name: Kunci isi lengkap
+        if: env.SERTIFIKAT != ''
+        run: |
+          printf %s "$SERTIFIKAT" | base64 -d > "$RUNNER_TEMP/s.pem"
+          openssl cms -encrypt -binary -aes-256-cbc -outform DER -in "$RUNNER_TEMP/isi.json" -out isi.cms "$RUNNER_TEMP/s.pem"
+          echo "TERKUNCI:$(base64 -w0 isi.cms)"
