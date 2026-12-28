@@ -65,7 +65,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sen 28 Des 2026 23.11 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sen 28 Des 2026 23.12 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -154,7 +154,6 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
 |---|---|---|---|---|---|---|
-| Sel 5 Jan 12.00 | short-53-tukang-cukur-garut | ada | ada | ada | ada | video jadi (render 28 Des, 39 detik), menunggu izin tayang Raihan |
 | Rab 6 Jan 12.00 | short-54-harga-bensin-dulu | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Rab 6 Jan 17.00 | short-55-bikin-tempe | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
