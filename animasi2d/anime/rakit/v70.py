@@ -1,7 +1,7 @@
 NAMA='short-70-lele-ketua-rt'
 ADEGAN=[('Jalan depan','kampung',-14,14,.02,.08,0,0),('Dilaporin tiga','kampung-',14,-12,0,.05,0,0),('Terus hujan','kampunghujan',-12,14,.02,.07,0,0),('Kata Upi','kampunghujan-',14,-14,0,.05,0,0),
  ('Dikasih makan','kampung',-14,12,0,.05,0,0),('Sebulan kemudian','kampung-',12,-14,0,.06,0,0),('Motor Rio','kampung',-16,16,0,.04,0,0),('Untung Rio','kampung-',12,-12,.03,.08,0,0),('Jadi lelenya','kampung',-12,14,0,.05,0,0),
- ('Sekarang Damar','pasarsore',-34,34,0,.03,0,0),('Bintang lima','pasarsore-',14,-14,.02,.07,0,0),('Lubangnya kekecilan','kampung',-14,12,0,.05,0,0),('Kampung sebelah','kota99',-14,14,.03,.09,0,0),('Pas lihat','kota99-',14,-14,0,.05,0,0),
+ ('Sekarang Damar','pasarsore',-34,34,0,.03,0,0),('Bintang lima','pasarsore-',14,-14,.02,.07,0,0),('Lubangnya kekecilan','kampung',-14,12,0,.05,0,0),('Kampung sebelah marah','kota99',-14,14,.03,.09,0,0),('Pas lihat','kota99-',14,-14,0,.05,0,0),
  ('Terus lelenya','kampung',-12,14,0,.05,0,0),('Nek Sum','kampung-',14,-12,.02,.07,0,0),('Lelenya sendawa','kampung',-16,18,0,.04,0,0),('Tibalah pemilihan','kampung-',14,-14,0,.05,0,0),('Lelenya nggak','kampung',-8,8,.02,.12,0,0),
  ('Menang telak','kampung-',12,-12,0,.05,0,0),('Kata warga','kampung',-12,12,.02,.06,0,0),('Suatu pagi','kampung',-14,14,0,.04,0,0),('Satu kampung','kampung',14,-12,0,.05,0,0),('Petugasnya bengong','kampung-',-12,12,.02,.07,0,0),('Pak Hendra buka','kampung',-10,10,.02,.10,0,0)]
 GANTI={'er te':'RT','Dilaporin tiga kali':'Dilaporin 3 kali'}
