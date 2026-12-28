@@ -65,7 +65,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sen 28 Des 2026 21.16 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sen 28 Des 2026 21.49 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -126,15 +126,14 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Reel | Keadaan |
 |---|---|---|
-| Sen 28 Des 17.00 | [s34-penjahit](instagram/post/s34-penjahit.md) | di Buffer |
 | Sel 29 Des 12.00 | [s35-biopori](instagram/post/s35-biopori.md) | di Buffer |
 | Sel 29 Des 17.00 | [s36-uang-plastik](instagram/post/s36-uang-plastik.md) | di Buffer |
 | Rab 30 Des 12.00 | [s37-indomie](instagram/post/s37-indomie.md) | di Buffer |
 | Rab 30 Des 17.00 | [s38-khong-guan](instagram/post/s38-khong-guan.md) | di Buffer |
 | Kam 31 Des 12.00 | [s39-lele-ember](instagram/post/s39-lele-ember.md) | di Buffer |
 | Kam 31 Des 17.00 | [s40-jagung](instagram/post/s40-jagung.md) | di Buffer |
-| Jum 1 Jan 12.00 | [s46-gaji-oranye](instagram/post/s46-gaji-oranye.md) | menunggu tempat di Buffer |
-| Jum 1 Jan 17.00 | [s47-celengan](instagram/post/s47-celengan.md) | menunggu tempat di Buffer |
+| Jum 1 Jan 12.00 | [s46-gaji-oranye](instagram/post/s46-gaji-oranye.md) | di Buffer |
+| Jum 1 Jan 17.00 | [s47-celengan](instagram/post/s47-celengan.md) | di Buffer |
 | Sab 2 Jan 12.00 | [s41-wc-rumah](instagram/post/s41-wc-rumah.md) | di Buffer |
 | Sab 2 Jan 17.00 | [s48-aqua](instagram/post/s48-aqua.md) | menunggu tempat di Buffer |
 | Min 3 Jan 12.00 | [s49-jebakan-nyamuk](instagram/post/s49-jebakan-nyamuk.md) | menunggu tempat di Buffer |
@@ -146,7 +145,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sel 12 Jan 17.00 | [s44-mesin-atm](instagram/post/s44-mesin-atm.md) | menunggu tempat di Buffer |
 | Jum 15 Jan 12.00 | [s45-kulkas](instagram/post/s45-kulkas.md) | menunggu tempat di Buffer |
 
-Sudah tayang di Instagram: 32 Reels. Link-nya di [catatan](instagram/status-instagram.jsonl).
+Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-instagram.jsonl).
 
 ### Rencana, belum dijadwalkan
 
