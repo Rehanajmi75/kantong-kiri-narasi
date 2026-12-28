@@ -306,11 +306,25 @@ for h in hasil:
     h["kunci"] = f'{h["platform"]} {h["waktu"]} {h["video"]}'
     h["gambar"] = SAMPUL.get(h["video"], {}).get("url", "")
     h["dibaca"] = {"YouTube": dibaca_yt, "TikTok": dibaca_tt, "Instagram": dibaca_ig}[h["platform"]]
+# Views, like, dan komentar TikTok dan Instagram, dicatat angka-buffer.yml. Yang belum terbaca dibiarkan kosong.
+angka = {}
+F_ANGKA = os.path.join(sini, "bacaan-buffer.jsonl")
+for l in open(F_ANGKA, encoding="utf-8") if os.path.exists(F_ANGKA) else []:
+    try:
+        for k, x in json.loads(l)["post"].items():
+            angka[k] = {"views": x["views"], "likes": x["likes"], "komentar": x["komentar"], "angka_dibaca": wib(x["dibaca"])}
+    except (ValueError, KeyError, TypeError, AttributeError):
+        if l.strip():
+            print("LEWATI baris angka TikTok/Instagram yang rusak:", l.strip()[:60])
+for h in hasil:
+    k = re.search(r"/(?:video|reel)/([\w-]+)", h["url"])
+    h.update(angka.get(k[1] if k else "", {"views": None, "likes": None, "komentar": None, "angka_dibaca": ""}))
 assert len({h["kunci"] for h in hasil}) == len(hasil)
 json.dump({"rows": hasil, "meta": [
     {"label": "Sumber YouTube", "value": ("Catatan unggahan di repo dan cek publik ke YouTube" if log == "-" else "Daftar video dari YouTube") + f", dibaca {dibaca_yt} WIB"},
     {"label": "Sumber TikTok", "value": f"Catatan Buffer di repo, dibaca {dibaca_tt} WIB"},
     {"label": "Sumber Instagram", "value": f"Catatan Buffer di repo, dibaca {dibaca_ig} WIB"},
+    {"label": "Sumber angka TikTok dan Instagram", "value": "Statistik Buffer, dicatat di dashboard/bacaan-buffer.jsonl"},
     {"label": "Sumber penyimpanan R2", "value": f"r2/pemakaian.json di repo, dibaca {r2['r2_waktu'] or '-'} WIB"},
     {"label": "jadwal.py", "value": open(os.path.abspath(__file__), encoding="utf-8").read(), "type": "code", "lang": "python"}]},
     open(keluar, "w", encoding="utf-8"), ensure_ascii=False, indent=0)

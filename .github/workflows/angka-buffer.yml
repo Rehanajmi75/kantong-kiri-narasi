@@ -1,15 +1,19 @@
 name: Angka TikTok dan Instagram (hanya membaca Buffer)
 # Hanya membaca statistik post yang sudah tayang. Tidak membuat, mengubah, atau menghapus post.
-# Isi lengkapnya cuma keluar kalau diberi sertifikat, dan dikunci dengan itu sebelum keluar dari runner, karena log repo ini publik.
+# Tiap hari views, like, dan komentar dicatat ke dashboard/bacaan-buffer.jsonl, lalu ikut ke halaman rapor lewat jadwal.py.
+# Isi lengkapnya (termasuk lama tonton) cuma keluar kalau diberi sertifikat, dan dikunci dengan itu sebelum keluar dari runner, karena log repo ini publik.
 on:
+  schedule:
+    # 09.13 dan 20.13 WIB. Buffer memperbarui angkanya sekali sehari; tiap run sekitar 4 dari 1.000 permintaan sebulan.
+    - cron: "13 2,13 * * *"
   workflow_dispatch:
     inputs:
       sertifikat:
-        description: "Sertifikat publik (PEM, base64) untuk mengunci isi lengkap. Kosong = hanya jenis angkanya"
+        description: "Sertifikat publik (PEM, base64) untuk mengunci isi lengkap. Kosong = catat views, like, komentar"
         type: string
         default: ""
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: angka-buffer
   cancel-in-progress: false
@@ -23,7 +27,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
-      - name: Baca
+      - name: Catat views, like, komentar
+        if: env.SERTIFIKAT == ''
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          python3 dashboard/angka-buffer.py catat
+          git add dashboard/bacaan-buffer.jsonl; if git diff --cached --quiet; then echo "Tidak berubah"; exit 0; fi
+          git commit -qm "Papan: angka TikTok dan Instagram [skip ci]"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
+      - name: Baca isi lengkap
+        if: env.SERTIFIKAT != ''
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: python3 dashboard/angka-buffer.py coba --gembok "$RUNNER_TEMP/isi.json"
