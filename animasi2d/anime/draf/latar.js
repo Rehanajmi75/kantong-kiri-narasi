@@ -160,3 +160,43 @@ function L_kampung(c){c.drawImage(langit([[0,'#3f97d2'],[.35,'#86c8e6'],[.6,'#cf
   // pagar bambu dan pisang
   c.fillStyle='#c9a468';for(let i=0;i<5;i++){c.fillRect(384+i*20,1090,10,104);c.fillRect(672+i*20,1090,10,104)}c.fillRect(378,1112,100,9);c.fillRect(666,1112,100,9);pisang(c,715,1100,.8,4);tiangL(c,400,1185,860);
   tanahL(c,1190,['#9a9aa2','#b4b4b8','#cbc9c6','#87878f'],6);c.fillStyle='#e9dfc8';c.fillRect(0,1190,W,22);c.fillStyle='rgba(80,60,90,.3)';c.fillRect(0,1212,W,9)}
+
+// 20. pelabuhan Surabaya 1920-an (Short 62)
+function L_pelabuhan(c){c.drawImage(langit([[0,'#5fa6cc'],[.35,'#a6d2dc'],[.6,'#f0e4c0'],[1,'#fbe9b8']],0,5),-200,-420,1500,1500);c.drawImage(awan(760,560,gumpal(380,430,660,380,20,83),AW_SIANG),-120,90,860,600);
+  c.fillStyle='#4f97ac';c.fillRect(0,900,W,310);seed(7);kuas(c,0,905,W,1200,['#8fd0d6','#3f8aa4','#6fb4c2'],90,140,8,0,.5);
+  // kapal uap besar
+  B_(c,[[250,790],[1130,790],[1130,1080],[380,1080],[300,960]],'#3a3f4e');B_(c,[[250,790],[1130,790],[1130,822],[262,822]],'#f3ead2');B_(c,[[352,1030],[1130,1030],[1130,1090],[392,1090]],'#a8463a');kotak(c,470,640,640,150,'#f1e6cc',['#fff6de','#cdbd9c']);kotak(c,560,540,420,100,'#e9dcbc',['#fff6de','#cdbd9c']);c.fillStyle='#4a5a6a';for(let i=0;i<8;i++)el(c,520+i*74,716,17,17,'#4a5a6a');for(let i=0;i<5;i++)c.fillRect(590+i*78,570,44,44);
+  for(const x of[640,830]){c.fillStyle='#b5483e';c.fillRect(x,300,92,250);c.fillStyle='#2f2f3a';c.fillRect(x-4,296,100,52)}c.drawImage(awan(500,260,gumpal(250,170,380,130,11,31),['#77808e','#97a0aa','#b4bbc0','#cdd2d2','#e0e2de']),540,120,560,220);c.fillStyle='#6a4a36';c.fillRect(404,420,14,370);c.strokeStyle='rgba(60,40,40,.7)';c.lineWidth=4;c.beginPath();c.moveTo(411,424);c.lineTo(270,790);c.moveTo(411,424);c.lineTo(560,560);c.stroke();
+  // gudang di kiri
+  kotak(c,-60,850,300,350,'#efdcb0',['#fff2d0','#c9ac84']);genteng(c,[[-40,730],[200,730],[280,860],[-90,860]],GT,5);c.fillStyle='#6a4430';c.fillRect(40,960,130,240);
+  tanahL(c,1195,['#a89078','#c9b092','#e4d0ac','#927c6a'],6,'rgba(90,60,100,.22)');c.fillStyle='#8a6a4c';c.fillRect(0,1190,W,28);for(const x of[330,700,1010]){c.fillStyle='#4a3c3a';c.fillRect(x-20,1140,40,66);el(c,x,1140,30,13,'#5f504a')}}
+// 21. toko obat Jerman 1890-an (Short 59)
+function L_apotek(c){kotak(c,0,0,W,1230,'#e9dcb8',['#f8efd2','#cdb98c']);c.fillStyle='#5f3b28';c.fillRect(0,0,W,110);c.fillStyle='#c9a05a';c.fillRect(0,110,W,12);
+  for(const[x,w]of[[20,330],[730,330]]){c.fillStyle='#6a4028';c.fillRect(x,230,w,650);c.fillStyle='#8f5f3c';c.fillRect(x+18,250,w-36,612);for(let r=0;r<4;r++){const y=390+r*152;c.fillStyle='#5f3b28';c.fillRect(x+10,y,w-20,16);for(let i=0;i<5;i++){const X=x+34+i*(w-56)/5,h=[92,74,104,82,96][(i+r*2)%5];rr(c,X,y-h,40,h,9,['#e9e2d0','#4f8f9a','#b5653e','#6f9a6a','#e2b45c'][(i*2+r)%5]);c.fillStyle='#4a3028';c.fillRect(X+10,y-h-14,20,16)}}}
+  // jendela etalase melengkung ke jalan Eropa
+  c.fillStyle='#6a4028';c.fillRect(392,300,296,580);el(c,540,310,148,90,'#6a4028');c.save();c.beginPath();c.rect(414,320,252,540);c.ellipse(540,322,126,70,0,0,TAU);c.clip();c.drawImage(langit([[0,'#9fc8de'],[.6,'#ecf0dc'],[1,'#fff0c8']],0,5),260,200,620,620);for(const[x,w,h,f]of[[400,100,330,'#d9b48a'],[496,90,400,'#c98f72'],[582,100,350,'#e2c69a']]){c.fillStyle=f;c.fillRect(x,860-h,w,h);B_(c,[[x-4,860-h],[x+w/2,780-h],[x+w+4,860-h]],'#7f4a42');c.fillStyle='#5f6f7f';for(let k=0;k<3;k++)for(let i=0;i<2;i++)c.fillRect(x+16+i*42,890-h+k*84,22,44)}c.restore();c.fillStyle='#6a4028';c.fillRect(533,250,14,610);
+  kotak(c,30,900,1020,40,'#a8704a',['#c08858','#7f5034']);kotak(c,50,940,980,250,'#7f4f34',['#97633f','#5f3826']);for(let i=0;i<4;i++){c.fillStyle='rgba(40,20,16,.35)';c.fillRect(84+i*236,972,200,8);c.fillRect(84+i*236,1150,200,8);c.fillRect(84+i*236,972,8,186);c.fillRect(276+i*236,972,8,186)}lantaiL(c,1230,'#e6d8b8','#6f5a5a')}
+// 22. minimarket Indonesia sekarang (Short 65)
+function L_minimarket(c){kotak(c,0,0,W,1230,'#eef0e6',['#fbfbf4','#cfd4ca']);c.fillStyle='#dfe4de';c.fillRect(0,0,W,150);for(const x of[90,430,770]){c.fillStyle='#fffbe8';c.fillRect(x,56,220,34)}c.fillStyle='#3f8f86';c.fillRect(0,170,W,46);c.fillStyle='#e2b45c';c.fillRect(0,216,W,14);
+  const P=['#d9553f','#3f8f86','#e2b04a','#4a6f94','#e98a5a','#7faa5a','#b5608a','#f6efe0'];seed(12);
+  for(const[x,w]of[[-10,480],[610,480]]){c.fillStyle='#c4cac8';c.fillRect(x,330,w,870);c.fillStyle='#f4f4ec';c.fillRect(x+14,346,w-28,840);for(let r=0;r<5;r++){const y=506+r*166;c.fillStyle='#a9b2b2';c.fillRect(x+6,y,w-12,16);c.fillStyle='#fff6d8';c.fillRect(x+6,y+16,w-12,16);let X=x+26;while(X<x+w-60){const a=R(38,64),h=R(76,124);rr(c,X,y-h,a,h,8,P[Math.floor(R(8))]);X+=a+7}}}
+  // kulkas minuman di tengah
+  c.fillStyle='#5f6f7a';c.fillRect(480,350,120,850);c.fillStyle='#dff0f4';c.fillRect(494,372,92,790);for(let r=0;r<5;r++){const y=520+r*152;for(let i=0;i<3;i++)rr(c,500+i*29,y-86,22,84,7,P[(i*3+r*2)%7]);c.fillStyle='#9fb4bc';c.fillRect(494,y,92,8)}c.fillStyle='rgba(255,255,255,.35)';B_(c,[[494,372],[540,372],[506,1160],[494,1160]],'rgba(255,255,255,.4)');
+  lantaiL(c,1230,'#f0ece0','#d6d2c6')}
+// 23. jalan kota lama Jakarta 1946 (Short 67)
+function L_kota46(c){c.drawImage(langit([[0,'#7a9fb8'],[.35,'#b8c9c4'],[.6,'#f0dcb0'],[1,'#fbe6b0']],0,5,{k:['#fff0d0','#8fa8b8','#f0d0a0']}),-200,-420,1500,1500);c.drawImage(awan(760,560,gumpal(380,430,660,370,20,47),['#9c8c9c','#c4ac9c','#ead0a8','#f8e4c0','#fff4d8']),140,80,860,620);
+  semakL(c,HIJAU);
+  const ged=(x,w,h,d,j,n)=>{const y=1190;kotak(c,x,y-h,w,h,d,['#fff2d2','#bfa67c']);B_(c,[[x-18,y-h],[x+w*.5,y-h-120],[x+w+18,y-h]],'#9c5a40');c.fillStyle='#f3e8cc';c.fillRect(x-18,y-h,w+36,20);c.fillRect(x,y-h*.52,w,16);for(let i=0;i<n;i++){const X=x+w*(i+.5)/n,a=w/n*.28;c.fillStyle='#f6eed8';c.fillRect(X-a-8,y-h+66,a*2+16,h*.3+8);c.fillStyle=j;c.fillRect(X-a,y-h+74,a*2,h*.3);c.fillStyle='rgba(20,30,40,.3)';for(let k=0;k<7;k++)c.fillRect(X-a,y-h+80+k*h*.042,a*2,5);c.fillRect(X-3,y-h+74,6,h*.3);
+    c.fillStyle='#4a3430';c.beginPath();c.arc(X,y-h*.3,a*1.15,Math.PI,0);c.lineTo(X+a*1.15,y);c.lineTo(X-a*1.15,y);c.fill()}};
+  ged(-60,440,560,'#eadcb4','#4f7f78',3);ged(720,430,600,'#e6cfa4','#7f4a3a',3);ged(396,310,440,'#f1e6c8','#5a7a8a',2);
+  tiangL(c,700,1190,820,'#5a4a42');for(const x of[90,1000]){c.fillStyle='#3a4048';c.fillRect(x-7,900,14,300);el(c,x,884,26,32,'#ffe9a8');c.fillStyle='#3a4048';c.fillRect(x-24,842,48,12)}
+  tanahL(c,1195,['#a08c7c','#bfa88e','#dcc6a2','#8a786c'],6,'rgba(90,60,100,.22)');c.fillStyle='#d6c6a4';c.fillRect(0,1190,W,22);c.fillStyle='rgba(80,60,70,.3)';c.fillRect(0,1212,W,9);for(const x of[330,760]){B_(c,[[x,1212],[x+14,1212],[x<540?x-250:x+264,1920],[x<540?x-300:x+214,1920]],'rgba(70,64,72,.5)')}}
+// 24. kabin stasiun luar angkasa (Short 68)
+function L_kabin(c){c.fillStyle='#dfe4e6';c.fillRect(0,0,W,H);
+  // lorong: empat bidang menuju titik hilang
+  const A=[[0,0],[W,0],[W,H],[0,H]],Bk=[[330,560],[750,560],[750,1120],[330,1120]],F=['#e9edec','#cfd8da','#bcc8cc','#d6dee0'];for(let i=0;i<4;i++){const j=(i+1)%4;B_(c,[A[i],A[j],Bk[j],Bk[i]],F[i]);for(let k=1;k<5;k++){const u=k/5,m=(p,q)=>[p[0]+(q[0]-p[0])*u,p[1]+(q[1]-p[1])*u];c.strokeStyle='rgba(80,100,116,.45)';c.lineWidth=9*(1-u)+3;c.beginPath();c.moveTo(...m(A[i],Bk[i]));c.lineTo(...m(A[j],Bk[j]));c.stroke()}}
+  // jendela bulat besar: bumi dan bintang
+  el(c,540,640,300,300,'#8f9ea8');el(c,540,640,270,270,'#5f707c');c.save();c.beginPath();c.arc(540,640,246,0,TAU);c.clip();c.fillStyle='#17233f';c.fillRect(240,340,600,600);seed(5);for(let i=0;i<60;i++)el(c,300+R(480),390+R(300),R(1.5,4),R(1.5,4),'#fff6d8');el(c,560,1010,420,300,'#8fd0ea');el(c,560,1020,405,292,'#3f8fc0');for(const[x,y,a,b]of[[450,800,90,34],[640,830,110,40],[540,880,70,22]])el(c,x,y,a,b,'#6fa66a');for(const[x,y,a]of[[400,860,80],[600,780,90],[700,880,70]])el(c,x,y,a,12,'rgba(255,255,255,.8)');c.restore();for(let i=0;i<10;i++){const a=i/10*TAU;el(c,540+Math.cos(a)*284,640+Math.sin(a)*284,9,9,'#c9d3d8')}
+  // panel samping
+  for(const s of[0,1]){c.save();if(s){c.translate(W,0);c.scale(-1,1)}for(let r=0;r<4;r++){const y=300+r*300;B_(c,[[20,y],[200,y+50],[200,y+230],[20,y+250]],['#a9b8c0','#e2c98a','#a9b8c0','#8fb0b8'][r]);for(let k=0;k<3;k++)el(c,60+k*46,y+80+k*8,13,13,['#d9553f','#6fb07a','#e2b04a'][(k+r)%3]);c.fillStyle='#4a6474';B_(c,[[46,y+130],[170,y+146],[170,y+200],[46,y+204]],'#4a6474')}c.strokeStyle='#4f8fb8';c.lineWidth=16;c.beginPath();c.moveTo(250,360);c.quadraticCurveTo(220,700,270,1080);c.stroke();c.restore()}
+  c.fillStyle='rgba(60,84,104,.16)';B_(c,[[330,1120],[750,1120],[W,H],[0,H]],'rgba(60,84,104,.16)')}
