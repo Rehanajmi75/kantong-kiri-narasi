@@ -1,6 +1,6 @@
 Judul: Tukang Becak 1946 Nolak Rp1, Maunya 20 Sen. Kok Bisa? #shorts
 Deskripsi:
-Oeang Republik Indonesia mulai berlaku 30 Oktober 1946. Di Jawa dan Madura, 50 rupiah uang Jepang ditukar 1 rupiah ORI, dan tiap penduduk mendapat Rp1.
+Oeang Republik Indonesia mulai berlaku 30 Oktober 1946. Tiap penduduk mendapat Rp1 sebagai pegangan. Undang-undangnya mematok Rp10 setara 5 gram emas.
 
 Menurut majalah Media Keuangan, tukang becak di Jakarta memilih dibayar 20 sen ORI daripada 1 rupiah uang NICA.
 
