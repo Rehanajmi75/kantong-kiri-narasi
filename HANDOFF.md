@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Minggu 27 Desember 2026, 22.00 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Senin 28 Desember 2026, 22.00 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -255,8 +255,10 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
 | Hal | Keadaan |
 |---|---|
 | Sembilan video lama untuk TikTok 1 sampai 10 Januari 21.00 | Berkas post ada, sampul hook dan izinnya belum |
-| Instagram | Reels 28 Des sampai 15 Jan yang ada di tabel Instagram di atas sudah diizinkan dan masuk antrean. Enam Reels 25 sampai 27 Des diizinkan **hanya kalau tidak muncul sendiri** dari jadwal vidIQ lama: maggot, gunting, cuci sepatu, dan guru honorer sudah tayang sendiri, jadi kipas dan kopi keliling kemungkinan sama. Buffer baru menampilkannya berjam-jam kemudian, jadi posting hanya setelah Raihan melihat profilnya dan bilang belum ada ([instagram/README.md](instagram/README.md)) |
-| Izin tayang Short 53 sampai 57 (slot 5 sampai 7 Januari) | Gambarnya sudah disetujui, videonya belum dibuat. Izinnya diminta setelah videonya jadi, digabung per hari |
+| Izin tayang Short 53 (tukang cukur Garut), slot Selasa 5 Januari 12.00 | Videonya sudah jadi (28 Des, 39 detik, video pertama untuk percobaan slot 12.00). **Izinnya belum ada**, jadi jangan diunggah atau dijadwalkan dulu |
+| Izin tayang Short 54 sampai 57 (slot 6 dan 7 Januari) | Gambarnya sudah disetujui, videonya belum dibuat. Izinnya diminta setelah videonya jadi, digabung per hari |
+| Gambar Short 58 sampai 69 (slot kosong 8 sampai 14 Januari) | Naskah dan paket unggahnya sudah jadi. Gambarnya menyusul, ditunjukkan paling lambat 30 Des. Videonya baru dibuat setelah gambarnya disetujui |
+| Cerita khayalan warga kampung (lele jadi ketua RT) | Naskahnya sudah disetujui. Sepuluh gambar adegan dan sampulnya sudah jadi, menunggu penilaian Raihan. Belum ada suara, video, atau tanggal tayang |
 | Profil TikTok | Foto, latar, dan bio sudah dipilih, dia pasang sendiri. Berkasnya di [profil-tiktok/](profil-tiktok/) |
 | Channel YouTube untuk horor | Belum diputuskan, dipisah atau digabung |
 
@@ -270,8 +272,11 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
   - 50 ojek payung, Minggu 3 Januari 17.00
   - 51 sepatu Bata, Senin 4 Januari 12.00
   - 52 uang Kebon Deli, Senin 4 Januari 17.00
-- **Short 53 sampai 57:** buat menurut urutan di tabel rencana, paling banyak dua video per hari (28 Des hanya Short 53, karena slot 5 Januari 17.00 sudah terisi). Yang slot 12.00 ikut percobaan 30 sampai 40 detik. Kerjakan dengan daftar gambar dan `r2/render.py`. Tunjukkan semua hasil hari itu ke Raihan sekaligus dan tunggu izinnya sebelum dijadwalkan.
-- **Gambar untuk 8 sampai 14 Januari** siap ditunjukkan paling lambat 30 Desember.
+- **Short 53:** setelah Raihan mengizinkan, jadwalkan untuk 5 Januari 12.00.
+- **Short 54 sampai 57:** buat dua video per hari menurut urutan di tabel rencana: 54 dan 55 pada 29 Des, 56 dan 57 pada 30 Des. Yang slot 12.00 ikut percobaan 30 sampai 40 detik. Kerjakan dengan daftar gambar dan `r2/render.py`. Tunjukkan semua hasil hari itu ke Raihan sekaligus dan tunggu izinnya sebelum dijadwalkan.
+- **Short 58 sampai 69:** buat gambarnya dan tunjukkan paling lambat 30 Desember, digabung dengan laporan hari itu.
+- **Cerita khayalan warga kampung:** jangan buat suara atau videonya sebelum gambarnya disetujui. Naskah, gambar, dan kode adegannya masih di ruang kerja Claude akun ini, belum di repo. Di repo baru ada acuan latar kampungnya.
+- **Instagram:** semua Reels dari jadwal vidIQ lama sudah tayang (terakhir kopi keliling, 27 Des), jadi tidak ada lagi yang perlu dicek atau disusulkan. Mulai pentol, 28 Des 12.00, Reels tayang dari jadwal Buffer.
 - Post TikTok Short 41 sampai 45 sudah diizinkan dan ada di antrean. Videonya diambil dari R2.
 
 ## Cara kerja
@@ -330,7 +335,6 @@ Dijalankan akun Claude ini, di luar GitHub Actions.
 | 09.40 | Mengecek pemakaian R2, memberi peringatan mulai 8 GB |
 | 12.10, 17.10, 21.10 | Memperbarui papan jadwal, angka YouTube, dan ukuran R2 di dashboard |
 | 12.56, 17.56, 21.56 | Mengecek antrean TikTok terisi ke Buffer, dan memperbarui papan jadwal sekali lagi |
-| Senin 28 Des 12.41, sekali saja | Mengecek Reels yang tayang dari jadwal vidIQ lama. Tidak memposting tanpa konfirmasi Raihan |
 | 21.51 | Mencocokkan berkas ini dengan keadaan terbaru |
 
 ## Cabang
