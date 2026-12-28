@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Selasa 29 Desember 2026, 02.30 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Selasa 29 Desember 2026, 02.55 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -36,7 +36,7 @@ Rinciannya di [panduan/genre-dan-gaya.md](panduan/genre-dan-gaya.md) dan [pandua
 - Dua tokoh tetap: Pak Kantong, dan Upi yang selalu bertanya "kok bisa?".
 - 13 karakter anime yang disetujui. Wajah dalam satu video harus berbeda.
 - Gambar dulu, baru video, untuk gaya atau tokoh baru. Sekitar 3 latar per video.
-- Suara langsung ElevenLabs, sekali saja setelah naskah final.
+- Suara langsung ElevenLabs, sekali saja setelah naskah final. Pengecualian: cerita lele jadi ketua RT (Short 70) dicoba dengan suara gratis dulu.
 - Video di Cloudflare R2 disimpan paling lama 7 hari sesudah tayang, bahan ringannya tetap. Pemakaian R2 tidak boleh lewat 10 GB. Rinciannya di [r2/README.md](r2/README.md).
 - **Video tidak boleh terlihat publik di GitHub** (Raihan, 24 Des). Render baru selalu lewat `r2/render.py`: videonya privat di R2, dan yang lewat GitHub hanya salinan terkunci yang terhapus setelah sehari. Video tidak pernah ditaruh terbuka di cabang.
 - Stok video paling banyak untuk dua minggu ke depan. Sesudah stok itu aman, cukup dua video baru per hari.
@@ -65,7 +65,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sen 28 Des 2026 23.13 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sel 29 Des 2026 02.52 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -177,7 +177,7 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Tanggal | YouTube | TikTok |
 |---|---|---|
-| - | penuh | penuh |
+| Sen 11 Jan | penuh | 21.00 |
 
 ### Sudah tayang
 
@@ -257,16 +257,15 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
 | Hal | Keadaan |
 |---|---|
 | Sembilan video lama untuk TikTok 1 sampai 10 Januari 21.00 | Berkas post ada, sampul hook dan izinnya belum |
-| Izin tayang Short 53 (tukang cukur Garut), slot Selasa 5 Januari 12.00 | Videonya sudah jadi (28 Des, 39 detik, video pertama untuk percobaan slot 12.00). **Izinnya belum ada**, jadi jangan diunggah atau dijadwalkan dulu |
 | Izin tayang Short 54 sampai 57 (slot 6 dan 7 Januari) | Gambarnya sudah disetujui, videonya belum dibuat. Izinnya diminta setelah videonya jadi, digabung per hari |
 | Gambar Short 58 sampai 69 (slot kosong 8 sampai 14 Januari) | Naskah dan paket unggahnya sudah jadi. Gambarnya menyusul, ditunjukkan paling lambat 30 Des. Videonya baru dibuat setelah gambarnya disetujui |
-| Cerita khayalan warga kampung (lele jadi ketua RT) | Naskahnya sudah disetujui. Sepuluh gambar adegan dan sampulnya sudah jadi, menunggu penilaian Raihan. Belum ada suara, video, atau tanggal tayang |
+| Cerita khayalan warga kampung (Short 70, lele jadi ketua RT) | Raihan minta videonya dicoba dengan suara gratis dulu, jadi videonya sedang dibuat. **Belum ada tanggal atau izin tayang.** Tunjukkan videonya ke Raihan setelah jadi |
 | Profil TikTok | Foto, latar, dan bio sudah dipilih, dia pasang sendiri. Berkasnya di [profil-tiktok/](profil-tiktok/) |
 | Channel YouTube untuk horor | Belum diputuskan, dipisah atau digabung |
 
 ## Yang harus dilanjutkan
 
-- **Short 46 sampai 52** sudah diizinkan (46 dan 47 pada 25 Des, 48 sampai 50 pada 26 Des, 51 dan 52 pada 27 Des) untuk YouTube, TikTok, dan Instagram. YouTube sudah terjadwal. TikTok dan Instagram masih di antrean dan masuk Buffer sendiri begitu ada tempat:
+- **Short 46 sampai 53** sudah diizinkan (46 dan 47 pada 25 Des, 48 sampai 50 pada 26 Des, 51 dan 52 pada 27 Des, 53 pada 28 Des) untuk YouTube, TikTok, dan Instagram. YouTube sudah terjadwal. TikTok dan Instagram masih di antrean dan masuk Buffer sendiri begitu ada tempat:
   - 46 gaji pasukan oranye, Jumat 1 Januari 12.00
   - 47 celengan Majapahit, Jumat 1 Januari 17.00
   - 48 cerita Aqua, Sabtu 2 Januari 17.00
@@ -274,10 +273,10 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
   - 50 ojek payung, Minggu 3 Januari 17.00
   - 51 sepatu Bata, Senin 4 Januari 12.00
   - 52 uang Kebon Deli, Senin 4 Januari 17.00
-- **Short 53:** setelah Raihan mengizinkan, jadwalkan untuk 5 Januari 12.00.
-- **Short 54 sampai 57:** buat dua video per hari menurut urutan di tabel rencana: 54 dan 55 pada 29 Des, 56 dan 57 pada 30 Des. Yang slot 12.00 ikut percobaan 30 sampai 40 detik. Kerjakan dengan daftar gambar dan `r2/render.py`. Tunjukkan semua hasil hari itu ke Raihan sekaligus dan tunggu izinnya sebelum dijadwalkan.
+  - 53 tukang cukur Garut, Selasa 5 Januari 12.00 (39 detik, video pertama percobaan slot 12.00)
+- **Short 54 sampai 57:** buat dua video per hari menurut urutan di tabel rencana: 54 dan 55 pada 29 Des, 56 dan 57 pada 30 Des. Yang slot 12.00 ikut percobaan 30 sampai 40 detik. Naskah 54 (140 kata) dan 56 (129 kata) masih terlalu panjang untuk itu, jadi pendekkan dulu sebelum suaranya dibuat. Kerjakan dengan daftar gambar dan `r2/render.py`. Tunjukkan semua hasil hari itu ke Raihan sekaligus dan tunggu izinnya sebelum dijadwalkan.
 - **Short 58 sampai 69:** buat gambarnya dan tunjukkan paling lambat 30 Desember, digabung dengan laporan hari itu.
-- **Cerita khayalan warga kampung:** jangan buat suara atau videonya sebelum gambarnya disetujui. Naskah, gambar, dan kode adegannya masih di ruang kerja Claude akun ini, belum di repo. Di repo baru ada acuan latar kampungnya.
+- **Cerita khayalan warga kampung (Short 70):** selesaikan videonya dengan suara gratis dan tunjukkan ke Raihan. Jangan pakai kredit ElevenLabs atau menjadwalkannya sebelum dia memutuskan. Naskah dan kode adegannya sudah di repo.
 - **Instagram:** semua Reels dari jadwal vidIQ lama sudah tayang (terakhir kopi keliling, 27 Des), jadi tidak ada lagi yang perlu dicek atau disusulkan. Mulai pentol, 28 Des 12.00, Reels tayang dari jadwal Buffer.
 - Post TikTok Short 41 sampai 45 sudah diizinkan dan ada di antrean. Videonya diambil dari R2.
 
