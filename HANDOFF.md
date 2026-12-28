@@ -65,7 +65,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sen 28 Des 2026 23.09 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sen 28 Des 2026 23.11 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -85,6 +85,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Min 3 Jan 17.00 | Ojek Payung Pernah Dibayar Rp250 Ribu, Biasanya Berapa? | `vwtLiIUd1lo` |
 | Sen 4 Jan 12.00 | Sepatu Bata Bukan Merek Indonesia? Ini Asal Namanya | `-VNMkWJsRVI` |
 | Sen 4 Jan 17.00 | Uang Kebon: Gaji Kuli Zaman Belanda yang Cuma Laku di Satu Warung | `AgOPU2mUcdQ` |
+| Sel 5 Jan 12.00 | Penghasilan Tukang Cukur Sehari, dan Kenapa Banyak dari Garut | `aRgw8ho0gaA` |
 | Sel 5 Jan 17.00 | Kenapa Tiang Rumah Panggung Nggak Ditanam? | `sO3-0ojLjEM` |
 | Jum 8 Jan 12.00 | Helm Bekas Jatuh Masih Mulus, Kok Harus Diganti? | `mQiI-R3dYho` |
 | Sel 12 Jan 17.00 | Mesin ATM Pertama Belum Pakai Kartu, Terus Pakai Apa? | `BUkVznkFFzs` |
