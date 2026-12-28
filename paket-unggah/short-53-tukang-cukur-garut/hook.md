@@ -8,5 +8,6 @@ Kandidat hook (nilai dari 12):
 
 Hook yang dipakai: Sekali cukur dua puluh ribu. Sehari dapat berapa?
 Detik 0: Pangkas rambut, tukang cukur memotong rambut Dodo yang tegang, Upi menunggu giliran sambil menghitung
-Janji dibayar: detik 12 (jumlah pelanggan), lalu detik 32 (kenapa Garut)
+Janji dibayar: detik 4 (jumlah sehari), lalu detik 17 (kenapa Garut)
+Percobaan slot 12.00: 30 sampai 40 detik (Raihan, 27 Des)
 Tiga latar: pangkas rambut, pasar, pasar sore
