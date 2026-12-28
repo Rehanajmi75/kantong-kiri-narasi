@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths: ["naskah/**.txt"]
   workflow_dispatch:
+    inputs:
+      nama: {description: "Satu naskah saja, tanpa .txt (misalnya short-70-lele-ketua-rt). Kosong = semua naskah yang belum punya MP3", type: string, default: ""}
 
 permissions:
   contents: write
@@ -22,11 +24,13 @@ jobs:
       - uses: actions/checkout@v4
       - id: d
         name: Cari naskah yang belum punya MP3
+        env: {NAMA: "${{ inputs.nama }}"}
         run: |
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
-          import json, pathlib
+          import json, os, pathlib
           s = [t.stem for t in sorted(pathlib.Path("naskah").glob("*.txt"))
-               if t.read_text(encoding="utf-8").strip() and not pathlib.Path("audio", t.stem + ".mp3").exists()]
+               if t.read_text(encoding="utf-8").strip() and not pathlib.Path("audio", t.stem + ".mp3").exists()
+               and os.environ.get("NAMA", "") in ("", t.stem)]
           print("daftar=" + json.dumps(s))
           PY
   narasi:
