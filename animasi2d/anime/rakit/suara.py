@@ -70,7 +70,7 @@ def main(a,j,d=None):
         q=tt(.6);add(sfx,a,bp(noise(.6),500,6500)*np.exp(-q*7)*np.minimum(q/.01,1),.2)
         for k in range(5):add(sfx,a+.06+k*.06+rng.uniform(0,.03),popf(rng.uniform(500,1100),.06),.07)
     elif j=='sendawa':x=tt(d or 1.0);D_=d or 1.0;f=95+18*np.sin(2*np.pi*3.1*x)-22*x;p=np.cumsum(f)/SR;g=np.sign(np.sin(2*np.pi*p))*.5+np.sin(2*np.pi*p)*.5;add(sfx,a,bp(g*(.6+.4*np.sin(2*np.pi*27*x)),90,1300)*np.minimum(x/.04,1)*np.clip((D_-x)/.25,0,1),.42)
-    elif j=='motor':x=tt(d or 1.5);D_=d or 1.5;p=np.cumsum(70+25*np.sin(np.pi*x/D_))/SR;add(sfx,a,bp(np.sign(np.sin(2*np.pi*p))+.5*noise(D_),70,900)*np.sin(np.pi*np.clip(x/D_,0,1))**.5,.13)
+    elif j=='motor':x=tt(d or 1.5);D_=d or 1.5;p=np.cumsum(70+25*np.sin(np.pi*x/D_))/SR;add(sfx,a,bp(np.sign(np.sin(2*np.pi*p))+.5*noise(D_),70,900)*np.sin(np.pi*np.clip(x/D_,0,1))**.5,.06)
     elif j=='sorak':x=tt(d or 1.2);D_=d or 1.2;add(sfx,a,(bp(noise(D_),500,1300)+.7*bp(noise(D_),1500,2900))*(.75+.25*np.sin(2*np.pi*6.3*x))*np.sin(np.pi*x/D_)**.5,.1)
     else:raise SystemExit('jenis '+j)
 for q in C.SFX:main(w(q[0],q[1])-.03,q[2],q[3] if len(q)>3 else None)
