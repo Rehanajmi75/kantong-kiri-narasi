@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Selasa 29 Desember 2026, 14.50 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Selasa 29 Desember 2026, 18.55 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -10,7 +10,7 @@ Bagian tulisan tangan terakhir diperbarui: **Selasa 29 Desember 2026, 14.50 WIB*
 2. Tempel ini:
 
 ```
-Lanjutkan Kantong Kiri dari repo Rehanajmi75/kantong-kiri-narasi. Baca HANDOFF.md sampai habis, lalu panduan/genre-dan-gaya.md dan panduan/produksi.md. Cek dulu apakah status di HANDOFF.md masih cocok dengan catatan terbaru di main. Kalau repo privat kantong-kiri-privat bisa dibuka, baca juga MULAI.md di sana. Setelah itu laporkan singkat: apa yang tayang berikutnya, slot mana yang kosong, dan apa yang menunggu aku. Jangan menayangkan apa pun tanpa izinku.
+Lanjutkan Kantong Kiri dari repo Rehanajmi75/kantong-kiri-narasi. Baca HANDOFF.md sampai habis, lalu panduan/genre-dan-gaya.md dan panduan/produksi.md. Cek dulu apakah status di HANDOFF.md masih cocok dengan catatan terbaru di main. Kalau repo privat kantong-kiri-privat bisa dibuka, baca juga MULAI.md di sana. Kerjakan hanya kalau akun ini yang sedang aktif di akun-aktif.json. Setelah itu laporkan singkat: apa yang tayang berikutnya, slot mana yang kosong, dan apa yang menunggu aku. Jangan menayangkan apa pun tanpa izinku.
 ```
 
 Riwayat repo ini besar. Kalau mengklon sendiri, ambil yang perlu saja:
@@ -18,6 +18,13 @@ Riwayat repo ini besar. Kalau mengklon sendiri, ambil yang perlu saja:
 ```
 git clone --depth 1 --single-branch https://github.com/Rehanajmi75/kantong-kiri-narasi
 ```
+
+## Dua akun Claude bergantian
+
+Sejak 29 Desember 2026 Kantong dikerjakan dari dua akun Claude, `akun-1` (utama) dan `akun-2` (cadangan). Hanya satu yang bekerja pada satu waktu.
+Yang sedang memegang kerja tertulis di [akun-aktif.json](akun-aktif.json). Sesi Claude mengeceknya dengan `python3 scripts/akun.py cek <nama akun>` sebelum membuat suara, render, unggah, jadwal, atau push, dan berhenti kalau bukan gilirannya.
+Giliran berpindah hanya atas pesan Raihan di akun yang mau mulai: `python3 scripts/akun.py ambil <nama akun>`. Workflow GitHub tidak terpengaruh, jadi yang sudah terjadwal dan mengantre tetap tayang.
+Cara lengkapnya di repo privat, `kerja/dua-akun.md`.
 
 ## Pembagian kerja
 
@@ -344,7 +351,7 @@ Kalau izin YouTube habis, Raihan menjalankan `python youtube/youtube-izin.py --k
 
 ## Rutin harian
 
-Dijalankan akun Claude ini, di luar GitHub Actions.
+Dijalankan akun Claude, di luar GitHub Actions. Dipasang di dua akun; yang membuat atau menayangkan sesuatu hanya jalan di akun yang sedang aktif. Pembagiannya di repo privat, `kerja/rutin.md`.
 
 | Jam (WIB) | Rutin |
 |---|---|

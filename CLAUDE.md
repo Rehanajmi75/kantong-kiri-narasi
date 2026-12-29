@@ -3,6 +3,7 @@
 Baca [HANDOFF.md](HANDOFF.md) dulu. Di sana ada status, jadwal, aturan, dan cara kerja terbaru.
 
 Yang paling penting:
+- **Dua akun Claude dipakai bergantian, dan hanya satu yang bekerja pada satu waktu.** Sebelum membuat suara, render, unggah, jadwal, atau push: `python3 scripts/akun.py cek <akun-1 atau akun-2>`. Kalau bukan giliran akunmu, berhenti. Nama akunmu ada di memori channel; kalau tidak ada, tanya Raihan, jangan menebak. Aturannya di repo privat, `kerja/dua-akun.md`.
 - Repo ini **publik**. Jangan menulis key, token, email, link Drive, percakapan, atau video yang belum tayang ke `main`.
 - Tidak ada yang tayang publik tanpa "ya" dari Raihan untuk video, tanggal, dan platform itu.
 - Tema, topik, dan jadwal diputuskan Claude. Raihan menilai visualnya.
