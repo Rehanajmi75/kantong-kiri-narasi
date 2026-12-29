@@ -23,8 +23,8 @@ Alatnya hanya jalan di GitHub Actions, karena kuncinya ada di sana. Sesi Claude 
 | `bahan/<video>/` | Bahan ringan tiap video, termasuk `cara-membuat-ulang.txt` |
 | `bahan/latar/`, `bahan/karakter-dan-gaya/` | Bahan bersama |
 
-`kantong-horor/` memakai nama folder yang sama, tapi untuk sekarang kosong: Raihan memilih (24 Des) episode horor diserahkan lewat
-folder channel horor, tidak lewat repo ini. R2 tidak menyimpan folder kosong, jadi sebuah folder muncul setelah ada isinya.
+`kantong-horor/` memakai nama folder yang sama. Isinya hanya titipan yang menunggu tayang: episode horor diserahkan lewat
+folder channel horor (Raihan, 24 Des), tidak lewat repo ini. R2 tidak menyimpan folder kosong, jadi sebuah folder muncul setelah ada isinya.
 
 ## Berkas
 

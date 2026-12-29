@@ -2,7 +2,7 @@
 
 Video diunggah dari GitHub ke Buffer, lalu Buffer menayangkannya sendiri di TikTok pada jam yang ditentukan.
 **Setiap post langsung publik**, jadi aksi `jadwal` hanya dijalankan sesudah Raihan bilang ya untuk video,
-caption, dan jam itu. Hal yang sama berlaku untuk isi `antrean.txt`.
+tanggal, jam, dan platform itu. Hal yang sama berlaku untuk isi `antrean.txt`.
 
 | Berkas | Isi |
 |---|---|
@@ -36,8 +36,7 @@ kosong kalau berkas post punya baris `Jadwal:`. Paket gratis Buffer hanya menamp
 
 Alur satu video atau satu batch:
 
-1. Buat `post/<nama>.md` di `main`. Video diambil dari commit branch `video-yt-...`, walau branch-nya sudah
-   terhapus. Commit lama bisa dibersihkan GitHub sewaktu-waktu, jadi jangan menunggu berminggu-minggu.
+1. Buat `post/<nama>.md` di `main` dengan `Sumber: r2 <sha256>` dan `YouTube: unggah/<nama>` (lihat "Video dari R2").
 2. Unggah YouTube-nya dulu kalau videonya juga tayang di sana: `coba` menolak sebelum itu tercatat. Lalu jalankan `coba`, dengan jam tayang WIB di isian `jadwal` atau di berkas post.
 3. Pastikan "ya" dari Raihan sudah mencakup video ini di TikTok. Izin ditanyakan sekali sehari untuk semua video hari itu.
 4. Jalankan `jadwal` dengan isian yang sama dan kode dari langkah 2.
@@ -72,7 +71,7 @@ Repo ini publik, jadi video, judul, dan caption horor tidak ditaruh di sini sebe
    terkunci selama lewat GitHub, dan branch-nya dihapus sendiri.
 3. Tulis `post/h02.md` dengan `Sumber: r2 <sha256 video>`, `Sampul: 0.05`, dan di bawah `Caption:` hanya
    `r2 <sha256 caption>`. Captionnya tidak pernah dicetak di log.
-4. Lanjut seperti biasa: `coba`, izin Raihan, lalu `antrean.txt`. Salinan di R2 tidak punya batas hari.
+4. `coba`, lalu `antrean.txt`. Izinnya satu kali per episode dan biasanya sudah diberikan waktu episodenya diserahkan, jadi cek dulu sebelum bertanya lagi. Salinan di R2 tidak punya batas hari.
 
 Sandi sekali pakainya jangan ditulis di repo, catatan, atau log. Cara lama lewat Buffer (`Sumber: buffer`,
 `unggah-tertutup`) masih jalan, tapi salinannya hanya bertahan 7 hari.

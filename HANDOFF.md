@@ -10,7 +10,7 @@ Bagian tulisan tangan terakhir diperbarui: **Selasa 29 Desember 2026, 14.50 WIB*
 2. Tempel ini:
 
 ```
-Lanjutkan Kantong Kiri dari repo Rehanajmi75/kantong-kiri-narasi. Baca HANDOFF.md sampai habis, lalu panduan/genre-dan-gaya.md dan panduan/produksi.md. Cek dulu apakah status di HANDOFF.md masih cocok dengan catatan terbaru di main. Setelah itu laporkan singkat: apa yang tayang berikutnya, slot mana yang kosong, dan apa yang menunggu aku. Jangan menayangkan apa pun tanpa izinku.
+Lanjutkan Kantong Kiri dari repo Rehanajmi75/kantong-kiri-narasi. Baca HANDOFF.md sampai habis, lalu panduan/genre-dan-gaya.md dan panduan/produksi.md. Cek dulu apakah status di HANDOFF.md masih cocok dengan catatan terbaru di main. Kalau repo privat kantong-kiri-privat bisa dibuka, baca juga MULAI.md di sana. Setelah itu laporkan singkat: apa yang tayang berikutnya, slot mana yang kosong, dan apa yang menunggu aku. Jangan menayangkan apa pun tanpa izinku.
 ```
 
 Riwayat repo ini besar. Kalau mengklon sendiri, ambil yang perlu saja:
@@ -56,8 +56,9 @@ Catatan kerja dipisah per peran (produksi, penayangan, analisa) di repo privat, 
 
 Slot kedua dipindah dari 18.00 ke 17.00 di semua platform atas permintaan Raihan (27 Des). Jadwal dan antrean yang sudah ada ikut dipindah.
 
-**Percobaan panjang video, mulai Selasa 5 Januari:** video slot 12.00 dibuat 30 sampai 40 detik, slot 17.00 tetap sekitar 1 menit. Raihan menyetujui percobaan di satu slot per hari; tanggal mulai dan panjang detiknya ditentukan Claude dan sudah disampaikan ke Raihan. Sesudah sekitar seminggu, bandingkan angkanya dengan video slot 12.00 sebelumnya. Short 43 (8 Januari) dan 45 (15 Januari) sudah jadi sebelum percobaan ini, jadi panjangnya tidak diubah.
+**Percobaan panjang video, mulai Selasa 5 Januari:** video slot 12.00 dibuat 30 sampai 40 detik, slot 17.00 tetap sekitar 1 menit. Raihan menyetujui percobaan di satu slot per hari; tanggal mulai dan panjang detiknya ditentukan Claude dan sudah disampaikan ke Raihan. Hasilnya dibandingkan di analisa mingguan, dengan video 12.00 yang isinya sejenis. Short 43 (8 Januari) dan 45 (15 Januari) sudah jadi sebelum percobaan ini, jadi panjangnya tidak diubah.
 
+Izin horor cukup satu kali per episode. Kalau sudah diberikan waktu episodenya diserahkan, tidak ditanyakan lagi.
 Horor pertama sudah diizinkan Raihan (24 Des) untuk TikTok **Kamis 31 Desember 21.00**. Jangan isi slot itu dengan video lain. Horor kedua (`h02`) juga sudah boleh tayang di TikTok, **Kamis 7 Januari 21.00**. Horor ketiga (`h03`) juga sudah boleh tayang di TikTok, **Kamis 14 Januari 21.00**, dan sudah ada di antrean. Status ketiganya muncul di tabel TikTok di bawah setelah masuk Buffer.
 
 ## Status dan jadwal
@@ -66,7 +67,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sel 29 Des 2026 14.03 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sel 29 Des 2026 14.41 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -156,7 +157,7 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
 |---|---|---|---|---|---|---|
 | Rab 6 Jan 12.00 | short-54-harga-bensin-dulu | ada | ada | ada | ada | video jadi (render 29 Des, 35 detik, percobaan 30 sampai 40 detik), menunggu izin tayang Raihan |
 | Rab 6 Jan 17.00 | short-55-bikin-tempe | ada | ada | ada | ada | video jadi (render 29 Des, 59 detik), menunggu izin tayang Raihan |
-| Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | belum | belum | ada | gambar disetujui, naskah dipendekkan dulu jadi 70 sampai 85 kata, video dibuat 2 per hari mulai 25 Des |
 | Kam 7 Jan 17.00 | short-57-konter-pulsa | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Jum 8 Jan 17.00 | short-58-sol-sepatu | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
 | Sab 9 Jan 12.00 | short-59-odol | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |

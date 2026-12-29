@@ -1,7 +1,7 @@
 # Reels @kantongkiriid lewat Buffer
 
 Sama seperti TikTok: video diunggah dari GitHub ke Buffer, lalu Buffer menayangkannya sendiri pada jamnya.
-**Setiap Reel langsung publik.** Aksi `jadwal` dan isi `antrean.txt` menunggu ya dari Raihan untuk video, caption,
+**Setiap Reel langsung publik.** Aksi `jadwal` dan isi `antrean.txt` menunggu ya dari Raihan untuk video, tanggal,
 jam, **dan Instagram**. Izin untuk YouTube dan TikTok tidak otomatis berlaku untuk Instagram.
 
 | Berkas | Isi |

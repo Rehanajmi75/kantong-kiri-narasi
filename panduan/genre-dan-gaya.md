@@ -37,7 +37,7 @@ Baris bertanda **[usulan]** ditulis Claude dan belum dicek Raihan satu per satu.
 
 **Genre 2.** [usulan] Pakaian dan tempat sesuai tahunnya, warna lebih hangat dan tua.
 
-**Genre 3.** [usulan] Warna hangat kekuningan, warung atau rumah zaman itu. Teh Botol dan harga bensin dulu disimpan untuk Januari. Cek berita terbaru soal merek itu sebelum mulai.
+**Genre 3.** [usulan] Warna hangat kekuningan, warung atau rumah zaman itu. Teh Botol ditunda. Cek berita terbaru soal merek itu sebelum mulai.
 
 **Genre 4.** Saat praktik Pak Kantong bekerja, saat menjelaskan matanya ke kamera.
 
@@ -48,12 +48,12 @@ Baris bertanda **[usulan]** ditulis Claude dan belum dicek Raihan satu per satu.
 - **Gambar dulu, baru video.** Gambar kunci tiap video baru ditunjukkan ke Raihan, sekaligus untuk satu kelompok video, dan videonya dimulai setelah dia suka.
 - **Sekitar 3 latar per video**, supaya hemat.
 - Topik bergantian. Jangan dua video berurutan dengan benda atau tema yang sama.
-- Naskah 110 sampai 160 kata, minimal 40 detik, semua angka ditulis dengan huruf. Hook selesai dalam 3 detik pertama.
-- **Percobaan mulai 5 Januari 2027:** khusus slot 12.00, videonya 30 sampai 40 detik dan naskahnya dipendekkan mengikuti itu. Slot 17.00 tetap sekitar 1 menit.
+- Naskah slot 17.00: 110 sampai 160 kata, sekitar 1 menit. Naskah slot 12.00: lihat percobaan di bawah. Semua angka ditulis dengan huruf. Hook selesai dalam 3 detik pertama.
+- **Percobaan mulai 5 Januari 2027:** khusus slot 12.00, videonya 30 sampai 40 detik dan naskahnya 70 sampai 100 kata, paling aman 70 sampai 85. Hitung sebelum suaranya dibuat. Slot 17.00 tetap sekitar 1 menit.
 - Ditutup pertanyaan tim A atau tim B, "Jawab di komen.", lalu "Follow Kantong Kiri buat ...".
 - 1080x1920, 60 fps, semua benda bergerak halus. Teks 1 sampai 4 kata, kata kunci kuning, tidak menutupi wajah. Jangan ada benda ramai di belakang teks.
 - Frame pertama sudah penuh isinya, karena TikTok bisa memakainya sebagai sampul.
-- **Suara: langsung ElevenLabs**, tanpa draf gratis dan tanpa bertanya, **sekali saja setelah naskah final**. Berlaku sampai Raihan memberi instruksi baru.
+- **Suara: langsung ElevenLabs**, tanpa draf gratis dan tanpa bertanya, **sekali saja setelah naskah final**. Berlaku sampai Raihan memberi instruksi baru. Pengecualian: Short 70 memakai suara gratis dulu.
 - Deskripsi, tag, dan caption dikerjakan Claude dengan riset dulu, tanpa bertanya.
 - Sampul mengikuti [sampul.md](sampul.md).
 

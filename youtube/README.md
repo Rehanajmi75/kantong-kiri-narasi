@@ -17,7 +17,9 @@ Folder `rahasia/` tidak pernah masuk git (ada di `.gitignore`). Token dan client
 
 ## Isi folder video
 
-Satu folder = satu video, ditaruh di branch sementara (nama diawali `video-` atau `tmp-`), tidak pernah di `main`:
+**Video baru tidak pernah ditaruh sebagai .mp4 di branch mana pun**, karena repo ini publik. Videonya diambil dari R2 dengan `r2:<sha256>:<byte>`, dan `kirim_batch.py` hanya menaruh judul, deskripsi, dan jadwalnya di branch sementara. Caranya: [r2/README.md](../r2/README.md).
+
+Susunan lama, hanya untuk memahami batch lama. Satu folder = satu video:
 
 ```
 unggah/s17-laundry/
@@ -52,7 +54,7 @@ Di repo `kantong-kiri-narasi` di GitHub: **Settings > Environments > New environ
 3. **Save protection rules**.
 
 Secret YouTube disimpan di environment ini, jadi hanya workflow dari `main` yang bisa memakainya,
-dan setiap run menunggu persetujuanmu.
+dan GitHub bisa menahan run sampai kamu setujui, selama aturan reviewer itu terpasang.
 
 ### 3. Beri izin (di PC, sekali)
 Di folder repo (sesudah `git pull`):
@@ -101,7 +103,7 @@ Kalau GitHub meminta persetujuan: buka run-nya, klik **Review deployments**, cen
 Sesudah setup di atas selesai dan unggahan tes pertama berhasil, Shorts naik lewat API:
 
 1. Video final dan paket unggahnya (judul, deskripsi, tag) disiapkan menurut [panduan/produksi.md](../panduan/produksi.md).
-2. `python3 youtube/kirim_batch.py --item <nama> <mp4> <paket.md> "<YYYY-MM-DD HH:MM>" ...`
+2. `python3 youtube/kirim_batch.py --item <nama> r2:<sha256>:<byte> <paket.md> "<YYYY-MM-DD HH:MM>" ...`
    mengecek tiap video, menaruh batch di branch sementara `video-yt-<waktu>`, dan menjalankan `aksi=coba`.
 3. Claude meminta "ya" untuk semua video hari itu, dengan judul, tanggal, jam, dan platform tiap video disebut.
 4. Setelah "ya", Claude menjalankan `aksi=jadwal` untuk semua folder batch.
