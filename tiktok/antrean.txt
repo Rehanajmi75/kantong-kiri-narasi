@@ -51,3 +51,7 @@ s53-tukang-cukur   13c2e04c  # 5 Jan 12.00
 
 # Disetujui 29 Des 2026 10.43, hanya untuk TikTok. Judul dan captionnya sengaja tidak ada di repo sebelum tayang
 h03                edb8cd5e  # 14 Jan 21.00, khusus horor
+
+# Disetujui 29 Des 2026 18.43
+s54-harga-bensin   3fbe8c18  # 6 Jan 12.00
+s55-bikin-tempe    32ea7ecc  # 6 Jan 17.00

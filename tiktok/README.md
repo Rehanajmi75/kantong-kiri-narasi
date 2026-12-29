@@ -50,6 +50,12 @@ kosong. Dengan `Sampul: gambar`, alat menempelkan `sampul/<nama>.jpg` di 0,1 det
 sampul. Gaya sampul (keputusan Raihan, 24 Des 2026): gambar utuh, judul pendek bergaris tepi tebal, tanpa pita biru tua.
 Sampul post yang sudah tayang tidak bisa diganti dari Buffer.
 
+## Sebelum menambah baris antrean
+
+1. Baca sendiri pesan izin Raihan di chat. Izin itu hanya untuk video, tanggal, dan platform yang disebut.
+2. Cocokkan video, sampul, dan caption dengan berkas yang ia lihat: `python3 tiktok/cek-batch.py` (cara pakai di awal berkas).
+3. Jalankan `coba`, lalu tulis nama, kode, dan jam izinnya di `antrean.txt`.
+
 ## Video dari R2
 
 `Sumber: r2 <sha256>` mengambil video dari bucket privat di Cloudflare R2, jadi branch videonya boleh dihapus dan
