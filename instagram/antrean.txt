@@ -34,3 +34,6 @@ s51-sepatu-bata    a02faf30  # 2027-01-04 12:00
 s52-uang-kebon     055cffc1  # 2027-01-04 17:00
 # Disetujui 28 Des 2026 23.07, jam sama dengan YouTube
 s53-tukang-cukur   9d6244ef  # 2027-01-05 12:00
+# Disetujui 29 Des 2026 18.43, jam sama dengan YouTube
+s54-harga-bensin   ba5a808a  # 2027-01-06 12:00
+s55-bikin-tempe    c77ee77d  # 2027-01-06 17:00
