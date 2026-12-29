@@ -67,7 +67,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sel 29 Des 2026 18.45 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sel 29 Des 2026 18.48 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -87,6 +87,8 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sen 4 Jan 17.00 | Uang Kebon: Gaji Kuli Zaman Belanda yang Cuma Laku di Satu Warung | `AgOPU2mUcdQ` |
 | Sel 5 Jan 12.00 | Penghasilan Tukang Cukur Sehari, dan Kenapa Banyak dari Garut | `aRgw8ho0gaA` |
 | Sel 5 Jan 17.00 | Kenapa Tiang Rumah Panggung Nggak Ditanam? | `sO3-0ojLjEM` |
+| Rab 6 Jan 12.00 | Harga Bensin 1999 Cuma Rp1.000, Dulu Lebih Enak? | `IBKbyvawqtw` |
+| Rab 6 Jan 17.00 | Bikin Tempe Sendiri: Kenapa Bungkusnya Harus Ditusuk? | `RZpprPm3O60` |
 | Jum 8 Jan 12.00 | Helm Bekas Jatuh Masih Mulus, Kok Harus Diganti? | `mQiI-R3dYho` |
 | Sel 12 Jan 17.00 | Mesin ATM Pertama Belum Pakai Kartu, Terus Pakai Apa? | `BUkVznkFFzs` |
 | Jum 15 Jan 12.00 | Kenapa Karet Pintu Kulkas Ada Magnetnya? | `LDjnuOq-kY8` |
@@ -185,8 +187,6 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
 |---|---|---|---|---|---|---|
-| Rab 6 Jan 12.00 | short-54-harga-bensin-dulu | ada | ada | ada | ada | video jadi (render 29 Des, 35 detik, percobaan 30 sampai 40 detik), menunggu izin tayang Raihan |
-| Rab 6 Jan 17.00 | short-55-bikin-tempe | ada | ada | ada | ada | video jadi (render 29 Des, 59 detik), menunggu izin tayang Raihan |
 | Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | belum | belum | ada | gambar disetujui, naskah dipendekkan dulu jadi 70 sampai 85 kata, video dibuat 2 per hari mulai 25 Des |
 | Kam 7 Jan 17.00 | short-57-konter-pulsa | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Jum 8 Jan 17.00 | short-58-sol-sepatu | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
