@@ -65,7 +65,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sel 29 Des 2026 02.52 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sel 29 Des 2026 10.48 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -154,8 +154,8 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
 |---|---|---|---|---|---|---|
-| Rab 6 Jan 12.00 | short-54-harga-bensin-dulu | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
-| Rab 6 Jan 17.00 | short-55-bikin-tempe | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Rab 6 Jan 12.00 | short-54-harga-bensin-dulu | ada | ada | ada | ada | video jadi (render 29 Des, 35 detik, percobaan 30 sampai 40 detik), menunggu izin tayang Raihan |
+| Rab 6 Jan 17.00 | short-55-bikin-tempe | ada | ada | ada | ada | video jadi (render 29 Des, 59 detik), menunggu izin tayang Raihan |
 | Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Kam 7 Jan 17.00 | short-57-konter-pulsa | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Jum 8 Jan 17.00 | short-58-sol-sepatu | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
@@ -171,7 +171,7 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
 | Kam 14 Jan 12.00 | short-68-kopiko-luar-angkasa | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
 | Kam 14 Jan 17.00 | short-69-bikin-tauge | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
 
-**Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s16-kopi (Sen 4 Jan 21.00), s19-gorengan (Sel 5 Jan 21.00), s20-ojol (Rab 6 Jan 21.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00).
+**Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s16-kopi (Sen 4 Jan 21.00), s19-gorengan (Sel 5 Jan 21.00), s20-ojol (Rab 6 Jan 21.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00), h03 (Kam 14 Jan 21.00).
 
 ### Slot kosong, 14 hari ke depan
 
