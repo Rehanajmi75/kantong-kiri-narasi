@@ -67,7 +67,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sel 29 Des 2026 15.16 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sel 29 Des 2026 15.17 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -156,6 +156,29 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
 | Tayang (WIB) | Reel | Keadaan |
 |---|---|---|
 | Sel 29 Des 21.00 | [s31-gerobak-gorengan](facebook/post/s31-gerobak-gorengan.md) | di Buffer |
+| Rab 30 Des 12.00 | [s37-indomie](instagram/post/s37-indomie.md) | menunggu tempat di Buffer |
+| Rab 30 Des 17.00 | [s38-khong-guan](instagram/post/s38-khong-guan.md) | menunggu tempat di Buffer |
+| Rab 30 Des 21.00 | [s25-kipas](facebook/post/s25-kipas.md) | menunggu tempat di Buffer |
+| Kam 31 Des 12.00 | [s39-lele-ember](instagram/post/s39-lele-ember.md) | menunggu tempat di Buffer |
+| Kam 31 Des 17.00 | [s40-jagung](instagram/post/s40-jagung.md) | menunggu tempat di Buffer |
+| Jum 1 Jan 12.00 | [s46-gaji-oranye](instagram/post/s46-gaji-oranye.md) | menunggu tempat di Buffer |
+| Jum 1 Jan 17.00 | [s47-celengan](instagram/post/s47-celengan.md) | menunggu tempat di Buffer |
+| Jum 1 Jan 21.00 | [s02-galon](facebook/post/s02-galon.md) | menunggu tempat di Buffer |
+| Sab 2 Jan 12.00 | [s41-wc-rumah](instagram/post/s41-wc-rumah.md) | menunggu tempat di Buffer |
+| Sab 2 Jan 17.00 | [s48-aqua](instagram/post/s48-aqua.md) | menunggu tempat di Buffer |
+| Sab 2 Jan 21.00 | [s24-parkir](facebook/post/s24-parkir.md) | menunggu tempat di Buffer |
+| Min 3 Jan 12.00 | [s49-jebakan-nyamuk](instagram/post/s49-jebakan-nyamuk.md) | menunggu tempat di Buffer |
+| Min 3 Jan 17.00 | [s50-ojek-payung](instagram/post/s50-ojek-payung.md) | menunggu tempat di Buffer |
+| Min 3 Jan 21.00 | [s07-seribu-jadi-satu](facebook/post/s07-seribu-jadi-satu.md) | menunggu tempat di Buffer |
+| Sen 4 Jan 12.00 | [s51-sepatu-bata](instagram/post/s51-sepatu-bata.md) | menunggu tempat di Buffer |
+| Sen 4 Jan 17.00 | [s52-uang-kebon](instagram/post/s52-uang-kebon.md) | menunggu tempat di Buffer |
+| Sen 4 Jan 21.00 | [s23-pisang](facebook/post/s23-pisang.md) | menunggu tempat di Buffer |
+| Sel 5 Jan 12.00 | [s53-tukang-cukur](instagram/post/s53-tukang-cukur.md) | menunggu tempat di Buffer |
+| Sel 5 Jan 17.00 | [s42-rumah-panggung](instagram/post/s42-rumah-panggung.md) | menunggu tempat di Buffer |
+| Sel 5 Jan 21.00 | [s21-koin](facebook/post/s21-koin.md) | menunggu tempat di Buffer |
+| Jum 8 Jan 12.00 | [s43-helm](instagram/post/s43-helm.md) | menunggu tempat di Buffer |
+| Sel 12 Jan 17.00 | [s44-mesin-atm](instagram/post/s44-mesin-atm.md) | menunggu tempat di Buffer |
+| Jum 15 Jan 12.00 | [s45-kulkas](instagram/post/s45-kulkas.md) | menunggu tempat di Buffer |
 
 ### Rencana, belum dijadwalkan
 
@@ -282,7 +305,7 @@ Langkah demi langkah ada di [panduan/produksi.md](panduan/produksi.md): naskah, 
 | Simpan video privat di R2, dan rapikan sesuai aturan 7 hari | `r2.yml`, dan `r2-rapikan.yml` yang jalan sendiri |
 | Jadwalkan TikTok | `tiktok.yml`, juga jalan sendiri enam kali sehari, tapi GitHub sering terlambat berjam-jam. Tayangnya tidak ikut telat, karena Buffer memegang sekitar 3 hari ke depan |
 | Jadwalkan Reels Instagram | `instagram.yml`, juga jalan sendiri 12.27, 18.27, 21.27 |
-| Jadwalkan Reels Halaman Facebook | `facebook.yml`, juga jalan sendiri 12.47 dan 17.47. Belum ada yang tayang; lihat [facebook/README.md](facebook/README.md) |
+| Jadwalkan Reels Halaman Facebook | `facebook.yml`, juga jalan sendiri 12.47 dan 17.47. Lihat [facebook/README.md](facebook/README.md) |
 | Memperbarui status di berkas ini | `handoff.yml`, jalan sendiri setelah catatan berubah |
 
 ## Secret yang dibutuhkan

@@ -1,2 +1,30 @@
 # Reels Facebook yang sudah disetujui Raihan dan menunggu tempat di Buffer. Tiap baris: nama, kode dari "coba".
 # Jangan menambah baris sebelum ada izin yang menyebut Facebook. Yang jamnya sudah lewat dilewati, tidak disusulkan.
+
+# Disetujui 29 Des 2026 15.11: video lama terbaik, 21.00, Kamis kosong. Tanggalnya dimajukan supaya mulai hari itu juga.
+s31-gerobak-gorengan f5b30119  # 2026-12-29 21:00, dijadwalkan langsung
+s25-kipas            de11f056  # 2026-12-30 21:00
+s02-galon            32ed2d35  # 2027-01-01 21:00
+s24-parkir           a143bfe0  # 2027-01-02 21:00
+s07-seribu-jadi-satu 0aec46b5  # 2027-01-03 21:00
+s23-pisang           3fc3772e  # 2027-01-04 21:00
+s21-koin             fb383b16  # 2027-01-05 21:00
+
+# Disetujui 29 Des 2026 15.11: video baru, jam sama dengan YouTube
+s37-indomie          cce3da60  # 2026-12-30 12:00
+s38-khong-guan       1d468c0b  # 2026-12-30 17:00
+s39-lele-ember       3247a89f  # 2026-12-31 12:00
+s40-jagung           208a07f5  # 2026-12-31 17:00
+s46-gaji-oranye      3fc230b1  # 2027-01-01 12:00
+s47-celengan         1e982f55  # 2027-01-01 17:00
+s41-wc-rumah         88b82ab2  # 2027-01-02 12:00
+s48-aqua             29074279  # 2027-01-02 17:00
+s49-jebakan-nyamuk   e03152db  # 2027-01-03 12:00
+s50-ojek-payung      4d2c2ff4  # 2027-01-03 17:00
+s51-sepatu-bata      3259d776  # 2027-01-04 12:00
+s52-uang-kebon       2691854f  # 2027-01-04 17:00
+s53-tukang-cukur     6ba66ddb  # 2027-01-05 12:00
+s42-rumah-panggung   b7437ce7  # 2027-01-05 17:00
+s43-helm             5ae3f36c  # 2027-01-08 12:00
+s44-mesin-atm        5885dad3  # 2027-01-12 17:00
+s45-kulkas           af583b57  # 2027-01-15 12:00
