@@ -74,7 +74,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sel 29 Des 2026 21.39 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sel 29 Des 2026 21.46 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -200,20 +200,20 @@ Sudah tayang di Instagram: 35 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
 |---|---|---|---|---|---|---|
-| Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | ada | ada | ada | video sedang dibuat, gambar disetujui 24 Des, naskah sudah dipendekkan jadi 81 kata |
-| Kam 7 Jan 17.00 | short-57-konter-pulsa | ada | ada | ada | ada | video sedang dibuat, gambar disetujui 24 Des |
-| Jum 8 Jan 17.00 | short-58-sol-sepatu | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
-| Sab 9 Jan 12.00 | short-59-odol | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
-| Sab 9 Jan 17.00 | short-60-telur-asin | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
-| Min 10 Jan 12.00 | short-61-cilok-haji | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
-| Min 10 Jan 17.00 | short-62-kapal-api | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
-| Sen 11 Jan 12.00 | short-63-uang-500-orang-utan | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
-| Sen 11 Jan 17.00 | short-64-kerikil-rel | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
-| Sel 12 Jan 12.00 | short-65-kembalian-permen | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
-| Rab 13 Jan 12.00 | short-66-tutup-pulpen | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
-| Rab 13 Jan 17.00 | short-67-uang-pertama-1946 | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
-| Kam 14 Jan 12.00 | short-68-kopiko-luar-angkasa | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
-| Kam 14 Jan 17.00 | short-69-bikin-tauge | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
+| Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | ada | ada | ada | video jadi 29 Des, menunggu izin tayang dari Raihan |
+| Kam 7 Jan 17.00 | short-57-konter-pulsa | ada | ada | ada | ada | video jadi 29 Des, menunggu izin tayang dari Raihan |
+| Jum 8 Jan 17.00 | short-58-sol-sepatu | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
+| Sab 9 Jan 12.00 | short-59-odol | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
+| Sab 9 Jan 17.00 | short-60-telur-asin | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
+| Min 10 Jan 12.00 | short-61-cilok-haji | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
+| Min 10 Jan 17.00 | short-62-kapal-api | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
+| Sen 11 Jan 12.00 | short-63-uang-500-orang-utan | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
+| Sen 11 Jan 17.00 | short-64-kerikil-rel | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
+| Sel 12 Jan 12.00 | short-65-kembalian-permen | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
+| Rab 13 Jan 12.00 | short-66-tutup-pulpen | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
+| Rab 13 Jan 17.00 | short-67-uang-pertama-1946 | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
+| Kam 14 Jan 12.00 | short-68-kopiko-luar-angkasa | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
+| Kam 14 Jan 17.00 | short-69-bikin-tauge | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
 
 ### Slot kosong, 14 hari ke depan
 
