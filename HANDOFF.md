@@ -74,7 +74,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sel 29 Des 2026 20.37 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sel 29 Des 2026 21.13 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -104,7 +104,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Sel 29 Des 21.00 | [s03-gaji-bokek](tiktok/post/s03-gaji-bokek.md) |
+| Sel 29 Des 21.00 | [s03-gaji-bokek](tiktok/post/s03-gaji-bokek.md) (jamnya sudah lewat, jalankan aksi=status) |
 | Rab 30 Des 12.00 | [s37-indomie](tiktok/post/s37-indomie.md) |
 | Rab 30 Des 17.00 | [s38-khong-guan](tiktok/post/s38-khong-guan.md) |
 | Rab 30 Des 21.00 | [s15b-kompos-3d](tiktok/post/s15b-kompos-3d.md) |
@@ -164,7 +164,6 @@ Sudah tayang di Instagram: 35 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Tayang (WIB) | Reel | Keadaan |
 |---|---|---|
-| Sel 29 Des 21.00 | [s31-gerobak-gorengan](facebook/post/s31-gerobak-gorengan.md) | di Buffer |
 | Rab 30 Des 12.00 | [s37-indomie](instagram/post/s37-indomie.md) | di Buffer |
 | Rab 30 Des 17.00 | [s38-khong-guan](instagram/post/s38-khong-guan.md) | di Buffer |
 | Rab 30 Des 21.00 | [s25-kipas](facebook/post/s25-kipas.md) | di Buffer |
@@ -193,8 +192,8 @@ Sudah tayang di Instagram: 35 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
 |---|---|---|---|---|---|---|
-| Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | belum | belum | ada | gambar disetujui, naskah dipendekkan dulu jadi 80 sampai 90 kata, video dibuat 2 per hari mulai 25 Des |
-| Kam 7 Jan 17.00 | short-57-konter-pulsa | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
+| Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | ada | ada | ada | video sedang dibuat, gambar disetujui 24 Des, naskah sudah dipendekkan jadi 81 kata |
+| Kam 7 Jan 17.00 | short-57-konter-pulsa | ada | ada | belum | ada | video sedang dibuat, gambar disetujui 24 Des |
 | Jum 8 Jan 17.00 | short-58-sol-sepatu | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
 | Sab 9 Jan 12.00 | short-59-odol | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
 | Sab 9 Jan 17.00 | short-60-telur-asin | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
