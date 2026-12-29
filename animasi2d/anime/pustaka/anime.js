@@ -177,6 +177,13 @@ globalThis.BAJU={oranye:{baju:'#f0822e',bajuB:'#c25a1e',garisB:'#5e2a0c',motif_:
  tukangCukur:{baju:'#f4efe2',bajuB:'#c6bdb0',garisB:'#5e564c',kerah:'kemeja',kerahF:null,celemek:null,celana:'#3f4a63',celanaB:'#2d3548',garisL:'#181d2a'},
  toska:{baju:'#3f8f86',bajuB:'#2c6a66',garisB:'#143c3a',celana:'#5a5f6a',celanaB:'#42464f',garisL:'#202329',celanaPendek:0,sepatu:null},
  merah:{baju:'#c8503c',bajuB:'#92342c',garisB:'#4a1614',kerahF:'#fbe8c4'}};
+// ---------- Short 56: kain tenun dengan motif yang berganti (rancangan sendiri) dan telur bertepi halus
+P.kainMotif=(c,w,h,j=0)=>{if(!j)return A.kampua(c,w,h);const[a,b]=[['#2f7f6a','#8a4a7a'],['#c87a2c','#35507a'],['#a8463c','#2f7f78']][j-1],p=new Path2D(`M${-w/2} ${-h/2} L${w/2} ${-h/2} L${w/2} ${h/2} L${-w/2} ${h/2}Z`),s=w/8;c.save();c.fillStyle='rgba(50,24,30,.28)';c.fillRect(-w/2+6,-h/2+8,w,h);cel(c,p,'#efe2c0','#c9b48a','#5a3a20',3.2,8);c.save();c.clip(p);
+ if(j==1){for(let i=0;i<9;i++){c.fillStyle=a;c.fillRect(-w/2+(i-.1)*s,-h,s*.34,h*2)}c.globalAlpha=.8;for(let y=-h/2+s*.4;y<h/2;y+=s){c.fillStyle=b;c.fillRect(-w,y,w*2,s*.3)}c.globalAlpha=1}
+ if(j==2)for(let r=0,y=-h/2+s*.5;y<h/2+s;y+=s,r++)for(let i=0;i<9;i++){const x=-w/2+(i+(r%2)*.5)*s,k=s*.44;poly(c,[[x,y-k],[x+k,y],[x,y+k],[x-k,y]],(i+r)%2?a:b)}
+ if(j==3)for(let r=0,y=-h/2+s*.3;y<h/2+s;y+=s*.86,r++){c.strokeStyle=r%2?a:b;c.lineWidth=s*.26;c.lineJoin='miter';c.beginPath();for(let i=0;i<18;i++)c[i?'lineTo':'moveTo'](-w/2+(i-.5)*s*.55,y+(i%2?s*.36:0));c.stroke()}
+ c.strokeStyle='rgba(120,90,50,.28)';c.lineWidth=1.4;for(let i=0;i<26;i++){c.beginPath();c.moveTo(-w/2,-h/2+i*h/26);c.lineTo(w/2,-h/2+i*h/26);c.stroke()}c.restore();for(let i=0;i<13;i++)for(const q of[-1,1])goresan(c,[[-w/2+6+i*(w-12)/12,q*h/2],[-w/2+4+i*(w-12)/12,q*(h/2+13)]],2.6,'#a8895a',1);c.restore()};
+P.telurHalus=(c,s=1)=>{c.save();c.scale(s,s);cel(c,new Path2D('M0 -44 C18 -44 31 -14 31 6 C31 24 17 34 0 34 C-17 34 -31 24 -31 6 C-31 -14 -18 -44 0 -44Z'),'#f6dcb8','#d2a67c','#6a4428',2.8,8);el(c,-10,-14,6,10,'rgba(255,255,255,.65)');c.restore()};
 // ---------- pose: {...POSE.lambai(t)}. sisi 1 = tangan kanan gambar, -1 = kiri. Gabungkan dua pose untuk dua tangan; yang ditulis belakangan menang.
 const tg=(s,siku,tangan,pose,o={})=>s>0?{sendiR:[siku,tangan],depanR:o.depan===undefined?1:o.depan,poseR:pose,cerminR:-1,...(o.putar?{putarR:o.putar}:{}),...(o.isi?{bawahR:o.isi}:{})}:{sendiL:[[-siku[0],siku[1]],[-tangan[0],tangan[1]]],depanL:o.depan===undefined?1:o.depan,poseL:pose,cerminL:1,...(o.putar?{putarL:-o.putar}:{}),...(o.isi?{bawahL:o.isi}:{})};
 const sts=s=>tg(s,[94,-364],[84,-282],'santai',{depan:0}),dua=f=>({...f(-1),...f(1)});
