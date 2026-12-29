@@ -222,6 +222,10 @@ mejaBotol | anime | benda | meja jualan botol air harga | PUS.mejaBotol(c,['AIR'
 pondokWarung | anime | benda | warung pondok kayu kebon atap | PUS.pondokWarung(c,'WARUNG KEBON')
 konter | anime | benda | konter pulsa hp toko rak kartu | PUS.konter(c,'PULSA + KUOTA')
 etalaseHP | anime | benda | etalase kaca hp konter depan | PUS.etalaseHP(c)
+struk | anime | kartu | struk nota bukti transfer admin pembayaran kasir | PUS.struk(c,'STRUK',[['Admin','Rp5.000']],1)
+> baris isi [kiri,kanan], terakhir 1 = cap BERHASIL; asal di tengah
+serverPulsa | anime | benda | server pulsa mesin rusak lampu antena komputer | PUS.serverPulsa(c,t)
+> isian terakhir 1 = rusak dan lampunya mati
 rakPajang | anime | benda | rak papan kayu pajangan | PUS.rakPajang(c)
 tumpuan | anime | benda | tumpuan pajangan museum label | PUS.tumpuan(c,330,250,'MAJAPAHIT','abad ke-14')
 meja | anime | benda | meja kayu selebar layar | meja(c,-240)
