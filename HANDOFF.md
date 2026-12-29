@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Selasa 29 Desember 2026, 21.55 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Rabu 30 Desember 2026, 03.25 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -67,6 +67,8 @@ Slot kedua dipindah dari 18.00 ke 17.00 di semua platform atas permintaan Raihan
 
 Izin horor cukup satu kali per episode. Kalau sudah diberikan waktu episodenya diserahkan, tidak ditanyakan lagi.
 Horor pertama sudah diizinkan Raihan (24 Des) untuk TikTok **Kamis 31 Desember 21.00**. Jangan isi slot itu dengan video lain. Horor kedua (`h02`) juga sudah boleh tayang di TikTok, **Kamis 7 Januari 21.00**. Horor ketiga (`h03`) juga sudah boleh tayang di TikTok, **Kamis 14 Januari 21.00**, dan sudah ada di antrean. Status ketiganya muncul di tabel TikTok di bawah setelah masuk Buffer.
+
+Reels Halaman Facebook sudah terbukti tayang sendiri: yang pertama 29 Desember 21.00, dan link-nya ada di [catatan](facebook/status-facebook.jsonl).
 
 ## Status dan jadwal
 
