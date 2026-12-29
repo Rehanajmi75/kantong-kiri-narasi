@@ -67,7 +67,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sel 29 Des 2026 15.00 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sel 29 Des 2026 15.16 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -155,7 +155,7 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Tayang (WIB) | Reel | Keadaan |
 |---|---|---|
-| - | Tidak ada | |
+| Sel 29 Des 21.00 | [s31-gerobak-gorengan](facebook/post/s31-gerobak-gorengan.md) | di Buffer |
 
 ### Rencana, belum dijadwalkan
 
