@@ -1,0 +1,400 @@
+{
+ "audio": "audio/short-56-uang-kain-buton.mp3",
+ "naskah": "naskah/short-56-uang-kain-buton.txt",
+ "model": "large-v3",
+ "terdengar": "Palsukan uang ini, hukumannya mati. Padahal uangnya cuma selembar kain. Kok bisa? Namanya kampua, uang kerajaan buton di Sulawesi Tenggara. Yang menenun, perempuan di lingkungan istana. Panjangnya diukur pakai tangan menteri. Awalnya, satu lembar nilainya satu butir telur. Terus, gimana biar nggak dipalsukan? Motifnya diganti tiap tahun. Jadi kalau motifnya salah, langsung ketahuan. Sekitar tahun 1850-an, kampua mulai ditinggalkan. Sekarang jadi koleksi museum. Kalau dompetmu isinya kain, kamu tim A disimpen atau tim B dijahit jadi baju?",
+ "masalah": [],
+ "lolos": true,
+ "kata": [
+  {
+   "kata": "Palsukan",
+   "mulai": 0.0,
+   "selesai": 0.3
+  },
+  {
+   "kata": "uang",
+   "mulai": 0.3,
+   "selesai": 0.66
+  },
+  {
+   "kata": "ini,",
+   "mulai": 0.66,
+   "selesai": 0.94
+  },
+  {
+   "kata": "hukumannya",
+   "mulai": 1.04,
+   "selesai": 1.8
+  },
+  {
+   "kata": "mati.",
+   "mulai": 1.8,
+   "selesai": 2.44
+  },
+  {
+   "kata": "Padahal",
+   "mulai": 2.76,
+   "selesai": 3.48
+  },
+  {
+   "kata": "uangnya",
+   "mulai": 3.48,
+   "selesai": 3.98
+  },
+  {
+   "kata": "cuma",
+   "mulai": 3.98,
+   "selesai": 4.12
+  },
+  {
+   "kata": "selembar",
+   "mulai": 4.12,
+   "selesai": 4.58
+  },
+  {
+   "kata": "kain.",
+   "mulai": 4.58,
+   "selesai": 5.04
+  },
+  {
+   "kata": "Kok",
+   "mulai": 5.1,
+   "selesai": 5.48
+  },
+  {
+   "kata": "bisa?",
+   "mulai": 5.48,
+   "selesai": 5.74
+  },
+  {
+   "kata": "Namanya",
+   "mulai": 6.16,
+   "selesai": 6.88
+  },
+  {
+   "kata": "kampua,",
+   "mulai": 6.88,
+   "selesai": 7.58
+  },
+  {
+   "kata": "uang",
+   "mulai": 7.74,
+   "selesai": 8.42
+  },
+  {
+   "kata": "kerajaan",
+   "mulai": 8.42,
+   "selesai": 8.9
+  },
+  {
+   "kata": "buton",
+   "mulai": 8.9,
+   "selesai": 9.26
+  },
+  {
+   "kata": "di",
+   "mulai": 9.26,
+   "selesai": 9.4
+  },
+  {
+   "kata": "Sulawesi",
+   "mulai": 9.4,
+   "selesai": 9.78
+  },
+  {
+   "kata": "Tenggara.",
+   "mulai": 9.78,
+   "selesai": 10.24
+  },
+  {
+   "kata": "Yang",
+   "mulai": 10.64,
+   "selesai": 11.0
+  },
+  {
+   "kata": "menenun,",
+   "mulai": 11.0,
+   "selesai": 11.56
+  },
+  {
+   "kata": "perempuan",
+   "mulai": 11.58,
+   "selesai": 12.28
+  },
+  {
+   "kata": "di",
+   "mulai": 12.28,
+   "selesai": 12.42
+  },
+  {
+   "kata": "lingkungan",
+   "mulai": 12.42,
+   "selesai": 12.86
+  },
+  {
+   "kata": "istana.",
+   "mulai": 12.86,
+   "selesai": 13.26
+  },
+  {
+   "kata": "Panjangnya",
+   "mulai": 13.74,
+   "selesai": 14.46
+  },
+  {
+   "kata": "diukur",
+   "mulai": 14.46,
+   "selesai": 15.02
+  },
+  {
+   "kata": "pakai",
+   "mulai": 15.02,
+   "selesai": 15.16
+  },
+  {
+   "kata": "tangan",
+   "mulai": 15.16,
+   "selesai": 15.52
+  },
+  {
+   "kata": "menteri.",
+   "mulai": 15.52,
+   "selesai": 15.84
+  },
+  {
+   "kata": "Awalnya,",
+   "mulai": 16.12,
+   "selesai": 16.84
+  },
+  {
+   "kata": "satu",
+   "mulai": 16.94,
+   "selesai": 17.3
+  },
+  {
+   "kata": "lembar",
+   "mulai": 17.3,
+   "selesai": 17.74
+  },
+  {
+   "kata": "nilainya",
+   "mulai": 17.74,
+   "selesai": 18.24
+  },
+  {
+   "kata": "satu",
+   "mulai": 18.24,
+   "selesai": 18.56
+  },
+  {
+   "kata": "butir",
+   "mulai": 18.56,
+   "selesai": 18.98
+  },
+  {
+   "kata": "telur.",
+   "mulai": 18.98,
+   "selesai": 19.3
+  },
+  {
+   "kata": "Terus,",
+   "mulai": 19.5,
+   "selesai": 20.22
+  },
+  {
+   "kata": "gimana",
+   "mulai": 20.22,
+   "selesai": 20.82
+  },
+  {
+   "kata": "biar",
+   "mulai": 20.82,
+   "selesai": 21.06
+  },
+  {
+   "kata": "nggak",
+   "mulai": 21.06,
+   "selesai": 21.16
+  },
+  {
+   "kata": "dipalsukan?",
+   "mulai": 21.16,
+   "selesai": 21.62
+  },
+  {
+   "kata": "Motifnya",
+   "mulai": 22.02,
+   "selesai": 22.74
+  },
+  {
+   "kata": "diganti",
+   "mulai": 22.74,
+   "selesai": 23.38
+  },
+  {
+   "kata": "tiap",
+   "mulai": 23.38,
+   "selesai": 23.6
+  },
+  {
+   "kata": "tahun.",
+   "mulai": 23.6,
+   "selesai": 23.84
+  },
+  {
+   "kata": "Jadi",
+   "mulai": 24.04,
+   "selesai": 24.68
+  },
+  {
+   "kata": "kalau",
+   "mulai": 24.68,
+   "selesai": 24.88
+  },
+  {
+   "kata": "motifnya",
+   "mulai": 24.88,
+   "selesai": 25.34
+  },
+  {
+   "kata": "salah,",
+   "mulai": 25.34,
+   "selesai": 25.6
+  },
+  {
+   "kata": "langsung",
+   "mulai": 25.88,
+   "selesai": 26.46
+  },
+  {
+   "kata": "ketahuan.",
+   "mulai": 26.46,
+   "selesai": 26.86
+  },
+  {
+   "kata": "Sekitar",
+   "mulai": 26.86,
+   "selesai": 27.92
+  },
+  {
+   "kata": "tahun",
+   "mulai": 27.92,
+   "selesai": 28.16
+  },
+  {
+   "kata": "1850",
+   "mulai": 28.16,
+   "selesai": 29.54
+  },
+  {
+   "kata": "-an,",
+   "mulai": 29.54,
+   "selesai": 30.08
+  },
+  {
+   "kata": "kampua",
+   "mulai": 30.12,
+   "selesai": 30.88
+  },
+  {
+   "kata": "mulai",
+   "mulai": 30.88,
+   "selesai": 31.26
+  },
+  {
+   "kata": "ditinggalkan.",
+   "mulai": 31.26,
+   "selesai": 31.96
+  },
+  {
+   "kata": "Sekarang",
+   "mulai": 31.98,
+   "selesai": 32.82
+  },
+  {
+   "kata": "jadi",
+   "mulai": 32.82,
+   "selesai": 32.96
+  },
+  {
+   "kata": "koleksi",
+   "mulai": 32.96,
+   "selesai": 33.4
+  },
+  {
+   "kata": "museum.",
+   "mulai": 33.4,
+   "selesai": 33.64
+  },
+  {
+   "kata": "Kalau",
+   "mulai": 34.22,
+   "selesai": 34.64
+  },
+  {
+   "kata": "dompetmu",
+   "mulai": 34.64,
+   "selesai": 35.16
+  },
+  {
+   "kata": "isinya",
+   "mulai": 35.16,
+   "selesai": 35.5
+  },
+  {
+   "kata": "kain,",
+   "mulai": 35.5,
+   "selesai": 36.04
+  },
+  {
+   "kata": "kamu",
+   "mulai": 36.1,
+   "selesai": 36.52
+  },
+  {
+   "kata": "tim",
+   "mulai": 36.52,
+   "selesai": 36.74
+  },
+  {
+   "kata": "A",
+   "mulai": 36.74,
+   "selesai": 37.08
+  },
+  {
+   "kata": "disimpen",
+   "mulai": 37.08,
+   "selesai": 37.96
+  },
+  {
+   "kata": "atau",
+   "mulai": 37.96,
+   "selesai": 38.32
+  },
+  {
+   "kata": "tim",
+   "mulai": 38.32,
+   "selesai": 39.0
+  },
+  {
+   "kata": "B",
+   "mulai": 39.0,
+   "selesai": 39.26
+  },
+  {
+   "kata": "dijahit",
+   "mulai": 39.26,
+   "selesai": 40.0
+  },
+  {
+   "kata": "jadi",
+   "mulai": 40.0,
+   "selesai": 40.1
+  },
+  {
+   "kata": "baju?",
+   "mulai": 40.1,
+   "selesai": 40.56
+  }
+ ]
+}

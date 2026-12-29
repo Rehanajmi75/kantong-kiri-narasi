@@ -1,0 +1,696 @@
+{
+ "audio": "audio/short-57-konter-pulsa.mp3",
+ "naskah": "naskah/short-57-konter-pulsa.txt",
+ "model": "large-v3",
+ "terdengar": "Untungnya cuma seribu per transaksi, tapi sekarang pegawainya jelapan. Kok bisa? Ini Avan, pemilik kontor pulsa di sawangan Depok. Tahun 2011, dia mulai dengan modal 1 juta. Etalasannya kecil, di teras rumah orang tuanya. Jual pulsa labanya sekitar seribu. Coba hitung, 100 pembeli sehari baru dapat 100 ribu. Jadi dia nggak cuma jual pulsa, konternya jadi agen bank. Orang bisa transfer dan tarik tunai di situ. Admin transaksi di bawah 2 juta, 5 ribu. Ditambah bagi hasil dari bank, sekitar 1.500. Transaksinya sebulan bisa 4 ribu. Sekitar separuh pendapatan tokonya sekarang dari sana. Mulus? Nggak juga. Dia pernah beli server pulsa 25 juta. Umurnya cuma 3 bulan. Kalau beli pulsa kamu, tim A di konter atau tim B di aplikasi? Jawab di komen. Follow kantongnya. Tunggu di kolom kiri buat hitungan usaha lainnya.",
+ "masalah": [
+  {
+   "naskah": "affan",
+   "terdengar": "avan",
+   "detik": 6.18
+  },
+  {
+   "naskah": "konter",
+   "terdengar": "kontor",
+   "detik": 7.36
+  },
+  {
+   "naskah": "kantong",
+   "terdengar": "kantongnya tunggu di kolom",
+   "detik": 57.16
+  }
+ ],
+ "lolos": false,
+ "kata": [
+  {
+   "kata": "Untungnya",
+   "mulai": 0.0,
+   "selesai": 0.5
+  },
+  {
+   "kata": "cuma",
+   "mulai": 0.5,
+   "selesai": 0.7
+  },
+  {
+   "kata": "seribu",
+   "mulai": 0.7,
+   "selesai": 1.3
+  },
+  {
+   "kata": "per",
+   "mulai": 1.3,
+   "selesai": 1.4
+  },
+  {
+   "kata": "transaksi,",
+   "mulai": 1.4,
+   "selesai": 2.0
+  },
+  {
+   "kata": "tapi",
+   "mulai": 2.1,
+   "selesai": 2.68
+  },
+  {
+   "kata": "sekarang",
+   "mulai": 2.68,
+   "selesai": 3.08
+  },
+  {
+   "kata": "pegawainya",
+   "mulai": 3.08,
+   "selesai": 3.82
+  },
+  {
+   "kata": "jelapan.",
+   "mulai": 3.82,
+   "selesai": 4.26
+  },
+  {
+   "kata": "Kok",
+   "mulai": 4.48,
+   "selesai": 4.94
+  },
+  {
+   "kata": "bisa?",
+   "mulai": 4.94,
+   "selesai": 5.22
+  },
+  {
+   "kata": "Ini",
+   "mulai": 5.54,
+   "selesai": 6.18
+  },
+  {
+   "kata": "Avan,",
+   "mulai": 6.18,
+   "selesai": 6.56
+  },
+  {
+   "kata": "pemilik",
+   "mulai": 6.74,
+   "selesai": 7.36
+  },
+  {
+   "kata": "kontor",
+   "mulai": 7.36,
+   "selesai": 7.7
+  },
+  {
+   "kata": "pulsa",
+   "mulai": 7.7,
+   "selesai": 7.98
+  },
+  {
+   "kata": "di",
+   "mulai": 7.98,
+   "selesai": 8.22
+  },
+  {
+   "kata": "sawangan",
+   "mulai": 8.22,
+   "selesai": 8.68
+  },
+  {
+   "kata": "Depok.",
+   "mulai": 8.68,
+   "selesai": 9.2
+  },
+  {
+   "kata": "Tahun",
+   "mulai": 9.7,
+   "selesai": 10.08
+  },
+  {
+   "kata": "2011,",
+   "mulai": 10.08,
+   "selesai": 10.46
+  },
+  {
+   "kata": "dia",
+   "mulai": 10.84,
+   "selesai": 11.26
+  },
+  {
+   "kata": "mulai",
+   "mulai": 11.26,
+   "selesai": 11.68
+  },
+  {
+   "kata": "dengan",
+   "mulai": 11.68,
+   "selesai": 11.8
+  },
+  {
+   "kata": "modal",
+   "mulai": 11.8,
+   "selesai": 12.14
+  },
+  {
+   "kata": "1",
+   "mulai": 12.14,
+   "selesai": 12.56
+  },
+  {
+   "kata": "juta.",
+   "mulai": 12.56,
+   "selesai": 13.1
+  },
+  {
+   "kata": "Etalasannya",
+   "mulai": 13.44,
+   "selesai": 14.2
+  },
+  {
+   "kata": "kecil,",
+   "mulai": 14.2,
+   "selesai": 14.7
+  },
+  {
+   "kata": "di",
+   "mulai": 14.74,
+   "selesai": 15.0
+  },
+  {
+   "kata": "teras",
+   "mulai": 15.0,
+   "selesai": 15.38
+  },
+  {
+   "kata": "rumah",
+   "mulai": 15.38,
+   "selesai": 15.52
+  },
+  {
+   "kata": "orang",
+   "mulai": 15.52,
+   "selesai": 15.74
+  },
+  {
+   "kata": "tuanya.",
+   "mulai": 15.74,
+   "selesai": 16.1
+  },
+  {
+   "kata": "Jual",
+   "mulai": 16.76,
+   "selesai": 17.14
+  },
+  {
+   "kata": "pulsa",
+   "mulai": 17.14,
+   "selesai": 17.68
+  },
+  {
+   "kata": "labanya",
+   "mulai": 17.68,
+   "selesai": 18.32
+  },
+  {
+   "kata": "sekitar",
+   "mulai": 18.32,
+   "selesai": 18.84
+  },
+  {
+   "kata": "seribu.",
+   "mulai": 18.84,
+   "selesai": 19.36
+  },
+  {
+   "kata": "Coba",
+   "mulai": 19.4,
+   "selesai": 19.84
+  },
+  {
+   "kata": "hitung,",
+   "mulai": 19.84,
+   "selesai": 20.18
+  },
+  {
+   "kata": "100",
+   "mulai": 20.24,
+   "selesai": 20.88
+  },
+  {
+   "kata": "pembeli",
+   "mulai": 20.88,
+   "selesai": 21.52
+  },
+  {
+   "kata": "sehari",
+   "mulai": 21.52,
+   "selesai": 22.0
+  },
+  {
+   "kata": "baru",
+   "mulai": 22.0,
+   "selesai": 22.46
+  },
+  {
+   "kata": "dapat",
+   "mulai": 22.46,
+   "selesai": 22.76
+  },
+  {
+   "kata": "100",
+   "mulai": 22.76,
+   "selesai": 23.08
+  },
+  {
+   "kata": "ribu.",
+   "mulai": 23.08,
+   "selesai": 23.62
+  },
+  {
+   "kata": "Jadi",
+   "mulai": 23.66,
+   "selesai": 24.22
+  },
+  {
+   "kata": "dia",
+   "mulai": 24.22,
+   "selesai": 24.64
+  },
+  {
+   "kata": "nggak",
+   "mulai": 24.64,
+   "selesai": 24.8
+  },
+  {
+   "kata": "cuma",
+   "mulai": 24.8,
+   "selesai": 25.0
+  },
+  {
+   "kata": "jual",
+   "mulai": 25.0,
+   "selesai": 25.3
+  },
+  {
+   "kata": "pulsa,",
+   "mulai": 25.3,
+   "selesai": 25.78
+  },
+  {
+   "kata": "konternya",
+   "mulai": 25.86,
+   "selesai": 26.76
+  },
+  {
+   "kata": "jadi",
+   "mulai": 26.76,
+   "selesai": 27.02
+  },
+  {
+   "kata": "agen",
+   "mulai": 27.02,
+   "selesai": 27.4
+  },
+  {
+   "kata": "bank.",
+   "mulai": 27.4,
+   "selesai": 27.58
+  },
+  {
+   "kata": "Orang",
+   "mulai": 27.58,
+   "selesai": 28.34
+  },
+  {
+   "kata": "bisa",
+   "mulai": 28.34,
+   "selesai": 28.5
+  },
+  {
+   "kata": "transfer",
+   "mulai": 28.5,
+   "selesai": 28.98
+  },
+  {
+   "kata": "dan",
+   "mulai": 28.98,
+   "selesai": 29.26
+  },
+  {
+   "kata": "tarik",
+   "mulai": 29.26,
+   "selesai": 29.56
+  },
+  {
+   "kata": "tunai",
+   "mulai": 29.56,
+   "selesai": 29.86
+  },
+  {
+   "kata": "di",
+   "mulai": 29.86,
+   "selesai": 30.0
+  },
+  {
+   "kata": "situ.",
+   "mulai": 30.0,
+   "selesai": 30.2
+  },
+  {
+   "kata": "Admin",
+   "mulai": 30.56,
+   "selesai": 31.2
+  },
+  {
+   "kata": "transaksi",
+   "mulai": 31.2,
+   "selesai": 31.7
+  },
+  {
+   "kata": "di",
+   "mulai": 31.7,
+   "selesai": 31.88
+  },
+  {
+   "kata": "bawah",
+   "mulai": 31.88,
+   "selesai": 32.16
+  },
+  {
+   "kata": "2",
+   "mulai": 32.16,
+   "selesai": 32.28
+  },
+  {
+   "kata": "juta,",
+   "mulai": 32.28,
+   "selesai": 32.7
+  },
+  {
+   "kata": "5",
+   "mulai": 32.74,
+   "selesai": 33.16
+  },
+  {
+   "kata": "ribu.",
+   "mulai": 33.16,
+   "selesai": 33.6
+  },
+  {
+   "kata": "Ditambah",
+   "mulai": 33.92,
+   "selesai": 34.56
+  },
+  {
+   "kata": "bagi",
+   "mulai": 34.56,
+   "selesai": 34.78
+  },
+  {
+   "kata": "hasil",
+   "mulai": 34.78,
+   "selesai": 35.06
+  },
+  {
+   "kata": "dari",
+   "mulai": 35.06,
+   "selesai": 35.22
+  },
+  {
+   "kata": "bank,",
+   "mulai": 35.22,
+   "selesai": 35.52
+  },
+  {
+   "kata": "sekitar",
+   "mulai": 35.64,
+   "selesai": 36.26
+  },
+  {
+   "kata": "1",
+   "mulai": 36.26,
+   "selesai": 36.54
+  },
+  {
+   "kata": ".500.",
+   "mulai": 36.54,
+   "selesai": 36.98
+  },
+  {
+   "kata": "Transaksinya",
+   "mulai": 37.88,
+   "selesai": 38.52
+  },
+  {
+   "kata": "sebulan",
+   "mulai": 38.52,
+   "selesai": 39.08
+  },
+  {
+   "kata": "bisa",
+   "mulai": 39.08,
+   "selesai": 39.22
+  },
+  {
+   "kata": "4",
+   "mulai": 39.22,
+   "selesai": 39.56
+  },
+  {
+   "kata": "ribu.",
+   "mulai": 39.56,
+   "selesai": 40.1
+  },
+  {
+   "kata": "Sekitar",
+   "mulai": 40.26,
+   "selesai": 40.9
+  },
+  {
+   "kata": "separuh",
+   "mulai": 40.9,
+   "selesai": 41.34
+  },
+  {
+   "kata": "pendapatan",
+   "mulai": 41.34,
+   "selesai": 41.88
+  },
+  {
+   "kata": "tokonya",
+   "mulai": 41.88,
+   "selesai": 42.22
+  },
+  {
+   "kata": "sekarang",
+   "mulai": 42.22,
+   "selesai": 42.58
+  },
+  {
+   "kata": "dari",
+   "mulai": 42.58,
+   "selesai": 42.88
+  },
+  {
+   "kata": "sana.",
+   "mulai": 42.88,
+   "selesai": 43.12
+  },
+  {
+   "kata": "Mulus?",
+   "mulai": 43.5,
+   "selesai": 44.02
+  },
+  {
+   "kata": "Nggak",
+   "mulai": 44.28,
+   "selesai": 44.82
+  },
+  {
+   "kata": "juga.",
+   "mulai": 44.82,
+   "selesai": 45.08
+  },
+  {
+   "kata": "Dia",
+   "mulai": 45.48,
+   "selesai": 46.0
+  },
+  {
+   "kata": "pernah",
+   "mulai": 46.0,
+   "selesai": 46.2
+  },
+  {
+   "kata": "beli",
+   "mulai": 46.2,
+   "selesai": 46.52
+  },
+  {
+   "kata": "server",
+   "mulai": 46.52,
+   "selesai": 46.7
+  },
+  {
+   "kata": "pulsa",
+   "mulai": 46.7,
+   "selesai": 47.24
+  },
+  {
+   "kata": "25",
+   "mulai": 47.24,
+   "selesai": 47.68
+  },
+  {
+   "kata": "juta.",
+   "mulai": 47.68,
+   "selesai": 48.7
+  },
+  {
+   "kata": "Umurnya",
+   "mulai": 49.0,
+   "selesai": 49.64
+  },
+  {
+   "kata": "cuma",
+   "mulai": 49.64,
+   "selesai": 49.74
+  },
+  {
+   "kata": "3",
+   "mulai": 49.74,
+   "selesai": 49.98
+  },
+  {
+   "kata": "bulan.",
+   "mulai": 49.98,
+   "selesai": 50.5
+  },
+  {
+   "kata": "Kalau",
+   "mulai": 50.7,
+   "selesai": 51.04
+  },
+  {
+   "kata": "beli",
+   "mulai": 51.04,
+   "selesai": 51.32
+  },
+  {
+   "kata": "pulsa",
+   "mulai": 51.32,
+   "selesai": 51.64
+  },
+  {
+   "kata": "kamu,",
+   "mulai": 51.64,
+   "selesai": 51.86
+  },
+  {
+   "kata": "tim",
+   "mulai": 52.0,
+   "selesai": 52.18
+  },
+  {
+   "kata": "A",
+   "mulai": 52.18,
+   "selesai": 52.54
+  },
+  {
+   "kata": "di",
+   "mulai": 52.54,
+   "selesai": 52.92
+  },
+  {
+   "kata": "konter",
+   "mulai": 52.92,
+   "selesai": 53.34
+  },
+  {
+   "kata": "atau",
+   "mulai": 53.34,
+   "selesai": 53.72
+  },
+  {
+   "kata": "tim",
+   "mulai": 53.72,
+   "selesai": 54.24
+  },
+  {
+   "kata": "B",
+   "mulai": 54.24,
+   "selesai": 54.52
+  },
+  {
+   "kata": "di",
+   "mulai": 54.52,
+   "selesai": 54.82
+  },
+  {
+   "kata": "aplikasi?",
+   "mulai": 54.82,
+   "selesai": 55.34
+  },
+  {
+   "kata": "Jawab",
+   "mulai": 55.48,
+   "selesai": 56.08
+  },
+  {
+   "kata": "di",
+   "mulai": 56.08,
+   "selesai": 56.16
+  },
+  {
+   "kata": "komen.",
+   "mulai": 56.16,
+   "selesai": 56.36
+  },
+  {
+   "kata": "Follow",
+   "mulai": 56.56,
+   "selesai": 57.16
+  },
+  {
+   "kata": "kantongnya.",
+   "mulai": 57.16,
+   "selesai": 57.56
+  },
+  {
+   "kata": "Tunggu",
+   "mulai": 57.58,
+   "selesai": 57.58
+  },
+  {
+   "kata": "di",
+   "mulai": 57.58,
+   "selesai": 57.62
+  },
+  {
+   "kata": "kolom",
+   "mulai": 57.62,
+   "selesai": 57.62
+  },
+  {
+   "kata": "kiri",
+   "mulai": 57.62,
+   "selesai": 57.8
+  },
+  {
+   "kata": "buat",
+   "mulai": 57.8,
+   "selesai": 58.08
+  },
+  {
+   "kata": "hitungan",
+   "mulai": 58.08,
+   "selesai": 58.5
+  },
+  {
+   "kata": "usaha",
+   "mulai": 58.5,
+   "selesai": 58.8
+  },
+  {
+   "kata": "lainnya.",
+   "mulai": 58.8,
+   "selesai": 59.12
+  }
+ ]
+}
