@@ -74,7 +74,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sel 29 Des 2026 18.56 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sel 29 Des 2026 20.37 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -193,7 +193,7 @@ Sudah tayang di Instagram: 35 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
 |---|---|---|---|---|---|---|
-| Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | belum | belum | ada | gambar disetujui, naskah dipendekkan dulu jadi 70 sampai 85 kata, video dibuat 2 per hari mulai 25 Des |
+| Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | belum | belum | ada | gambar disetujui, naskah dipendekkan dulu jadi 80 sampai 90 kata, video dibuat 2 per hari mulai 25 Des |
 | Kam 7 Jan 17.00 | short-57-konter-pulsa | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Jum 8 Jan 17.00 | short-58-sol-sepatu | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
 | Sab 9 Jan 12.00 | short-59-odol | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
