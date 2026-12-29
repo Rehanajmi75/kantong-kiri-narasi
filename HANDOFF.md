@@ -65,13 +65,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sel 29 Des 2026 10.50 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sel 29 Des 2026 14.03 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
-| Sel 29 Des 12.00 | Halaman Becek Tiap Hujan? Bikin Lubang Biopori 1 Meter | `0M7xYnRxqVE` |
 | Sel 29 Des 17.00 | Uang Plastik Rp100 Ribu 1999, Kenapa Balik ke Kertas? | `fjCXdnfq5Qs` |
 | Rab 30 Des 12.00 | Indomie Awalnya Bukan Buatan Indofood, Ini Pembuatnya | `StMr0M40lpU` |
 | Rab 30 Des 17.00 | Kaleng Khong Guan: Kenapa Ayahnya Nggak Ada? | `JOOn26is0jA` |
@@ -95,7 +94,6 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Sel 29 Des 12.00 | [s35-biopori](tiktok/post/s35-biopori.md) |
 | Sel 29 Des 17.00 | [s36-uang-plastik](tiktok/post/s36-uang-plastik.md) |
 | Sel 29 Des 21.00 | [s03-gaji-bokek](tiktok/post/s03-gaji-bokek.md) |
 | Rab 30 Des 12.00 | [s37-indomie](tiktok/post/s37-indomie.md) |
@@ -105,12 +103,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Kam 31 Des 17.00 | [s40-jagung](tiktok/post/s40-jagung.md) |
 | Kam 31 Des 21.00 | [h01-palasik](tiktok/post/h01-palasik.md) |
 | Jum 1 Jan 12.00 | [s46-gaji-oranye](tiktok/post/s46-gaji-oranye.md) |
+| Jum 1 Jan 17.00 | [s47-celengan](tiktok/post/s47-celengan.md) |
 
 ### TikTok, sudah diizinkan dan menunggu tempat di Buffer
 
 | Tayang (WIB) | Post |
 |---|---|
-| Jum 1 Jan 17.00 | [s47-celengan](tiktok/post/s47-celengan.md) |
 | Sab 2 Jan 12.00 | [s41-wc-rumah](tiktok/post/s41-wc-rumah.md) |
 | Sab 2 Jan 17.00 | [s48-aqua](tiktok/post/s48-aqua.md) |
 | Min 3 Jan 12.00 | [s49-jebakan-nyamuk](tiktok/post/s49-jebakan-nyamuk.md) |
@@ -182,10 +180,11 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
 
 ### Sudah tayang
 
-<details><summary>YouTube, 34 video (menurut jam jadwal di catatan)</summary>
+<details><summary>YouTube, 35 video (menurut jam jadwal di catatan)</summary>
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
+| Sel 29 Des 12.00 | Halaman Becek Tiap Hujan? Bikin Lubang Biopori 1 Meter | `0M7xYnRxqVE` |
 | Sen 28 Des 17.00 | Penghasilan Tukang Jahit Keliling: Rp50 Ribu Sehari, Kadang Nol | `Zjed67f2qtY` |
 | Sen 28 Des 12.00 | Jualan Pentol Modal Rp3,5 Juta, Benar Laku 300 Cup Sehari? | `IQcMz6nIbeU` |
 | Min 27 Des 17.00 | Untung Starling Kopi Keliling Sehari, Modal Rp3 Juta | `uhpmSr_yhus` |
@@ -223,10 +222,11 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
 
 </details>
 
-<details><summary>TikTok, 21 video (menurut Buffer)</summary>
+<details><summary>TikTok, 22 video (menurut Buffer)</summary>
 
 | Tayang (WIB) | Post | Link |
 |---|---|---|
+| Sel 29 Des 12.00 | s35-biopori | https://tiktok.com/@kantongceritaid/video/7724586656786943284 |
 | Sen 28 Des 21.00 | s14-uang | https://tiktok.com/@kantongceritaid/video/7724355853930859794 |
 | Sen 28 Des 17.00 | s34-penjahit | https://tiktok.com/@kantongceritaid/video/7724293401348164870 |
 | Sen 28 Des 12.00 | s33-pentol | https://tiktok.com/@kantongceritaid/video/7724215603401198855 |
