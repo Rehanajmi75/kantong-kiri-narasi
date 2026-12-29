@@ -75,3 +75,5 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-28 23:11 | unggah-jadwal | Penghasilan Tukang Cukur Sehari, dan Kenapa Banyak dari Garut #shorts | aRgw8ho0gaA | https://youtube.com/shorts/aRgw8ho0gaA | private | 2027-01-05 12:00 | processed |
 | 2026-12-29 18:46 | unggah-jadwal | Harga Bensin 1999 Cuma Rp1.000, Dulu Lebih Enak? #shorts | IBKbyvawqtw | https://youtube.com/shorts/IBKbyvawqtw | private | 2027-01-06 12:00 | processed |
 | 2026-12-29 18:47 | unggah-jadwal | Bikin Tempe Sendiri: Kenapa Bungkusnya Harus Ditusuk? #shorts | RZpprPm3O60 | https://youtube.com/shorts/RZpprPm3O60 | private | 2027-01-06 17:00 | processed |
+| 2026-12-30 03:13 | unggah-jadwal | Uang Kain Buton: Dipalsukan, Hukumannya Mati #shorts | QoE5ZPBuqSU | https://youtube.com/shorts/QoE5ZPBuqSU | private | 2027-01-07 12:00 | processed |
+| 2026-12-30 03:14 | unggah-jadwal | Untung Konter Pulsa Cuma Rp1.000, Kok Bisa Punya 8 Pegawai? #shorts | n9qq9Y2wj00 | https://youtube.com/shorts/n9qq9Y2wj00 | private | 2027-01-07 17:00 | processed |
