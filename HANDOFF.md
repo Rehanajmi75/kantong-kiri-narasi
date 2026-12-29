@@ -67,7 +67,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sel 29 Des 2026 18.48 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sel 29 Des 2026 18.50 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -120,6 +120,8 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sen 4 Jan 17.00 | [s52-uang-kebon](tiktok/post/s52-uang-kebon.md) |
 | Sel 5 Jan 12.00 | [s53-tukang-cukur](tiktok/post/s53-tukang-cukur.md) |
 | Sel 5 Jan 17.00 | [s42-rumah-panggung](tiktok/post/s42-rumah-panggung.md) |
+| Rab 6 Jan 12.00 | [s54-harga-bensin](tiktok/post/s54-harga-bensin.md) |
+| Rab 6 Jan 17.00 | [s55-bikin-tempe](tiktok/post/s55-bikin-tempe.md) |
 | Kam 7 Jan 21.00 | [h02](tiktok/post/h02.md) |
 | Jum 8 Jan 12.00 | [s43-helm](tiktok/post/s43-helm.md) |
 | Sel 12 Jan 17.00 | [s44-mesin-atm](tiktok/post/s44-mesin-atm.md) |
@@ -146,6 +148,8 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sen 4 Jan 17.00 | [s52-uang-kebon](instagram/post/s52-uang-kebon.md) | menunggu tempat di Buffer |
 | Sel 5 Jan 12.00 | [s53-tukang-cukur](instagram/post/s53-tukang-cukur.md) | menunggu tempat di Buffer |
 | Sel 5 Jan 17.00 | [s42-rumah-panggung](instagram/post/s42-rumah-panggung.md) | menunggu tempat di Buffer |
+| Rab 6 Jan 12.00 | [s54-harga-bensin](instagram/post/s54-harga-bensin.md) | menunggu tempat di Buffer |
+| Rab 6 Jan 17.00 | [s55-bikin-tempe](instagram/post/s55-bikin-tempe.md) | menunggu tempat di Buffer |
 | Jum 8 Jan 12.00 | [s43-helm](instagram/post/s43-helm.md) | menunggu tempat di Buffer |
 | Sel 12 Jan 17.00 | [s44-mesin-atm](instagram/post/s44-mesin-atm.md) | menunggu tempat di Buffer |
 | Jum 15 Jan 12.00 | [s45-kulkas](instagram/post/s45-kulkas.md) | menunggu tempat di Buffer |
@@ -181,8 +185,6 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
 | Sel 12 Jan 17.00 | [s44-mesin-atm](instagram/post/s44-mesin-atm.md) | menunggu tempat di Buffer |
 | Jum 15 Jan 12.00 | [s45-kulkas](instagram/post/s45-kulkas.md) | menunggu tempat di Buffer |
 
-**Berkas Reels yang belum diizinkan Raihan:** s54-harga-bensin (Rab 6 Jan 12.00), s55-bikin-tempe (Rab 6 Jan 17.00).
-
 ### Rencana, belum dijadwalkan
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
@@ -202,7 +204,7 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
 | Kam 14 Jan 12.00 | short-68-kopiko-luar-angkasa | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
 | Kam 14 Jan 17.00 | short-69-bikin-tauge | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
 
-**Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s16-kopi (Sen 4 Jan 21.00), s19-gorengan (Sel 5 Jan 21.00), s54-harga-bensin (Rab 6 Jan 12.00), s55-bikin-tempe (Rab 6 Jan 17.00), s20-ojol (Rab 6 Jan 21.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00).
+**Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s16-kopi (Sen 4 Jan 21.00), s19-gorengan (Sel 5 Jan 21.00), s20-ojol (Rab 6 Jan 21.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00).
 
 ### Slot kosong, 14 hari ke depan
 
