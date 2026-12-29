@@ -93,7 +93,10 @@ def baca_post(nama):
     if kena:
         raise yt.Gagal("tagar terlarang: " + ", ".join(kena))
     jadwal = re.search(r"^Jadwal:\s*(.+?)\s*$", kepala, re.M)
-    return {**baca_post_tiktok(nama), "caption": caption, "jadwal": jadwal.group(1) if jadwal else None}
+    dasar = baca_post_tiktok(nama)
+    if dasar["sampul_tiktok"]:  # sampul itu hanya untuk TikTok
+        dasar["sampul"] = dasar["gambar"] = None
+    return {**dasar, "caption": caption, "jadwal": jadwal.group(1) if jadwal else None}
 
 
 def siapkan(nama, jadwal, tujuan):

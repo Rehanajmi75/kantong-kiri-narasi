@@ -1,6 +1,7 @@
 Sumber: r2 88b0a84225f2ad23c531adb6670fa2caab1ad9d00c3e1eb0e0c85f440d5d73b8
 YouTube: unggah/s22-kurir
 Jadwal: 2027-01-10 21:00
+Sampul: gambar
 Caption:
 Kurir paket dibayar segini per paket.
 

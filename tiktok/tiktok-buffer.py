@@ -22,6 +22,7 @@
     Jadwal: YYYY-MM-DD HH:MM        opsional, WIB, dipakai kalau --jadwal kosong
     Sampul: 0.1                     opsional, detik untuk gambar sampul, atau
     Sampul: gambar                  tiktok/sampul/<nama>.jpg ditempel di 0,1 detik pertama video dan dipakai sebagai sampul
+    Sampul TikTok: gambar           sama, tapi hanya untuk TikTok; post Instagram dan Facebook dengan nama itu tidak berubah
     Caption:
     teks caption, boleh beberapa baris, sampai akhir berkas; atau satu baris "r2 <sha256>" kalau captionnya belum boleh
     terlihat di repo (teksnya titipan di R2, dan tidak pernah dicetak di log)
@@ -228,7 +229,7 @@ def baca_post(nama):
     titipan = re.search(r"^Sumber:\s*r2\s+([0-9a-f]{64})\s*$", kepala, re.M)
     folder_yt = re.search(r"^YouTube:\s*([\w./-]+?)/?\s*$", kepala, re.M)
     gambar = os.path.join(AKAR, "tiktok", "sampul", nama + ".jpg") if re.search(
-        r"^Sampul:\s*gambar\s*$", kepala, re.M) else None
+        r"^Sampul(?: TikTok)?:\s*gambar\s*$", kepala, re.M) else None
     if gambar and not os.path.exists(gambar):
         raise yt.Gagal(f"tiktok/sampul/{nama}.jpg tidak ada")
     if buffer and gambar:
@@ -253,7 +254,8 @@ def baca_post(nama):
             "folder": luar.group(1) if luar else sumber.group(2), "caption": caption,
             "youtube": folder_yt.group(1) if folder_yt else None,
             "jadwal": jadwal.group(1) if jadwal else None,
-            "sampul": 0.05 if gambar else float(sampul.group(1)) if sampul else None, "gambar": gambar}
+            "sampul": 0.05 if gambar else float(sampul.group(1)) if sampul else None, "gambar": gambar,
+            "sampul_tiktok": bool(re.search(r"^Sampul TikTok:", kepala, re.M))}
 
 
 def github(path, terima):

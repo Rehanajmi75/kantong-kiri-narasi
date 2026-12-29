@@ -1,5 +1,6 @@
 Sumber: r2 59d455c55dec067e059f22bc8c8fdfaca78a82fab233ab6e869c5720c4a1ec0a
 Jadwal: 2027-01-03 21:00
+Sampul: gambar
 Caption:
 Krismon 1998 dalam 60 detik.
 
