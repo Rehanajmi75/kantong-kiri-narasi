@@ -5,3 +5,4 @@ GANTI={'seribu rupiah':'Rp1.000','sembilan puluh sembilan':'1999','dua ratus tig
 KUNCI={'enak','tunggu','upah','minimum','liter','pertalite','dua','lipat','murah','ringan','bawah','atasnya','tim'}
 TEMPO=104
 SFX=[(0,'seribu','koin'),(1,'Enak','naik'),(2,'Tunggu','error'),(2,'sembilan','pop'),(3,'dua ratus','pop'),(4,'Dibelikan','geser'),(4,'dapat','desis',1),(5,'Bandingin','geser'),(5,'dua ribu','pop'),(6,'sepuluh','koin'),(7,'lima','pop'),(8,'dapat','desis',1.2),(9,'Dua','naik'),(10,'belum','thud'),(11,'tim A','pop'),(11,'tim B','pop')]
+MURUNG=set()
