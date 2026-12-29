@@ -73,3 +73,5 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-27 11:39 | ganti-jam | Kenapa Tiang Rumah Panggung Nggak Ditanam? #shorts | sO3-0ojLjEM | https://youtube.com/shorts/sO3-0ojLjEM | private | 2027-01-05 17:00 | processed |
 | 2026-12-27 11:39 | ganti-jam | Mesin ATM Pertama Belum Pakai Kartu, Terus Pakai Apa? #shorts | BUkVznkFFzs | https://youtube.com/shorts/BUkVznkFFzs | private | 2027-01-12 17:00 | processed |
 | 2026-12-28 23:11 | unggah-jadwal | Penghasilan Tukang Cukur Sehari, dan Kenapa Banyak dari Garut #shorts | aRgw8ho0gaA | https://youtube.com/shorts/aRgw8ho0gaA | private | 2027-01-05 12:00 | processed |
+| 2026-12-29 18:46 | unggah-jadwal | Harga Bensin 1999 Cuma Rp1.000, Dulu Lebih Enak? #shorts | IBKbyvawqtw | https://youtube.com/shorts/IBKbyvawqtw | private | 2027-01-06 12:00 | processed |
+| 2026-12-29 18:47 | unggah-jadwal | Bikin Tempe Sendiri: Kenapa Bungkusnya Harus Ditusuk? #shorts | RZpprPm3O60 | https://youtube.com/shorts/RZpprPm3O60 | private | 2027-01-06 17:00 | processed |
