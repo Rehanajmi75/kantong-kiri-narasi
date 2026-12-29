@@ -20,7 +20,7 @@ const lenganUkur=c=>{const G=[[[-250,4],[10,0],118],[[60,2],[186,2],196],[[215,-
 const garisUkur=(c,x0,x1,y,u)=>{const X=mix(x0,x1,u);for(const[f,l]of[['#4a1410',18],['#ffd65a',9]]){c.strokeStyle=f;c.lineWidth=l;c.lineCap='round';c.beginPath();c.moveTo(x0,y-34);c.lineTo(x0,y+34);c.moveTo(x0,y);c.lineTo(X,y);if(u>.97){c.moveTo(X,y-34);c.lineTo(X,y+34)}c.stroke()}};
 ADEGAN=[
 (c,t)=>{km();const a=w('hukumannya');penenun(c,t,30,430,1);og(c,'sum',-205,70,1.3,{t,yaw:.3,by:.2,smile:-.1,brow:.1,alisNaik:.5,look:[.4,.1],talk:mulut(t,.3),blink:kedip(t+1),...pegKain(0,214,170,goy(t,2)*4)});og(c,'upi',262,20,1.12,{t,...POSE.kagetTangan(),...EKSPRESI.kaget,yaw:-.55,by:-.35,look:[-.6,.1],tilt:-.06,lean:t>a?10:-8,blink:kedip(t)});tumpuk(c);
-  kar(c,540,400,pop(t,.03),-.03,[['PALSUKAN UANG INI',62,C_],['HUKUMANNYA MATI',98,M_]])},
+  kar(c,540,400,pop(t,-.6),-.03,[['PALSUKAN UANG INI',62,C_],['HUKUMANNYA MATI',98,M_]])},
 (c,t)=>{km();const a=w('selembar');og(c,'upi',250,60,1.14,{t,...POSE.tunjukBenda(t,-1),...EKSPRESI.penasaran,yaw:-.4,by:-.2,look:[-.5,0],talk:mulut(t,.8),blink:kedip(t)});besar(c,t,350,985,470,370,0,pop(t,.02),-.05);kar(c,540,410,pop(t,a-.25),-.03,[['UANGNYA CUMA',60,C_],['SELEMBAR KAIN',124,H_]])},
 (c,t)=>{km();og(c,'upi',0,-60,1.28,{t,...POSE.angkatBahu(),...EKSPRESI.kaget,look:[0,0],talk:mulut(t,.9),blink:0});kar(c,540,410,pop(t,.02),-.04,[['KOK BISA?',150,M_]])},
 (c,t)=>{km();const a=w('kampua'),b=w('Buton');og(c,'elsa',-225,110,1.14,{t,...POSE.telapak(t),smile:.7,yaw:.3,by:.15,look:[.3,.1],talk:mulut(t,.6),blink:kedip(t)});og(c,'upi',250,60,1.12,{t,...POSE.dagu(t,-1),...EKSPRESI.penasaran,yaw:-.4,by:-.2,look:[-.4,.2],talk:0,blink:kedip(t+1)});di(c,20,0,40,c=>{PUS.tumpuan(c,230,230,'KAMPUA','');c.translate(0,-322);kain(c,220,170,0)},1);
