@@ -4,20 +4,22 @@
 set -euo pipefail
 ALAT="$(cd "$(dirname "$0")" && pwd)"
 PY=python3
+# "--" di depan id: id YouTube boleh diawali tanda minus (contoh: -VNMkWJsRVI), dan tanpa itu argparse mengiranya pilihan.
+# youtube-ganti-jam.py dan youtube-deskripsi.py membaca sys.argv langsung, jadi tidak perlu dan tidak boleh diberi "--".
 
 if [[ "$AKSI" == "daftar" ]]; then
   read -r -a ids <<< "$VIDEO_ID"
-  exec $PY "$ALAT/youtube-daftar.py" "${ids[@]}"
+  exec $PY "$ALAT/youtube-daftar.py" -- "${ids[@]}"
 fi
 if [[ "$AKSI" == "jadikan-publik" ]]; then
   read -r -a ids <<< "$VIDEO_ID"
   [[ ${#ids[@]} -gt 0 ]] || { echo "BERHENTI: isi video_id"; exit 1; }
-  exec $PY "$ALAT/youtube-publik.py" "${ids[@]}"
+  exec $PY "$ALAT/youtube-publik.py" -- "${ids[@]}"
 fi
 if [[ "$AKSI" == "jadikan-privat" ]]; then
   read -r -a ids <<< "$VIDEO_ID"
   [[ ${#ids[@]} -gt 0 ]] || { echo "BERHENTI: isi video_id"; exit 1; }
-  exec $PY "$ALAT/youtube-privat.py" "${ids[@]}"
+  exec $PY "$ALAT/youtube-privat.py" -- "${ids[@]}"
 fi
 if [[ "$AKSI" == "ganti-jam" ]]; then
   read -r -a ids <<< "$VIDEO_ID"
@@ -34,7 +36,7 @@ if [[ "$AKSI" == "thumbnail" ]]; then
   [[ ${#ids[@]} -gt 0 ]] || { echo "BERHENTI: isi video_id"; exit 1; }
   dir="video/${FOLDER:-sampul}"
   [[ "$FOLDER" != *..* && "$FOLDER" != /* ]] || { echo "BERHENTI: folder tidak sah"; exit 1; }
-  exec $PY "$ALAT/youtube-thumbnail.py" "$dir" "${ids[@]}"
+  exec $PY "$ALAT/youtube-thumbnail.py" -- "$dir" "${ids[@]}"
 fi
 
 case "$CABANG" in

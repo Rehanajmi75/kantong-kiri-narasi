@@ -1,7 +1,8 @@
 name: YouTube Kantong Kiri (unggah, jadwal, cek status)
 
-# Hanya dijalankan manual. Semua aksi yang memakai kunci YouTube berjalan di
-# environment "youtube-unggah", jadi tiap run menunggu persetujuan Raihan di GitHub.
+# Hanya dijalankan manual. Semua aksi yang memakai kunci YouTube berjalan di environment "youtube-unggah".
+# GitHub TIDAK menahan run-nya (dilihat 25 dan 29 Des 2026), jadi penjaganya hanya izin tayang dari Raihan
+# sebelum workflow ini dijalankan.
 on:
   workflow_dispatch:
     inputs:
