@@ -34,7 +34,8 @@ _spek.loader.exec_module(tb)
 yt = tb.yt
 
 AKUN = "kantongkiriid"
-LAYANAN = "instagram"  # facebook/facebook-buffer.py memakai modul ini juga dan mengganti LAYANAN, AKUN, META, dan URAIAN
+LAYANAN = "instagram"  # facebook/facebook-buffer.py memakai modul ini juga dan mengganti LAYANAN, AKUN, META, POST, dan URAIAN
+POST = os.path.join(AKAR, "instagram", "post")
 URAIAN = "juga di grid profil, label AI menyala"
 META = {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}
 SISAKAN = 1  # tempat di Buffer yang tidak diisi aksi antrean, supaya aksi jadwal selalu bisa menyusulkan satu Reel
@@ -75,7 +76,7 @@ def baca_caption(berkas):
 def baca_post(nama):
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]{1,60}", nama or ""):
         raise yt.Gagal("nama hanya boleh huruf kecil, angka, dan tanda minus")
-    berkas = os.path.join(AKAR, "instagram", "post", nama + ".md")
+    berkas = os.path.join(POST, nama + ".md")
     if not os.path.exists(berkas):
         raise yt.Gagal(f"instagram/post/{nama}.md tidak ada")
     kepala, caption = baca_caption(berkas)

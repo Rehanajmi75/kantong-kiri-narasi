@@ -10,7 +10,8 @@ Aksi `jadwal` dan isi `antrean.txt` menunggu ya dari Raihan untuk video, tanggal
 | `facebook-buffer.py` | Alatnya. Memakai `instagram/instagram-buffer.py` dan `tiktok/tiktok-buffer.py` |
 | `../.github/workflows/facebook.yml` | Menjalankan alat. Antrean jalan sendiri sekitar 12.47 dan 17.47 WIB |
 
-Tidak ada berkas post tersendiri. Jam dan caption diambil dari `instagram/post/<nama>.md`, video dan sampul dari `tiktok/post/<nama>.md`.
+Jam dan caption diambil dari `instagram/post/<nama>.md`, video dan sampul dari `tiktok/post/<nama>.md`.
+Untuk video lama yang tayang di Facebook pada jam lain, tulis `facebook/post/<nama>.md` (`Jadwal:` dan `Caption:`). Berkas itu yang dipakai kalau ada. Adanya berkas bukan izin.
 
 ## Cara pakai
 

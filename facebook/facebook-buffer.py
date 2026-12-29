@@ -9,6 +9,7 @@
     python facebook/facebook-buffer.py status                     # baca hasil tayang dari Buffer, perbarui catatan
 
 <nama> = nama berkas di instagram/post/. Jam dan captionnya dari sana, video dan sampulnya dari tiktok/post/<nama>.md.
+Kalau facebook/post/<nama>.md ada, jam dan caption dari situ yang dipakai: untuk video lama yang jam Facebook-nya berbeda.
 Semua kerjanya memakai instagram/instagram-buffer.py dan tiktok/tiktok-buffer.py. Di sini hanya yang berbeda untuk Facebook.
 """
 import argparse
@@ -29,6 +30,7 @@ AKUN = "Kantong Cerita"
 MAKS_DETIK = 90  # batas Reels lewat API Facebook dan Buffer
 # Buffer tidak punya label AI untuk Facebook, jadi keterangannya ditulis di caption.
 KETERANGAN_AI = "Gambar dan suara video ini dibuat dengan bantuan AI."
+POST, POST_IG = os.path.join(AKAR, "facebook", "post"), ig.POST
 baca_post_ig, cek_video_tb, kirim_tb = ig.baca_post, tb.cek_video, tb.kirim
 jatah = {}
 
@@ -69,7 +71,8 @@ def cari_akun():
 
 
 def baca_post(nama):
-    """Berkas Instagram-nya, dengan keterangan AI di atas baris tagar."""
+    """facebook/post/<nama>.md atau berkas Instagram-nya, dengan keterangan AI di atas baris tagar."""
+    ig.POST = next((p for p in (POST, POST_IG) if os.path.exists(os.path.join(p, f"{nama}.md"))), POST_IG)
     post = baca_post_ig(nama)
     isi, tagar = re.fullmatch(r"(.*?)\s*((?:#\w+\s*)*)", post["caption"], re.S).groups()
     return {**post, "caption": "\n\n".join(x.strip() for x in (isi, KETERANGAN_AI, tagar) if x.strip())}

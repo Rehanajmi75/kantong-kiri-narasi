@@ -64,7 +64,8 @@ def buffer(p):
         akhir[b["nama"]] = b
     izin = [m[1] for x in (AKAR / p / "antrean.txt").read_text(encoding="utf-8").splitlines() if (m := re.match(r"([\w-]+)\s+[0-9a-f]{8}\b", x))]
     antre, belum = [], []
-    for f in sorted((AKAR / ("instagram" if p == "facebook" else p) / "post").glob("*.md")):  # Facebook memakai berkas post Instagram
+    post = {f.stem: f for q in (("instagram", p) if p == "facebook" else (p,)) for f in (AKAR / q / "post").glob("*.md")}  # Facebook memakai berkas Instagram, kecuali punya sendiri
+    for f in sorted(post.values()):
         if f.stem in akhir:
             continue
         m = re.search(r"^Jadwal: (\d{4}-\d\d-\d\d \d\d:\d\d)", f.read_text(encoding="utf-8"), re.M)
@@ -124,7 +125,7 @@ def susun(kini):
     fb_nanti = sorted([(z(b["dueAt"]), n, "di Buffer") for n, b in fb.items() if b["status"] in ("scheduled", "sending")]
                       + [(w, n, "menunggu tempat di Buffer") for w, n in fb_antre if w and w > kini])
     o += ["", "### Facebook, sudah diizinkan", "", "| Tayang (WIB) | Reel | Keadaan |", "|---|---|---|"]
-    o += [f"| {jam(w)} | [{n}](instagram/post/{n}.md) | {k} |" for w, n, k in fb_nanti] or ["| - | Tidak ada | |"]
+    o += [f"| {jam(w)} | [{n}]({'facebook' if (AKAR / f'facebook/post/{n}.md').exists() else 'instagram'}/post/{n}.md) | {k} |" for w, n, k in fb_nanti] or ["| - | Tidak ada | |"]
     fb_salah = sorted(f"{n} ({b['status']})" for n, b in fb.items() if b["status"] not in ("scheduled", "sending", "sent"))
     if fb_salah:
         o += ["", "**Perlu dicek di Facebook:** " + ", ".join(fb_salah)]
