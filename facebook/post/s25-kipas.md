@@ -1,9 +1,7 @@
-Jadwal: 2027-01-02 21:00
+Jadwal: 2026-12-30 21:00
 Caption:
-Kipas anginmu terakhir dibersihin kapan?
+Debu setebal ini nempel di kipas yang tiap malam kamu pakai. 7 langkah bersihinnya: cabut kabel, buka jaring depan, putar tutup tengah searah jarum jam, lepas baling-baling dan jaring belakang, rendam di air sabun, motor cukup dilap kering, pasang lagi terbalik. Cukup tiap 3 bulan.
 
-7 langkah sampai tuntas: cabut kabel, buka jaring depan, putar tutup tengah, lepas baling-baling dan jaring belakang, rendam di air sabun, sikat dan lap kering bagian motornya, lalu pasang lagi. Model kipas beda-beda, jadi cek juga buku manualnya.
+Kipas kamu terakhir dibersihin kapan? Jawab di komen.
 
-Jawab di komen, jujur ya.
-
-#bersihinkipas #kipasangin #tipsrumah #kantongceritaid
+#bersihinkipas #kipasangin #kantongkiri

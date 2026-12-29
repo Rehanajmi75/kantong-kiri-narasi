@@ -1,4 +1,4 @@
-Jadwal: 2027-01-08 21:00
+Jadwal: 2027-01-05 21:00
 Caption:
 Koin Rp1.000 kelapa sawit sudah tidak berlaku, tapi uangnya belum hangus!
 

@@ -1,9 +1,7 @@
-Jadwal: 2027-01-01 21:00
+Jadwal: 2026-12-29 21:00
 Caption:
-Rahasia gerobak gorengan biar laris sampai malam.
-
-Atap dan roda, etalase kaca, rak tirisan, goreng dua kali, minyak disaring tiap hari, dan lampu biar kelihatan dari jauh waktu magrib.
+Dari satu wajan di pinggir jalan sampai gerobak yang laris sampai malam: atap dan roda, etalase kaca, rak tirisan, goreng dua kali, minyak disaring, dan lampu.
 
 Kamu tim A, bakwan, atau tim B, tahu isi? Jawab di komen.
 
-#gorengan #gerobakgorengan #jualangorengan #kantongceritaid
+#gorengan #gerobakgorengan #jualangorengan #kantongkiri

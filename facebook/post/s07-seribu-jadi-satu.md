@@ -1,4 +1,4 @@
-Jadwal: 2027-01-05 21:00
+Jadwal: 2027-01-03 21:00
 Caption:
 Kalau Rp1.000 jadi Rp1, gajimu ikut turun?
 

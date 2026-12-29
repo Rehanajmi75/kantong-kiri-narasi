@@ -1,4 +1,4 @@
-Jadwal: 2027-01-06 21:00
+Jadwal: 2027-01-04 21:00
 Caption:
 Pisang keju Rp10 ribu, laku 700 porsi sehari.
 

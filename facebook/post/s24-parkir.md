@@ -1,4 +1,4 @@
-Jadwal: 2027-01-04 21:00
+Jadwal: 2027-01-02 21:00
 Caption:
 Penghasilan tukang parkir minimarket sehari ternyata segini.
 

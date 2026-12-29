@@ -1,4 +1,4 @@
-Jadwal: 2027-01-03 21:00
+Jadwal: 2027-01-01 21:00
 Caption:
 Air galon isi ulang cuma Rp5-6 ribu, kok bisa untung?
 
