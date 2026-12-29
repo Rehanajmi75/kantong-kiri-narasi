@@ -11,7 +11,7 @@ Untuk tiap video di arsip.tsv, dibaca dari catatan di repo:
 - tercatat di hapus.tsv                  -> langsung dihapus, atas permintaan Raihan
 
 "Sudah tayang" = YouTube terpastikan publik (dashboard/publik.json), TikTok berstatus sent dan punya link, dan
-Instagram berstatus sent kalau videonya punya post di sana. Tujuh hari dihitung dari yang paling akhir.
+Instagram dan Facebook berstatus sent kalau videonya punya post atau antrean di sana. Tujuh hari dihitung dari yang paling akhir.
 kantong-horor tidak disentuh. Aslinya di luar R2 juga tidak disentuh.
 """
 import glob
@@ -87,10 +87,10 @@ def jam_buffer(folder):
 
 def selesai_tayang():
     """nama -> jam tayang paling akhir, atau None kalau masih ada yang ditunggu."""
-    yt, (tt, _), (ig, ig_punya) = jam_youtube(), jam_buffer("tiktok"), jam_buffer("instagram")
+    yt, (tt, _), (ig, ig_punya), (fb, fb_punya) = jam_youtube(), jam_buffer("tiktok"), jam_buffer("instagram"), jam_buffer("facebook")
 
     def cek(nama):
-        perlu = [yt.get(nama)] + ([] if nama in TANPA_TIKTOK else [tt.get(nama)]) + ([ig.get(nama)] if nama in ig_punya else [])
+        perlu = [yt.get(nama)] + ([] if nama in TANPA_TIKTOK else [tt.get(nama)]) + ([ig.get(nama)] if nama in ig_punya else []) + ([fb.get(nama)] if nama in fb_punya else [])
         return None if None in perlu else max(perlu)
     return cek
 

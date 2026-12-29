@@ -64,7 +64,7 @@ def buffer(p):
         akhir[b["nama"]] = b
     izin = [m[1] for x in (AKAR / p / "antrean.txt").read_text(encoding="utf-8").splitlines() if (m := re.match(r"([\w-]+)\s+[0-9a-f]{8}\b", x))]
     antre, belum = [], []
-    for f in sorted((AKAR / p / "post").glob("*.md")):
+    for f in sorted((AKAR / ("instagram" if p == "facebook" else p) / "post").glob("*.md")):  # Facebook memakai berkas post Instagram
         if f.stem in akhir:
             continue
         m = re.search(r"^Jadwal: (\d{4}-\d\d-\d\d \d\d:\d\d)", f.read_text(encoding="utf-8"), re.M)
@@ -120,6 +120,14 @@ def susun(kini):
     o += ["", "### Instagram, sudah diizinkan", "", "| Tayang (WIB) | Reel | Keadaan |", "|---|---|---|"]
     o += [f"| {jam(w)} | [{n}](instagram/post/{n}.md) | {k} |" for w, n, k in ig_nanti] or ["| - | Tidak ada | |"]
     o += ["", f"Sudah tayang di Instagram: {sum(b['status'] == 'sent' for b in ig.values())} Reels. Link-nya di [catatan](instagram/status-instagram.jsonl)."]
+    fb, fb_antre, _ = buffer("facebook")
+    fb_nanti = sorted([(z(b["dueAt"]), n, "di Buffer") for n, b in fb.items() if b["status"] in ("scheduled", "sending")]
+                      + [(w, n, "menunggu tempat di Buffer") for w, n in fb_antre if w and w > kini])
+    o += ["", "### Facebook, sudah diizinkan", "", "| Tayang (WIB) | Reel | Keadaan |", "|---|---|---|"]
+    o += [f"| {jam(w)} | [{n}](instagram/post/{n}.md) | {k} |" for w, n, k in fb_nanti] or ["| - | Tidak ada | |"]
+    fb_salah = sorted(f"{n} ({b['status']})" for n, b in fb.items() if b["status"] not in ("scheduled", "sending", "sent"))
+    if fb_salah:
+        o += ["", "**Perlu dicek di Facebook:** " + ", ".join(fb_salah)]
     if ig_syarat:
         o += ["", "**Reels yang diizinkan dengan syarat:** " + ", ".join(f"{n} ({jam(w)})" if w else n for w, n in ig_syarat) + ". Kemungkinan besar tayang sendiri dari jadwal vidIQ lama. Posting hanya setelah Raihan melihat profilnya dan bilang belum ada; Buffer tidak menampilkan Reels dari luar tepat waktu."]
     if ig_belum:

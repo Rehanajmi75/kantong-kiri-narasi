@@ -34,6 +34,8 @@ _spek.loader.exec_module(tb)
 yt = tb.yt
 
 AKUN = "kantongkiriid"
+LAYANAN = "instagram"  # facebook/facebook-buffer.py memakai modul ini juga dan mengganti LAYANAN, AKUN, META, dan URAIAN
+URAIAN = "juga di grid profil, label AI menyala"
 META = {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}
 SISAKAN = 1  # tempat di Buffer yang tidak diisi aksi antrean, supaya aksi jadwal selalu bisa menyusulkan satu Reel
 MAKS_MBPS = 25  # batas bitrate video Reels lewat API Instagram
@@ -99,7 +101,7 @@ def siapkan(nama, jadwal, tujuan):
     post["dueAt"] = tb.jam_utc(jadwal) if jadwal else None
     yt_jam = tb.tayang_youtube(post)
     if yt_jam and post["dueAt"] and post["dueAt"] < yt_jam:
-        raise yt.Gagal(f"{nama} baru tayang di YouTube {yt.ke_lokal(yt_jam)} WIB, Instagram tidak boleh lebih dulu")
+        raise yt.Gagal(f"{nama} baru tayang di YouTube {yt.ke_lokal(yt_jam)} WIB, {LAYANAN.title()} tidak boleh lebih dulu")
     if post["commit"] == "buffer":
         raise yt.Gagal("Sumber: buffer hanya untuk TikTok; pakai Sumber: r2")
     post["berkas"], post["sha256"] = tb.ambil_video(post, tujuan)
@@ -107,14 +109,14 @@ def siapkan(nama, jadwal, tujuan):
     if post["gambar"]:
         with open(post["gambar"], "rb") as f:
             post["sha256"] += "+" + hashlib.sha256(f.read()).hexdigest()
-    bahan = ["instagram", AKUN, post["caption"], post["sha256"], post["sampul"], post["dueAt"]]
+    bahan = [LAYANAN, AKUN, post["caption"], post["sha256"], post["sampul"], post["dueAt"]]
     post["kode"] = hashlib.sha256(json.dumps(bahan).encode()).hexdigest()[:8] if post["dueAt"] else None
     print(f"Post       : {nama}  (video {post['folder'][:60]} @ {post['commit'][:10]})")
     print(f"Video      : {info}")
     print("Sampul     : " + (f"gambar tiktok/sampul/{nama}.jpg" if post["gambar"] else
                              f"detik {post['sampul']}" if post["sampul"] is not None else "frame pertama"))
     print(f"YouTube    : tayang {yt.ke_lokal(yt_jam) + ' WIB' if yt_jam else 'tidak ada di catatan unggahan'}")
-    print(f"Akun       : Instagram @{AKUN}, Reel PUBLIK, juga di grid profil, label AI menyala")
+    print(f"Akun       : {LAYANAN.title()} {AKUN}, Reel PUBLIK, {URAIAN}")
     print(f"Tayang     : {jadwal or '-'} WIB ({post['dueAt'] or 'belum diisi'})")
     print("Caption    :\n" + "\n".join("  " + b for b in post["caption"].splitlines()))
     print(f"Kode       : {post['kode'] or '- (isi jadwal untuk mendapat kode)'}")
@@ -143,12 +145,12 @@ def buat_post(org, channel, post):
     # Jadwal lama di vidIQ juga menayangkan Reels ke akun ini, jadi cek lagi supaya video yang sama tidak tayang dua kali.
     for p in tb.post_di_buffer(org, channel):
         if p["status"] not in ("error", "draft") and mirip(p["text"], post["caption"]) > 0.7:
-            raise yt.Gagal(f"{post['nama']} sudah ada di Instagram atau di Buffer ({p['status']}, {p['externalLink'] or p['dueAt']})")
+            raise yt.Gagal(f"{post['nama']} sudah ada di {LAYANAN.title()} atau di Buffer ({p['status']}, {p['externalLink'] or p['dueAt']})")
     r = tb.gql("mutation($i: CreatePostInput!) { createPost(input: $i) { __typename ... on PostActionSuccess { post "
                "{ id status dueAt schedulingType } } ... on MutationError { message } } }",
                {"i": {"channelId": channel, "text": post["caption"], "schedulingType": "automatic",
                       "mode": "customScheduled", "dueAt": post["dueAt"], "assets": [{"video": tb.aset_video(org, post)}],
-                      "metadata": {"instagram": META}}}
+                      "metadata": {LAYANAN: META}}}
                )["createPost"]
     if not r.get("post"):
         raise yt.Gagal(f"Buffer menolak post ({r['__typename']}): {r.get('message')}")
@@ -229,7 +231,7 @@ def geser(nama, kode):
     for post, b, baru in semua:
         r = tb.gql("mutation($i: EditPostInput!) { editPost(input: $i) { __typename ... on PostActionSuccess { post "
                    "{ id status dueAt schedulingType text } } ... on MutationError { message } } }",
-                   {"i": {"id": b["id"], "mode": "customScheduled", "dueAt": baru, "metadata": {"instagram": META}}})["editPost"]
+                   {"i": {"id": b["id"], "mode": "customScheduled", "dueAt": baru, "metadata": {LAYANAN: META}}})["editPost"]
         if not r.get("post"):
             raise yt.Gagal(f"Buffer menolak {post['nama']} ({r['__typename']}): {r.get('message')}")
         p = r["post"]

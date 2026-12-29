@@ -67,7 +67,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sel 29 Des 2026 14.41 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sel 29 Des 2026 15.00 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -150,6 +150,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Jum 15 Jan 12.00 | [s45-kulkas](instagram/post/s45-kulkas.md) | menunggu tempat di Buffer |
 
 Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-instagram.jsonl).
+
+### Facebook, sudah diizinkan
+
+| Tayang (WIB) | Reel | Keadaan |
+|---|---|---|
+| - | Tidak ada | |
 
 ### Rencana, belum dijadwalkan
 
@@ -276,6 +282,7 @@ Langkah demi langkah ada di [panduan/produksi.md](panduan/produksi.md): naskah, 
 | Simpan video privat di R2, dan rapikan sesuai aturan 7 hari | `r2.yml`, dan `r2-rapikan.yml` yang jalan sendiri |
 | Jadwalkan TikTok | `tiktok.yml`, juga jalan sendiri enam kali sehari, tapi GitHub sering terlambat berjam-jam. Tayangnya tidak ikut telat, karena Buffer memegang sekitar 3 hari ke depan |
 | Jadwalkan Reels Instagram | `instagram.yml`, juga jalan sendiri 12.27, 18.27, 21.27 |
+| Jadwalkan Reels Halaman Facebook | `facebook.yml`, juga jalan sendiri 12.47 dan 17.47. Belum ada yang tayang; lihat [facebook/README.md](facebook/README.md) |
 | Memperbarui status di berkas ini | `handoff.yml`, jalan sendiri setelah catatan berubah |
 
 ## Secret yang dibutuhkan
@@ -285,7 +292,7 @@ Hanya namanya. Isinya tidak pernah ditulis di repo, chat, atau log. Secret tetap
 | Nama | Tempat | Untuk |
 |---|---|---|
 | `ELEVENLABS_API_KEY` | Settings > Secrets and variables > Actions | Suara |
-| `BUFFER_API_KEY` | Settings > Secrets and variables > Actions | TikTok dan Instagram |
+| `BUFFER_API_KEY` | Settings > Secrets and variables > Actions | TikTok, Instagram, dan Facebook |
 | `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` | Settings > Secrets and variables > Actions | Video privat di R2, bucket `kantong-cerita` |
 | `YOUTUBE_CLIENT_JSON`, `YOUTUBE_TOKEN_JSON` | Settings > Environments > `youtube-unggah` | YouTube |
 | `PRIVAT_TOKEN` | Settings > Secrets and variables > Actions | `catat-privat.yml`. Belum dipasang per 29 Des, dan tanpa itu workflow-nya tidak melakukan apa-apa |
