@@ -74,7 +74,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Rab 30 Des 2026 00.59 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Rab 30 Des 2026 01.20 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -180,7 +180,7 @@ Sudah tayang di Instagram: 35 Reels. Link-nya di [catatan](instagram/status-inst
 | Jum 1 Jan 12.00 | [s46-gaji-oranye](instagram/post/s46-gaji-oranye.md) | di Buffer |
 | Jum 1 Jan 17.00 | [s47-celengan](instagram/post/s47-celengan.md) | di Buffer |
 | Jum 1 Jan 21.00 | [s02-galon](facebook/post/s02-galon.md) | di Buffer |
-| Sab 2 Jan 12.00 | [s41-wc-rumah](instagram/post/s41-wc-rumah.md) | menunggu tempat di Buffer |
+| Sab 2 Jan 12.00 | [s41-wc-rumah](instagram/post/s41-wc-rumah.md) | di Buffer |
 | Sab 2 Jan 17.00 | [s48-aqua](instagram/post/s48-aqua.md) | menunggu tempat di Buffer |
 | Sab 2 Jan 21.00 | [s24-parkir](facebook/post/s24-parkir.md) | menunggu tempat di Buffer |
 | Min 3 Jan 12.00 | [s49-jebakan-nyamuk](instagram/post/s49-jebakan-nyamuk.md) | menunggu tempat di Buffer |
