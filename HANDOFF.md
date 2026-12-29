@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Selasa 29 Desember 2026, 18.55 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Selasa 29 Desember 2026, 21.55 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -48,7 +48,7 @@ Catatan kerja dipisah per peran (produksi, penayangan, analisa) di repo privat, 
 - Video di Cloudflare R2 disimpan paling lama 7 hari sesudah tayang, bahan ringannya tetap. Pemakaian R2 tidak boleh lewat 10 GB. Rinciannya di [r2/README.md](r2/README.md).
 - **Video tidak boleh terlihat publik di GitHub** (Raihan, 24 Des). Render baru selalu lewat `r2/render.py`: videonya privat di R2, dan yang lewat GitHub hanya salinan terkunci yang terhapus setelah sehari. Video tidak pernah ditaruh terbuka di cabang.
 - Stok video paling banyak untuk dua minggu ke depan. Sesudah stok itu aman, cukup dua video baru per hari.
-- Sampul berisi hook: benda, angka, pertanyaan. Tanpa pita biru tua.
+- Sampul berisi hook: benda, angka, pertanyaan. Tanpa pita biru tua. Sampul video lama yang diposting ulang di TikTok mengikuti gaya isi videonya; sampul video baru selalu 2.5D.
 - Di genre 6, "selamat" hanya sekali di akhir solusi. Topiknya bergantian.
 - Setiap angka punya sumber yang dibuka sendiri. Omzet bukan untung.
 
@@ -304,7 +304,7 @@ Sudah tayang di Instagram: 35 Reels. Link-nya di [catatan](instagram/status-inst
 ## Yang menunggu Raihan dan yang harus dilanjutkan
 
 Sejak 29 Desember 2026 ada di repo privat `kantong-kiri-privat`: yang menunggu Raihan di `kerja/terbuka.md`, yang harus dilanjutkan di `tim/<peran>/CATATAN.md`. Perbarui di sana, bukan di sini.
-Naskah dan paket unggah yang videonya belum mulai dibuat (sekarang Short 58 sampai 69) juga di sana, folder `belum-tayang/`. Cara memindahkannya ke sini saat suaranya mau dibuat ada di README folder itu.
+Naskah dan paket unggah yang videonya belum mulai dibuat (sekarang Short 58 sampai 69) juga di sana, folder `belum-tayang/`. Gambar kunci dan sampulnya sudah disetujui 29 Desember, jadi videonya boleh dibuat, dua per hari. Izin tayangnya belum ada. Cara memindahkannya ke sini saat suaranya mau dibuat ada di README folder itu.
 
 ## Cara kerja
 
