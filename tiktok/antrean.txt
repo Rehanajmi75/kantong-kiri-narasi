@@ -48,3 +48,6 @@ s52-uang-kebon     168fe2ae  # 4 Jan 17.00
 
 # Disetujui 28 Des 2026 23.07
 s53-tukang-cukur   13c2e04c  # 5 Jan 12.00
+
+# Disetujui 29 Des 2026 10.43, hanya untuk TikTok. Judul dan captionnya sengaja tidak ada di repo sebelum tayang
+h03                edb8cd5e  # 14 Jan 21.00, khusus horor
