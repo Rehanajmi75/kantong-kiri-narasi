@@ -74,7 +74,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sel 29 Des 2026 21.46 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Rab 30 Des 2026 00.59 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -222,6 +222,7 @@ Sudah tayang di Instagram: 35 Reels. Link-nya di [catatan](instagram/status-inst
 | Tanggal | YouTube | TikTok |
 |---|---|---|
 | Sen 11 Jan | penuh | 21.00 |
+| Sel 12 Jan | penuh | 21.00 |
 
 ### Sudah tayang
 
