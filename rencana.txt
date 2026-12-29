@@ -2,8 +2,6 @@
 # Tulis "video sedang dibuat" saat videonya mulai dikerjakan, "video jadi ..." saat selesai: papan jadwal memindahkan kartunya dari situ.
 # Naskah yang videonya belum mulai dibuat ada di repo privat, belum-tayang/. Tulis "repo privat" di keadaannya, dan nama serta genrenya di "nama" dalam dashboard/rencana.json.
 # Format: tanggal jam (WIB) | nama naskah | keadaan sekarang. Hapus barisnya kalau sudah ada di catatan unggahan.
-2027-01-07 12:00 | short-56-uang-kain-buton | video jadi 29 Des, menunggu izin tayang dari Raihan
-2027-01-07 17:00 | short-57-konter-pulsa | video jadi 29 Des, menunggu izin tayang dari Raihan
 2027-01-08 17:00 | short-58-sol-sepatu | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat
 2027-01-09 12:00 | short-59-odol | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat
 2027-01-09 17:00 | short-60-telur-asin | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat
