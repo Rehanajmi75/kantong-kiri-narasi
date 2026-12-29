@@ -74,7 +74,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Rab 30 Des 2026 01.20 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Rab 30 Des 2026 03.14 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -96,6 +96,8 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sel 5 Jan 17.00 | Kenapa Tiang Rumah Panggung Nggak Ditanam? | `sO3-0ojLjEM` |
 | Rab 6 Jan 12.00 | Harga Bensin 1999 Cuma Rp1.000, Dulu Lebih Enak? | `IBKbyvawqtw` |
 | Rab 6 Jan 17.00 | Bikin Tempe Sendiri: Kenapa Bungkusnya Harus Ditusuk? | `RZpprPm3O60` |
+| Kam 7 Jan 12.00 | Uang Kain Buton: Dipalsukan, Hukumannya Mati | `QoE5ZPBuqSU` |
+| Kam 7 Jan 17.00 | Untung Konter Pulsa Cuma Rp1.000, Kok Bisa Punya 8 Pegawai? | `n9qq9Y2wj00` |
 | Jum 8 Jan 12.00 | Helm Bekas Jatuh Masih Mulus, Kok Harus Diganti? | `mQiI-R3dYho` |
 | Sel 12 Jan 17.00 | Mesin ATM Pertama Belum Pakai Kartu, Terus Pakai Apa? | `BUkVznkFFzs` |
 | Jum 15 Jan 12.00 | Kenapa Karet Pintu Kulkas Ada Magnetnya? | `LDjnuOq-kY8` |
@@ -196,6 +198,8 @@ Sudah tayang di Instagram: 35 Reels. Link-nya di [catatan](instagram/status-inst
 | Sel 12 Jan 17.00 | [s44-mesin-atm](instagram/post/s44-mesin-atm.md) | menunggu tempat di Buffer |
 | Jum 15 Jan 12.00 | [s45-kulkas](instagram/post/s45-kulkas.md) | menunggu tempat di Buffer |
 
+**Berkas Reels yang belum diizinkan Raihan:** s56-uang-kain-buton (Kam 7 Jan 12.00), s57-konter-pulsa (Kam 7 Jan 17.00).
+
 ### Rencana, belum dijadwalkan
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
@@ -214,6 +218,8 @@ Sudah tayang di Instagram: 35 Reels. Link-nya di [catatan](instagram/status-inst
 | Rab 13 Jan 17.00 | short-67-uang-pertama-1946 | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
 | Kam 14 Jan 12.00 | short-68-kopiko-luar-angkasa | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
 | Kam 14 Jan 17.00 | short-69-bikin-tauge | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
+
+**Berkas post TikTok yang belum diizinkan Raihan:** s56-uang-kain-buton (Kam 7 Jan 12.00), s57-konter-pulsa (Kam 7 Jan 17.00).
 
 ### Slot kosong, 14 hari ke depan
 
