@@ -63,7 +63,7 @@ mengambil hasil rendernya sebagai salinan terkunci lewat branch `tertutup-render
    - `r2-rapikan.yml` menghapus branch `tertutup-render-<nomor>` yang lebih tua dari 1 hari. Branch lain tidak disentuhnya.
 2. Catat: `python3 r2/r2.py catat s46-topik.mp4 r2 <sha256> <byte>`, lalu push. Sesudah itu videonya pindah sendiri ke `menunggu-tayang/`.
 3. YouTube: `kirim_batch.py --item s46-topik r2:<sha256>:<byte> paket.md "2027-01-01 12:00"`. Branch-nya hanya berisi
-   judul, deskripsi, dan jadwal. Persetujuan di environment `youtube-unggah` tetap ada.
+   judul, deskripsi, dan jadwal. Dijalankan hanya sesudah Raihan bilang "ya".
 4. TikTok dan Instagram: di berkas post tulis `Sumber: r2 <sha256>` dan `YouTube: unggah/s46-topik`.
 
 Video final yang masih lewat branch publik dicatat dengan commit-nya, lalu `r2.yml` aksi=arsip:

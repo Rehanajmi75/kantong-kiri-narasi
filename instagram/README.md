@@ -18,7 +18,7 @@ jam, **dan Instagram**. Izin untuk YouTube dan TikTok tidak otomatis berlaku unt
 Artinya sama dengan di [tiktok/README.md](../tiktok/README.md).
 
 1. Tulis `post/<nama>.md`, dengan caption dari bagian "Caption IG" di paket unggah.
-2. `coba` mencetak kode. Tunjukkan video, sampul, caption, dan jam ke Raihan, lalu minta ya.
+2. Sesudah YouTube-nya terjadwal, `coba` mencetak kode. Pastikan "ya" dari Raihan menyebut Instagram. Izin ditanyakan sekali sehari untuk semua video hari itu.
 3. Tambahkan nama dan kode ke `antrean.txt`, atau jalankan `jadwal`.
 4. Sesudah jam tayang, jalankan `status` dan pastikan ada link-nya.
 

@@ -38,8 +38,8 @@ Alur satu video atau satu batch:
 
 1. Buat `post/<nama>.md` di `main`. Video diambil dari commit branch `video-yt-...`, walau branch-nya sudah
    terhapus. Commit lama bisa dibersihkan GitHub sewaktu-waktu, jadi jangan menunggu berminggu-minggu.
-2. Jalankan `coba`, dengan jam tayang WIB di isian `jadwal` atau di berkas post.
-3. Tunjukkan video, caption, dan jam ke Raihan, minta ya.
+2. Unggah YouTube-nya dulu kalau videonya juga tayang di sana: `coba` menolak sebelum itu tercatat. Lalu jalankan `coba`, dengan jam tayang WIB di isian `jadwal` atau di berkas post.
+3. Pastikan "ya" dari Raihan sudah mencakup video ini di TikTok. Izin ditanyakan sekali sehari untuk semua video hari itu.
 4. Jalankan `jadwal` dengan isian yang sama dan kode dari langkah 2.
    Kalau Buffer penuh, tambahkan nama dan kodenya ke `antrean.txt`, hanya sesudah Raihan bilang ya.
 5. Sesudah jam tayang, jalankan `status` dan pastikan ada link TikTok-nya.

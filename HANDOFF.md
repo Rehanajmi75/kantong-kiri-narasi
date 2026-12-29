@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Selasa 29 Desember 2026, 10.50 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Selasa 29 Desember 2026, 14.50 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -30,12 +30,13 @@ git clone --depth 1 --single-branch https://github.com/Rehanajmi75/kantong-kiri-
 
 ## Aturan yang berlaku
 
-Rinciannya di [panduan/genre-dan-gaya.md](panduan/genre-dan-gaya.md) dan [panduan/sampul.md](panduan/sampul.md).
+Ini ringkasannya. Rinciannya di [panduan/genre-dan-gaya.md](panduan/genre-dan-gaya.md) dan [panduan/sampul.md](panduan/sampul.md). Aturan lengkapnya di repo privat `kantong-kiri-privat`, `kerja/keputusan-raihan.md`; kalau berbeda, yang di sana yang benar.
+Catatan kerja dipisah per peran (produksi, penayangan, analisa) di repo privat, folder `tim/`. Mulai dari `tim/ALUR-KERJA.md`.
 
 - Enam genre. Genre 1 sampai 3 anime 2.5D, genre 4 dan 6 Pak Kantong 2.5D, genre 5 horor di repo lain.
 - Dua tokoh tetap: Pak Kantong, dan Upi yang selalu bertanya "kok bisa?".
 - 13 karakter anime yang disetujui. Wajah dalam satu video harus berbeda.
-- Gambar dulu, baru video, untuk gaya atau tokoh baru. Sekitar 3 latar per video.
+- Gambar dulu, baru video: gambar kunci dinilai Raihan sekaligus per kelompok video. Sekitar 3 latar per video.
 - Suara langsung ElevenLabs, sekali saja setelah naskah final. Pengecualian: cerita lele jadi ketua RT (Short 70) dicoba dengan suara gratis dulu.
 - Video di Cloudflare R2 disimpan paling lama 7 hari sesudah tayang, bahan ringannya tetap. Pemakaian R2 tidak boleh lewat 10 GB. Rinciannya di [r2/README.md](r2/README.md).
 - **Video tidak boleh terlihat publik di GitHub** (Raihan, 24 Des). Render baru selalu lewat `r2/render.py`: videonya privat di R2, dan yang lewat GitHub hanya salinan terkunci yang terhapus setelah sehari. Video tidak pernah ditaruh terbuka di cabang.
@@ -255,7 +256,7 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
 
 ## Yang menunggu Raihan dan yang harus dilanjutkan
 
-Sejak 29 Desember 2026 daftarnya ada di repo privat `kantong-kiri-privat`, berkas `kerja/terbuka.md`. Perbarui di sana, bukan di sini.
+Sejak 29 Desember 2026 ada di repo privat `kantong-kiri-privat`: yang menunggu Raihan di `kerja/terbuka.md`, yang harus dilanjutkan di `tim/<peran>/CATATAN.md`. Perbarui di sana, bukan di sini.
 Naskah dan paket unggah yang videonya belum mulai dibuat (sekarang Short 58 sampai 69) juga di sana, folder `belum-tayang/`. Cara memindahkannya ke sini saat suaranya mau dibuat ada di README folder itu.
 
 ## Cara kerja
@@ -304,7 +305,7 @@ Kalau izin YouTube habis, Raihan menjalankan `python youtube/youtube-izin.py --k
 | Halaman dashboard | Akun claude.ai Raihan. Halamannya di repo privat, `dashboard/index.html`. Alat datanya di [dashboard/](dashboard/) | Buat ulang dari keduanya |
 | Rutin harian | Akun Claude ini. Daftarnya di [Rutin harian](#rutin-harian) | Pasang lagi di akun baru. Antrean TikTok dan Instagram, perapian R2, dan status di berkas ini tetap jalan karena ada di GitHub |
 | Semua soal horor | Repo `kantong-horor` | |
-| Catatan yang tidak untuk umum | Repo privat terpisah, `kantong-kiri-privat`. Akun baru mulai dari `MULAI.md` di sana | |
+| Aturan lengkap, catatan tiap peran, dan catatan yang tidak untuk umum | Repo privat terpisah, `kantong-kiri-privat`. Akun baru mulai dari `MULAI.md` di sana | |
 
 ## Rutin harian
 
@@ -318,6 +319,7 @@ Dijalankan akun Claude ini, di luar GitHub Actions.
 | (GitHub) 09.13, 20.13 | `angka-buffer.yml` mencatat views, like, dan komentar TikTok dan Instagram dari Buffer. Ikut ke dashboard bersama papan jadwal. Lama tonton tidak ditulis di repo, caranya di [dashboard/README.md](dashboard/README.md) |
 | 12.56, 17.56, 21.56 | Mengecek antrean TikTok terisi ke Buffer, dan memperbarui papan jadwal sekali lagi |
 | 21.51 | Mencocokkan berkas ini dengan keadaan terbaru |
+| Senin 09.47 | Analisa mingguan dan perapian catatan, mulai 4 Januari 2027 |
 
 ## Cabang
 

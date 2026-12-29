@@ -1,6 +1,7 @@
 # Genre dan gaya Kantong Kiri
 
-Aturan gaya dan konten yang berlaku, per 24 Desember 2026. Kalau berkas lain di repo ini berbeda, yang berlaku berkas ini.
+Aturan gaya dan konten yang berlaku, per 29 Desember 2026. Kalau berkas lain di repo ini berbeda, yang berlaku berkas ini.
+Sumber aturannya ada di repo privat `kantong-kiri-privat`, `kerja/keputusan-raihan.md`. Berkas ini ringkasannya untuk produksi, dan diperbarui kalau aturannya berubah.
 Baris bertanda **[usulan]** ditulis Claude dan belum dicek Raihan satu per satu.
 
 ## Dua versi gambar, dua-duanya 2.5D
@@ -29,7 +30,7 @@ Baris bertanda **[usulan]** ditulis Claude dan belum dicek Raihan satu per satu.
 | 2 | Sejarah uang | Anime | Redenominasi, uang dan koin lama. Uangnya digambar sendiri, bukan tiruan uang asli |
 | 3 | Merek jadul dan nostalgia | Anime | Asal-usul merek lokal. Nama merek boleh disebut, logo dan kemasan asli tidak ditampilkan |
 | 4 | Bikin sendiri di rumah | Pak Kantong | Praktik langkah demi langkah |
-| 5 | Horor Nusantara | Tinta hitam, cat air gelap | Dikerjakan di repo `kantong-horor`, bukan di sini. Tayang di TikTok Kamis 21.00 |
+| 5 | Horor Nusantara | Punya gaya sendiri | Dikerjakan di repo `kantong-horor`, bukan di sini. Tayang di TikTok Kamis 21.00 |
 | 6 | Rahasia di balik benda sehari-hari | Pak Kantong | Rantai masalah dan solusi, contohnya Short 31 dan 41 |
 
 **Genre 1.** Angka hanya dari sumber yang dibuka sendiri. Omzet dibedakan dari untung. Pengalaman satu orang disebut sebagai pengalaman satu orang. [usulan] Tokohnya orang dewasa di tempat kerjanya.
@@ -44,7 +45,7 @@ Baris bertanda **[usulan]** ditulis Claude dan belum dicek Raihan satu per satu.
 
 ## Berlaku untuk semua video
 
-- **Gambar dulu, baru video.** Video dengan gaya, tokoh, atau format baru dimulai setelah Raihan suka gambarnya.
+- **Gambar dulu, baru video.** Gambar kunci tiap video baru ditunjukkan ke Raihan, sekaligus untuk satu kelompok video, dan videonya dimulai setelah dia suka.
 - **Sekitar 3 latar per video**, supaya hemat.
 - Topik bergantian. Jangan dua video berurutan dengan benda atau tema yang sama.
 - Naskah 110 sampai 160 kata, minimal 40 detik, semua angka ditulis dengan huruf. Hook selesai dalam 3 detik pertama.

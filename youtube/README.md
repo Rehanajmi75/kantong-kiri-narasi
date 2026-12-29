@@ -1,7 +1,7 @@
 # Unggah YouTube Kantong Kiri tanpa vidIQ
 
 Alat ini mengunggah dan menjadwalkan video (termasuk Shorts) langsung lewat YouTube Data API v3.
-Analisa judul, tag dan hook tetap memakai vidIQ, begitu juga Reels Instagram.
+Reels Instagram lewat Buffer, lihat [instagram/README.md](../instagram/README.md).
 
 | Berkas | Fungsi |
 |---|---|
@@ -11,7 +11,7 @@ Analisa judul, tag dan hook tetap memakai vidIQ, begitu juga Reels Instagram.
 | `youtube-publik.py <id ...>` | Jadikan video sendiri publik sekarang. |
 | `tag-terlarang.txt` | Tag yang membuat unggahan berhenti. |
 | `status-unggahan.md` | Catatan tiap unggahan (dibuat otomatis). |
-| `../.github/workflows/youtube.yml` | Menjalankan semua di atas di GitHub Actions, dengan persetujuan Raihan tiap run. |
+| `../.github/workflows/youtube.yml` | Menjalankan semua di atas di GitHub Actions. Hanya dijalankan sesudah Raihan bilang "ya". |
 
 Folder `rahasia/` tidak pernah masuk git (ada di `.gitignore`). Token dan client secret tidak pernah dicetak.
 
@@ -93,23 +93,20 @@ GitHub > **Actions > YouTube Kantong Kiri > Run workflow**, pilih `aksi`:
 Satu run bisa berisi satu batch (beberapa folder). Semua folder dicek dulu; kalau satu salah, tidak ada yang diunggah.
 Sesudah semua berhasil, branch video dihapus dan `status-unggahan.md` diperbarui di `main`.
 
-Untuk menyetujui: buka run-nya, klik **Review deployments**, centang `youtube-unggah`, **Approve and deploy**.
+Aksi yang menayangkan hanya dijalankan sesudah "ya" dari Raihan untuk video itu, apa pun setelan persetujuan di GitHub.
+Kalau GitHub meminta persetujuan: buka run-nya, klik **Review deployments**, centang `youtube-unggah`, **Approve and deploy**.
 
 ## Alur produksi harian (dikerjakan Claude)
 
-Sesudah setup di atas selesai dan unggahan tes pertama berhasil, Shorts naik lewat API, bukan lewat vidIQ:
+Sesudah setup di atas selesai dan unggahan tes pertama berhasil, Shorts naik lewat API:
 
-1. Video final dan paket unggahnya (judul, deskripsi, tag sudah dianalisa ala vidIQ) disiapkan seperti biasa.
+1. Video final dan paket unggahnya (judul, deskripsi, tag) disiapkan menurut [panduan/produksi.md](../panduan/produksi.md).
 2. `python3 youtube/kirim_batch.py --item <nama> <mp4> <paket.md> "<YYYY-MM-DD HH:MM>" ...`
    mengecek tiap video, menaruh batch di branch sementara `video-yt-<waktu>`, dan menjalankan `aksi=coba`.
-3. Reels Instagram tetap lewat vidIQ, memakai URL raw dari branch itu (dicetak oleh skrip).
-4. Claude meminta "ya" untuk batch itu dengan judul dan jam tiap video disebut.
-5. Setelah "ya", Claude menjalankan `aksi=jadwal` untuk semua folder batch. Run menunggu Raihan menekan
-   **Approve and deploy** di GitHub (notifikasi datang lewat email/aplikasi GitHub).
-6. Setelah run selesai, branch video terhapus otomatis, dan `status-unggahan.jsonl` di `main` berisi id, URL
-   dan jam tayang tiap video. Claude memindahkannya ke sheet "Kalender Shorts Kantong Kiri".
-
-Selama API belum aktif (secret belum ada, atau unggahan tes belum berhasil), alur lama lewat vidIQ tetap dipakai.
+3. Claude meminta "ya" untuk semua video hari itu, dengan judul, tanggal, jam, dan platform tiap video disebut.
+4. Setelah "ya", Claude menjalankan `aksi=jadwal` untuk semua folder batch.
+5. Setelah run selesai, branch video terhapus otomatis, dan `status-unggahan.jsonl` di `main` berisi id, URL
+   dan jam tayang tiap video. Papan jadwal dan `HANDOFF.md` membacanya sendiri.
 
 ## Kuota (dicek 15 Des 2026 di Quota Calculator resmi)
 - `videos.insert` sekarang punya ember kuota sendiri: 1 unit per unggahan, batas bawaan **100 unggahan per hari** per proyek.
