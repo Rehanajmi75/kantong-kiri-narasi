@@ -55,3 +55,14 @@ h03                edb8cd5e  # 14 Jan 21.00, khusus horor
 # Disetujui 29 Des 2026 18.43
 s54-harga-bensin   3fbe8c18  # 6 Jan 12.00
 s55-bikin-tempe    32ea7ecc  # 6 Jan 17.00
+
+# Disetujui 29 Des 2026 21.33, hanya untuk TikTok. Video lama jam 21.00 dengan sampul baru, Kamis 7 Jan tetap horor
+s17-laundry          e8d0fa22  # 1 Jan 21.00
+s13-lele             2268b073  # 2 Jan 21.00
+s05-krismon          a1550f8a  # 3 Jan 21.00
+s16-kopi             c16fce5f  # 4 Jan 21.00
+s19-gorengan         c9df4679  # 5 Jan 21.00
+s20-ojol             b7bee2be  # 6 Jan 21.00
+s21-koin             4e18c020  # 8 Jan 21.00
+s31-gerobak-gorengan 333198e4  # 9 Jan 21.00
+s22-kurir            8fae7c2d  # 10 Jan 21.00
