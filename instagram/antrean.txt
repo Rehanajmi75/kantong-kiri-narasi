@@ -37,3 +37,6 @@ s53-tukang-cukur   9d6244ef  # 2027-01-05 12:00
 # Disetujui 29 Des 2026 18.43, jam sama dengan YouTube
 s54-harga-bensin   ba5a808a  # 2027-01-06 12:00
 s55-bikin-tempe    c77ee77d  # 2027-01-06 17:00
+# Disetujui 30 Des 2026 03.08, jam sama dengan YouTube
+s56-uang-kain-buton  fd6f204e  # 2027-01-07 12:00
+s57-konter-pulsa   5fdd69c3  # 2027-01-07 17:00

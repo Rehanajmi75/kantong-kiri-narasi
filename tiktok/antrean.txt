@@ -66,3 +66,7 @@ s20-ojol             b7bee2be  # 6 Jan 21.00
 s21-koin             4e18c020  # 8 Jan 21.00
 s31-gerobak-gorengan 333198e4  # 9 Jan 21.00
 s22-kurir            8fae7c2d  # 10 Jan 21.00
+
+# Disetujui 30 Des 2026 03.08, jam sama dengan YouTube
+s56-uang-kain-buton  b3311d1e  # 7 Jan 12.00
+s57-konter-pulsa     8c638991  # 7 Jan 17.00
