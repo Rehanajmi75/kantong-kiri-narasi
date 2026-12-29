@@ -2,11 +2,11 @@
 
 Halaman pribadi di claude.ai milik Raihan. Isinya papan jadwal (Draft, Produksi, Siap, Terjadwal, Published) untuk YouTube, TikTok, dan Instagram, plus tab angka views.
 Alamat halamannya sengaja tidak ditulis di sini karena repo ini publik. Di sesi Claude yang masuk ke akun Raihan, cari artifact berjudul **Rapor YouTube Kantong Kiri**.
-Di akun Claude lain halaman itu tidak bisa dibuka. Buat yang baru dari `index.html` dan data di folder ini.
+Di akun Claude lain halaman itu tidak bisa dibuka. Buat yang baru dari `dashboard/index.html` di repo privat `kantong-kiri-privat` dan data di folder ini.
 
 | Berkas | Isi |
 |---|---|
-| `index.html` | Halamannya. Data dibaca dari penyimpanan artifact: `datasets/jadwal`, `datasets/video`, `datasets/pembacaan` |
+| `index.html` (di repo privat) | Halamannya, pindah 29 Des 2026. Data dibaca dari penyimpanan artifact: `datasets/jadwal`, `datasets/video`, `datasets/pembacaan` |
 | `rencana.json` | Isian tangan: nama, genre, slot, dan draf |
 | `sampul.json`, `thumb/` | Gambar kartu 180x320. `url` hanya berlaku di halaman yang lama |
 | `jadwal.py` | Menyusun `jadwal.json` dari isi repo |
@@ -43,7 +43,7 @@ Sesudah langkah 1 di atas, dari folder yang sama:
 2. Unggah keduanya ke artifact, lalu `update` dokumen `datasets/video` dan `datasets/pembacaan` dengan cara yang sama seperti papan.
 3. Kalau muncul `ANGKA BASI`, bacaan otomatisnya lebih dari 30 jam yang lalu: cek run `papan.yml`.
 
-Angkanya otomatis, analisanya tidak. Bagian Analisa, Perbanyak, Tahan dulu, dan Uji di `index.html` ditulis tangan dan punya tanggal. Kalau ditulis ulang, ganti juga tanggalnya dan `ANALISA` di skrip halaman.
+Angkanya otomatis, analisanya tidak. Bagian Analisa, Perbanyak, Tahan dulu, dan Uji di `index.html` (repo privat) ditulis tangan dan punya tanggal. Kalau ditulis ulang, ganti juga tanggalnya dan `ANALISA` di skrip halaman.
 Komentar dan video di luar 15 terbaru hanya berubah lewat bacaan lengkap (`youtube.yml` aksi=daftar, video_id=semua), ditambahkan sebagai baris `lengkap` di `bacaan.jsonl`. Lama tonton dan retensi YouTube tidak terbaca, jangan ditebak.
 Gaya video baru diisi dari genrenya. Kalau berbeda, atau untuk mencatat durasinya, tambah id-nya di `video-info.json`.
 

@@ -1,6 +1,6 @@
 # Cara membuat dan menayangkan satu video
 
-Contoh di bawah memakai nomor **46** dan nama `short-46-topik`. Nomor baru: lihat nomor terakhir di `naskah/`, lalu lanjutkan.
+Contoh di bawah memakai nomor **46** dan nama `short-46-topik`. Nomor baru: lihat nomor terakhir di `naskah/` dan di `belum-tayang/` repo privat, lalu lanjutkan.
 Semua langkah berat jalan di GitHub Actions, jadi bisa dari perangkat mana pun. Tidak ada langkah di sini yang menayangkan video sebelum bagian 6.
 
 `gh` dipakai di semua contoh. Kalau `gh workflow run` ditolak di sesi Claude, pakai bentuk ini, yang terbukti jalan:
@@ -10,11 +10,13 @@ gh api -X POST repos/Rehanajmi75/kantong-kiri-narasi/actions/workflows/video-dra
 ```
 
 ## 1. Naskah dan paket unggah
+**Sejak 29 Des 2026** naskah dan paket baru ditulis dulu di repo privat `kantong-kiri-privat`, folder `belum-tayang/`, dengan susunan folder yang sama. Pindahkan ke sini waktu suaranya mau dibuat, karena langkah 2 dan seterusnya membacanya dari repo ini. Cara memindahkannya ada di README folder itu.
+
 1. Pilih topik sesuai [genre-dan-gaya.md](genre-dan-gaya.md). Buka sendiri sumber setiap angkanya.
 2. Tulis `naskah/short-46-topik.txt`: satu paragraf, angka dengan huruf. Kata asing dieja sesuai bunyinya supaya dibaca benar (`cup` jadi `kap`, `Khong Guan` jadi `Kong Guan`). Tulisan di layar tetap ejaan asli.
 3. Tulis `paket-unggah/short-46-topik/hook.md`: 3 kandidat hook dengan nilai, apa yang terlihat di detik 0, dan baris `Slot usulan: Sab 2 Jan 12.00`.
 4. Tulis `paket-unggah/short-46-topik/upload.md`. Contoh: `paket-unggah/short-41-wc-rumah/`. Judul paling panjang 100 karakter dengan kata kunci di 40 karakter pertama. Tag 5 sampai 8, selalu ada `kantong kiri`. Tag di `youtube/tag-terlarang.txt` membuat unggahan ditolak.
-5. Tambahkan satu baris di `rencana.txt`.
+5. Tambahkan satu baris di `rencana.txt` repo ini. Selama naskahnya di repo privat, tulis "repo privat" di keadaannya, dan tambahkan nama serta genrenya di `nama` dalam `dashboard/rencana.json`.
 
 Commit dengan **`[skip ci]`** di pesannya. Tanpa itu, push naskah otomatis membuat suara gratis yang tidak dipakai lagi.
 

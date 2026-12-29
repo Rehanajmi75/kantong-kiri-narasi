@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Selasa 29 Desember 2026, 02.55 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Selasa 29 Desember 2026, 11.05 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -65,7 +65,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sel 29 Des 2026 10.48 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sel 29 Des 2026 10.49 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -158,18 +158,18 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
 | Rab 6 Jan 17.00 | short-55-bikin-tempe | ada | ada | ada | ada | video jadi (render 29 Des, 59 detik), menunggu izin tayang Raihan |
 | Kam 7 Jan 12.00 | short-56-uang-kain-buton | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
 | Kam 7 Jan 17.00 | short-57-konter-pulsa | ada | belum | belum | ada | gambar disetujui, video dibuat 2 per hari mulai 25 Des |
-| Jum 8 Jan 17.00 | short-58-sol-sepatu | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
-| Sab 9 Jan 12.00 | short-59-odol | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
-| Sab 9 Jan 17.00 | short-60-telur-asin | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
-| Min 10 Jan 12.00 | short-61-cilok-haji | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
-| Min 10 Jan 17.00 | short-62-kapal-api | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
-| Sen 11 Jan 12.00 | short-63-uang-500-orang-utan | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
-| Sen 11 Jan 17.00 | short-64-kerikil-rel | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
-| Sel 12 Jan 12.00 | short-65-kembalian-permen | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
-| Rab 13 Jan 12.00 | short-66-tutup-pulpen | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
-| Rab 13 Jan 17.00 | short-67-uang-pertama-1946 | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
-| Kam 14 Jan 12.00 | short-68-kopiko-luar-angkasa | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
-| Kam 14 Jan 17.00 | short-69-bikin-tauge | ada | belum | belum | ada | naskah dan paket jadi, gambar dibuat 28 sampai 30 Des |
+| Jum 8 Jan 17.00 | short-58-sol-sepatu | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
+| Sab 9 Jan 12.00 | short-59-odol | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
+| Sab 9 Jan 17.00 | short-60-telur-asin | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
+| Min 10 Jan 12.00 | short-61-cilok-haji | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
+| Min 10 Jan 17.00 | short-62-kapal-api | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
+| Sen 11 Jan 12.00 | short-63-uang-500-orang-utan | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
+| Sen 11 Jan 17.00 | short-64-kerikil-rel | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
+| Sel 12 Jan 12.00 | short-65-kembalian-permen | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
+| Rab 13 Jan 12.00 | short-66-tutup-pulpen | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
+| Rab 13 Jan 17.00 | short-67-uang-pertama-1946 | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
+| Kam 14 Jan 12.00 | short-68-kopiko-luar-angkasa | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
+| Kam 14 Jan 17.00 | short-69-bikin-tauge | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
 
 **Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s16-kopi (Sen 4 Jan 21.00), s19-gorengan (Sel 5 Jan 21.00), s20-ojol (Rab 6 Jan 21.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00), h03 (Kam 14 Jan 21.00).
 
@@ -252,33 +252,10 @@ Sudah tayang di Instagram: 33 Reels. Link-nya di [catatan](instagram/status-inst
 
 <!-- /OTOMATIS -->
 
-## Yang menunggu Raihan
+## Yang menunggu Raihan dan yang harus dilanjutkan
 
-| Hal | Keadaan |
-|---|---|
-| Sembilan video lama untuk TikTok 1 sampai 10 Januari 21.00 | Berkas post ada, sampul hook dan izinnya belum |
-| Izin tayang Short 54 sampai 57 (slot 6 dan 7 Januari) | Gambarnya sudah disetujui, videonya belum dibuat. Izinnya diminta setelah videonya jadi, digabung per hari |
-| Gambar Short 58 sampai 69 (slot kosong 8 sampai 14 Januari) | Naskah dan paket unggahnya sudah jadi. Gambarnya menyusul, ditunjukkan paling lambat 30 Des. Videonya baru dibuat setelah gambarnya disetujui |
-| Cerita khayalan warga kampung (Short 70, lele jadi ketua RT) | Raihan minta videonya dicoba dengan suara gratis dulu, jadi videonya sedang dibuat. **Belum ada tanggal atau izin tayang.** Tunjukkan videonya ke Raihan setelah jadi |
-| Profil TikTok | Foto, latar, dan bio sudah dipilih, dia pasang sendiri. Berkasnya di [profil-tiktok/](profil-tiktok/) |
-| Channel YouTube untuk horor | Belum diputuskan, dipisah atau digabung |
-
-## Yang harus dilanjutkan
-
-- **Short 46 sampai 53** sudah diizinkan (46 dan 47 pada 25 Des, 48 sampai 50 pada 26 Des, 51 dan 52 pada 27 Des, 53 pada 28 Des) untuk YouTube, TikTok, dan Instagram. YouTube sudah terjadwal. TikTok dan Instagram masih di antrean dan masuk Buffer sendiri begitu ada tempat:
-  - 46 gaji pasukan oranye, Jumat 1 Januari 12.00
-  - 47 celengan Majapahit, Jumat 1 Januari 17.00
-  - 48 cerita Aqua, Sabtu 2 Januari 17.00
-  - 49 jebakan nyamuk, Minggu 3 Januari 12.00
-  - 50 ojek payung, Minggu 3 Januari 17.00
-  - 51 sepatu Bata, Senin 4 Januari 12.00
-  - 52 uang Kebon Deli, Senin 4 Januari 17.00
-  - 53 tukang cukur Garut, Selasa 5 Januari 12.00 (39 detik, video pertama percobaan slot 12.00)
-- **Short 54 sampai 57:** buat dua video per hari menurut urutan di tabel rencana: 54 dan 55 pada 29 Des, 56 dan 57 pada 30 Des. Yang slot 12.00 ikut percobaan 30 sampai 40 detik. Naskah 54 (140 kata) dan 56 (129 kata) masih terlalu panjang untuk itu, jadi pendekkan dulu sebelum suaranya dibuat. Kerjakan dengan daftar gambar dan `r2/render.py`. Tunjukkan semua hasil hari itu ke Raihan sekaligus dan tunggu izinnya sebelum dijadwalkan.
-- **Short 58 sampai 69:** buat gambarnya dan tunjukkan paling lambat 30 Desember, digabung dengan laporan hari itu.
-- **Cerita khayalan warga kampung (Short 70):** selesaikan videonya dengan suara gratis dan tunjukkan ke Raihan. Jangan pakai kredit ElevenLabs atau menjadwalkannya sebelum dia memutuskan. Naskah dan kode adegannya sudah di repo.
-- **Instagram:** semua Reels dari jadwal vidIQ lama sudah tayang (terakhir kopi keliling, 27 Des), jadi tidak ada lagi yang perlu dicek atau disusulkan. Mulai pentol, 28 Des 12.00, Reels tayang dari jadwal Buffer.
-- Post TikTok Short 41 sampai 45 sudah diizinkan dan ada di antrean. Videonya diambil dari R2.
+Sejak 29 Desember 2026 daftarnya ada di repo privat `kantong-kiri-privat`, berkas `kerja/terbuka.md`. Perbarui di sana, bukan di sini.
+Naskah dan paket unggah yang videonya belum mulai dibuat (sekarang Short 58 sampai 69) juga di sana, folder `belum-tayang/`. Cara memindahkannya ke sini saat suaranya mau dibuat ada di README folder itu.
 
 ## Cara kerja
 
@@ -318,12 +295,12 @@ Kalau izin YouTube habis, Raihan menjalankan `python youtube/youtube-izin.py --k
 |---|---|---|
 | Video final Short 34 sampai 40 | R2 dan arsip privat Raihan | Render ulang dengan `video-draf.yml` |
 | Video final Short 41 dan seterusnya | R2 | Render ulang dengan `video-draf.yml` |
-| Video final Short 1 sampai 33 | Arsip privat Raihan (sebagian juga di R2, yang sudah tayang di mana-mana dihapus dari sana), lengkap kecuali Short 4 (tidak ditemukan) dan Short 30 (tidak pernah tayang). Commit lama di cabang yang sudah terhapus bisa dibersihkan GitHub kapan saja | Unduh dari YouTube Studio, atau arsipkan ke PC dengan [ARSIP-PC.md](ARSIP-PC.md) |
+| Video final Short 1 sampai 33 | Arsip privat Raihan (sebagian juga di R2, yang sudah tayang di mana-mana dihapus dari sana), lengkap kecuali Short 4 (tidak ditemukan) dan Short 30 (tidak pernah tayang). Commit lama di cabang yang sudah terhapus bisa dibersihkan GitHub kapan saja | Unduh dari YouTube Studio, atau arsipkan ke PC dengan `ARSIP-PC.md` di repo privat |
 | Gambar video gaya anime 1990-an (sebagian Short 11 sampai 32) | Cabang `gambar-sementara` | Buat ulang dengan `gambar-gratis.yml` |
 | Penyusun video gaya anime 1990-an | Tidak ditemukan. Hilang bersama akun lama | Tidak perlu, gaya itu sudah diganti anime 2.5D |
 | Kode 3D kipas, kolam lele, dan kompos | Tidak ditemukan. Hilang bersama akun lama | Tidak perlu, genre itu sekarang Pak Kantong 2.5D |
 | Kalender dan bank draft lama | Sheet di akun Claude lama | Raihan akan mengambilnya nanti |
-| Halaman dashboard | Akun claude.ai Raihan. Kodenya di [dashboard/](dashboard/) | Buat ulang dari folder itu |
+| Halaman dashboard | Akun claude.ai Raihan. Halamannya di repo privat, `dashboard/index.html`. Alat datanya di [dashboard/](dashboard/) | Buat ulang dari keduanya |
 | Rutin harian | Akun Claude ini. Daftarnya di [Rutin harian](#rutin-harian) | Pasang lagi di akun baru. Antrean TikTok dan Instagram, perapian R2, dan status di berkas ini tetap jalan karena ada di GitHub |
 | Semua soal horor | Repo `kantong-horor` | |
 | Catatan yang tidak untuk umum | Repo privat terpisah, `kantong-kiri-privat`. Akun baru mulai dari `MULAI.md` di sana | |

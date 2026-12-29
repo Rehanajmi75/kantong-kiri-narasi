@@ -87,9 +87,11 @@ def rencana():
     return sorted(r)
 
 
-def bahan(n):
+def bahan(n, k=""):
     no = (re.match(r"short-(\d+)", n) or [0, ""])[1]
     ada = lambda *p: "ada" if any(AKAR.glob(q) and list(AKAR.glob(q)) for q in p) else "belum"
+    if "repo privat" in k and not (AKAR / f"naskah/{n}.txt").exists():
+        return ("repo privat", ada(f"audio-final/short-{no}-*.mp3"), ada(f"animasi2d/anime/rakit/v{no}.js"), "repo privat")
     return (ada(f"naskah/{n}.txt"), ada(f"audio-final/short-{no}-*.mp3"), ada(f"animasi2d/anime/rakit/v{no}.js"), ada(f"paket-unggah/{n}/upload.md"))
 
 
@@ -127,7 +129,7 @@ def susun(kini):
     if tt_salah:
         o += ["", "**Perlu dicek di TikTok:** " + ", ".join(f"{n} ({jam(w)}, {s})" for w, n, s in tt_salah)]
     o += ["", "### Rencana, belum dijadwalkan", "", "| Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |", "|---|---|---|---|---|---|---|"]
-    o += [f"| {jam(w)} | {n} | {' | '.join(bahan(n))} | {k} |" for w, n, k in ren] or ["| - | Tidak ada | | | | | |"]
+    o += [f"| {jam(w)} | {n} | {' | '.join(bahan(n, k))} | {k} |" for w, n, k in ren] or ["| - | Tidak ada | | | | | |"]
     if belum:
         o += ["", "**Berkas post TikTok yang belum diizinkan Raihan:** " + ", ".join(f"{n} ({jam(w)})" if w else n for w, n in belum) + "."]
     isi_yt = {w.strftime("%Y-%m-%d %H:%M") for w, _, _ in nanti} | {w.strftime("%Y-%m-%d %H:%M") for w, _, _ in ren}

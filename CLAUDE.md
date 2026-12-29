@@ -9,3 +9,4 @@ Yang paling penting:
 - `git pull --rebase origin main` sebelum push. Jangan force-push ke `main`.
 - Jangan sentuh `teman-dino/` dan workflow-nya, itu milik proyek lain.
 - Setelah mengubah aturan atau keadaan, perbarui bagian tulisan tangan di `HANDOFF.md`.
+- Naskah yang videonya belum mulai dibuat, daftar yang menunggu Raihan, dan catatan yang tidak untuk umum ada di repo privat `kantong-kiri-privat`. Jangan menyalinnya ke sini.
