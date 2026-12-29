@@ -74,7 +74,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sel 29 Des 2026 21.36 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sel 29 Des 2026 21.37 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -119,17 +119,26 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
+| Jum 1 Jan 21.00 | [s17-laundry](tiktok/post/s17-laundry.md) |
 | Sab 2 Jan 17.00 | [s48-aqua](tiktok/post/s48-aqua.md) |
+| Sab 2 Jan 21.00 | [s13-lele](tiktok/post/s13-lele.md) |
 | Min 3 Jan 12.00 | [s49-jebakan-nyamuk](tiktok/post/s49-jebakan-nyamuk.md) |
 | Min 3 Jan 17.00 | [s50-ojek-payung](tiktok/post/s50-ojek-payung.md) |
+| Min 3 Jan 21.00 | [s05-krismon](tiktok/post/s05-krismon.md) |
 | Sen 4 Jan 12.00 | [s51-sepatu-bata](tiktok/post/s51-sepatu-bata.md) |
 | Sen 4 Jan 17.00 | [s52-uang-kebon](tiktok/post/s52-uang-kebon.md) |
+| Sen 4 Jan 21.00 | [s16-kopi](tiktok/post/s16-kopi.md) |
 | Sel 5 Jan 12.00 | [s53-tukang-cukur](tiktok/post/s53-tukang-cukur.md) |
 | Sel 5 Jan 17.00 | [s42-rumah-panggung](tiktok/post/s42-rumah-panggung.md) |
+| Sel 5 Jan 21.00 | [s19-gorengan](tiktok/post/s19-gorengan.md) |
 | Rab 6 Jan 12.00 | [s54-harga-bensin](tiktok/post/s54-harga-bensin.md) |
 | Rab 6 Jan 17.00 | [s55-bikin-tempe](tiktok/post/s55-bikin-tempe.md) |
+| Rab 6 Jan 21.00 | [s20-ojol](tiktok/post/s20-ojol.md) |
 | Kam 7 Jan 21.00 | [h02](tiktok/post/h02.md) |
 | Jum 8 Jan 12.00 | [s43-helm](tiktok/post/s43-helm.md) |
+| Jum 8 Jan 21.00 | [s21-koin](tiktok/post/s21-koin.md) |
+| Sab 9 Jan 21.00 | [s31-gerobak-gorengan](tiktok/post/s31-gerobak-gorengan.md) |
+| Min 10 Jan 21.00 | [s22-kurir](tiktok/post/s22-kurir.md) |
 | Sel 12 Jan 17.00 | [s44-mesin-atm](tiktok/post/s44-mesin-atm.md) |
 | Kam 14 Jan 21.00 | [h03](tiktok/post/h03.md) |
 | Jum 15 Jan 12.00 | [s45-kulkas](tiktok/post/s45-kulkas.md) |
@@ -206,8 +215,6 @@ Sudah tayang di Instagram: 35 Reels. Link-nya di [catatan](instagram/status-inst
 | Rab 13 Jan 17.00 | short-67-uang-pertama-1946 | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
 | Kam 14 Jan 12.00 | short-68-kopiko-luar-angkasa | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
 | Kam 14 Jan 17.00 | short-69-bikin-tauge | repo privat | belum | belum | repo privat | naskah dan paket jadi di repo privat, gambar dibuat 28 sampai 30 Des |
-
-**Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s16-kopi (Sen 4 Jan 21.00), s19-gorengan (Sel 5 Jan 21.00), s20-ojol (Rab 6 Jan 21.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00).
 
 ### Slot kosong, 14 hari ke depan
 
