@@ -2,6 +2,7 @@
 
 Dijalankan sesi Claude:
 
+    export KANTONG_AKUN=akun-1              # nama akun Claude ini, lihat scripts/akun.py
     python3 r2/render.py mulai 46 47        # buat kunci sekali pakai di mesin ini, lalu jalankan render
     python3 r2/render.py ambil 46 [folder]  # tunggu, buka, dan cocokkan: folder/video-46.mp4
 
@@ -29,6 +30,8 @@ from datetime import datetime, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from r2 import BAGIAN, REPO, github, gh, sha_berkas  # noqa: E402
 from yt_umum import Gagal, berhenti  # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts"))
+import akun  # noqa: E402
 
 RUMAH = os.path.expanduser("~/.kantong-render")
 OAEP = ["-pkeyopt", "rsa_padding_mode:oaep", "-pkeyopt", "rsa_oaep_md:sha256"]
@@ -105,6 +108,7 @@ def sapu(jam=24):
 # ---------- sesi Claude ----------
 
 def mulai(nomor):
+    akun.wajib()  # dua akun Claude bergantian, lihat scripts/akun.py
     for n in nomor:
         cabang(n)
     os.makedirs(RUMAH, mode=0o700, exist_ok=True)

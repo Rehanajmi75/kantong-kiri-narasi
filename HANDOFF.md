@@ -74,7 +74,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sel 29 Des 2026 18.52 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sel 29 Des 2026 18.56 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -211,6 +211,8 @@ Sudah tayang di Instagram: 35 Reels. Link-nya di [catatan](instagram/status-inst
 **Berkas post TikTok yang belum diizinkan Raihan:** s17-laundry (Jum 1 Jan 21.00), s13-lele (Sab 2 Jan 21.00), s05-krismon (Min 3 Jan 21.00), s16-kopi (Sen 4 Jan 21.00), s19-gorengan (Sel 5 Jan 21.00), s20-ojol (Rab 6 Jan 21.00), s21-koin (Jum 8 Jan 21.00), s31-gerobak-gorengan (Sab 9 Jan 21.00), s22-kurir (Min 10 Jan 21.00).
 
 ### Slot kosong, 14 hari ke depan
+
+"Penuh" ikut menghitung rencana dan berkas post yang belum jadi atau belum diizinkan. Yang pasti tayang hanya yang ada di tabel terjadwal dan antrean.
 
 | Tanggal | YouTube | TikTok |
 |---|---|---|

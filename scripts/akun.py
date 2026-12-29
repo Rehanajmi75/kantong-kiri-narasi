@@ -3,6 +3,7 @@
     python3 scripts/akun.py                 # siapa yang aktif
     python3 scripts/akun.py cek akun-1      # keluar 0 kalau akun-1 yang aktif, 3 kalau bukan
     python3 scripts/akun.py ambil akun-1    # pindahkan giliran ke akun-1, langsung push ke main
+    export KANTONG_AKUN=akun-1              # dibaca r2/render.py mulai dan youtube/kirim_batch.py, yang menolak kalau bukan gilirannya
 
 Dua akun Claude dipakai bergantian, dan hanya satu yang bekerja pada satu waktu. Penandanya akun-aktif.json di main.
 Selalu dibaca dari GitHub, bukan dari salinan lokal, karena akun satunya bisa mengubahnya kapan saja.
@@ -54,6 +55,22 @@ def ambil(akun):
         except RuntimeError:
             git("reset", "-q", "--hard", "HEAD~1")  # keduluan push lain, ulangi dari versi terbaru
     raise RuntimeError("push ditolak empat kali. Giliran BELUM berpindah")
+
+
+def wajib():
+    """Dipanggil alat yang memulai render atau unggahan dari sesi Claude. Berhenti kalau bukan giliran akun ini."""
+    if os.environ.get("GITHUB_ACTIONS"):
+        return
+    akun = os.environ.get("KANTONG_AKUN", "")
+    if akun not in AKUN:
+        sys.exit("BERHENTI: isi dulu nama akun Claude ini, misalnya: export KANTONG_AKUN=akun-2. "
+                 "Namanya ada di memori channel. Kalau tidak tahu, tanya Raihan, jangan menebak.")
+    try:
+        d = baca()
+    except (RuntimeError, ValueError) as e:
+        sys.exit(f"BERHENTI: giliran tidak bisa dicek ({e})")
+    if d["aktif"] != akun:
+        sys.exit(f"BERHENTI: yang aktif {d['aktif']} sejak {d['sejak']}, bukan {akun}. Tidak ada yang dijalankan.")
 
 
 def main(a):

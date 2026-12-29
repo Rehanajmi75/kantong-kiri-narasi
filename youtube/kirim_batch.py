@@ -35,6 +35,15 @@ ALAT = os.path.dirname(os.path.abspath(__file__))
 
 
 BATAS_GITHUB = 90 * 1024 * 1024
+sys.path.insert(0, os.path.join(os.path.dirname(ALAT), "scripts"))
+import akun  # noqa: E402
+
+
+def sudah_diunggah():
+    """{folder: id} dari catatan terbaru di main, bukan dari salinan lokal."""
+    akun.git("fetch", "-q", "origin", "main")
+    baris = akun.git("show", "FETCH_HEAD:youtube/status-unggahan.jsonl").splitlines()
+    return {x["folder"]: x["id"] for x in map(json.loads, filter(str.strip, baris)) if x.get("aksi") == "unggah-jadwal" and x.get("folder") and x.get("id")}
 
 
 def jalankan(cmd, **kw):
@@ -50,7 +59,13 @@ def main():
     p.add_argument("--bukan-shorts", action="store_true", help="batch video panjang (16:9, lebih dari 3 menit)")
     p.add_argument("--thumbnail", nargs=2, action="append", default=[], metavar=("NAMA", "GAMBAR"),
                    help="thumbnail kustom untuk item NAMA (jpg/png, maks 2 MB)")
+    p.add_argument("--ulang", action="store_true", help="hanya kalau video lamanya sudah dihapus Raihan dari YouTube")
     a = p.parse_args()
+    akun.wajib()  # dua akun Claude bergantian, lihat scripts/akun.py
+    ada = {} if a.ulang else sudah_diunggah()
+    for nama, *_ in a.item:
+        if f"unggah/{nama}" in ada:
+            sys.exit(f"BERHENTI: {nama} sudah pernah diunggah ke YouTube, id {ada['unggah/' + nama]}. Jangan diunggah dua kali.")
 
     cabang = a.cabang or "video-yt-" + datetime.now().strftime("%Y%m%d-%H%M")
     if not re.fullmatch(r"(video|tmp)-[A-Za-z0-9._-]+", cabang):

@@ -9,6 +9,8 @@ Semua langkah berat jalan di GitHub Actions, jadi bisa dari perangkat mana pun. 
 gh api -X POST repos/Rehanajmi75/kantong-kiri-narasi/actions/workflows/video-draf.yml/dispatches -f ref=main -f 'inputs[video]=46' -f 'inputs[mode]=cek'
 ```
 
+**Dua akun Claude dipakai bergantian.** Sebelum bagian 2, 4, dan 6, dan sebelum tiap push: `export KANTONG_AKUN=<akun-1 atau akun-2>`, lalu `python3 scripts/akun.py cek $KANTONG_AKUN`. Bukan giliran akunmu: berhenti. `render.py mulai` dan `kirim_batch.py` mengeceknya sendiri, workflow suara tidak.
+
 ## 1. Naskah dan paket unggah
 **Sejak 29 Des 2026** naskah dan paket baru ditulis dulu di repo privat `kantong-kiri-privat`, folder `belum-tayang/`, dengan susunan folder yang sama. Pindahkan ke sini waktu suaranya mau dibuat, karena langkah 2 dan seterusnya membacanya dari repo ini. Cara memindahkannya ada di README folder itu.
 
@@ -21,9 +23,9 @@ gh api -X POST repos/Rehanajmi75/kantong-kiri-narasi/actions/workflows/video-dra
 Commit dengan **`[skip ci]`** di pesannya. Tanpa itu, push naskah otomatis membuat suara gratis yang tidak dipakai lagi.
 
 ## 2. Suara
-1. `gh workflow run narasi.yml -f nama=short-46-topik`. **Memakai kredit ElevenLabs.** Jalankan sekali saja, setelah naskah final. Kalau `audio/short-46-topik.mp3` sudah ada, tidak dibuat lagi. Isian `nama` jangan dikosongkan, karena kosong berarti semua naskah tanpa MP3.
+1. `gh workflow run narasi.yml -f nama=short-46-topik`. **Memakai kredit ElevenLabs.** Jalankan sekali saja, setelah naskah final. Kalau `audio/short-46-topik.mp3` sudah ada, tidak dibuat lagi. Pastikan itu suara ElevenLabs: `"engine": "voxcpm2"` di `audio/short-46-topik.json` berarti suara gratis yang tidak sengaja terbuat. Isian `nama` jangan dikosongkan, karena kosong berarti semua naskah tanpa MP3.
 2. `gh workflow run cek-narasi.yml -f files=audio/short-46-topik.mp3 -f model=large-v3`, lalu `git pull` dan baca `masalah` di `audio/short-46-topik.cek.json`. Beda ejaan yang bunyinya sama bukan masalah.
-3. Simpan aslinya dan pendekkan jeda yang panjang (perlu ffmpeg):
+3. Simpan aslinya dan pendekkan jeda yang panjang (perlu ffmpeg). **Kalau `audio-final/short-46-elevenlabs-asli.mp3` sudah ada, langkah ini sudah selesai:** mengulangnya menimpa suara asli dengan yang sudah dipendekkan.
 
 ```
 cp audio/short-46-topik.mp3 audio-final/short-46-elevenlabs-asli.mp3
@@ -104,7 +106,7 @@ python3 r2/render.py ambil 46
 ## 5. Minta izin tayang
 **Sekali sehari untuk semua video hari itu, tidak satu per satu.** Tunggu sampai semua video hari itu jadi, lalu kirim bersama.
 
-Kirim ke Raihan: videonya, sampulnya, judul, tanggal dan jam, dan platformnya. Satu pertanyaan untuk semuanya, misalnya "Visualnya sudah oke, dan boleh tayang publik Sabtu 2 Januari 12.00 di YouTube, TikTok, dan Instagram?". **Tanpa "ya" darinya, berhenti di sini.**
+Kirim ke Raihan: videonya, sampulnya, judul, tanggal dan jam, dan platformnya. Satu pertanyaan untuk semuanya, misalnya "Visualnya sudah oke, dan boleh tayang publik Sabtu 2 Januari 12.00 di YouTube, TikTok, Instagram, dan Facebook?". Platform yang tidak disebut tidak ikut diizinkan. **Tanpa "ya" darinya, berhenti di sini.**
 
 ## 6. Tayang
 Sesudah videonya final, catat dulu supaya tidak ikut terhapus dari `hasil-render/`: `python3 r2/r2.py catat s46-topik.mp4 r2 <sha256> <byte>`, lalu push.

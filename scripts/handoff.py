@@ -143,7 +143,7 @@ def susun(kini):
         o += ["", "**Berkas post TikTok yang belum diizinkan Raihan:** " + ", ".join(f"{n} ({jam(w)})" if w else n for w, n in belum) + "."]
     isi_yt = {w.strftime("%Y-%m-%d %H:%M") for w, _, _ in nanti} | {w.strftime("%Y-%m-%d %H:%M") for w, _, _ in ren}
     isi_tt = {w.strftime("%Y-%m-%d %H:%M") for w, _ in tt_nanti + [q for q in antre + belum if q[0]]} | {w.strftime("%Y-%m-%d %H:%M") for w, _, _ in ren}
-    o += ["", f"### Slot kosong, {HARI_KE_DEPAN} hari ke depan", "", "| Tanggal | YouTube | TikTok |", "|---|---|---|"]
+    o += ["", f"### Slot kosong, {HARI_KE_DEPAN} hari ke depan", "", "\"Penuh\" ikut menghitung rencana dan berkas post yang belum jadi atau belum diizinkan. Yang pasti tayang hanya yang ada di tabel terjadwal dan antrean.", "", "| Tanggal | YouTube | TikTok |", "|---|---|---|"]
     ada = False
     for k in range(HARI_KE_DEPAN):
         d = kini + timedelta(days=k)
