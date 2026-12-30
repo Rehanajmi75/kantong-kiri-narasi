@@ -76,13 +76,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Rab 30 Des 2026 09.55 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Rab 30 Des 2026 16.24 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
-| Rab 30 Des 12.00 | Indomie Awalnya Bukan Buatan Indofood, Ini Pembuatnya | `StMr0M40lpU` |
 | Rab 30 Des 17.00 | Kaleng Khong Guan: Kenapa Ayahnya Nggak Ada? | `JOOn26is0jA` |
 | Kam 31 Des 12.00 | Ternak Lele di Ember 80 Liter, Atasnya Panen Kangkung | `dbc9-CgxLQw` |
 | Kam 31 Des 17.00 | Jualan Jagung Tahun Baru: 1 Ton Habis Sehari, Untungnya? | `y6vQn1w7MjM` |
@@ -108,7 +107,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Rab 30 Des 12.00 | [s37-indomie](tiktok/post/s37-indomie.md) |
+| Rab 30 Des 12.00 | [s37-indomie](tiktok/post/s37-indomie.md) (jamnya sudah lewat, jalankan aksi=status) |
 | Rab 30 Des 17.00 | [s38-khong-guan](tiktok/post/s38-khong-guan.md) |
 | Rab 30 Des 21.00 | [s15b-kompos-3d](tiktok/post/s15b-kompos-3d.md) |
 | Kam 31 Des 12.00 | [s39-lele-ember](tiktok/post/s39-lele-ember.md) |
@@ -206,6 +205,8 @@ Sudah tayang di Instagram: 35 Reels. Link-nya di [catatan](instagram/status-inst
 | Sel 12 Jan 17.00 | [s44-mesin-atm](instagram/post/s44-mesin-atm.md) | menunggu tempat di Buffer |
 | Jum 15 Jan 12.00 | [s45-kulkas](instagram/post/s45-kulkas.md) | menunggu tempat di Buffer |
 
+**Berkas Reels yang belum diizinkan Raihan:** s58-sol-sepatu (Jum 8 Jan 17.00), s59-odol (Sab 9 Jan 12.00).
+
 ### Rencana, belum dijadwalkan
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
@@ -223,6 +224,8 @@ Sudah tayang di Instagram: 35 Reels. Link-nya di [catatan](instagram/status-inst
 | Kam 14 Jan 12.00 | short-68-kopiko-luar-angkasa | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
 | Kam 14 Jan 17.00 | short-69-bikin-tauge | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
 
+**Berkas post TikTok yang belum diizinkan Raihan:** s58-sol-sepatu (Jum 8 Jan 17.00), s59-odol (Sab 9 Jan 12.00).
+
 ### Slot kosong, 14 hari ke depan
 
 "Penuh" ikut menghitung rencana dan berkas post yang belum jadi atau belum diizinkan. Yang pasti tayang hanya yang ada di tabel terjadwal dan antrean.
@@ -234,10 +237,11 @@ Sudah tayang di Instagram: 35 Reels. Link-nya di [catatan](instagram/status-inst
 
 ### Sudah tayang
 
-<details><summary>YouTube, 36 video (menurut jam jadwal di catatan)</summary>
+<details><summary>YouTube, 37 video (menurut jam jadwal di catatan)</summary>
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
+| Rab 30 Des 12.00 | Indomie Awalnya Bukan Buatan Indofood, Ini Pembuatnya | `StMr0M40lpU` |
 | Sel 29 Des 17.00 | Uang Plastik Rp100 Ribu 1999, Kenapa Balik ke Kertas? | `fjCXdnfq5Qs` |
 | Sel 29 Des 12.00 | Halaman Becek Tiap Hujan? Bikin Lubang Biopori 1 Meter | `0M7xYnRxqVE` |
 | Sen 28 Des 17.00 | Penghasilan Tukang Jahit Keliling: Rp50 Ribu Sehari, Kadang Nol | `Zjed67f2qtY` |
