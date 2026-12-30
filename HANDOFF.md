@@ -76,7 +76,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Rab 30 Des 2026 16.24 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Rab 30 Des 2026 16.27 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -100,6 +100,8 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Kam 7 Jan 12.00 | Uang Kain Buton: Dipalsukan, Hukumannya Mati | `QoE5ZPBuqSU` |
 | Kam 7 Jan 17.00 | Untung Konter Pulsa Cuma Rp1.000, Kok Bisa Punya 8 Pegawai? | `n9qq9Y2wj00` |
 | Jum 8 Jan 12.00 | Helm Bekas Jatuh Masih Mulus, Kok Harus Diganti? | `mQiI-R3dYho` |
+| Jum 8 Jan 17.00 | Penghasilan Tukang Sol Sepatu: Dulu Sehari Setengah Gram Emas | `AENdHcGxpOY` |
+| Sab 9 Jan 12.00 | Odol Itu Ternyata Nama Merek, Bukan Pasta Gigi | `SGRLANAmkg4` |
 | Sel 12 Jan 17.00 | Mesin ATM Pertama Belum Pakai Kartu, Terus Pakai Apa? | `BUkVznkFFzs` |
 | Jum 15 Jan 12.00 | Kenapa Karet Pintu Kulkas Ada Magnetnya? | `LDjnuOq-kY8` |
 
