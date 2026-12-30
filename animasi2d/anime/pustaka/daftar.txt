@@ -511,3 +511,14 @@ leleTruk | anime | benda | truk aspal proyek jalan | PUS.leleTruk(c)
 leleRoda | anime | benda | roda ban lepas | PUS.leleRoda(c)
 leleSapi | anime | benda | sapi binatang ternak | PUS.leleSapi(c)
 leleTumpeng | anime | benda | tumpeng nasi kuning hajatan | PUS.leleTumpeng(c)
+# ===== Short 58 dan 59 =====
+apotek | anime | latar | apotek eropa 1890 toko obat jerman kota lama botol rak | 'apotek'
+emasBatang | anime | uang | emas batang gram harga logam mulia | PUS.emasBatang(c,'1 GRAM',2)
+tubeGigi | anime | benda | tube pasta gigi odol polos | PUS.tubeGigi(c,'#fffaf0','#e2574c','?')
+> warna tube, warna gelombang, tulisan pendek; tinggi sekitar 310, asal di tengah
+botolObat | anime | benda | botol obat kumur kaca hijau apotek jadul | PUS.botolObat(c,215)
+gigi | anime | benda | gigi geraham putih | PUS.gigi(c)
+tetesMinyak | anime | benda | tetes minyak kuning | PUS.tetesMinyak(c)
+mejaKecil | anime | benda | meja kecil pajangan | PUS.mejaKecil(c,392)
+rakSepatu | anime | benda | rak kayu sepatu servis | PUS.rakSepatu(c)
+mejaSol | anime | benda | meja lapak tukang sol sepatu | PUS.mejaSol(c)
