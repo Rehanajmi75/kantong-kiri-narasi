@@ -4,4 +4,5 @@ ADEGAN=[('Odol itu','apotek',-12,12,.02,.06,0,0),('Serius','apotek-',8,-8,.03,.0
 GANTI={'seribu delapan ratus sembilan puluhan':'1890-an','seribu sembilan ratus tiga':'1903'}
 KUNCI={'odol','merek','serius','dresden','jerman','karl','august','lingner','obat','kumur','gigi','minyak','pasta','giginya','pertama','nempel','tim','namanya'}
 TEMPO=112
+MURUNG=set()
 SFX=[(0,'Odol','pop'),(0,'merek','naik'),(1,'Serius','pop'),(2,'Dresden','geser'),(2,'seribu','pop'),(3,'Karl','pop'),(4,'obat','naik'),(5,'gigi','pop'),(5,'minyak','pop'),(6,'seribu','pop'),(6,'pasta','naik'),(7,'masuk','geser'),(8,'pertama','pop'),(9,'nggak','turun'),(10,'nempel','thud'),(11,'tetap','pop'),(12,'tim A','pop'),(12,'tim B','pop')]
