@@ -76,13 +76,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Rab 30 Des 2026 16.28 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Rab 30 Des 2026 19.56 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
-| Rab 30 Des 17.00 | Kaleng Khong Guan: Kenapa Ayahnya Nggak Ada? | `JOOn26is0jA` |
 | Kam 31 Des 12.00 | Ternak Lele di Ember 80 Liter, Atasnya Panen Kangkung | `dbc9-CgxLQw` |
 | Kam 31 Des 17.00 | Jualan Jagung Tahun Baru: 1 Ton Habis Sehari, Untungnya? | `y6vQn1w7MjM` |
 | Jum 1 Jan 12.00 | Gaji Pasukan Oranye: 91 Ton Sampah Tahun Baru Bersih Sebelum Subuh | `mMu__gXhIBU` |
@@ -109,8 +108,6 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Rab 30 Des 12.00 | [s37-indomie](tiktok/post/s37-indomie.md) (jamnya sudah lewat, jalankan aksi=status) |
-| Rab 30 Des 17.00 | [s38-khong-guan](tiktok/post/s38-khong-guan.md) |
 | Rab 30 Des 21.00 | [s15b-kompos-3d](tiktok/post/s15b-kompos-3d.md) |
 | Kam 31 Des 12.00 | [s39-lele-ember](tiktok/post/s39-lele-ember.md) |
 | Kam 31 Des 17.00 | [s40-jagung](tiktok/post/s40-jagung.md) |
@@ -119,13 +116,13 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Jum 1 Jan 17.00 | [s47-celengan](tiktok/post/s47-celengan.md) |
 | Jum 1 Jan 21.00 | [s17-laundry](tiktok/post/s17-laundry.md) |
 | Sab 2 Jan 12.00 | [s41-wc-rumah](tiktok/post/s41-wc-rumah.md) |
+| Sab 2 Jan 17.00 | [s48-aqua](tiktok/post/s48-aqua.md) |
+| Sab 2 Jan 21.00 | [s13-lele](tiktok/post/s13-lele.md) |
 
 ### TikTok, sudah diizinkan dan menunggu tempat di Buffer
 
 | Tayang (WIB) | Post |
 |---|---|
-| Sab 2 Jan 17.00 | [s48-aqua](tiktok/post/s48-aqua.md) |
-| Sab 2 Jan 21.00 | [s13-lele](tiktok/post/s13-lele.md) |
 | Min 3 Jan 12.00 | [s49-jebakan-nyamuk](tiktok/post/s49-jebakan-nyamuk.md) |
 | Min 3 Jan 17.00 | [s50-ojek-payung](tiktok/post/s50-ojek-payung.md) |
 | Min 3 Jan 21.00 | [s05-krismon](tiktok/post/s05-krismon.md) |
@@ -241,10 +238,11 @@ Sudah tayang di Instagram: 35 Reels. Link-nya di [catatan](instagram/status-inst
 
 ### Sudah tayang
 
-<details><summary>YouTube, 37 video (menurut jam jadwal di catatan)</summary>
+<details><summary>YouTube, 38 video (menurut jam jadwal di catatan)</summary>
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
+| Rab 30 Des 17.00 | Kaleng Khong Guan: Kenapa Ayahnya Nggak Ada? | `JOOn26is0jA` |
 | Rab 30 Des 12.00 | Indomie Awalnya Bukan Buatan Indofood, Ini Pembuatnya | `StMr0M40lpU` |
 | Sel 29 Des 17.00 | Uang Plastik Rp100 Ribu 1999, Kenapa Balik ke Kertas? | `fjCXdnfq5Qs` |
 | Sel 29 Des 12.00 | Halaman Becek Tiap Hujan? Bikin Lubang Biopori 1 Meter | `0M7xYnRxqVE` |
@@ -285,10 +283,12 @@ Sudah tayang di Instagram: 35 Reels. Link-nya di [catatan](instagram/status-inst
 
 </details>
 
-<details><summary>TikTok, 24 video (menurut Buffer)</summary>
+<details><summary>TikTok, 26 video (menurut Buffer)</summary>
 
 | Tayang (WIB) | Post | Link |
 |---|---|---|
+| Rab 30 Des 17.00 | s38-khong-guan | https://tiktok.com/@kantongceritaid/video/7725035550524116245 |
+| Rab 30 Des 12.00 | s37-indomie | https://tiktok.com/@kantongceritaid/video/7724957931011050758 |
 | Sel 29 Des 21.00 | s03-gaji-bokek | https://tiktok.com/@kantongceritaid/video/7724726800634432788 |
 | Sel 29 Des 17.00 | s36-uang-plastik | https://tiktok.com/@kantongceritaid/video/7724664455497272596 |
 | Sel 29 Des 12.00 | s35-biopori | https://tiktok.com/@kantongceritaid/video/7724586656786943284 |
