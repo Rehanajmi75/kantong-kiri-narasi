@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Rabu 30 Desember 2026, 03.25 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Rabu 30 Desember 2026, 22.00 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -59,6 +59,7 @@ Catatan kerja dipisah per peran (produksi, penayangan, analisa) di repo privat, 
 | YouTube | 12.00 dan 17.00 tiap hari (sebelum 27 Des: 18.00) |
 | TikTok | 12.00 dan 17.00 sama dengan YouTube, 21.00 satu video lama |
 | Instagram | 12.00 dan 17.00 (sebelum 28 Des: 18.00) sama dengan YouTube. 21.00 hanya kalau ada video yang belum tayang di sana |
+| Facebook (Halaman Kantong Cerita) | 12.00 dan 17.00 sama dengan YouTube, dengan izin yang menyebut Facebook. 21.00 satu video lama, Kamis kosong |
 | TikTok, Kamis 21.00 | Khusus horor. Video lama melewati hari Kamis |
 
 Slot kedua dipindah dari 18.00 ke 17.00 di semua platform atas permintaan Raihan (27 Des). Jadwal dan antrean yang sudah ada ikut dipindah.
@@ -317,7 +318,7 @@ Sudah tayang di Instagram: 37 Reels. Link-nya di [catatan](instagram/status-inst
 ## Yang menunggu Raihan dan yang harus dilanjutkan
 
 Sejak 29 Desember 2026 ada di repo privat `kantong-kiri-privat`: yang menunggu Raihan di `kerja/terbuka.md`, yang harus dilanjutkan di `tim/<peran>/CATATAN.md`. Perbarui di sana, bukan di sini.
-Naskah dan paket unggah yang videonya belum mulai dibuat (sekarang Short 58 sampai 69) juga di sana, folder `belum-tayang/`. Gambar kunci dan sampulnya sudah disetujui 29 Desember, jadi videonya boleh dibuat, dua per hari. Izin tayangnya belum ada. Cara memindahkannya ke sini saat suaranya mau dibuat ada di README folder itu.
+Naskah dan paket unggah yang videonya belum mulai dibuat (sekarang Short 60 sampai 69) juga di sana, folder `belum-tayang/`. Gambar kunci dan sampulnya sudah disetujui 29 Desember, jadi videonya boleh dibuat, dua per hari; berikutnya Short 60 dan 61. Izin tayangnya belum ada. Cara memindahkannya ke sini saat suaranya mau dibuat ada di README folder itu.
 
 ## Cara kerja
 
