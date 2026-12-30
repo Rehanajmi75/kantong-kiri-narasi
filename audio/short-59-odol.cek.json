@@ -1,0 +1,416 @@
+{
+ "audio": "audio/short-59-odol.mp3",
+ "naskah": "naskah/short-59-odol.txt",
+ "model": "large-v3",
+ "terdengar": "Odol itu nama merek. Serius? Asalnya dari kota Dresden di Jerman, tahun 1890-an. Yang jualan namanya Karl August Linge. Awalnya malah bukan pasta gigi, tapi obat kumur. Namanya gabungan kata gigi sama minyak. Baru tahun 1903, pasta giginya keluar, terus masuk ke sini. Kemungkinan itu pasta gigi pertama yang dikenal orang sini. Di sini mereknya udah lama gak dijual. Tapi namanya keburu nempel. Beli merek apapun, bilangnya tetap odol. Kamu tim A, bilangnya odol? Atau tim B, pasta gigi?",
+ "masalah": [
+  {
+   "naskah": "lingner",
+   "terdengar": "linge",
+   "detik": 10.32
+  }
+ ],
+ "lolos": false,
+ "kata": [
+  {
+   "kata": "Odol",
+   "mulai": 0.0,
+   "selesai": 0.28
+  },
+  {
+   "kata": "itu",
+   "mulai": 0.28,
+   "selesai": 0.48
+  },
+  {
+   "kata": "nama",
+   "mulai": 0.48,
+   "selesai": 0.84
+  },
+  {
+   "kata": "merek.",
+   "mulai": 0.84,
+   "selesai": 1.34
+  },
+  {
+   "kata": "Serius?",
+   "mulai": 1.36,
+   "selesai": 2.12
+  },
+  {
+   "kata": "Asalnya",
+   "mulai": 2.34,
+   "selesai": 3.1
+  },
+  {
+   "kata": "dari",
+   "mulai": 3.1,
+   "selesai": 3.34
+  },
+  {
+   "kata": "kota",
+   "mulai": 3.34,
+   "selesai": 3.74
+  },
+  {
+   "kata": "Dresden",
+   "mulai": 3.74,
+   "selesai": 4.12
+  },
+  {
+   "kata": "di",
+   "mulai": 4.12,
+   "selesai": 4.4
+  },
+  {
+   "kata": "Jerman,",
+   "mulai": 4.4,
+   "selesai": 4.8
+  },
+  {
+   "kata": "tahun",
+   "mulai": 4.96,
+   "selesai": 5.52
+  },
+  {
+   "kata": "1890",
+   "mulai": 5.52,
+   "selesai": 6.54
+  },
+  {
+   "kata": "-an.",
+   "mulai": 6.54,
+   "selesai": 7.58
+  },
+  {
+   "kata": "Yang",
+   "mulai": 7.94,
+   "selesai": 8.32
+  },
+  {
+   "kata": "jualan",
+   "mulai": 8.32,
+   "selesai": 8.9
+  },
+  {
+   "kata": "namanya",
+   "mulai": 8.9,
+   "selesai": 9.4
+  },
+  {
+   "kata": "Karl",
+   "mulai": 9.4,
+   "selesai": 9.78
+  },
+  {
+   "kata": "August",
+   "mulai": 9.78,
+   "selesai": 10.32
+  },
+  {
+   "kata": "Linge.",
+   "mulai": 10.32,
+   "selesai": 10.74
+  },
+  {
+   "kata": "Awalnya",
+   "mulai": 11.2,
+   "selesai": 11.96
+  },
+  {
+   "kata": "malah",
+   "mulai": 11.96,
+   "selesai": 12.32
+  },
+  {
+   "kata": "bukan",
+   "mulai": 12.32,
+   "selesai": 12.44
+  },
+  {
+   "kata": "pasta",
+   "mulai": 12.44,
+   "selesai": 12.72
+  },
+  {
+   "kata": "gigi,",
+   "mulai": 12.72,
+   "selesai": 13.34
+  },
+  {
+   "kata": "tapi",
+   "mulai": 13.34,
+   "selesai": 13.8
+  },
+  {
+   "kata": "obat",
+   "mulai": 13.8,
+   "selesai": 14.18
+  },
+  {
+   "kata": "kumur.",
+   "mulai": 14.18,
+   "selesai": 14.68
+  },
+  {
+   "kata": "Namanya",
+   "mulai": 14.86,
+   "selesai": 15.62
+  },
+  {
+   "kata": "gabungan",
+   "mulai": 15.62,
+   "selesai": 16.18
+  },
+  {
+   "kata": "kata",
+   "mulai": 16.18,
+   "selesai": 16.46
+  },
+  {
+   "kata": "gigi",
+   "mulai": 16.46,
+   "selesai": 17.06
+  },
+  {
+   "kata": "sama",
+   "mulai": 17.06,
+   "selesai": 17.26
+  },
+  {
+   "kata": "minyak.",
+   "mulai": 17.26,
+   "selesai": 17.76
+  },
+  {
+   "kata": "Baru",
+   "mulai": 18.24,
+   "selesai": 18.62
+  },
+  {
+   "kata": "tahun",
+   "mulai": 18.62,
+   "selesai": 18.82
+  },
+  {
+   "kata": "1903,",
+   "mulai": 18.82,
+   "selesai": 19.96
+  },
+  {
+   "kata": "pasta",
+   "mulai": 20.22,
+   "selesai": 20.7
+  },
+  {
+   "kata": "giginya",
+   "mulai": 20.7,
+   "selesai": 21.18
+  },
+  {
+   "kata": "keluar,",
+   "mulai": 21.18,
+   "selesai": 21.48
+  },
+  {
+   "kata": "terus",
+   "mulai": 21.82,
+   "selesai": 22.28
+  },
+  {
+   "kata": "masuk",
+   "mulai": 22.28,
+   "selesai": 22.66
+  },
+  {
+   "kata": "ke",
+   "mulai": 22.66,
+   "selesai": 22.8
+  },
+  {
+   "kata": "sini.",
+   "mulai": 22.8,
+   "selesai": 23.0
+  },
+  {
+   "kata": "Kemungkinan",
+   "mulai": 23.7,
+   "selesai": 24.46
+  },
+  {
+   "kata": "itu",
+   "mulai": 24.46,
+   "selesai": 24.8
+  },
+  {
+   "kata": "pasta",
+   "mulai": 24.8,
+   "selesai": 25.08
+  },
+  {
+   "kata": "gigi",
+   "mulai": 25.08,
+   "selesai": 25.5
+  },
+  {
+   "kata": "pertama",
+   "mulai": 25.5,
+   "selesai": 25.74
+  },
+  {
+   "kata": "yang",
+   "mulai": 25.74,
+   "selesai": 26.18
+  },
+  {
+   "kata": "dikenal",
+   "mulai": 26.18,
+   "selesai": 26.56
+  },
+  {
+   "kata": "orang",
+   "mulai": 26.56,
+   "selesai": 26.68
+  },
+  {
+   "kata": "sini.",
+   "mulai": 26.68,
+   "selesai": 26.92
+  },
+  {
+   "kata": "Di",
+   "mulai": 27.2,
+   "selesai": 27.78
+  },
+  {
+   "kata": "sini",
+   "mulai": 27.78,
+   "selesai": 28.08
+  },
+  {
+   "kata": "mereknya",
+   "mulai": 28.08,
+   "selesai": 28.52
+  },
+  {
+   "kata": "udah",
+   "mulai": 28.52,
+   "selesai": 28.72
+  },
+  {
+   "kata": "lama",
+   "mulai": 28.72,
+   "selesai": 29.06
+  },
+  {
+   "kata": "gak",
+   "mulai": 29.06,
+   "selesai": 29.26
+  },
+  {
+   "kata": "dijual.",
+   "mulai": 29.26,
+   "selesai": 29.7
+  },
+  {
+   "kata": "Tapi",
+   "mulai": 30.0,
+   "selesai": 30.5
+  },
+  {
+   "kata": "namanya",
+   "mulai": 30.5,
+   "selesai": 31.04
+  },
+  {
+   "kata": "keburu",
+   "mulai": 31.04,
+   "selesai": 31.32
+  },
+  {
+   "kata": "nempel.",
+   "mulai": 31.32,
+   "selesai": 31.86
+  },
+  {
+   "kata": "Beli",
+   "mulai": 32.2,
+   "selesai": 32.56
+  },
+  {
+   "kata": "merek",
+   "mulai": 32.56,
+   "selesai": 32.82
+  },
+  {
+   "kata": "apapun,",
+   "mulai": 32.82,
+   "selesai": 33.38
+  },
+  {
+   "kata": "bilangnya",
+   "mulai": 33.38,
+   "selesai": 33.98
+  },
+  {
+   "kata": "tetap",
+   "mulai": 33.98,
+   "selesai": 34.34
+  },
+  {
+   "kata": "odol.",
+   "mulai": 34.34,
+   "selesai": 34.76
+  },
+  {
+   "kata": "Kamu",
+   "mulai": 35.36,
+   "selesai": 35.72
+  },
+  {
+   "kata": "tim",
+   "mulai": 35.72,
+   "selesai": 35.84
+  },
+  {
+   "kata": "A,",
+   "mulai": 35.84,
+   "selesai": 36.1
+  },
+  {
+   "kata": "bilangnya",
+   "mulai": 36.18,
+   "selesai": 36.92
+  },
+  {
+   "kata": "odol?",
+   "mulai": 36.92,
+   "selesai": 37.34
+  },
+  {
+   "kata": "Atau",
+   "mulai": 37.42,
+   "selesai": 38.14
+  },
+  {
+   "kata": "tim",
+   "mulai": 38.14,
+   "selesai": 38.36
+  },
+  {
+   "kata": "B,",
+   "mulai": 38.36,
+   "selesai": 38.62
+  },
+  {
+   "kata": "pasta",
+   "mulai": 38.7,
+   "selesai": 39.06
+  },
+  {
+   "kata": "gigi?",
+   "mulai": 39.06,
+   "selesai": 39.5
+  }
+ ]
+}
