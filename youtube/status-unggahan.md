@@ -77,3 +77,5 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-29 18:47 | unggah-jadwal | Bikin Tempe Sendiri: Kenapa Bungkusnya Harus Ditusuk? #shorts | RZpprPm3O60 | https://youtube.com/shorts/RZpprPm3O60 | private | 2027-01-06 17:00 | processed |
 | 2026-12-30 03:13 | unggah-jadwal | Uang Kain Buton: Dipalsukan, Hukumannya Mati #shorts | QoE5ZPBuqSU | https://youtube.com/shorts/QoE5ZPBuqSU | private | 2027-01-07 12:00 | processed |
 | 2026-12-30 03:14 | unggah-jadwal | Untung Konter Pulsa Cuma Rp1.000, Kok Bisa Punya 8 Pegawai? #shorts | n9qq9Y2wj00 | https://youtube.com/shorts/n9qq9Y2wj00 | private | 2027-01-07 17:00 | processed |
+| 2026-12-30 16:26 | unggah-jadwal | Penghasilan Tukang Sol Sepatu: Dulu Sehari Setengah Gram Emas #shorts | AENdHcGxpOY | https://youtube.com/shorts/AENdHcGxpOY | private | 2027-01-08 17:00 | processed |
+| 2026-12-30 16:26 | unggah-jadwal | Odol Itu Ternyata Nama Merek, Bukan Pasta Gigi #shorts | SGRLANAmkg4 | https://youtube.com/shorts/SGRLANAmkg4 | private | 2027-01-09 12:00 | processed |
