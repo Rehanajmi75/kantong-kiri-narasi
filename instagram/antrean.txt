@@ -40,3 +40,6 @@ s55-bikin-tempe    c77ee77d  # 2027-01-06 17:00
 # Disetujui 30 Des 2026 03.08, jam sama dengan YouTube
 s56-uang-kain-buton  fd6f204e  # 2027-01-07 12:00
 s57-konter-pulsa   5fdd69c3  # 2027-01-07 17:00
+# Disetujui 30 Des 2026 16.23, jam sama dengan YouTube
+s58-sol-sepatu     9c48c2b8  # 2027-01-08 17:00
+s59-odol           01cc7774  # 2027-01-09 12:00
