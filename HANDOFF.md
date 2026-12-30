@@ -109,7 +109,6 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Rab 30 Des 21.00 | [s15b-kompos-3d](tiktok/post/s15b-kompos-3d.md) (jamnya sudah lewat, jalankan aksi=status) |
 | Kam 31 Des 12.00 | [s39-lele-ember](tiktok/post/s39-lele-ember.md) |
 | Kam 31 Des 17.00 | [s40-jagung](tiktok/post/s40-jagung.md) |
 | Kam 31 Des 21.00 | [h01-palasik](tiktok/post/h01-palasik.md) |
@@ -119,12 +118,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sab 2 Jan 12.00 | [s41-wc-rumah](tiktok/post/s41-wc-rumah.md) |
 | Sab 2 Jan 17.00 | [s48-aqua](tiktok/post/s48-aqua.md) |
 | Sab 2 Jan 21.00 | [s13-lele](tiktok/post/s13-lele.md) |
+| Min 3 Jan 12.00 | [s49-jebakan-nyamuk](tiktok/post/s49-jebakan-nyamuk.md) |
 
 ### TikTok, sudah diizinkan dan menunggu tempat di Buffer
 
 | Tayang (WIB) | Post |
 |---|---|
-| Min 3 Jan 12.00 | [s49-jebakan-nyamuk](tiktok/post/s49-jebakan-nyamuk.md) |
 | Min 3 Jan 17.00 | [s50-ojek-payung](tiktok/post/s50-ojek-payung.md) |
 | Min 3 Jan 21.00 | [s05-krismon](tiktok/post/s05-krismon.md) |
 | Sen 4 Jan 12.00 | [s51-sepatu-bata](tiktok/post/s51-sepatu-bata.md) |
@@ -281,10 +280,11 @@ Sudah tayang di Instagram: 37 Reels. Link-nya di [catatan](instagram/status-inst
 
 </details>
 
-<details><summary>TikTok, 26 video (menurut Buffer)</summary>
+<details><summary>TikTok, 27 video (menurut Buffer)</summary>
 
 | Tayang (WIB) | Post | Link |
 |---|---|---|
+| Rab 30 Des 21.00 | s15b-kompos-3d | https://tiktok.com/@kantongceritaid/video/7725098083201109254 |
 | Rab 30 Des 17.00 | s38-khong-guan | https://tiktok.com/@kantongceritaid/video/7725035550524116245 |
 | Rab 30 Des 12.00 | s37-indomie | https://tiktok.com/@kantongceritaid/video/7724957931011050758 |
 | Sel 29 Des 21.00 | s03-gaji-bokek | https://tiktok.com/@kantongceritaid/video/7724726800634432788 |
