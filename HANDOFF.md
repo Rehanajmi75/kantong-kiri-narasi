@@ -77,13 +77,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Kam 31 Des 2026 16.10 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Kam 31 Des 2026 17.59 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
-| Kam 31 Des 17.00 | Jualan Jagung Tahun Baru: 1 Ton Habis Sehari, Untungnya? | `y6vQn1w7MjM` |
 | Kam 31 Des 19.00 | Desember Artinya Sepuluh, Kok Jadi Bulan ke-12? | `A7fv0eZvQaM` |
 | Jum 1 Jan 12.00 | Gaji Pasukan Oranye: 91 Ton Sampah Tahun Baru Bersih Sebelum Subuh | `mMu__gXhIBU` |
 | Jum 1 Jan 17.00 | Kenapa Celengan Bentuknya Babi? Jejaknya Ada di Majapahit | `GdjRnibwasI` |
@@ -110,7 +109,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Tayang (WIB) | Post |
 |---|---|
 | Kam 31 Des 12.00 | [s39-lele-ember](tiktok/post/s39-lele-ember.md) (jamnya sudah lewat, jalankan aksi=status) |
-| Kam 31 Des 17.00 | [s40-jagung](tiktok/post/s40-jagung.md) |
+| Kam 31 Des 17.00 | [s40-jagung](tiktok/post/s40-jagung.md) (jamnya sudah lewat, jalankan aksi=status) |
 | Kam 31 Des 19.00 | [s201-desember](tiktok/post/s201-desember.md) |
 | Kam 31 Des 21.00 | [h01-palasik](tiktok/post/h01-palasik.md) |
 | Jum 1 Jan 12.00 | [s46-gaji-oranye](tiktok/post/s46-gaji-oranye.md) |
@@ -183,9 +182,6 @@ Sudah tayang di Instagram: 37 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Tayang (WIB) | Reel | Keadaan |
 |---|---|---|
-| Rab 30 Des 21.00 | [s25-kipas](facebook/post/s25-kipas.md) | di Buffer |
-| Kam 31 Des 12.00 | [s39-lele-ember](instagram/post/s39-lele-ember.md) | di Buffer |
-| Kam 31 Des 17.00 | [s40-jagung](instagram/post/s40-jagung.md) | di Buffer |
 | Kam 31 Des 19.00 | [s201-desember](instagram/post/s201-desember.md) | di Buffer |
 | Jum 1 Jan 12.00 | [s46-gaji-oranye](instagram/post/s46-gaji-oranye.md) | di Buffer |
 | Jum 1 Jan 17.00 | [s47-celengan](instagram/post/s47-celengan.md) | di Buffer |
@@ -239,10 +235,11 @@ Sudah tayang di Instagram: 37 Reels. Link-nya di [catatan](instagram/status-inst
 
 ### Sudah tayang
 
-<details><summary>YouTube, 39 video (menurut jam jadwal di catatan)</summary>
+<details><summary>YouTube, 40 video (menurut jam jadwal di catatan)</summary>
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
+| Kam 31 Des 17.00 | Jualan Jagung Tahun Baru: 1 Ton Habis Sehari, Untungnya? | `y6vQn1w7MjM` |
 | Kam 31 Des 12.00 | Ternak Lele di Ember 80 Liter, Atasnya Panen Kangkung | `dbc9-CgxLQw` |
 | Rab 30 Des 17.00 | Kaleng Khong Guan: Kenapa Ayahnya Nggak Ada? | `JOOn26is0jA` |
 | Rab 30 Des 12.00 | Indomie Awalnya Bukan Buatan Indofood, Ini Pembuatnya | `StMr0M40lpU` |
