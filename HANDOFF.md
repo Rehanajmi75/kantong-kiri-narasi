@@ -67,7 +67,7 @@ Slot kedua dipindah dari 18.00 ke 17.00 di semua platform atas permintaan Raihan
 **Percobaan panjang video, mulai Selasa 5 Januari:** video slot 12.00 dibuat 30 sampai 40 detik, slot 17.00 tetap sekitar 1 menit. Raihan menyetujui percobaan di satu slot per hari; tanggal mulai dan panjang detiknya ditentukan Claude dan sudah disampaikan ke Raihan. Hasilnya dibandingkan di analisa mingguan, dengan video 12.00 yang isinya sejenis. Short 43 (8 Januari) dan 45 (15 Januari) sudah jadi sebelum percobaan ini, jadi panjangnya tidak diubah.
 
 Izin horor cukup satu kali per episode. Kalau sudah diberikan waktu episodenya diserahkan, tidak ditanyakan lagi.
-Horor pertama sudah diizinkan Raihan (24 Des) untuk TikTok **Kamis 31 Desember 21.00**. Jangan isi slot itu dengan video lain. Horor kedua (`h02`) juga sudah boleh tayang di TikTok, **Kamis 7 Januari 21.00**. Horor ketiga (`h03`) juga sudah boleh tayang di TikTok, **Kamis 14 Januari 21.00**, dan sudah ada di antrean. Status ketiganya muncul di tabel TikTok di bawah setelah masuk Buffer.
+Horor pertama sudah diizinkan Raihan (24 Des) untuk TikTok **Kamis 31 Desember 21.00**. Jangan isi slot itu dengan video lain. Horor kedua (`h02`) juga sudah boleh tayang di TikTok, **Kamis 7 Januari 21.00**. Horor ketiga (`h03`) juga sudah boleh tayang di TikTok, **Kamis 14 Januari 21.00**, dan horor keempat (`h04`), **Kamis 21 Januari 2027 21.00**. Keduanya sudah ada di antrean. Status keempatnya muncul di tabel TikTok di bawah setelah masuk Buffer.
 
 Reels Halaman Facebook sudah terbukti tayang sendiri: yang pertama 29 Desember 21.00, dan link-nya ada di [catatan](facebook/status-facebook.jsonl).
 

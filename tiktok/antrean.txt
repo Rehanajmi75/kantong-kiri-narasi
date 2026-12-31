@@ -74,3 +74,6 @@ s57-konter-pulsa     8c638991  # 7 Jan 17.00
 # Disetujui 30 Des 2026 16.23, jam sama dengan YouTube
 s58-sol-sepatu       a21c54c9  # 8 Jan 17.00
 s59-odol             ad2d436d  # 9 Jan 12.00
+
+# Disetujui 31 Des 2026 08.53, hanya untuk TikTok. Judul dan captionnya sengaja tidak ada di repo sebelum tayang
+h04                e986c608  # 21 Jan 21.00, khusus horor
