@@ -1,0 +1,361 @@
+{
+ "audio": "audio/short-61-cilok-haji.mp3",
+ "naskah": "naskah/short-61-cilok-haji.txt",
+ "model": "large-v3",
+ "terdengar": "Jualan cilok, nabung 10 ribu sehari. Bisa naik haji? Bisa! Ini Bu Jumairoh, penjual cilok di Serang. Dia jualan sejak tahun 2000. Omsetnya 200 sampai 500 ribu sehari. Itu omset ya, belum untung. Awalnya nabung 10 ribu sehari. Lama-lama naik, 500 ribu sebulan. 2013, dia daftar haji bareng suaminya. Nunggunya 12 tahun. 2025, akhirnya dapat giliran berangkat. Kamu tim A, nabung tiap hari? Atau tim B, nunggu gajian?",
+ "masalah": [
+  {
+   "naskah": "omzet",
+   "terdengar": "omset",
+   "detik": 15.18
+  }
+ ],
+ "lolos": false,
+ "kata": [
+  {
+   "kata": "Jualan",
+   "mulai": 0.0,
+   "selesai": 0.4
+  },
+  {
+   "kata": "cilok,",
+   "mulai": 0.4,
+   "selesai": 0.86
+  },
+  {
+   "kata": "nabung",
+   "mulai": 0.9,
+   "selesai": 1.66
+  },
+  {
+   "kata": "10",
+   "mulai": 1.66,
+   "selesai": 1.82
+  },
+  {
+   "kata": "ribu",
+   "mulai": 1.82,
+   "selesai": 2.42
+  },
+  {
+   "kata": "sehari.",
+   "mulai": 2.42,
+   "selesai": 2.78
+  },
+  {
+   "kata": "Bisa",
+   "mulai": 2.88,
+   "selesai": 3.5
+  },
+  {
+   "kata": "naik",
+   "mulai": 3.5,
+   "selesai": 3.68
+  },
+  {
+   "kata": "haji?",
+   "mulai": 3.68,
+   "selesai": 3.92
+  },
+  {
+   "kata": "Bisa!",
+   "mulai": 4.1,
+   "selesai": 4.84
+  },
+  {
+   "kata": "Ini",
+   "mulai": 5.16,
+   "selesai": 5.84
+  },
+  {
+   "kata": "Bu",
+   "mulai": 5.84,
+   "selesai": 6.04
+  },
+  {
+   "kata": "Jumairoh,",
+   "mulai": 6.04,
+   "selesai": 6.58
+  },
+  {
+   "kata": "penjual",
+   "mulai": 6.7,
+   "selesai": 7.28
+  },
+  {
+   "kata": "cilok",
+   "mulai": 7.28,
+   "selesai": 7.66
+  },
+  {
+   "kata": "di",
+   "mulai": 7.66,
+   "selesai": 7.78
+  },
+  {
+   "kata": "Serang.",
+   "mulai": 7.78,
+   "selesai": 8.22
+  },
+  {
+   "kata": "Dia",
+   "mulai": 8.54,
+   "selesai": 8.94
+  },
+  {
+   "kata": "jualan",
+   "mulai": 8.94,
+   "selesai": 9.48
+  },
+  {
+   "kata": "sejak",
+   "mulai": 9.48,
+   "selesai": 9.74
+  },
+  {
+   "kata": "tahun",
+   "mulai": 9.74,
+   "selesai": 9.96
+  },
+  {
+   "kata": "2000.",
+   "mulai": 9.96,
+   "selesai": 10.34
+  },
+  {
+   "kata": "Omsetnya",
+   "mulai": 10.92,
+   "selesai": 11.72
+  },
+  {
+   "kata": "200",
+   "mulai": 11.72,
+   "selesai": 12.18
+  },
+  {
+   "kata": "sampai",
+   "mulai": 12.18,
+   "selesai": 12.86
+  },
+  {
+   "kata": "500",
+   "mulai": 12.86,
+   "selesai": 13.34
+  },
+  {
+   "kata": "ribu",
+   "mulai": 13.34,
+   "selesai": 14.04
+  },
+  {
+   "kata": "sehari.",
+   "mulai": 14.04,
+   "selesai": 14.4
+  },
+  {
+   "kata": "Itu",
+   "mulai": 14.78,
+   "selesai": 15.18
+  },
+  {
+   "kata": "omset",
+   "mulai": 15.18,
+   "selesai": 15.66
+  },
+  {
+   "kata": "ya,",
+   "mulai": 15.66,
+   "selesai": 15.74
+  },
+  {
+   "kata": "belum",
+   "mulai": 15.88,
+   "selesai": 16.24
+  },
+  {
+   "kata": "untung.",
+   "mulai": 16.24,
+   "selesai": 16.74
+  },
+  {
+   "kata": "Awalnya",
+   "mulai": 17.06,
+   "selesai": 17.86
+  },
+  {
+   "kata": "nabung",
+   "mulai": 17.86,
+   "selesai": 18.44
+  },
+  {
+   "kata": "10",
+   "mulai": 18.44,
+   "selesai": 18.66
+  },
+  {
+   "kata": "ribu",
+   "mulai": 18.66,
+   "selesai": 19.08
+  },
+  {
+   "kata": "sehari.",
+   "mulai": 19.08,
+   "selesai": 19.48
+  },
+  {
+   "kata": "Lama",
+   "mulai": 19.78,
+   "selesai": 20.18
+  },
+  {
+   "kata": "-lama",
+   "mulai": 20.18,
+   "selesai": 20.44
+  },
+  {
+   "kata": "naik,",
+   "mulai": 20.44,
+   "selesai": 20.82
+  },
+  {
+   "kata": "500",
+   "mulai": 20.9,
+   "selesai": 21.44
+  },
+  {
+   "kata": "ribu",
+   "mulai": 21.44,
+   "selesai": 22.12
+  },
+  {
+   "kata": "sebulan.",
+   "mulai": 22.12,
+   "selesai": 22.56
+  },
+  {
+   "kata": "2013,",
+   "mulai": 22.84,
+   "selesai": 23.64
+  },
+  {
+   "kata": "dia",
+   "mulai": 24.08,
+   "selesai": 24.54
+  },
+  {
+   "kata": "daftar",
+   "mulai": 24.54,
+   "selesai": 24.94
+  },
+  {
+   "kata": "haji",
+   "mulai": 24.94,
+   "selesai": 25.32
+  },
+  {
+   "kata": "bareng",
+   "mulai": 25.32,
+   "selesai": 25.58
+  },
+  {
+   "kata": "suaminya.",
+   "mulai": 25.58,
+   "selesai": 26.08
+  },
+  {
+   "kata": "Nunggunya",
+   "mulai": 26.42,
+   "selesai": 27.22
+  },
+  {
+   "kata": "12",
+   "mulai": 27.22,
+   "selesai": 27.52
+  },
+  {
+   "kata": "tahun.",
+   "mulai": 27.52,
+   "selesai": 28.24
+  },
+  {
+   "kata": "2025,",
+   "mulai": 29.58,
+   "selesai": 30.16
+  },
+  {
+   "kata": "akhirnya",
+   "mulai": 30.16,
+   "selesai": 30.74
+  },
+  {
+   "kata": "dapat",
+   "mulai": 30.74,
+   "selesai": 31.0
+  },
+  {
+   "kata": "giliran",
+   "mulai": 31.0,
+   "selesai": 31.66
+  },
+  {
+   "kata": "berangkat.",
+   "mulai": 31.66,
+   "selesai": 32.1
+  },
+  {
+   "kata": "Kamu",
+   "mulai": 32.52,
+   "selesai": 33.1
+  },
+  {
+   "kata": "tim",
+   "mulai": 33.1,
+   "selesai": 33.2
+  },
+  {
+   "kata": "A,",
+   "mulai": 33.2,
+   "selesai": 33.5
+  },
+  {
+   "kata": "nabung",
+   "mulai": 33.6,
+   "selesai": 34.18
+  },
+  {
+   "kata": "tiap",
+   "mulai": 34.18,
+   "selesai": 34.4
+  },
+  {
+   "kata": "hari?",
+   "mulai": 34.4,
+   "selesai": 34.68
+  },
+  {
+   "kata": "Atau",
+   "mulai": 34.96,
+   "selesai": 35.54
+  },
+  {
+   "kata": "tim",
+   "mulai": 35.54,
+   "selesai": 35.7
+  },
+  {
+   "kata": "B,",
+   "mulai": 35.7,
+   "selesai": 35.92
+  },
+  {
+   "kata": "nunggu",
+   "mulai": 36.04,
+   "selesai": 36.58
+  },
+  {
+   "kata": "gajian?",
+   "mulai": 36.58,
+   "selesai": 36.96
+  }
+ ]
+}
