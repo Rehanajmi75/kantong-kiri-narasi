@@ -522,3 +522,23 @@ tetesMinyak | anime | benda | tetes minyak kuning | PUS.tetesMinyak(c)
 mejaKecil | anime | benda | meja kecil pajangan | PUS.mejaKecil(c,392)
 rakSepatu | anime | benda | rak kayu sepatu servis | PUS.rakSepatu(c)
 mejaSol | anime | benda | meja lapak tukang sol sepatu | PUS.mejaSol(c)
+# ===== Short 60 dan 61 =====
+cilok | anime | benda | cilok bola aci jajanan | PUS.cilok(c,540,900,40)
+kaabah | anime | benda | kaabah mekkah haji umrah | PUS.kaabah(c,2)
+gerobakCilok | anime | benda | gerobak cilok bumbu kacang jualan keliling | PUS.gerobakCilok(c,0)
+kalengTabungan | anime | uang | kaleng tabungan celengan nabung haji | PUS.kalengTabungan(c,'HAJI')
+plastikCilok | anime | benda | cilok plastik bumbu kacang tusuk jajan | PUS.plastikCilok(c)
+pesawat | anime | benda | pesawat terbang berangkat bandara | PUS.pesawat(c,1)
+suratDaftar | anime | kartu | surat daftar haji cap sah tahun | PUS.suratDaftar(c,'DAFTAR HAJI','2013',1)
+telurBebek | pk | benda | telur bebek biru ayam retak | PUS.telurBebek(c,540,900,2)
+> argumen ke-6: {ayam:1} telur ayam cokelat, {retak:1}
+telurBelah | pk | benda | telur asin belah kuning jingga | PUS.telurBelah(c,540,900,2)
+toplesAsin | pk | benda | toples kaca air garam telur asin rendam tutup label | dw(c,X,0,Z,c=>PUS.toplesAsin(c,{label:['AIR GARAM','14 HARI']}))
+> n jumlah telur 0..10 (pecahan = sedang jatuh), air 0..1, tutup 0..1, label [baris1,baris2], lk besar label 0..1, isi:(c)=>{}
+wadahKaca | pk | benda | wadah kaca air tes telur tenggelam mengapung | dw(c,X,0,Z,c=>PUS.wadahKaca(c))
+gelasGaram | pk | benda | segelas garam kasar | dw(c,X,0,Z,c=>PUS.gelasGaram(c))
+tekoAir | pk | benda | teko air seliter gelas ukur | dw(c,X,0,Z,c=>PUS.tekoAir(c))
+penampangTelur | pk | benda | telur dekat pori kulit garam masuk penampang | c.translate(540,900);PUS.penampangTelur(c,t)
+> k 0..1 garam jalan, asin 0..1 kuning telur jadi jingga
+pemberat | pk | benda | pemberat kantong plastik isi air | dw(c,X,0,Z,c=>PUS.pemberat(c))
+piringTelur | pk | benda | piring telur asin belah makanan | dw(c,X,-100,Z,c=>PUS.piringTelur(c))
