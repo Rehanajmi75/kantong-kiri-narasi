@@ -1,0 +1,440 @@
+{
+ "audio": "audio/short-201-desember.mp3",
+ "naskah": "naskah/short-201-desember.txt",
+ "model": "large-v3",
+ "terdengar": "Desember itu artinya 10. Lah, kok jadi bulan ke-12? Jadi dulu, kalender Romawi kuno cuma punya 10 bulan, mulainya dari Maret. September itu 7, Oktober 8, November 9, Desember 10. Pas kan? Terus ditambah 2 bulan, Januari sama Februari. Menurut cerita Romawi, yang nambahin Raja Numa. Belakangan, awal tahunnya pindah ke 1 Januari. Semuanya geser 2 angka. Tapi namanya nggak pernah diganti. Jadi yang habis malam tahun baru itu bulan ke-10, yang jadi nomor 12. Kamu tim A, begadang, atau tim B, tidur duluan?",
+ "masalah": [],
+ "lolos": true,
+ "kata": [
+  {
+   "kata": "Desember",
+   "mulai": 0.0,
+   "selesai": 0.38
+  },
+  {
+   "kata": "itu",
+   "mulai": 0.38,
+   "selesai": 0.7
+  },
+  {
+   "kata": "artinya",
+   "mulai": 0.7,
+   "selesai": 1.34
+  },
+  {
+   "kata": "10.",
+   "mulai": 1.34,
+   "selesai": 1.64
+  },
+  {
+   "kata": "Lah,",
+   "mulai": 2.04,
+   "selesai": 2.54
+  },
+  {
+   "kata": "kok",
+   "mulai": 2.64,
+   "selesai": 3.0
+  },
+  {
+   "kata": "jadi",
+   "mulai": 3.0,
+   "selesai": 3.2
+  },
+  {
+   "kata": "bulan",
+   "mulai": 3.2,
+   "selesai": 3.58
+  },
+  {
+   "kata": "ke",
+   "mulai": 3.58,
+   "selesai": 3.7
+  },
+  {
+   "kata": "-12?",
+   "mulai": 3.7,
+   "selesai": 3.9
+  },
+  {
+   "kata": "Jadi",
+   "mulai": 4.75,
+   "selesai": 5.12
+  },
+  {
+   "kata": "dulu,",
+   "mulai": 5.12,
+   "selesai": 5.6
+  },
+  {
+   "kata": "kalender",
+   "mulai": 5.78,
+   "selesai": 6.4
+  },
+  {
+   "kata": "Romawi",
+   "mulai": 6.4,
+   "selesai": 6.74
+  },
+  {
+   "kata": "kuno",
+   "mulai": 6.74,
+   "selesai": 7.24
+  },
+  {
+   "kata": "cuma",
+   "mulai": 7.24,
+   "selesai": 7.42
+  },
+  {
+   "kata": "punya",
+   "mulai": 7.42,
+   "selesai": 7.72
+  },
+  {
+   "kata": "10",
+   "mulai": 7.72,
+   "selesai": 8.02
+  },
+  {
+   "kata": "bulan,",
+   "mulai": 8.02,
+   "selesai": 8.6
+  },
+  {
+   "kata": "mulainya",
+   "mulai": 8.62,
+   "selesai": 9.5
+  },
+  {
+   "kata": "dari",
+   "mulai": 9.5,
+   "selesai": 9.66
+  },
+  {
+   "kata": "Maret.",
+   "mulai": 9.66,
+   "selesai": 10.02
+  },
+  {
+   "kata": "September",
+   "mulai": 10.57,
+   "selesai": 10.94
+  },
+  {
+   "kata": "itu",
+   "mulai": 10.94,
+   "selesai": 11.34
+  },
+  {
+   "kata": "7,",
+   "mulai": 11.34,
+   "selesai": 11.68
+  },
+  {
+   "kata": "Oktober",
+   "mulai": 12.08,
+   "selesai": 12.66
+  },
+  {
+   "kata": "8,",
+   "mulai": 12.66,
+   "selesai": 13.0
+  },
+  {
+   "kata": "November",
+   "mulai": 13.46,
+   "selesai": 13.92
+  },
+  {
+   "kata": "9,",
+   "mulai": 13.92,
+   "selesai": 14.36
+  },
+  {
+   "kata": "Desember",
+   "mulai": 14.78,
+   "selesai": 15.38
+  },
+  {
+   "kata": "10.",
+   "mulai": 15.38,
+   "selesai": 15.7
+  },
+  {
+   "kata": "Pas",
+   "mulai": 15.98,
+   "selesai": 16.46
+  },
+  {
+   "kata": "kan?",
+   "mulai": 16.46,
+   "selesai": 16.62
+  },
+  {
+   "kata": "Terus",
+   "mulai": 16.92,
+   "selesai": 17.66
+  },
+  {
+   "kata": "ditambah",
+   "mulai": 17.66,
+   "selesai": 18.1
+  },
+  {
+   "kata": "2",
+   "mulai": 18.1,
+   "selesai": 18.22
+  },
+  {
+   "kata": "bulan,",
+   "mulai": 18.22,
+   "selesai": 18.72
+  },
+  {
+   "kata": "Januari",
+   "mulai": 18.74,
+   "selesai": 19.48
+  },
+  {
+   "kata": "sama",
+   "mulai": 19.48,
+   "selesai": 19.8
+  },
+  {
+   "kata": "Februari.",
+   "mulai": 19.8,
+   "selesai": 20.42
+  },
+  {
+   "kata": "Menurut",
+   "mulai": 20.78,
+   "selesai": 21.52
+  },
+  {
+   "kata": "cerita",
+   "mulai": 21.52,
+   "selesai": 21.8
+  },
+  {
+   "kata": "Romawi,",
+   "mulai": 21.8,
+   "selesai": 22.28
+  },
+  {
+   "kata": "yang",
+   "mulai": 22.38,
+   "selesai": 22.68
+  },
+  {
+   "kata": "nambahin",
+   "mulai": 22.68,
+   "selesai": 23.32
+  },
+  {
+   "kata": "Raja",
+   "mulai": 23.32,
+   "selesai": 23.58
+  },
+  {
+   "kata": "Numa.",
+   "mulai": 23.58,
+   "selesai": 23.9
+  },
+  {
+   "kata": "Belakangan,",
+   "mulai": 24.46,
+   "selesai": 25.2
+  },
+  {
+   "kata": "awal",
+   "mulai": 25.26,
+   "selesai": 25.76
+  },
+  {
+   "kata": "tahunnya",
+   "mulai": 25.76,
+   "selesai": 26.18
+  },
+  {
+   "kata": "pindah",
+   "mulai": 26.18,
+   "selesai": 26.66
+  },
+  {
+   "kata": "ke",
+   "mulai": 26.66,
+   "selesai": 26.76
+  },
+  {
+   "kata": "1",
+   "mulai": 26.76,
+   "selesai": 26.92
+  },
+  {
+   "kata": "Januari.",
+   "mulai": 26.92,
+   "selesai": 27.48
+  },
+  {
+   "kata": "Semuanya",
+   "mulai": 27.74,
+   "selesai": 28.48
+  },
+  {
+   "kata": "geser",
+   "mulai": 28.48,
+   "selesai": 29.14
+  },
+  {
+   "kata": "2",
+   "mulai": 29.14,
+   "selesai": 29.26
+  },
+  {
+   "kata": "angka.",
+   "mulai": 29.26,
+   "selesai": 29.72
+  },
+  {
+   "kata": "Tapi",
+   "mulai": 30.0,
+   "selesai": 30.42
+  },
+  {
+   "kata": "namanya",
+   "mulai": 30.42,
+   "selesai": 31.0
+  },
+  {
+   "kata": "nggak",
+   "mulai": 31.0,
+   "selesai": 31.1
+  },
+  {
+   "kata": "pernah",
+   "mulai": 31.1,
+   "selesai": 31.32
+  },
+  {
+   "kata": "diganti.",
+   "mulai": 31.32,
+   "selesai": 31.86
+  },
+  {
+   "kata": "Jadi",
+   "mulai": 32.1,
+   "selesai": 32.76
+  },
+  {
+   "kata": "yang",
+   "mulai": 32.76,
+   "selesai": 33.08
+  },
+  {
+   "kata": "habis",
+   "mulai": 33.08,
+   "selesai": 33.46
+  },
+  {
+   "kata": "malam",
+   "mulai": 33.46,
+   "selesai": 33.74
+  },
+  {
+   "kata": "tahun",
+   "mulai": 33.74,
+   "selesai": 33.88
+  },
+  {
+   "kata": "baru",
+   "mulai": 33.88,
+   "selesai": 34.22
+  },
+  {
+   "kata": "itu",
+   "mulai": 34.22,
+   "selesai": 34.48
+  },
+  {
+   "kata": "bulan",
+   "mulai": 34.48,
+   "selesai": 34.94
+  },
+  {
+   "kata": "ke",
+   "mulai": 34.94,
+   "selesai": 35.04
+  },
+  {
+   "kata": "-10,",
+   "mulai": 35.04,
+   "selesai": 35.36
+  },
+  {
+   "kata": "yang",
+   "mulai": 35.5,
+   "selesai": 35.94
+  },
+  {
+   "kata": "jadi",
+   "mulai": 35.94,
+   "selesai": 36.28
+  },
+  {
+   "kata": "nomor",
+   "mulai": 36.28,
+   "selesai": 36.74
+  },
+  {
+   "kata": "12.",
+   "mulai": 36.74,
+   "selesai": 36.9
+  },
+  {
+   "kata": "Kamu",
+   "mulai": 37.62,
+   "selesai": 38.28
+  },
+  {
+   "kata": "tim",
+   "mulai": 38.28,
+   "selesai": 38.48
+  },
+  {
+   "kata": "A,",
+   "mulai": 38.48,
+   "selesai": 38.84
+  },
+  {
+   "kata": "begadang,",
+   "mulai": 38.94,
+   "selesai": 39.72
+  },
+  {
+   "kata": "atau",
+   "mulai": 39.72,
+   "selesai": 40.24
+  },
+  {
+   "kata": "tim",
+   "mulai": 40.24,
+   "selesai": 40.66
+  },
+  {
+   "kata": "B,",
+   "mulai": 40.66,
+   "selesai": 40.88
+  },
+  {
+   "kata": "tidur",
+   "mulai": 41.02,
+   "selesai": 41.52
+  },
+  {
+   "kata": "duluan?",
+   "mulai": 41.52,
+   "selesai": 41.82
+  }
+ ]
+}
