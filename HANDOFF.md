@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Rabu 30 Desember 2026, 22.00 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Kamis 31 Desember 2026, 21.55 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -67,7 +67,7 @@ Slot kedua dipindah dari 18.00 ke 17.00 di semua platform atas permintaan Raihan
 **Percobaan panjang video, mulai Selasa 5 Januari:** video slot 12.00 dibuat 30 sampai 40 detik, slot 17.00 tetap sekitar 1 menit. Raihan menyetujui percobaan di satu slot per hari; tanggal mulai dan panjang detiknya ditentukan Claude dan sudah disampaikan ke Raihan. Hasilnya dibandingkan di analisa mingguan, dengan video 12.00 yang isinya sejenis. Short 43 (8 Januari) dan 45 (15 Januari) sudah jadi sebelum percobaan ini, jadi panjangnya tidak diubah.
 
 Izin horor cukup satu kali per episode. Kalau sudah diberikan waktu episodenya diserahkan, tidak ditanyakan lagi.
-Horor pertama sudah diizinkan Raihan (24 Des) untuk TikTok **Kamis 31 Desember 21.00**. Jangan isi slot itu dengan video lain. Horor kedua (`h02`) juga sudah boleh tayang di TikTok, **Kamis 7 Januari 21.00**. Horor ketiga (`h03`) juga sudah boleh tayang di TikTok, **Kamis 14 Januari 21.00**, dan horor keempat (`h04`), **Kamis 21 Januari 2027 21.00**. Keduanya sudah ada di antrean. Status keempatnya muncul di tabel TikTok di bawah setelah masuk Buffer.
+Horor pertama sudah diizinkan Raihan (24 Des) untuk TikTok **Kamis 31 Desember 21.00**. Jangan isi slot itu dengan video lain. Horor kedua (`h02`) juga sudah boleh tayang di TikTok, **Kamis 7 Januari 21.00**. Horor ketiga (`h03`) juga sudah boleh tayang di TikTok, **Kamis 14 Januari 21.00**, dan horor keempat (`h04`), **Kamis 21 Januari 2027 21.00**. `h02` sampai `h04` sudah ada di antrean. Status keempatnya muncul di tabel TikTok di bawah setelah masuk Buffer.
 
 Reels Halaman Facebook sudah terbukti tayang sendiri: yang pertama 29 Desember 21.00, dan link-nya ada di [catatan](facebook/status-facebook.jsonl).
 
@@ -317,7 +317,7 @@ Sudah tayang di Instagram: 40 Reels. Link-nya di [catatan](instagram/status-inst
 ## Yang menunggu Raihan dan yang harus dilanjutkan
 
 Sejak 29 Desember 2026 ada di repo privat `kantong-kiri-privat`: yang menunggu Raihan di `kerja/terbuka.md`, yang harus dilanjutkan di `tim/<peran>/CATATAN.md`. Perbarui di sana, bukan di sini.
-Naskah dan paket unggah yang videonya belum mulai dibuat (sekarang Short 60 sampai 69) juga di sana, folder `belum-tayang/`. Gambar kunci dan sampulnya sudah disetujui 29 Desember, jadi videonya boleh dibuat, dua per hari; berikutnya Short 60 dan 61. Izin tayangnya belum ada. Cara memindahkannya ke sini saat suaranya mau dibuat ada di README folder itu.
+Naskah dan paket unggah yang videonya belum mulai dibuat (sekarang Short 62 sampai 69) juga di sana, folder `belum-tayang/`. Gambar kunci dan sampulnya sudah disetujui 29 Desember, jadi videonya boleh dibuat, dua per hari; berikutnya Short 62 dan 63. Izin tayangnya belum ada. Video Short 60 dan 61 sudah jadi 31 Desember dan masih menunggu izin tayang. Cara memindahkannya ke sini saat suaranya mau dibuat ada di README folder itu.
 
 ## Cara kerja
 
