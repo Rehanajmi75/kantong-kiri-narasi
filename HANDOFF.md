@@ -77,7 +77,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Kam 31 Des 2026 20.31 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Jum 1 Jan 2027 03.57 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -107,7 +107,6 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Kam 31 Des 21.00 | [h01-palasik](tiktok/post/h01-palasik.md) |
 | Jum 1 Jan 12.00 | [s46-gaji-oranye](tiktok/post/s46-gaji-oranye.md) |
 | Jum 1 Jan 17.00 | [s47-celengan](tiktok/post/s47-celengan.md) |
 | Jum 1 Jan 21.00 | [s17-laundry](tiktok/post/s17-laundry.md) |
@@ -117,12 +116,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Min 3 Jan 12.00 | [s49-jebakan-nyamuk](tiktok/post/s49-jebakan-nyamuk.md) |
 | Min 3 Jan 17.00 | [s50-ojek-payung](tiktok/post/s50-ojek-payung.md) |
 | Min 3 Jan 21.00 | [s05-krismon](tiktok/post/s05-krismon.md) |
+| Sen 4 Jan 12.00 | [s51-sepatu-bata](tiktok/post/s51-sepatu-bata.md) |
 
 ### TikTok, sudah diizinkan dan menunggu tempat di Buffer
 
 | Tayang (WIB) | Post |
 |---|---|
-| Sen 4 Jan 12.00 | [s51-sepatu-bata](tiktok/post/s51-sepatu-bata.md) |
 | Sen 4 Jan 17.00 | [s52-uang-kebon](tiktok/post/s52-uang-kebon.md) |
 | Sen 4 Jan 21.00 | [s16-kopi](tiktok/post/s16-kopi.md) |
 | Sel 5 Jan 12.00 | [s53-tukang-cukur](tiktok/post/s53-tukang-cukur.md) |
@@ -275,10 +274,11 @@ Sudah tayang di Instagram: 40 Reels. Link-nya di [catatan](instagram/status-inst
 
 </details>
 
-<details><summary>TikTok, 30 video (menurut Buffer)</summary>
+<details><summary>TikTok, 31 video (menurut Buffer)</summary>
 
 | Tayang (WIB) | Post | Link |
 |---|---|---|
+| Kam 31 Des 21.00 | h01-palasik | https://tiktok.com/@kantongceritaid/video/7725469184083234069 |
 | Kam 31 Des 19.00 | s201-desember | https://tiktok.com/@kantongceritaid/video/7725436887464299796 |
 | Kam 31 Des 17.00 | s40-jagung | https://tiktok.com/@kantongceritaid/video/7725406666807659797 |
 | Kam 31 Des 12.00 | s39-lele-ember | https://tiktok.com/@kantongceritaid/video/7725328909390187783 |
