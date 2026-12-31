@@ -79,3 +79,4 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-30 03:14 | unggah-jadwal | Untung Konter Pulsa Cuma Rp1.000, Kok Bisa Punya 8 Pegawai? #shorts | n9qq9Y2wj00 | https://youtube.com/shorts/n9qq9Y2wj00 | private | 2027-01-07 17:00 | processed |
 | 2026-12-30 16:26 | unggah-jadwal | Penghasilan Tukang Sol Sepatu: Dulu Sehari Setengah Gram Emas #shorts | AENdHcGxpOY | https://youtube.com/shorts/AENdHcGxpOY | private | 2027-01-08 17:00 | processed |
 | 2026-12-30 16:26 | unggah-jadwal | Odol Itu Ternyata Nama Merek, Bukan Pasta Gigi #shorts | SGRLANAmkg4 | https://youtube.com/shorts/SGRLANAmkg4 | private | 2027-01-09 12:00 | processed |
+| 2026-12-31 16:07 | unggah-jadwal | Desember Artinya Sepuluh, Kok Jadi Bulan ke-12? #shorts | A7fv0eZvQaM | https://youtube.com/shorts/A7fv0eZvQaM | private | 2026-12-31 19:00 | processed |
