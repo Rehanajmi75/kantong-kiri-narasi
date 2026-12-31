@@ -77,7 +77,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Kam 31 Des 2026 09.09 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Kam 31 Des 2026 09.11 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -147,6 +147,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sel 12 Jan 17.00 | [s44-mesin-atm](tiktok/post/s44-mesin-atm.md) |
 | Kam 14 Jan 21.00 | [h03](tiktok/post/h03.md) |
 | Jum 15 Jan 12.00 | [s45-kulkas](tiktok/post/s45-kulkas.md) |
+| Kam 21 Jan 21.00 | [h04](tiktok/post/h04.md) |
 
 ### Instagram, sudah diizinkan
 
@@ -222,8 +223,6 @@ Sudah tayang di Instagram: 37 Reels. Link-nya di [catatan](instagram/status-inst
 | Rab 13 Jan 17.00 | short-67-uang-pertama-1946 | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
 | Kam 14 Jan 12.00 | short-68-kopiko-luar-angkasa | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
 | Kam 14 Jan 17.00 | short-69-bikin-tauge | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
-
-**Berkas post TikTok yang belum diizinkan Raihan:** h04 (Kam 21 Jan 21.00).
 
 ### Slot kosong, 14 hari ke depan
 
