@@ -77,7 +77,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Kam 31 Des 2026 16.08 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Kam 31 Des 2026 16.10 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -105,12 +105,13 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sel 12 Jan 17.00 | Mesin ATM Pertama Belum Pakai Kartu, Terus Pakai Apa? | `BUkVznkFFzs` |
 | Jum 15 Jan 12.00 | Kenapa Karet Pintu Kulkas Ada Magnetnya? | `LDjnuOq-kY8` |
 
-### TikTok, sudah masuk Buffer (10 dari 10 tempat)
+### TikTok, sudah masuk Buffer (11 dari 10 tempat)
 
 | Tayang (WIB) | Post |
 |---|---|
 | Kam 31 Des 12.00 | [s39-lele-ember](tiktok/post/s39-lele-ember.md) (jamnya sudah lewat, jalankan aksi=status) |
 | Kam 31 Des 17.00 | [s40-jagung](tiktok/post/s40-jagung.md) |
+| Kam 31 Des 19.00 | [s201-desember](tiktok/post/s201-desember.md) |
 | Kam 31 Des 21.00 | [h01-palasik](tiktok/post/h01-palasik.md) |
 | Jum 1 Jan 12.00 | [s46-gaji-oranye](tiktok/post/s46-gaji-oranye.md) |
 | Jum 1 Jan 17.00 | [s47-celengan](tiktok/post/s47-celengan.md) |
@@ -155,6 +156,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 |---|---|---|
 | Kam 31 Des 12.00 | [s39-lele-ember](instagram/post/s39-lele-ember.md) | di Buffer |
 | Kam 31 Des 17.00 | [s40-jagung](instagram/post/s40-jagung.md) | di Buffer |
+| Kam 31 Des 19.00 | [s201-desember](instagram/post/s201-desember.md) | di Buffer |
 | Jum 1 Jan 12.00 | [s46-gaji-oranye](instagram/post/s46-gaji-oranye.md) | di Buffer |
 | Jum 1 Jan 17.00 | [s47-celengan](instagram/post/s47-celengan.md) | di Buffer |
 | Sab 2 Jan 12.00 | [s41-wc-rumah](instagram/post/s41-wc-rumah.md) | di Buffer |
@@ -184,6 +186,7 @@ Sudah tayang di Instagram: 37 Reels. Link-nya di [catatan](instagram/status-inst
 | Rab 30 Des 21.00 | [s25-kipas](facebook/post/s25-kipas.md) | di Buffer |
 | Kam 31 Des 12.00 | [s39-lele-ember](instagram/post/s39-lele-ember.md) | di Buffer |
 | Kam 31 Des 17.00 | [s40-jagung](instagram/post/s40-jagung.md) | di Buffer |
+| Kam 31 Des 19.00 | [s201-desember](instagram/post/s201-desember.md) | di Buffer |
 | Jum 1 Jan 12.00 | [s46-gaji-oranye](instagram/post/s46-gaji-oranye.md) | di Buffer |
 | Jum 1 Jan 17.00 | [s47-celengan](instagram/post/s47-celengan.md) | di Buffer |
 | Jum 1 Jan 21.00 | [s02-galon](facebook/post/s02-galon.md) | di Buffer |
@@ -209,8 +212,6 @@ Sudah tayang di Instagram: 37 Reels. Link-nya di [catatan](instagram/status-inst
 | Sel 12 Jan 17.00 | [s44-mesin-atm](instagram/post/s44-mesin-atm.md) | menunggu tempat di Buffer |
 | Jum 15 Jan 12.00 | [s45-kulkas](instagram/post/s45-kulkas.md) | menunggu tempat di Buffer |
 
-**Berkas Reels yang belum diizinkan Raihan:** s201-desember (Kam 31 Des 19.00).
-
 ### Rencana, belum dijadwalkan
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
@@ -225,8 +226,6 @@ Sudah tayang di Instagram: 37 Reels. Link-nya di [catatan](instagram/status-inst
 | Rab 13 Jan 17.00 | short-67-uang-pertama-1946 | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
 | Kam 14 Jan 12.00 | short-68-kopiko-luar-angkasa | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
 | Kam 14 Jan 17.00 | short-69-bikin-tauge | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
-
-**Berkas post TikTok yang belum diizinkan Raihan:** s201-desember (Kam 31 Des 19.00).
 
 ### Slot kosong, 14 hari ke depan
 
