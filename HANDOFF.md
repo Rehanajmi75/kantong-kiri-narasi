@@ -77,7 +77,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Kam 31 Des 2026 20.05 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Kam 31 Des 2026 20.23 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -149,9 +149,6 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Reel | Keadaan |
 |---|---|---|
-| Kam 31 Des 12.00 | [s39-lele-ember](instagram/post/s39-lele-ember.md) | di Buffer |
-| Kam 31 Des 17.00 | [s40-jagung](instagram/post/s40-jagung.md) | di Buffer |
-| Kam 31 Des 19.00 | [s201-desember](instagram/post/s201-desember.md) | di Buffer |
 | Jum 1 Jan 12.00 | [s46-gaji-oranye](instagram/post/s46-gaji-oranye.md) | di Buffer |
 | Jum 1 Jan 17.00 | [s47-celengan](instagram/post/s47-celengan.md) | di Buffer |
 | Sab 2 Jan 12.00 | [s41-wc-rumah](instagram/post/s41-wc-rumah.md) | di Buffer |
@@ -159,8 +156,8 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Min 3 Jan 12.00 | [s49-jebakan-nyamuk](instagram/post/s49-jebakan-nyamuk.md) | di Buffer |
 | Min 3 Jan 17.00 | [s50-ojek-payung](instagram/post/s50-ojek-payung.md) | di Buffer |
 | Sen 4 Jan 12.00 | [s51-sepatu-bata](instagram/post/s51-sepatu-bata.md) | di Buffer |
-| Sen 4 Jan 17.00 | [s52-uang-kebon](instagram/post/s52-uang-kebon.md) | menunggu tempat di Buffer |
-| Sel 5 Jan 12.00 | [s53-tukang-cukur](instagram/post/s53-tukang-cukur.md) | menunggu tempat di Buffer |
+| Sen 4 Jan 17.00 | [s52-uang-kebon](instagram/post/s52-uang-kebon.md) | di Buffer |
+| Sel 5 Jan 12.00 | [s53-tukang-cukur](instagram/post/s53-tukang-cukur.md) | di Buffer |
 | Sel 5 Jan 17.00 | [s42-rumah-panggung](instagram/post/s42-rumah-panggung.md) | menunggu tempat di Buffer |
 | Rab 6 Jan 12.00 | [s54-harga-bensin](instagram/post/s54-harga-bensin.md) | menunggu tempat di Buffer |
 | Rab 6 Jan 17.00 | [s55-bikin-tempe](instagram/post/s55-bikin-tempe.md) | menunggu tempat di Buffer |
@@ -172,7 +169,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sel 12 Jan 17.00 | [s44-mesin-atm](instagram/post/s44-mesin-atm.md) | menunggu tempat di Buffer |
 | Jum 15 Jan 12.00 | [s45-kulkas](instagram/post/s45-kulkas.md) | menunggu tempat di Buffer |
 
-Sudah tayang di Instagram: 37 Reels. Link-nya di [catatan](instagram/status-instagram.jsonl).
+Sudah tayang di Instagram: 40 Reels. Link-nya di [catatan](instagram/status-instagram.jsonl).
 
 ### Facebook, sudah diizinkan
 
