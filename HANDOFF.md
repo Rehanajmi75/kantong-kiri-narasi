@@ -77,13 +77,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Kam 31 Des 2026 09.11 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Kam 31 Des 2026 14.46 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
-| Kam 31 Des 12.00 | Ternak Lele di Ember 80 Liter, Atasnya Panen Kangkung | `dbc9-CgxLQw` |
 | Kam 31 Des 17.00 | Jualan Jagung Tahun Baru: 1 Ton Habis Sehari, Untungnya? | `y6vQn1w7MjM` |
 | Jum 1 Jan 12.00 | Gaji Pasukan Oranye: 91 Ton Sampah Tahun Baru Bersih Sebelum Subuh | `mMu__gXhIBU` |
 | Jum 1 Jan 17.00 | Kenapa Celengan Bentuknya Babi? Jejaknya Ada di Majapahit | `GdjRnibwasI` |
@@ -109,7 +108,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Kam 31 Des 12.00 | [s39-lele-ember](tiktok/post/s39-lele-ember.md) |
+| Kam 31 Des 12.00 | [s39-lele-ember](tiktok/post/s39-lele-ember.md) (jamnya sudah lewat, jalankan aksi=status) |
 | Kam 31 Des 17.00 | [s40-jagung](tiktok/post/s40-jagung.md) |
 | Kam 31 Des 21.00 | [h01-palasik](tiktok/post/h01-palasik.md) |
 | Jum 1 Jan 12.00 | [s46-gaji-oranye](tiktok/post/s46-gaji-oranye.md) |
@@ -213,8 +212,8 @@ Sudah tayang di Instagram: 37 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
 |---|---|---|---|---|---|---|
-| Sab 9 Jan 17.00 | short-60-telur-asin | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
-| Min 10 Jan 12.00 | short-61-cilok-haji | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
+| Sab 9 Jan 17.00 | short-60-telur-asin | ada | ada | ada | ada | video jadi 31 Des, menunggu izin tayang dari Raihan |
+| Min 10 Jan 12.00 | short-61-cilok-haji | ada | ada | ada | ada | video jadi 31 Des, menunggu izin tayang dari Raihan |
 | Min 10 Jan 17.00 | short-62-kapal-api | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
 | Sen 11 Jan 12.00 | short-63-uang-500-orang-utan | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
 | Sen 11 Jan 17.00 | short-64-kerikil-rel | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
@@ -236,10 +235,11 @@ Sudah tayang di Instagram: 37 Reels. Link-nya di [catatan](instagram/status-inst
 
 ### Sudah tayang
 
-<details><summary>YouTube, 38 video (menurut jam jadwal di catatan)</summary>
+<details><summary>YouTube, 39 video (menurut jam jadwal di catatan)</summary>
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
+| Kam 31 Des 12.00 | Ternak Lele di Ember 80 Liter, Atasnya Panen Kangkung | `dbc9-CgxLQw` |
 | Rab 30 Des 17.00 | Kaleng Khong Guan: Kenapa Ayahnya Nggak Ada? | `JOOn26is0jA` |
 | Rab 30 Des 12.00 | Indomie Awalnya Bukan Buatan Indofood, Ini Pembuatnya | `StMr0M40lpU` |
 | Sel 29 Des 17.00 | Uang Plastik Rp100 Ribu 1999, Kenapa Balik ke Kertas? | `fjCXdnfq5Qs` |
