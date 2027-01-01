@@ -317,7 +317,7 @@ Sudah tayang di Instagram: 40 Reels. Link-nya di [catatan](instagram/status-inst
 ## Yang menunggu Raihan dan yang harus dilanjutkan
 
 Sejak 29 Desember 2026 ada di repo privat `kantong-kiri-privat`: yang menunggu Raihan di `kerja/terbuka.md`, yang harus dilanjutkan di `tim/<peran>/CATATAN.md`. Perbarui di sana, bukan di sini.
-Naskah dan paket unggah yang videonya belum mulai dibuat (sekarang Short 62 sampai 69) juga di sana, folder `belum-tayang/`. Gambar kunci dan sampulnya sudah disetujui 29 Desember, jadi videonya boleh dibuat, dua per hari; berikutnya Short 62 dan 63. Izin tayangnya belum ada. Video Short 60 dan 61 sudah jadi 31 Desember dan masih menunggu izin tayang. Cara memindahkannya ke sini saat suaranya mau dibuat ada di README folder itu.
+Naskah dan paket unggah yang videonya belum mulai dibuat (sekarang Short 64 sampai 69 dan 71 sampai 74) juga di sana, folder `belum-tayang/`. Gambar kunci dan sampul Short 64 sampai 69 sudah disetujui 29 Desember, jadi videonya boleh dibuat, dua per hari; berikutnya Short 64 dan 65. Gambar Short 71 sampai 74 jadi 1 Januari dan menunggu dilihat Raihan, jadi videonya belum boleh dibuat. Izin tayangnya belum ada. Video Short 60 dan 61 (jadi 31 Desember) serta 62 dan 63 (jadi 1 Januari) masih menunggu izin tayang. Cara memindahkannya ke sini saat suaranya mau dibuat ada di README folder itu.
 
 ## Cara kerja
 
