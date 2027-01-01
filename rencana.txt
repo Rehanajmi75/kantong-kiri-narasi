@@ -4,8 +4,8 @@
 # Format: tanggal jam (WIB) | nama naskah | keadaan sekarang. Hapus barisnya kalau sudah ada di catatan unggahan.
 2027-01-09 17:00 | short-60-telur-asin | video jadi 31 Des, menunggu izin tayang dari Raihan
 2027-01-10 12:00 | short-61-cilok-haji | video jadi 31 Des, menunggu izin tayang dari Raihan
-2027-01-10 17:00 | short-62-kapal-api | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat
-2027-01-11 12:00 | short-63-uang-500-orang-utan | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat
+2027-01-10 17:00 | short-62-kapal-api | video sedang dibuat
+2027-01-11 12:00 | short-63-uang-500-orang-utan | video sedang dibuat
 2027-01-11 17:00 | short-64-kerikil-rel | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat
 2027-01-12 12:00 | short-65-kembalian-permen | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat
 2027-01-13 12:00 | short-66-tutup-pulpen | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat
