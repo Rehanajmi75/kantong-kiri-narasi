@@ -19,3 +19,4 @@ tenun 62a
 kampung 62a
 kampunghujan 62a
 apotek 62a
+pelabuhan 62a

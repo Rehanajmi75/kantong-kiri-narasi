@@ -542,3 +542,21 @@ penampangTelur | pk | benda | telur dekat pori kulit garam masuk penampang | c.t
 > k 0..1 garam jalan, asin 0..1 kuning telur jadi jingga
 pemberat | pk | benda | pemberat kantong plastik isi air | dw(c,X,0,Z,c=>PUS.pemberat(c))
 piringTelur | pk | benda | piring telur asin belah makanan | dw(c,X,-100,Z,c=>PUS.piringTelur(c))
+# ===== Short 62 dan 63 =====
+pelabuhan | anime | latar | pelabuhan lama surabaya 1920 kapal uap laut dermaga | 'pelabuhan'
+mesinSangrai | anime | benda | mesin sangrai kopi pabrik roasting jerman besar merah | di(c,-40,0,330,c=>PUS.mesinSangrai(c,1.12,t))
+mesinKecil | anime | benda | mesin sangrai kopi kecil lokal engkol | di(c,X,0,Z,c=>PUS.mesinKecil(c,1))
+labelHarga | anime | kartu | label harga barang dua baris | PUS.labelHarga(c,'MESIN LOKAL','Rp1,7 juta',250,'#2f7f78',.03)
+orangutanKartun | anime | benda | orang utan monyet bergelantungan | PUS.orangutanKartun(c,2)
+uangOrangutan | anime | uang | uang kertas lima ratus orang utan monyet 1992 rekaan | PUS.uangOrangutan(c,600,-.02)
+cangkirKopi | anime | benda | cangkir kopi hitam tubruk susu minum warung | PUS.cangkirKopi(c,1.4)
+> besar, warna cangkir, warna isi, 1 berisi atau 0 kosong
+bungkusKopi | anime | benda | bungkus kopi bubuk kertas jadul dagangan | PUS.bungkusKopi(c,[['KOPI',54],['BUBUK',40]])
+> baris label [teks,ukuran,warna], warna kertas
+tvTabung | anime | benda | televisi tv tabung jadul iklan siaran | di(c,X,0,Z,c=>PUS.tvTabung(c,c=>{}))
+> isi layar digambar dari tengah layar, sekitar 276 x 236
+lumpang | anime | benda | lumpang batu tumbuk kopi bubuk alu | di(c,X,0,Z,c=>PUS.lumpang(c))
+topiPelaut | anime | pakaian | topi pelaut awak kapal putih biru | psg(c,'rio',X,Z,1.12,{t},PUS.topiPelaut)
+jempol | anime | pose | jempol di tepi lembaran yang dipegang dua tangan | PUS.jempol(c,x,y,'#d9a679','#5a3020',1)
+laciBarang | anime | benda | laci lemari terbuka uang lama koin | di(c,X,0,Z,c=>PUS.laciBarang(c))
+albumUang | anime | uang | album koleksi uang kuno kolektor | PUS.albumUang(c,(c,i)=>nota(c,0,0,200,0,50))
