@@ -100,4 +100,4 @@ Lihat satu per satu: kaki menapak, tangan di depan benda yang benar, orang tidak
 - Kamera di `layar3` (js), `render3d.py`, dan `poles3d.py` memakai rumus gerak yang sama. Ubah ketiganya bersama.
 - Mengubah `benda3d.py` mengubah semua tempat yang dipanggang ulang sesudahnya. Tambah pilihan baru dengan nilai bawaan yang lama.
 - Kamera di luar `kam` bisa melihat benda berlubang. Tambah titiknya lalu panggang ulang.
-- Paket `bpy` harus versi yang sama dengan di `siap.sh`.
+- Paket `bpy` harus versi yang sama dengan di `siap.sh`, dan versi itu hanya ada untuk Python 3.13. Di GitHub Actions, Python-nya dipasang sendiri oleh `video-draf.yml`.

@@ -37,6 +37,11 @@ jobs:
     strategy: {fail-fast: false, matrix: {v: "${{ fromJson(needs.daftar.outputs.v) }}"}}
     steps:
       - uses: actions/checkout@v4
+      - id: g
+        run: echo "tiga=$(grep -c '^TIGAD=' animasi2d/anime/rakit/v${{ matrix.v }}.py || true)" >> $GITHUB_OUTPUT
+      - if: steps.g.outputs.tiga != '0' # Blender (bpy) hanya tersedia untuk Python 3.13
+        uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
       - run: bash animasi2d/anime/rakit/siap.sh ${{ matrix.v }}
       - name: Lembar frame
         env: {WAKTU: "${{ inputs.waktu }}"}
@@ -61,6 +66,11 @@ jobs:
         k: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
     steps:
       - uses: actions/checkout@v4
+      - id: g
+        run: echo "tiga=$(grep -c '^TIGAD=' animasi2d/anime/rakit/v${{ matrix.v }}.py || true)" >> $GITHUB_OUTPUT
+      - if: steps.g.outputs.tiga != '0' # Blender (bpy) hanya tersedia untuk Python 3.13
+        uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
       - run: bash animasi2d/anime/rakit/siap.sh ${{ matrix.v }}
       - run: |
           V=animasi2d/anime/rakit; F=$(python3 -c "import json;n=int(round(json.load(open('/tmp/kerja/v${{ matrix.v }}/video.json'))['T']*60));a=n*${{ matrix.k }}//10;b=n*(${{ matrix.k }}+1)//10;print(','.join(map(str,range(a,b))))")
