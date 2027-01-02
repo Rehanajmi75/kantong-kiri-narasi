@@ -77,3 +77,12 @@ s59-odol             ad2d436d  # 9 Jan 12.00
 
 # Disetujui 31 Des 2026 08.53, hanya untuk TikTok. Judul dan captionnya sengaja tidak ada di repo sebelum tayang
 h04                e986c608  # 21 Jan 21.00, khusus horor
+
+# Disetujui 2 Jan 2027 10.07, jam sama dengan YouTube
+s60-telur-asin         cc8b0d73  # 9 Jan 17.00
+s61-cilok-haji         9c965383  # 10 Jan 12.00
+s62-kapal-api          f6584c15  # 10 Jan 17.00
+s63-uang-500-orang-utan d5bfe6e3  # 11 Jan 12.00
+s64-kerikil-rel        c6cc22b8  # 11 Jan 17.00
+s65-kembalian-permen   50f7483e  # 12 Jan 12.00
+s202-obat-nyamuk       6f940529  # 17 Jan 17.00

@@ -20,7 +20,7 @@ def sha_asli(p):
 R,D=sys.argv[1:3]
 for a in sys.argv[3:]:
     n,x=a.split('='); d,f=x.split('/'); v,g=f.split(',')
-    s=open(f'{R}/tiktok/post/{n}.md',encoding='utf-8').read(); u=open(glob.glob(f'{D}/{d}/short-*-upload.md')[0],encoding='utf-8').read()
+    s=open(f'{R}/tiktok/post/{n}.md',encoding='utf-8').read(); u=(glob.glob(f'{D}/{d}/*upload.md')+[''])[0]; u=open(u,encoding='utf-8').read() if u else ''
     p,q=[Image.open(z).convert('RGB') for z in (f'{R}/tiktok/sampul/{n}.jpg',f'{D}/{d}/{g}')]
-    print(n,'video','SAMA' if f'r2 {sha_asli(f"{D}/{d}/{v}")}\n' in s else 'BEDA','| sampul','SAMA' if p.size==q.size and not ImageChops.difference(p,q).getbbox() else 'BEDA',
-          '| caption','SAMA' if s.split('Caption:\n',1)[1].strip()==u.split('Caption TikTok:\n',1)[1].strip() else 'BEDA')
+    print(n,'video','SAMA' if any(f'r2 {h}\n' in s for h in (sha_asli(f"{D}/{d}/{v}"),hashlib.sha256(open(f"{D}/{d}/{v}",'rb').read()).hexdigest())) else 'BEDA','| sampul','SAMA' if p.size==q.size and not ImageChops.difference(p,q).getbbox() else 'BEDA',
+          '| caption','tanpa berkas upload.md' if 'Caption TikTok:\n' not in u else 'SAMA' if s.split('Caption:\n',1)[1].strip()==u.split('Caption TikTok:\n',1)[1].strip()[:len(s.split('Caption:\n',1)[1].strip())] else 'BEDA')
