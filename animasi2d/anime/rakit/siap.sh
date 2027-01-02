@@ -5,6 +5,8 @@ ulang(){ local i;for i in 1 2 3;do timeout -k 10 240 "$@" && return 0;echo "diul
 command -v ffmpeg >/dev/null || { ulang sudo apt-get update -qq; ulang sudo apt-get install -y -qq ffmpeg; }
 ulang pip install -q numpy scipy opencv-python-headless fonttools brotli; (cd $KERJA; npm init -y >/dev/null; ulang npm i --silent @napi-rs/canvas@1)
 python3 -c "from fontTools.ttLib import TTFont;f=TTFont('$H/../../baloo.woff2');f.flavor=None;f.save('$KERJA/baloo.ttf')"
+if grep -q '^TIGAD=' $H/v$v.py; then # latar 3D: panduan/latar-3d.md
+  ulang pip install -q bpy==5.3.1 pillow; python3 $H/waktu.py $v; node $H/lapis.js $v teks; python3 $H/../tiga-d/render3d.py $v info; exit; fi
 if ! grep -q '^PK=1' $H/v$v.py; then
 cp $H/../susun/kuw.py $KERJA/; node $H/masker.js $KERJA/mask; mkdir -p $KERJA/bg
 for n in $(python3 -c "import sys;sys.path.insert(0,'$H');import v$v as C;print(*sorted({a[1].rstrip('-') for a in C.ADEGAN}))"); do r=$(grep "^$n " $H/latar.txt | cut -d' ' -f2); cp $H/../latar/$n-$r.png $KERJA/bg/$n.png; python3 $H/potong.py $n $KERJA/bg/$n.png $KERJA/mask $KERJA/lap; done; fi

@@ -10,6 +10,8 @@ node cari.js kulkas --pk                             versi Pak Kantong
 node cari.js --pose --anime                          semua satu jenis
 ```
 
+**Latar kartun 3D** (tempat, benda, gerak; tokohnya tetap 2D): tambah `--3d`, misalnya `node cari.js "malam, gerobak, kursi" --3d`. Kodenya di `../tiga-d/`, diperiksa dengan `python3 ../tiga-d/periksa3d.py <nama>`, contoh gambarnya di `../tiga-d/contoh/`. Cara membuat videonya: [panduan/latar-3d.md](../../../panduan/latar-3d.md).
+
 Pilihan: `--anime --pk` dan jenisnya `--latar --orang --baju --pakaian --pose --ekspresi --uang --kartu --benda --efek`. Yang tercetak hanya yang cocok, lengkap dengan cara panggilnya. `c, t, X, Z, x, y` adalah variabel biasa di `ADEGAN`.
 
 - Dimuat sendiri oleh `../rakit/lapis.js` (anime) dan `../rakit/pk.js` (Pak Kantong) mulai Short 48.

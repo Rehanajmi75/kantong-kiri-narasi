@@ -583,3 +583,52 @@ keretaDepan | pk | benda | muka kereta api depan | PUS.keretaDepan(c,t)
 mesinPecok | pk | benda | kereta mesin pemadat batu rel pecok kuning | PUS.mesinPecok(c,t,1)
 pakPotong | pk | efek | pak kantong berdiri di samping potongan tanah rel | PUS.pemandangan(c,1010);kamRel();PUS.pakPotong(c,t,848,.75,{})
 isiBalas | pk | benda | timbunan batu balas trapesium rel | c.drawImage(PUS.isiBalas(0),40,700)
+celemek3 | anime | orang | penjual celemek pedagang masak gerobak latar 3d | ganti('rio','rioC',BAJU.toska);c.save();c.translate(540,1200);bercelemek3(c,'rioC',{t,...POSE_ADUK(t)});c.restore()
+> hanya untuk video berlatar 3D (dimuat tiga-d/lapis3d.js): bercelemek3(c,'namaBaju',{t,...POSE_ADUK(t)}), tanpa translate
+# ===== 3D: tempat jadi, dipakai sebagai TIGAD di v<N>.py (panduan/latar-3d.md) =====
+gang_malam | 3d | tempat | gang kampung malam bulan jalan rumah gerobak nasi goreng keliling meja bahan masak halaman teras lampu jendela | gang_malam()
+> titik pakai: gerobak (-0.7,3), penjual (-0.2,4.75), meja bahan (-11.4,6.6), halaman rumah kuning (11,6). Sudah dipanggang
+gang_siang | 3d | tempat | gang kampung siang cerah matahari jalan rumah warga desa umum kosong | gang_siang()
+> tanpa gerobak, tengah kosong. Belum dipanggang: jalankan siapkan.py gang_siang
+# ===== 3D: bagian untuk menyusun tempat baru. Asal di tengah bawah, depan menghadap kamera, 1 = 100 satuan tokoh =====
+gerobak | 3d | benda | gerobak jualan keliling pedagang kaki lima terpal dagangan nasgor bakso cilok | gerobak(0,0,-9,tulisan='NASI GORENG',harga='Rp15.000',bawah='SEPIRING',isi='nasgor')
+> tulisan, harga, bawah, warna, atap, terpal=(warna,warna), isi='nasgor' atau None (kosong, taruh benda di z 4.01), malam=0 lampu mati
+rumbai | 3d | benda | rumbai tepi terpal tenda warung kanopi atap | rumbai('depan',[B('depan','#eab244'),B('depan','#fbf3e6')],(-3,0,3),(3,0,3),9,(0,-1,0))
+roda | 3d | benda | roda gerobak ban | roda('gerobak',0,0,.7)
+lampu_gantung | 3d | benda | lampu gantung bohlam kap hijau warung gerobak malam | lampu_gantung(0,0,3,1.25)
+kompor | 3d | benda | kompor gas tungku masak dapur | kompor(0,0)
+wajan_nasgor | 3d | benda | wajan nasi goreng masak kuali | wajan_nasgor(0,0)
+rak_telur | 3d | benda | telur rak ayam bahan masak pasar | rak_telur(0,0)
+botol_saus | 3d | benda | botol saus kecap sambal | botol_saus(0,0)
+tumpuk_piring | 3d | benda | piring tumpuk makan warung | tumpuk_piring(0,0)
+stoples | 3d | benda | stoples toples kerupuk jajanan | stoples(0,0)
+bangku_plastik | 3d | benda | bangku kursi plastik duduk warung | bangku_plastik(0,0,20,'#d8452f')
+tabung_gas | 3d | benda | tabung gas elpiji melon 3 kilo | tabung_gas(0,0)
+meja_kayu | 3d | benda | meja kayu dagangan pasar warung dapur | meja_kayu(0,0,lebar=5,dalam=2,tinggi=3.2)
+karung_beras | 3d | benda | karung beras tepung gula bahan sembako | karung_beras(0,0,tulisan='BERAS',tinggi=1.7)
+botol_minyak | 3d | benda | minyak goreng botol sembako bahan | botol_minyak(0,0,tinggi=1.7)
+cobek_bumbu | 3d | benda | cobek ulekan bumbu cabai bawang sambal dapur | cobek_bumbu(0,0)
+jemuran | 3d | benda | jemuran baju tali cucian kampung | jemuran(0,0)
+kabel | 3d | benda | kabel listrik tali | kabel((-4,0,6),(4,0,6),1)
+tiang_listrik | 3d | benda | tiang listrik jalan kampung | tiang_listrik(0,0)
+lampu_jalan | 3d | benda | lampu jalan tiang malam | lampu_jalan(0,0)
+lampu_teras | 3d | benda | lampu teras rumah malam dinding | lampu_teras(0,0,3)
+pot | 3d | tanaman | pot tanaman bunga teras hias | pot(0,0,besar=.5)
+> semak_=1 untuk semak bulat, 0 untuk daun panjang
+rumah | 3d | bangunan | rumah kampung genteng tembok pintu jendela desa | rumah(0,0,lebar=16,depan=(('pintu',0),('jendela',4,1),('jendela',-4,1)))
+> warna, bawah (cat bawah), genting, tinggi, puncak, depan/kiri/kanan berisi ('pintu',x) atau ('jendela',x,nyala): 0 gelap, 1 menyala, 2 siang
+teras | 3d | bangunan | teras lantai trotoar undakan | teras(0,0,lebar=8)
+pagar_tembok | 3d | bangunan | pagar tembok dinding batas | pagar_tembok(0,0,panjang=8)
+tanah | 3d | bangunan | tanah lantai jalan batu aspal paving | tanah(-8,8,-8,8)
+> jenis='lantai' batu jalan, jenis=None polos; warna bebas
+pohon_pisang | 3d | tanaman | pohon pisang daun kebun kampung | pohon_pisang(0,0,tinggi=5)
+pohon_kelapa | 3d | tanaman | pohon kelapa pantai kampung | pohon_kelapa(0,0,tinggi=20)
+semak_hijau | 3d | tanaman | semak perdu hijau pohon rindang kebun | semak_hijau(0,0,besar=1.5)
+rumput_liar | 3d | tanaman | rumput liar tanah kebun | rumput_liar((-2,2,-1,1),12)
+awan | 3d | langit | awan langit mendung cerah | awan(((0,0,3,2.2,14),))
+malam_kampung | 3d | cahaya | malam bulan biru lampu hangat | malam_kampung()
+siang_kampung | 3d | cahaya | siang matahari cerah pagi | siang_kampung()
+Masak | 3d | gerak | mengaduk wajan api sutil nasi terlempar masak | ['masak','nasgor']
+> dipakai di GERAK v<N>.py. ['masak'] saja = hanya api. Tempatnya harus punya jangkar wajan
+Unggas | 3d | gerak | ayam bebek unggas mematuk kampung ternak | ['ayam',0,0,70,1.2]
+> ['bebek',x,y,arah,besar]. arah 0 menghadap kamera, 90 ke kanan

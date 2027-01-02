@@ -1,6 +1,6 @@
 # cek.sh <vid> <keluar.jpg> <kolom> t1 t2 ...   lembar contoh frame
 set -e; H=$(cd $(dirname $0); pwd); export KERJA=${KERJA:-/tmp/kerja}; v=$1 o=$2 k=$3; shift 3; cd $KERJA; rm -rf v$v/gp v$v/cek; node $H/lapis.js $v teks
-if grep -q '^PK=1' $H/v$v.py; then F=$(python3 -c "import sys;print(','.join(str(round(float(x)*60)) for x in sys.argv[1:]))" "$@"); for i in 0 1 2 3; do node $H/pk.js $v v$v/cek $i 4 "$F" & done; wait; else
+if grep -q '^TIGAD=' $H/v$v.py; then F=$(python3 -c "import sys;print(','.join(str(round(float(x)*60)) for x in sys.argv[1:]))" "$@"); bash $H/../tiga-d/frame.sh $v v$v/cek "$F"; elif grep -q '^PK=1' $H/v$v.py; then F=$(python3 -c "import sys;print(','.join(str(round(float(x)*60)) for x in sys.argv[1:]))" "$@"); for i in 0 1 2 3; do node $H/pk.js $v v$v/cek $i 4 "$F" & done; wait; else
 L=$(python3 $H/susun_video.py $v daftar "$@"); F=$(python3 -c "import sys;print(','.join(str(round(float(x)*60)) for x in sys.argv[1:]))" "$@")
 for i in 0 1 2 3; do node $H/lapis.js $v $i 4 "$L" & done; wait; for i in 0 1 2 3; do python3 $H/susun_video.py $v v$v/cek $i 4 "$F" & done; wait; fi
 python3 - $v $o $k $F <<'P'

@@ -52,7 +52,7 @@ jobs:
     needs: daftar
     if: inputs.mode != 'cek'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 180 # latar 3D sekitar 10 kali lebih lama dari yang biasa
     strategy:
       fail-fast: false
       max-parallel: 18
@@ -64,7 +64,8 @@ jobs:
       - run: bash animasi2d/anime/rakit/siap.sh ${{ matrix.v }}
       - run: |
           V=animasi2d/anime/rakit; F=$(python3 -c "import json;n=int(round(json.load(open('/tmp/kerja/v${{ matrix.v }}/video.json'))['T']*60));a=n*${{ matrix.k }}//10;b=n*(${{ matrix.k }}+1)//10;print(','.join(map(str,range(a,b))))")
-          if grep -q '^PK=1' $V/v${{ matrix.v }}.py; then X=jpg; E=eq=contrast=1.05:saturation=1.12:gamma=1.03,; for q in 0 1 2 3; do node $V/pk.js ${{ matrix.v }} /tmp/o $q 4 "$F" & done; wait; else X=png; E=
+          if grep -q '^TIGAD=' $V/v${{ matrix.v }}.py; then X=png; E=; bash animasi2d/anime/tiga-d/frame.sh ${{ matrix.v }} /tmp/o "$F"
+          elif grep -q '^PK=1' $V/v${{ matrix.v }}.py; then X=jpg; E=eq=contrast=1.05:saturation=1.12:gamma=1.03,; for q in 0 1 2 3; do node $V/pk.js ${{ matrix.v }} /tmp/o $q 4 "$F" & done; wait; else X=png; E=
           python3 - <<P > /tmp/L
           import json,subprocess
           F=[int(x) for x in "$F".split(',')];o=[]

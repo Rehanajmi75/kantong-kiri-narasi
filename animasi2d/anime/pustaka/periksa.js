@@ -1,8 +1,9 @@
 // node periksa.js [anime|pk|nama,...] [bagian/jumlah, misal 0/3] [--lembar hasil.jpg]
+// Bagian 3D (gaya 3d) diperiksa terpisah: python3 ../tiga-d/periksa3d.py
 // Menggambar setiap isi daftar.txt. Gagal kalau ada yang error, kosong, dobel, atau ada di kode tapi belum masuk daftar.
 const fs=require('fs'),path=require('path'),{baca,mesin,X}=require('./muat.js');const {createCanvas,loadImage}=require((process.env.NM||(process.env.KERJA||'/tmp/kerja')+'/node_modules')+'/@napi-rs/canvas');
 const A=process.argv.slice(2),il=A.indexOf('--lembar'),keluar=il>=0?A.splice(il,2)[1]:null,mau=A[0]?A[0].split(','):null,[bi,bn]=(A[1]||'0/1').split('/').map(Number),satu=mau&&!['anime','pk'].includes(mau[0]);const GW=1500,GH=2100,OX=210,OY=120;const ALAT='geser kam org datar YL LAPAK_HIJAU zoom getar TANAH PIPA_ANGSA PIPA_LURUS DI_MEJA'.split(' ');require('v8').setFlagsFromString('--expose-gc');const gc=require('vm').runInNewContext('gc');const bersih=async()=>{for(let i=0;i<2;i++){gc();await new Promise(r=>setImmediate(r))}if(process.env.RAM)console.error((process.memoryUsage().rss/1e6|0)+' MB')};let salah=0;const gagal=(n,p)=>{salah++;console.log('GAGAL',n,p)};
-(async()=>{const semua=baca(),lihat={};for(const e of semua){const k=e.gaya+'/'+e.jenis+'/'+e.nama;if(e.n<5||!['anime','pk'].includes(e.gaya))gagal(e.nama,'baris tidak lengkap');if(lihat[k])gagal(k,'dobel');lihat[k]=1}
+(async()=>{const semua=baca(),lihat={};for(const e of semua){const k=e.gaya+'/'+e.jenis+'/'+e.nama;if(e.n<5||!['anime','pk','3d'].includes(e.gaya))gagal(e.nama,'baris tidak lengkap');if(lihat[k])gagal(k,'dobel');lihat[k]=1}
  const pilih=semua.filter(e=>!mau||mau.includes(e.gaya)||mau.includes(e.nama)),kecil=[];
  for(const g of ['anime','pk']){const E=pilih.filter(e=>e.gaya==g).filter((e,i)=>i%bn==bi);if(!E.length)continue;const j=await mesin(g),teks=semua.filter(e=>e.gaya==g).map(e=>e.panggil).join('\n');
   // semua yang ada di pustaka harus ada di daftar

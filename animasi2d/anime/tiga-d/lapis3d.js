@@ -1,0 +1,10 @@
+// node lapis3d.js <vid> <mulai> <langkah> [frame,...]   lapisan tokoh (gp3/) dan kartu (ly/) tiap frame, dari rakit/v<vid>.js. Sebelumnya: waktu.py <vid>, lapis.js <vid> teks, render3d.py <vid> info
+const fs=require('fs'),path=require('path');const X=path.join(__dirname,'..'),D=path.join(X,'..'),K=process.env.KERJA||'/tmp/kerja';const {GlobalFonts}=require((process.env.NM||K+'/node_modules')+'/@napi-rs/canvas');GlobalFonts.registerFromPath(K+'/baloo.ttf','Baloo');
+const[,,v,m,st,fr]=process.argv,O=`${K}/v${v}`,J=JSON.parse(fs.readFileSync(O+'/video.json')),I=JSON.parse(fs.readFileSync(O+'/tigad.json'));
+const j=require('../draf/jalan.js')([D,X,path.join(X,'draf'),path.join(X,'karakter'),path.join(X,'rakit'),__dirname],['lib.js','world25.js','tokoh.js','dunia.js','pentol.js','lukis.js','dua.js','pentol33.js','gambar.js','alat.js','karakter.js','pemain.js','wajah.js','gambar46.js','pustaka/anime.js','pustaka/lele.js','tokoh3d.js',`v${v}.js`]);
+j.ev(`KATA=${JSON.stringify(J.kata)};MULAI=${JSON.stringify(J.mulai)};KAM3=${JSON.stringify(I.kam)};DUR3=${JSON.stringify(I.dur)};globalThis.RIM3=${JSON.stringify(I.rim||null)};if(typeof siapV=='function')siapV()`);
+const P=2.4,[w,h,cx,cy]=I.kanvas;for(const d of['gp3','ly'])fs.mkdirSync(`${O}/${d}`,{recursive:true});
+const F=(fr?fr.split(',').map(Number):[...Array(Math.round(J.T*60)).keys()]).filter((_,i)=>i%+st==+m);
+for(const f of F){const t=f/60,n=Math.max(...J.mulai.slice(0,-1).map((a,i)=>t>=a-1e-9?i:0)),tl=t-J.mulai[n],q=String(f).padStart(5,'0');
+  for(const k of j.ev(`Object.keys(TOKOH[${n}]||{})`)){j.ev(`{NS=${n};MAIN.width=${w*P};MAIN.height=${h*P};const c=MAIN.getContext('2d');c.imageSmoothingQuality='high';c.setTransform(${P},0,0,${P},${cx*P},${cy*P});TOKOH[${n}]['${k}'](c,${tl})}`);fs.writeFileSync(`${O}/gp3/${q}_${k}.png`,j.main.toBuffer('image/png'))}
+  if(j.ev(`!!LAYAR[${n}]`)){j.ev(`{NS=${n};MAIN.width=1080;MAIN.height=1920;const c=MAIN.getContext('2d');c.imageSmoothingQuality='high';LAYAR[${n}](c,${tl})}`);fs.writeFileSync(`${O}/ly/${q}.png`,j.main.toBuffer('image/png'))}}

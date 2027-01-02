@@ -44,6 +44,8 @@ node animasi2d/anime/pustaka/cari.js "kulkas, meja, menunjuk" --pk
 
 Yang tercetak hanya yang cocok beserta cara panggilnya, dan bisa langsung dipakai di `v<nomor>.js`. Semua pilihan: [pustaka/README.md](../animasi2d/anime/pustaka/README.md).
 
+**Video berlatar kartun 3D** (satu per hari sejak 3 Jan 2027, tokoh tetap 2D): ikuti [latar-3d.md](latar-3d.md), cari bagiannya dengan `cari.js ... --3d`.
+
 **Aturan: gambar baru yang mungkin dipakai lagi harus masuk daftar**, di commit yang sama dengan videonya. Salin fungsinya ke `pustaka/anime.js` atau `pustaka/pk.js`, tambah satu baris di `pustaka/daftar.txt`, lalu jalankan `node animasi2d/anime/pustaka/periksa.js <nama>`.
 
 ## 3a. Adegan video anime
