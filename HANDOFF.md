@@ -79,7 +79,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sab 2 Jan 2027 21.53 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sab 2 Jan 2027 23.57 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -112,8 +112,6 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Sab 2 Jan 17.00 | [s48-aqua](tiktok/post/s48-aqua.md) (jamnya sudah lewat, jalankan aksi=status) |
-| Sab 2 Jan 21.00 | [s13-lele](tiktok/post/s13-lele.md) (jamnya sudah lewat, jalankan aksi=status) |
 | Min 3 Jan 12.00 | [s49-jebakan-nyamuk](tiktok/post/s49-jebakan-nyamuk.md) |
 | Min 3 Jan 17.00 | [s50-ojek-payung](tiktok/post/s50-ojek-payung.md) |
 | Min 3 Jan 21.00 | [s05-krismon](tiktok/post/s05-krismon.md) |
@@ -122,13 +120,13 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sen 4 Jan 21.00 | [s16-kopi](tiktok/post/s16-kopi.md) |
 | Sel 5 Jan 12.00 | [s53-tukang-cukur](tiktok/post/s53-tukang-cukur.md) |
 | Sel 5 Jan 17.00 | [s42-rumah-panggung](tiktok/post/s42-rumah-panggung.md) |
+| Sel 5 Jan 21.00 | [s19-gorengan](tiktok/post/s19-gorengan.md) |
+| Rab 6 Jan 12.00 | [s54-harga-bensin](tiktok/post/s54-harga-bensin.md) |
 
 ### TikTok, sudah diizinkan dan menunggu tempat di Buffer
 
 | Tayang (WIB) | Post |
 |---|---|
-| Sel 5 Jan 21.00 | [s19-gorengan](tiktok/post/s19-gorengan.md) |
-| Rab 6 Jan 12.00 | [s54-harga-bensin](tiktok/post/s54-harga-bensin.md) |
 | Rab 6 Jan 17.00 | [s55-bikin-tempe](tiktok/post/s55-bikin-tempe.md) |
 | Rab 6 Jan 21.00 | [s20-ojol](tiktok/post/s20-ojol.md) |
 | Kam 7 Jan 12.00 | [s56-uang-kain-buton](tiktok/post/s56-uang-kain-buton.md) |
@@ -290,10 +288,12 @@ Sudah tayang di Instagram: 44 Reels. Link-nya di [catatan](instagram/status-inst
 
 </details>
 
-<details><summary>TikTok, 35 video (menurut Buffer)</summary>
+<details><summary>TikTok, 37 video (menurut Buffer)</summary>
 
 | Tayang (WIB) | Post | Link |
 |---|---|---|
+| Sab 2 Jan 21.00 | s13-lele | https://tiktok.com/@kantongceritaid/video/7726211662503611649 |
+| Sab 2 Jan 17.00 | s48-aqua | https://tiktok.com/@kantongceritaid/video/7726148916747521300 |
 | Sab 2 Jan 12.00 | s41-wc-rumah | https://tiktok.com/@kantongceritaid/video/7726071264623824136 |
 | Jum 1 Jan 21.00 | s17-laundry | https://tiktok.com/@kantongceritaid/video/7725840134905597190 |
 | Jum 1 Jan 17.00 | s47-celengan | https://tiktok.com/@kantongceritaid/video/7725777744960703751 |
