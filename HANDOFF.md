@@ -77,7 +77,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sab 2 Jan 2027 10.21 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sab 2 Jan 2027 10.23 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -194,8 +194,15 @@ Sudah tayang di Instagram: 42 Reels. Link-nya di [catatan](instagram/status-inst
 | Jum 8 Jan 12.00 | [s43-helm](instagram/post/s43-helm.md) | menunggu tempat di Buffer |
 | Jum 8 Jan 17.00 | [s58-sol-sepatu](instagram/post/s58-sol-sepatu.md) | menunggu tempat di Buffer |
 | Sab 9 Jan 12.00 | [s59-odol](instagram/post/s59-odol.md) | menunggu tempat di Buffer |
+| Sab 9 Jan 17.00 | [s60-telur-asin](instagram/post/s60-telur-asin.md) | menunggu tempat di Buffer |
+| Min 10 Jan 12.00 | [s61-cilok-haji](instagram/post/s61-cilok-haji.md) | menunggu tempat di Buffer |
+| Min 10 Jan 17.00 | [s62-kapal-api](instagram/post/s62-kapal-api.md) | menunggu tempat di Buffer |
+| Sen 11 Jan 12.00 | [s63-uang-500-orang-utan](instagram/post/s63-uang-500-orang-utan.md) | menunggu tempat di Buffer |
+| Sen 11 Jan 17.00 | [s64-kerikil-rel](instagram/post/s64-kerikil-rel.md) | menunggu tempat di Buffer |
+| Sel 12 Jan 12.00 | [s65-kembalian-permen](instagram/post/s65-kembalian-permen.md) | menunggu tempat di Buffer |
 | Sel 12 Jan 17.00 | [s44-mesin-atm](instagram/post/s44-mesin-atm.md) | menunggu tempat di Buffer |
 | Jum 15 Jan 12.00 | [s45-kulkas](instagram/post/s45-kulkas.md) | menunggu tempat di Buffer |
+| Min 17 Jan 17.00 | [s202-obat-nyamuk](instagram/post/s202-obat-nyamuk.md) | menunggu tempat di Buffer |
 
 **Berkas Reels yang belum diizinkan Raihan:** s60-telur-asin (Sab 9 Jan 17.00), s61-cilok-haji (Min 10 Jan 12.00), s62-kapal-api (Min 10 Jan 17.00), s63-uang-500-orang-utan (Sen 11 Jan 12.00), s64-kerikil-rel (Sen 11 Jan 17.00), s65-kembalian-permen (Sel 12 Jan 12.00), s202-obat-nyamuk (Min 17 Jan 17.00).
 
