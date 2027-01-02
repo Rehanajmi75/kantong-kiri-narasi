@@ -77,7 +77,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sab 2 Jan 2027 04.20 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sab 2 Jan 2027 10.12 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -190,6 +190,8 @@ Sudah tayang di Instagram: 42 Reels. Link-nya di [catatan](instagram/status-inst
 | Sel 12 Jan 17.00 | [s44-mesin-atm](instagram/post/s44-mesin-atm.md) | menunggu tempat di Buffer |
 | Jum 15 Jan 12.00 | [s45-kulkas](instagram/post/s45-kulkas.md) | menunggu tempat di Buffer |
 
+**Berkas Reels yang belum diizinkan Raihan:** s60-telur-asin (Sab 9 Jan 17.00), s61-cilok-haji (Min 10 Jan 12.00), s62-kapal-api (Min 10 Jan 17.00), s63-uang-500-orang-utan (Sen 11 Jan 12.00), s64-kerikil-rel (Sen 11 Jan 17.00), s65-kembalian-permen (Sel 12 Jan 12.00), s202-obat-nyamuk (Min 17 Jan 17.00).
+
 ### Rencana, belum dijadwalkan
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
@@ -198,8 +200,8 @@ Sudah tayang di Instagram: 42 Reels. Link-nya di [catatan](instagram/status-inst
 | Min 10 Jan 12.00 | short-61-cilok-haji | ada | ada | ada | ada | video jadi 31 Des, menunggu izin tayang dari Raihan |
 | Min 10 Jan 17.00 | short-62-kapal-api | ada | ada | ada | ada | video jadi 1 Jan, menunggu izin tayang dari Raihan |
 | Sen 11 Jan 12.00 | short-63-uang-500-orang-utan | ada | ada | ada | ada | video jadi 1 Jan, menunggu izin tayang dari Raihan |
-| Sen 11 Jan 17.00 | short-64-kerikil-rel | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
-| Sel 12 Jan 12.00 | short-65-kembalian-permen | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
+| Sen 11 Jan 17.00 | short-64-kerikil-rel | ada | ada | ada | ada | video jadi 2 Jan, menunggu izin tayang dari Raihan |
+| Sel 12 Jan 12.00 | short-65-kembalian-permen | ada | ada | ada | ada | video jadi 2 Jan, menunggu izin tayang dari Raihan |
 | Rab 13 Jan 12.00 | short-66-tutup-pulpen | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
 | Rab 13 Jan 17.00 | short-67-uang-pertama-1946 | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
 | Kam 14 Jan 12.00 | short-68-kopiko-luar-angkasa | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
@@ -208,6 +210,8 @@ Sudah tayang di Instagram: 42 Reels. Link-nya di [catatan](instagram/status-inst
 | Sab 16 Jan 12.00 | short-72-cap-lang-jerman | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar menunggu dilihat Raihan |
 | Sab 16 Jan 17.00 | short-73-nasgor-keliling | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar menunggu dilihat Raihan |
 | Min 17 Jan 12.00 | short-74-gerigi-koin | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar menunggu dilihat Raihan |
+
+**Berkas post TikTok yang belum diizinkan Raihan:** s60-telur-asin (Sab 9 Jan 17.00), s61-cilok-haji (Min 10 Jan 12.00), s62-kapal-api (Min 10 Jan 17.00), s63-uang-500-orang-utan (Sen 11 Jan 12.00), s64-kerikil-rel (Sen 11 Jan 17.00), s65-kembalian-permen (Sel 12 Jan 12.00), s202-obat-nyamuk (Min 17 Jan 17.00).
 
 ### Slot kosong, 14 hari ke depan
 
