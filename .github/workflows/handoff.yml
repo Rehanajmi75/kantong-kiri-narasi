@@ -4,7 +4,7 @@ name: Perbarui HANDOFF.md
 # Tidak memicu dirinya sendiri: HANDOFF.md tidak ada di daftar paths, dan commit-nya juga memakai GITHUB_TOKEN.
 on:
   workflow_run:
-    workflows: ["YouTube Kantong Kiri (unggah, jadwal, cek status)", "TikTok kantongceritaid (lewat Buffer)", "Instagram Reels (lewat Buffer)", "Facebook Reels (lewat Buffer)"]
+    workflows: ["YouTube Kantong Kiri (unggah, jadwal, cek status)", "TikTok kantongceritaid (lewat Buffer)", "Instagram Reels (lewat Buffer)", "Facebook Reels (lewat Buffer)", "Facebook, catat hasil tayang malam"]
     types: [completed]
   push:
     branches: [main]

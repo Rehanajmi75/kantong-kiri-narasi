@@ -1,0 +1,46 @@
+name: Facebook, catat hasil tayang malam
+
+# Hanya aksi "status": membaca status Reels dari Buffer dan menulis facebook/status-facebook.jsonl.
+# Tidak mengirim, menjadwalkan, atau mengubah post. Dipisah dari facebook.yml supaya antreannya tidak ikut jalan.
+on:
+  schedule:
+    # 21.47 WIB, sesudah tayang 21.00. Jadwal GitHub sering terlambat; facebook.yml biasanya jalan sebelum 21.00.
+    - cron: "47 14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: facebook
+  cancel-in-progress: false
+
+jobs:
+  catat:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      ZONA_WAKTU: Asia/Jakarta
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Cek giliran akun-2
+        id: giliran
+        run: if python3 scripts/akun.py cek akun-2; then echo "jalan=ya" >> "$GITHUB_OUTPUT"; else echo "Bukan giliran akun-2, tidak ada yang dicatat."; fi
+      - name: Baca status dari Buffer
+        if: steps.giliran.outputs.jalan == 'ya'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python3 -u facebook/facebook-buffer.py status
+      - name: Simpan catatan ke main
+        if: steps.giliran.outputs.jalan == 'ya'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add facebook/status-facebook.jsonl
+          if git diff --cached --quiet; then echo "Catatan tidak berubah"; exit 0; fi
+          git commit -m "Catatan Reels Facebook"
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done
+          exit 1
