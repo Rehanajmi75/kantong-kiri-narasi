@@ -43,3 +43,11 @@ s57-konter-pulsa   5fdd69c3  # 2027-01-07 17:00
 # Disetujui 30 Des 2026 16.23, jam sama dengan YouTube
 s58-sol-sepatu     9c48c2b8  # 2027-01-08 17:00
 s59-odol           01cc7774  # 2027-01-09 12:00
+# Disetujui 2 Jan 2027 10.07, jam sama dengan YouTube
+s60-telur-asin     80459fa4  # 2027-01-09 17:00
+s61-cilok-haji     5f24d002  # 2027-01-10 12:00
+s62-kapal-api      f096fd3f  # 2027-01-10 17:00
+s63-uang-500-orang-utan  4ea223c6  # 2027-01-11 12:00
+s64-kerikil-rel    c0d5fb8c  # 2027-01-11 17:00
+s65-kembalian-permen  77449d10  # 2027-01-12 12:00
+s202-obat-nyamuk   23cc7d36  # 2027-01-17 17:00
