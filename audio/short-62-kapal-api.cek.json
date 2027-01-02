@@ -1,33 +1,23 @@
 {
  "audio": "audio/short-62-kapal-api.mp3",
  "naskah": "naskah/short-62-kapal-api.txt",
- "model": "large-v3",
- "terdengar": "Mesin kopi lokal harganya 1,7 juta, dia malah beli yang 137 juta, pake utang. Ini cerita kopi kapal api, awalnya dari Surabaya, sekitar 100 tahun lalu. Seorang perantau dari Tiongkok, namanya Goh Soe Lut, jualan kopi bubuk bikinan rumah. Merknya dulu Hap Ho Chan, jualannya keliling kampung, sampai pelabuhan Tanjung Perak. Banyak pembelinya pelaut, nama kapal api katanya dari kapal yang dia naiki waktu merantau, terus anaknya nerusin. Tahun 70-an, mereka bangun pabrik dan pasang iklan di TVRI, bintangnya Paimo, pelawak serimulat. Penjualannya langsung melesat. Tahun 82, dia nekat beli mesin sangrai dari Jerman, harganya 80 kali lipat mesin lokal, uangnya pinjam bank. Sekarang kopinya ada di wabah. Barung mana-mana? Kamu tim A, kopi tubruk? Atau tim B, kopi susu? Jawab di komen. Follow kantong kiri buat cerita merek jadul lainnya.",
+ "model": "medium",
+ "terdengar": "Mesin kopi lokal harganya 1,7 juta. Dia malah beli yang 137 juta, pakai utang. Ini cerita kopi kapal api. Awalnya dari Surabaya, sekitar 100 tahun lalu. Seorang perantau dari Tiongkok, namanya Go Soe Lut, jualan kopi bubuk bikinan rumah. Meraknya dulu Hub Ho Chan. Jualannya keliling kampung, sampai pelabuhan Tanjung Perak. Banyak pembelinya pelaut. Nama kapal api, katanya dari kapal yang dia naiki waktu perantau. Terus anaknya nerusin. Tahun 70-an, mereka bangun pabrik dan pasang iklan di TVRI. Bintangnya Paimo, pelawak serimulat. Penjualannya langsung melesat. Tahun 82, dia nekat beli mesin sangrai dari Jerman. Harganya 80 kali lipat mesin lokal. Uangnya pinjam bang. Sekarang kopinya ada di warung mana-mana. Kamu tim A, Kopi Tu Bruk? Atau tim B, Kopi Susu? Jawab di komen. Follow kantong kiri buat cerita merek jadul lainnya.",
  "masalah": [
-  {
-   "naskah": "pakai",
-   "terdengar": "pake",
-   "detik": 6.52
-  },
-  {
-   "naskah": "go",
-   "terdengar": "goh",
-   "detik": 17.0
-  },
   {
    "naskah": "loet",
    "terdengar": "lut",
-   "detik": 17.72
+   "detik": 15.6
   },
   {
-   "naskah": "hoo tjan",
-   "terdengar": "ho chan",
-   "detik": 22.2
+   "naskah": "hap hoo tjan",
+   "terdengar": "hub ho chan",
+   "detik": 18.78
   },
   {
-   "naskah": "warung",
-   "terdengar": "wabah barung",
-   "detik": 56.56
+   "naskah": "bank",
+   "terdengar": "bang",
+   "detik": 47.1
   }
  ],
  "lolos": false,
@@ -35,657 +25,672 @@
   {
    "kata": "Mesin",
    "mulai": 0.0,
-   "selesai": 0.283
+   "selesai": 0.42
   },
   {
    "kata": "kopi",
-   "mulai": 0.283,
-   "selesai": 0.566
+   "mulai": 0.42,
+   "selesai": 0.68
   },
   {
    "kata": "lokal",
-   "mulai": 0.566,
-   "selesai": 0.943
+   "mulai": 0.68,
+   "selesai": 1.14
   },
   {
    "kata": "harganya",
-   "mulai": 0.943,
-   "selesai": 1.623
+   "mulai": 1.14,
+   "selesai": 1.84
   },
   {
-   "kata": "1,7",
-   "mulai": 1.623,
-   "selesai": 2.547
+   "kata": "1",
+   "mulai": 1.84,
+   "selesai": 2.24
   },
   {
-   "kata": "juta,",
-   "mulai": 2.547,
-   "selesai": 2.981
+   "kata": ",7",
+   "mulai": 2.24,
+   "selesai": 2.7
   },
   {
-   "kata": "dia",
-   "mulai": 3.094,
-   "selesai": 3.479
+   "kata": "juta.",
+   "mulai": 2.7,
+   "selesai": 3.34
+  },
+  {
+   "kata": "Dia",
+   "mulai": 3.42,
+   "selesai": 3.64
   },
   {
    "kata": "malah",
-   "mulai": 3.479,
-   "selesai": 3.799
+   "mulai": 3.64,
+   "selesai": 3.9
   },
   {
    "kata": "beli",
-   "mulai": 3.799,
-   "selesai": 4.101
+   "mulai": 3.9,
+   "selesai": 4.22
   },
   {
    "kata": "yang",
-   "mulai": 4.101,
-   "selesai": 4.196
+   "mulai": 4.22,
+   "selesai": 4.34
   },
   {
    "kata": "137",
-   "mulai": 4.196,
-   "selesai": 5.196
+   "mulai": 4.34,
+   "selesai": 5.54
   },
   {
    "kata": "juta,",
-   "mulai": 5.196,
-   "selesai": 5.837
+   "mulai": 5.54,
+   "selesai": 6.06
   },
   {
-   "kata": "pake",
-   "mulai": 5.875,
-   "selesai": 6.277
+   "kata": "pakai",
+   "mulai": 6.3,
+   "selesai": 6.48
   },
   {
    "kata": "utang.",
-   "mulai": 6.277,
-   "selesai": 6.862
+   "mulai": 6.48,
+   "selesai": 7.1
   },
   {
    "kata": "Ini",
-   "mulai": 7.084,
-   "selesai": 7.264
+   "mulai": 7.28,
+   "selesai": 7.52
   },
   {
    "kata": "cerita",
-   "mulai": 7.264,
-   "selesai": 7.792
+   "mulai": 7.52,
+   "selesai": 7.94
   },
   {
    "kata": "kopi",
-   "mulai": 7.792,
-   "selesai": 8.207
+   "mulai": 7.94,
+   "selesai": 8.34
   },
   {
    "kata": "kapal",
-   "mulai": 8.207,
-   "selesai": 8.509
+   "mulai": 8.34,
+   "selesai": 8.7
   },
   {
-   "kata": "api,",
-   "mulai": 8.509,
-   "selesai": 8.868
+   "kata": "api.",
+   "mulai": 8.7,
+   "selesai": 9.06
   },
   {
-   "kata": "awalnya",
-   "mulai": 8.887,
-   "selesai": 9.419
+   "kata": "Awalnya",
+   "mulai": 9.24,
+   "selesai": 9.64
   },
   {
    "kata": "dari",
-   "mulai": 9.419,
-   "selesai": 9.778
+   "mulai": 9.64,
+   "selesai": 9.96
   },
   {
    "kata": "Surabaya,",
-   "mulai": 9.778,
-   "selesai": 10.438
+   "mulai": 9.96,
+   "selesai": 10.72
   },
   {
    "kata": "sekitar",
-   "mulai": 10.495,
-   "selesai": 11.155
+   "mulai": 10.92,
+   "selesai": 11.34
   },
   {
    "kata": "100",
-   "mulai": 11.155,
-   "selesai": 11.495
+   "mulai": 11.34,
+   "selesai": 11.76
   },
   {
    "kata": "tahun",
-   "mulai": 11.495,
-   "selesai": 11.853
+   "mulai": 11.76,
+   "selesai": 12.06
   },
   {
    "kata": "lalu.",
-   "mulai": 11.853,
-   "selesai": 12.193
+   "mulai": 12.06,
+   "selesai": 12.5
   },
   {
    "kata": "Seorang",
-   "mulai": 12.381,
-   "selesai": 12.789
+   "mulai": 12.66,
+   "selesai": 12.92
   },
   {
    "kata": "perantau",
-   "mulai": 12.789,
-   "selesai": 13.317
+   "mulai": 12.92,
+   "selesai": 13.4
   },
   {
    "kata": "dari",
-   "mulai": 13.317,
-   "selesai": 13.468
+   "mulai": 13.4,
+   "selesai": 13.64
   },
   {
    "kata": "Tiongkok,",
-   "mulai": 13.468,
-   "selesai": 13.997
+   "mulai": 13.64,
+   "selesai": 14.26
   },
   {
    "kata": "namanya",
-   "mulai": 14.072,
-   "selesai": 14.675
+   "mulai": 14.64,
+   "selesai": 14.96
   },
   {
-   "kata": "Goh",
-   "mulai": 14.675,
-   "selesai": 15.147
+   "kata": "Go",
+   "mulai": 14.96,
+   "selesai": 15.32
   },
   {
    "kata": "Soe",
-   "mulai": 15.147,
-   "selesai": 15.355
-  },
-  {
-   "kata": "Lut,",
-   "mulai": 15.355,
+   "mulai": 15.32,
    "selesai": 15.6
   },
   {
+   "kata": "Lut,",
+   "mulai": 15.6,
+   "selesai": 15.78
+  },
+  {
    "kata": "jualan",
-   "mulai": 15.713,
-   "selesai": 16.165
+   "mulai": 15.98,
+   "selesai": 16.3
   },
   {
    "kata": "kopi",
-   "mulai": 16.165,
-   "selesai": 16.448
+   "mulai": 16.3,
+   "selesai": 16.62
   },
   {
    "kata": "bubuk",
-   "mulai": 16.448,
-   "selesai": 16.787
+   "mulai": 16.62,
+   "selesai": 16.92
   },
   {
    "kata": "bikinan",
-   "mulai": 16.787,
-   "selesai": 17.183
+   "mulai": 16.92,
+   "selesai": 17.38
   },
   {
    "kata": "rumah.",
-   "mulai": 17.183,
-   "selesai": 17.41
+   "mulai": 17.38,
+   "selesai": 17.66
   },
   {
-   "kata": "Merknya",
-   "mulai": 17.749,
-   "selesai": 18.218
+   "kata": "Meraknya",
+   "mulai": 18.0,
+   "selesai": 18.42
   },
   {
    "kata": "dulu",
-   "mulai": 18.218,
-   "selesai": 18.463
+   "mulai": 18.42,
+   "selesai": 18.78
   },
   {
-   "kata": "Hap",
-   "mulai": 18.463,
-   "selesai": 19.067
+   "kata": "Hub",
+   "mulai": 18.78,
+   "selesai": 19.18
   },
   {
    "kata": "Ho",
-   "mulai": 19.067,
-   "selesai": 19.104
+   "mulai": 19.18,
+   "selesai": 19.5
   },
   {
-   "kata": "Chan,",
-   "mulai": 19.104,
-   "selesai": 19.463
+   "kata": "Chan.",
+   "mulai": 19.5,
+   "selesai": 19.8
   },
   {
-   "kata": "jualannya",
-   "mulai": 19.633,
-   "selesai": 20.28
+   "kata": "Jualannya",
+   "mulai": 20.0,
+   "selesai": 20.44
   },
   {
    "kata": "keliling",
-   "mulai": 20.28,
-   "selesai": 20.695
+   "mulai": 20.44,
+   "selesai": 20.82
   },
   {
    "kata": "kampung,",
-   "mulai": 20.695,
-   "selesai": 21.204
+   "mulai": 20.82,
+   "selesai": 21.48
   },
   {
    "kata": "sampai",
-   "mulai": 21.204,
-   "selesai": 21.751
+   "mulai": 21.82,
+   "selesai": 22.0
   },
   {
    "kata": "pelabuhan",
-   "mulai": 21.751,
-   "selesai": 22.336
+   "mulai": 22.0,
+   "selesai": 22.48
   },
   {
    "kata": "Tanjung",
-   "mulai": 22.336,
-   "selesai": 22.695
+   "mulai": 22.48,
+   "selesai": 22.84
   },
   {
    "kata": "Perak.",
-   "mulai": 22.695,
-   "selesai": 22.997
+   "mulai": 22.84,
+   "selesai": 23.18
   },
   {
    "kata": "Banyak",
-   "mulai": 22.997,
-   "selesai": 23.481
+   "mulai": 23.38,
+   "selesai": 23.64
   },
   {
    "kata": "pembelinya",
-   "mulai": 23.481,
-   "selesai": 23.953
+   "mulai": 23.64,
+   "selesai": 24.08
   },
   {
-   "kata": "pelaut,",
-   "mulai": 23.953,
-   "selesai": 24.368
+   "kata": "pelaut.",
+   "mulai": 24.08,
+   "selesai": 24.58
   },
   {
-   "kata": "nama",
-   "mulai": 24.481,
-   "selesai": 24.886
+   "kata": "Nama",
+   "mulai": 24.82,
+   "selesai": 25.0
   },
   {
    "kata": "kapal",
-   "mulai": 24.886,
-   "selesai": 25.188
+   "mulai": 25.0,
+   "selesai": 25.36
   },
   {
-   "kata": "api",
-   "mulai": 25.188,
-   "selesai": 25.566
+   "kata": "api,",
+   "mulai": 25.36,
+   "selesai": 25.86
   },
   {
    "kata": "katanya",
-   "mulai": 25.566,
-   "selesai": 26.207
+   "mulai": 26.06,
+   "selesai": 26.44
   },
   {
    "kata": "dari",
-   "mulai": 26.207,
-   "selesai": 26.471
+   "mulai": 26.44,
+   "selesai": 26.68
   },
   {
    "kata": "kapal",
-   "mulai": 26.471,
-   "selesai": 27.037
+   "mulai": 26.68,
+   "selesai": 27.14
   },
   {
    "kata": "yang",
-   "mulai": 27.037,
-   "selesai": 27.132
+   "mulai": 27.14,
+   "selesai": 27.26
   },
   {
    "kata": "dia",
-   "mulai": 27.132,
-   "selesai": 27.301
+   "mulai": 27.26,
+   "selesai": 27.52
   },
   {
    "kata": "naiki",
-   "mulai": 27.301,
-   "selesai": 27.66
+   "mulai": 27.52,
+   "selesai": 27.82
   },
   {
    "kata": "waktu",
-   "mulai": 27.66,
-   "selesai": 27.905
+   "mulai": 27.82,
+   "selesai": 28.08
   },
   {
-   "kata": "merantau,",
-   "mulai": 27.905,
-   "selesai": 28.471
+   "kata": "perantau.",
+   "mulai": 28.08,
+   "selesai": 28.68
   },
   {
-   "kata": "terus",
-   "mulai": 28.584,
-   "selesai": 28.953
+   "kata": "Terus",
+   "mulai": 28.68,
+   "selesai": 29.34
   },
   {
    "kata": "anaknya",
-   "mulai": 28.953,
-   "selesai": 29.726
+   "mulai": 29.34,
+   "selesai": 29.84
   },
   {
    "kata": "nerusin.",
-   "mulai": 29.726,
-   "selesai": 30.123
+   "mulai": 29.84,
+   "selesai": 30.42
   },
   {
    "kata": "Tahun",
-   "mulai": 30.399,
-   "selesai": 30.633
+   "mulai": 30.58,
+   "selesai": 30.78
   },
   {
-   "kata": "70-an,",
-   "mulai": 30.633,
-   "selesai": 31.331
+   "kata": "70",
+   "mulai": 30.78,
+   "selesai": 31.1
+  },
+  {
+   "kata": "-an,",
+   "mulai": 31.1,
+   "selesai": 31.48
   },
   {
    "kata": "mereka",
-   "mulai": 31.35,
-   "selesai": 31.671
+   "mulai": 31.72,
+   "selesai": 31.84
   },
   {
    "kata": "bangun",
-   "mulai": 31.671,
-   "selesai": 32.086
+   "mulai": 31.84,
+   "selesai": 32.2
   },
   {
    "kata": "pabrik",
-   "mulai": 32.086,
-   "selesai": 32.52
+   "mulai": 32.2,
+   "selesai": 32.66
   },
   {
    "kata": "dan",
-   "mulai": 32.52,
-   "selesai": 32.727
+   "mulai": 32.66,
+   "selesai": 32.96
   },
   {
    "kata": "pasang",
-   "mulai": 32.727,
-   "selesai": 33.256
+   "mulai": 32.96,
+   "selesai": 33.36
   },
   {
    "kata": "iklan",
-   "mulai": 33.256,
-   "selesai": 33.595
+   "mulai": 33.36,
+   "selesai": 33.68
   },
   {
    "kata": "di",
-   "mulai": 33.595,
-   "selesai": 33.727
+   "mulai": 33.68,
+   "selesai": 34.0
   },
   {
-   "kata": "TVRI,",
-   "mulai": 33.727,
-   "selesai": 34.425
+   "kata": "TVRI.",
+   "mulai": 34.0,
+   "selesai": 34.76
   },
   {
-   "kata": "bintangnya",
-   "mulai": 34.709,
-   "selesai": 35.416
+   "kata": "Bintangnya",
+   "mulai": 35.08,
+   "selesai": 35.68
   },
   {
    "kata": "Paimo,",
-   "mulai": 35.416,
-   "selesai": 35.869
+   "mulai": 35.68,
+   "selesai": 36.06
   },
   {
    "kata": "pelawak",
-   "mulai": 36.001,
-   "selesai": 36.492
+   "mulai": 36.32,
+   "selesai": 36.62
   },
   {
    "kata": "serimulat.",
-   "mulai": 36.492,
-   "selesai": 36.945
+   "mulai": 36.62,
+   "selesai": 37.12
   },
   {
    "kata": "Penjualannya",
-   "mulai": 37.12,
-   "selesai": 37.719
+   "mulai": 37.34,
+   "selesai": 37.94
   },
   {
    "kata": "langsung",
-   "mulai": 37.719,
-   "selesai": 38.455
+   "mulai": 37.94,
+   "selesai": 38.54
   },
   {
    "kata": "melesat.",
-   "mulai": 38.455,
-   "selesai": 38.813
+   "mulai": 38.54,
+   "selesai": 39.02
   },
   {
    "kata": "Tahun",
-   "mulai": 38.984,
-   "selesai": 39.245
+   "mulai": 39.16,
+   "selesai": 39.4
   },
   {
    "kata": "82,",
-   "mulai": 39.245,
-   "selesai": 39.717
+   "mulai": 39.4,
+   "selesai": 39.92
   },
   {
    "kata": "dia",
-   "mulai": 40.094,
-   "selesai": 40.415
+   "mulai": 40.36,
+   "selesai": 40.62
   },
   {
    "kata": "nekat",
-   "mulai": 40.415,
-   "selesai": 40.887
+   "mulai": 40.62,
+   "selesai": 41.02
   },
   {
    "kata": "beli",
-   "mulai": 40.887,
-   "selesai": 41.188
+   "mulai": 41.02,
+   "selesai": 41.28
   },
   {
    "kata": "mesin",
-   "mulai": 41.188,
-   "selesai": 41.453
+   "mulai": 41.28,
+   "selesai": 41.56
   },
   {
    "kata": "sangrai",
-   "mulai": 41.453,
-   "selesai": 41.792
+   "mulai": 41.56,
+   "selesai": 41.92
   },
   {
    "kata": "dari",
-   "mulai": 41.792,
-   "selesai": 41.962
+   "mulai": 41.92,
+   "selesai": 42.18
   },
   {
-   "kata": "Jerman,",
-   "mulai": 41.962,
-   "selesai": 42.377
+   "kata": "Jerman.",
+   "mulai": 42.18,
+   "selesai": 42.9
   },
   {
-   "kata": "harganya",
-   "mulai": 42.566,
-   "selesai": 43.466
+   "kata": "Harganya",
+   "mulai": 43.12,
+   "selesai": 43.72
   },
   {
    "kata": "80",
-   "mulai": 43.466,
-   "selesai": 43.9
+   "mulai": 43.72,
+   "selesai": 44.28
   },
   {
    "kata": "kali",
-   "mulai": 43.9,
-   "selesai": 44.447
+   "mulai": 44.28,
+   "selesai": 44.66
   },
   {
    "kata": "lipat",
-   "mulai": 44.447,
-   "selesai": 44.975
+   "mulai": 44.66,
+   "selesai": 45.04
   },
   {
    "kata": "mesin",
-   "mulai": 44.975,
-   "selesai": 45.22
+   "mulai": 45.04,
+   "selesai": 45.34
   },
   {
-   "kata": "lokal,",
-   "mulai": 45.22,
-   "selesai": 45.522
+   "kata": "lokal.",
+   "mulai": 45.34,
+   "selesai": 45.86
   },
   {
-   "kata": "uangnya",
-   "mulai": 45.692,
-   "selesai": 46.315
+   "kata": "Uangnya",
+   "mulai": 46.06,
+   "selesai": 46.58
   },
   {
    "kata": "pinjam",
-   "mulai": 46.315,
-   "selesai": 46.881
+   "mulai": 46.58,
+   "selesai": 47.1
   },
   {
-   "kata": "bank.",
-   "mulai": 46.881,
-   "selesai": 47.107
+   "kata": "bang.",
+   "mulai": 47.1,
+   "selesai": 47.28
   },
   {
    "kata": "Sekarang",
-   "mulai": 47.409,
-   "selesai": 47.949
+   "mulai": 47.64,
+   "selesai": 48.1
   },
   {
    "kata": "kopinya",
-   "mulai": 47.949,
-   "selesai": 48.346
+   "mulai": 48.1,
+   "selesai": 48.5
   },
   {
    "kata": "ada",
-   "mulai": 48.346,
-   "selesai": 48.629
+   "mulai": 48.5,
+   "selesai": 48.82
   },
   {
    "kata": "di",
-   "mulai": 48.629,
-   "selesai": 48.817
+   "mulai": 48.82,
+   "selesai": 48.98
   },
   {
-   "kata": "wabah.",
-   "mulai": 48.817,
-   "selesai": 48.912
+   "kata": "warung",
+   "mulai": 48.98,
+   "selesai": 49.24
   },
   {
-   "kata": "Barung",
-   "mulai": 48.931,
-   "selesai": 49.082
+   "kata": "mana",
+   "mulai": 49.24,
+   "selesai": 49.52
   },
   {
-   "kata": "mana-mana?",
-   "mulai": 49.082,
-   "selesai": 49.666
+   "kata": "-mana.",
+   "mulai": 49.52,
+   "selesai": 49.84
   },
   {
    "kata": "Kamu",
-   "mulai": 49.927,
-   "selesai": 50.221
+   "mulai": 50.12,
+   "selesai": 50.34
   },
   {
    "kata": "tim",
-   "mulai": 50.221,
-   "selesai": 50.334
+   "mulai": 50.34,
+   "selesai": 50.48
   },
   {
    "kata": "A,",
-   "mulai": 50.334,
-   "selesai": 50.598
+   "mulai": 50.48,
+   "selesai": 50.86
   },
   {
-   "kata": "kopi",
-   "mulai": 50.674,
-   "selesai": 51.127
+   "kata": "Kopi",
+   "mulai": 51.06,
+   "selesai": 51.26
   },
   {
-   "kata": "tubruk?",
-   "mulai": 51.127,
-   "selesai": 51.447
+   "kata": "Tu",
+   "mulai": 51.26,
+   "selesai": 51.38
+  },
+  {
+   "kata": "Bruk?",
+   "mulai": 51.38,
+   "selesai": 51.64
   },
   {
    "kata": "Atau",
-   "mulai": 51.61,
-   "selesai": 52.1
+   "mulai": 51.9,
+   "selesai": 52.26
   },
   {
    "kata": "tim",
-   "mulai": 52.1,
-   "selesai": 52.269
+   "mulai": 52.26,
+   "selesai": 52.46
   },
   {
    "kata": "B,",
-   "mulai": 52.269,
-   "selesai": 52.477
+   "mulai": 52.46,
+   "selesai": 52.7
   },
   {
-   "kata": "kopi",
-   "mulai": 52.59,
-   "selesai": 52.986
+   "kata": "Kopi",
+   "mulai": 52.9,
+   "selesai": 53.12
   },
   {
-   "kata": "susu?",
-   "mulai": 52.986,
-   "selesai": 53.269
+   "kata": "Susu?",
+   "mulai": 53.12,
+   "selesai": 53.44
   },
   {
    "kata": "Jawab",
-   "mulai": 53.464,
-   "selesai": 53.793
+   "mulai": 53.66,
+   "selesai": 53.88
   },
   {
    "kata": "di",
-   "mulai": 53.793,
-   "selesai": 53.85
+   "mulai": 53.88,
+   "selesai": 54.0
   },
   {
    "kata": "komen.",
-   "mulai": 53.85,
-   "selesai": 54.057
+   "mulai": 54.0,
+   "selesai": 54.28
   },
   {
    "kata": "Follow",
-   "mulai": 54.227,
-   "selesai": 54.592
+   "mulai": 54.54,
+   "selesai": 54.76
   },
   {
    "kata": "kantong",
-   "mulai": 54.592,
-   "selesai": 54.969
+   "mulai": 54.76,
+   "selesai": 55.08
   },
   {
    "kata": "kiri",
-   "mulai": 54.969,
-   "selesai": 55.233
+   "mulai": 55.08,
+   "selesai": 55.36
   },
   {
    "kata": "buat",
-   "mulai": 55.233,
-   "selesai": 55.478
+   "mulai": 55.36,
+   "selesai": 55.64
   },
   {
    "kata": "cerita",
-   "mulai": 55.478,
-   "selesai": 55.912
+   "mulai": 55.64,
+   "selesai": 56.0
   },
   {
    "kata": "merek",
-   "mulai": 55.912,
-   "selesai": 56.177
+   "mulai": 56.0,
+   "selesai": 56.28
   },
   {
    "kata": "jadul",
-   "mulai": 56.177,
-   "selesai": 56.46
+   "mulai": 56.28,
+   "selesai": 56.58
   },
   {
    "kata": "lainnya.",
-   "mulai": 56.46,
-   "selesai": 56.743
+   "mulai": 56.58,
+   "selesai": 56.94
   }
  ]
 }
