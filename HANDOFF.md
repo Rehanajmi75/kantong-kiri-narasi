@@ -2,7 +2,7 @@
 
 **Baca berkas ini dulu.** Isinya cukup untuk melanjutkan kerja dari perangkat atau akun Claude mana pun.
 
-Bagian tulisan tangan terakhir diperbarui: **Kamis 31 Desember 2026, 21.55 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
+Bagian tulisan tangan terakhir diperbarui: **Sabtu 2 Januari 2027, 21.55 WIB**. Bagian [status dan jadwal](#status-dan-jadwal) menyusun dirinya sendiri dan punya jamnya sendiri.
 
 ## Mulai di sesi Claude baru
 
@@ -44,7 +44,8 @@ Catatan kerja dipisah per peran (produksi, penayangan, analisa) di repo privat, 
 - Dua tokoh tetap: Pak Kantong, dan Upi yang selalu bertanya "kok bisa?".
 - 13 karakter anime yang disetujui. Wajah dalam satu video harus berbeda.
 - Gambar dulu, baru video: gambar kunci dinilai Raihan sekaligus per kelompok video. Sekitar 3 latar per video.
-- Pembuka video dibuat bikin penasaran: hal yang janggal, pertanyaan, satu petunjuk, jawabannya belakangan. Aturannya di `panduan/genre-dan-gaya.md` bagian Pembuka.
+- Pembuka video dibuat bikin penasaran: hal yang janggal, pertanyaan, satu petunjuk, jawabannya belakangan. Berlaku untuk video yang dibuat mulai 3 Januari 2027; yang sudah terjadwal tidak diubah. Aturannya di `panduan/genre-dan-gaya.md` bagian Pembuka.
+- **Latar kartun 3D, mulai 3 Januari 2027:** satu dari dua video harian memakai latar 3D bergaya kartun (bukan realistis), yang satu lagi tetap latar lukisan. Upi dan warga tetap 2D di keduanya. Tempat yang belum ada di pustaka 2D langsung dibangun dalam 3D. Setiap bagian 3D baru wajib masuk daftar bertag di `animasi2d/anime/pustaka/`. Caranya di [panduan/latar-3d.md](panduan/latar-3d.md).
 - Suara langsung ElevenLabs, sekali saja setelah naskah final. Pengecualian: cerita lele jadi ketua RT (Short 70) dicoba dengan suara gratis dulu.
 - Video di Cloudflare R2 disimpan paling lama 7 hari sesudah tayang, bahan ringannya tetap. Pemakaian R2 tidak boleh lewat 10 GB. Rinciannya di [r2/README.md](r2/README.md).
 - **Video tidak boleh terlihat publik di GitHub** (Raihan, 24 Des). Render baru selalu lewat `r2/render.py`: videonya privat di R2, dan yang lewat GitHub hanya salinan terkunci yang terhapus setelah sehari. Video tidak pernah ditaruh terbuka di cabang.
@@ -78,7 +79,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sab 2 Jan 2027 19.42 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sab 2 Jan 2027 21.53 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -112,7 +113,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Tayang (WIB) | Post |
 |---|---|
 | Sab 2 Jan 17.00 | [s48-aqua](tiktok/post/s48-aqua.md) (jamnya sudah lewat, jalankan aksi=status) |
-| Sab 2 Jan 21.00 | [s13-lele](tiktok/post/s13-lele.md) |
+| Sab 2 Jan 21.00 | [s13-lele](tiktok/post/s13-lele.md) (jamnya sudah lewat, jalankan aksi=status) |
 | Min 3 Jan 12.00 | [s49-jebakan-nyamuk](tiktok/post/s49-jebakan-nyamuk.md) |
 | Min 3 Jan 17.00 | [s50-ojek-payung](tiktok/post/s50-ojek-payung.md) |
 | Min 3 Jan 21.00 | [s05-krismon](tiktok/post/s05-krismon.md) |
@@ -336,7 +337,13 @@ Sudah tayang di Instagram: 44 Reels. Link-nya di [catatan](instagram/status-inst
 ## Yang menunggu Raihan dan yang harus dilanjutkan
 
 Sejak 29 Desember 2026 ada di repo privat `kantong-kiri-privat`: yang menunggu Raihan di `kerja/terbuka.md`, yang harus dilanjutkan di `tim/<peran>/CATATAN.md`. Perbarui di sana, bukan di sini.
-Naskah dan paket unggah yang videonya belum mulai dibuat (sekarang Short 64 sampai 69 dan 71 sampai 74) juga di sana, folder `belum-tayang/`. Gambar kunci dan sampul Short 64 sampai 69 sudah disetujui 29 Desember, jadi videonya boleh dibuat, dua per hari; berikutnya Short 64 dan 65. Gambar Short 71 sampai 74 jadi 1 Januari dan menunggu dilihat Raihan, jadi videonya belum boleh dibuat. Izin tayangnya belum ada. Video Short 60 dan 61 (jadi 31 Desember) serta 62 dan 63 (jadi 1 Januari) masih menunggu izin tayang. Cara memindahkannya ke sini saat suaranya mau dibuat ada di README folder itu.
+Naskah dan paket unggah yang videonya belum mulai dibuat (sekarang Short 66 sampai 69, 71, 72, dan 74) juga di sana, folder `belum-tayang/`. Cara memindahkannya ke sini saat suaranya mau dibuat ada di README folder itu.
+
+Keadaan per 2 Januari 2027:
+
+- **Sudah diizinkan di YouTube, TikTok, Instagram, dan Facebook:** Short 60 sampai 65 (9 Januari 17.00 sampai 12 Januari 12.00) dan obat nyamuk bakar, `s202` (17 Januari 17.00). Semuanya sudah terjadwal atau mengantre, lihat tabel di atas.
+- **Gambar sudah disetujui, video boleh dibuat:** Short 66 sampai 69, 71, 72, dan 74, dua per hari. Berikutnya Short 66 dan 67. Izin tayangnya belum ada.
+- **Video jadi, izin tayang belum ada:** Short 73 nasgor keliling, video pertama berlatar 3D, rencananya 16 Januari 17.00. Izinnya ditanyakan di permintaan harian 3 Januari. Jangan diunggah atau dijadwalkan sebelum itu.
 
 ## Cara kerja
 
