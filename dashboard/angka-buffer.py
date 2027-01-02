@@ -1,10 +1,11 @@
-"""Membaca statistik post TikTok dan Instagram yang sudah tayang, dari Buffer. Hanya membaca, tidak mengubah apa pun di sana.
+"""Membaca statistik post TikTok, Instagram, dan Halaman Facebook yang sudah tayang, dari Buffer. Hanya membaca, tidak mengubah apa pun di sana.
 
     python dashboard/angka-buffer.py coba [--gembok <berkas>]   # jenis angka yang ada; isi lengkapnya hanya ke <berkas>
     python dashboard/angka-buffer.py catat                      # menambah views, like, komentar ke dashboard/bacaan-buffer.jsonl
 
-Repo dan log GitHub ini publik. Yang dicatat hanya views, like, dan komentar, yang memang terlihat siapa saja di TikTok dan
-Instagram. Angka yang tidak terlihat umum (lama tonton, jangkauan, disimpan) hanya ditulis ke <berkas>, yang dikunci workflow
+Repo dan log GitHub ini publik. Yang dicatat hanya views, like, dan komentar. Untuk Facebook, Buffer tidak memberi views, jadi
+"views" di catatan diisi impressions: berapa kali video muncul di layar. Jumlah pengikut Halaman tidak disediakan Buffer.
+Angka lain yang tidak terlihat umum (lama tonton, jangkauan, disimpan) hanya ditulis ke <berkas>, yang dikunci workflow
 sebelum keluar dari runner. Buffer memperbarui angkanya sekali sehari, sampai 30 hari sesudah tayang.
 """
 import argparse
@@ -21,9 +22,10 @@ tb = importlib.util.module_from_spec(_spek)
 _spek.loader.exec_module(tb)
 CATATAN = os.path.join(AKAR, "dashboard", "bacaan-buffer.jsonl")
 AKUN = {"tiktok": "kantongceritaid", "instagram": "kantongkiriid", "facebook": "kantong cerita"}
+VIEWS = {"facebook": "impressions"}  # selain yang di sini: "views"
 KUERI = ("query($o: OrganizationId!, $c: [ChannelId!], $a: String) { posts(first: 50, after: $a, input: {organizationId: $o, "
          "filter: {channelIds: $c, status: [sent]}}) { edges { node { id text dueAt sentAt externalLink metricsUpdatedAt "
-         "metrics { type name value unit description } } } pageInfo { hasNextPage endCursor } } }")
+         "metrics { type name value unit } } } pageInfo { hasNextPage endCursor } } }")
 
 
 def baca():
@@ -47,10 +49,10 @@ def baca():
     return hasil
 
 
-def ada(p):
+def ada(p, views="views"):
     """Angkanya sudah terbaca sesudah post itu tayang. Nol views berarti platform belum mengirim angkanya."""
     return bool(p["metricsUpdatedAt"] and p["sentAt"] and p["metricsUpdatedAt"] > p["sentAt"]
-                and any(m["type"] == "views" and m["value"] for m in p["metrics"] or []))
+                and any(m["type"] == views and m["value"] for m in p["metrics"] or []))
 
 
 def catat(hasil):
@@ -61,12 +63,12 @@ def catat(hasil):
             for b in map(json.loads, filter(str.strip, f)):
                 lama[b["platform"]] = b["post"]
     for p, post in hasil.items():
-        baru = {}
-        for x in filter(ada, post):
+        baru, views = {}, VIEWS.get(p, "views")
+        for x in (x for x in post if ada(x, views)):
             kode = re.search(r"/(?:video|reel)/([\w-]+)", x["externalLink"] or "")
             if kode:
                 m = {a["type"]: int(a["value"] or 0) for a in x["metrics"]}
-                baru[kode[1]] = {"views": m["views"], "likes": m.get("reactions"), "komentar": m.get("comments"),
+                baru[kode[1]] = {"views": m[views], "likes": m.get("reactions"), "komentar": m.get("comments"),
                                  "dibaca": x["metricsUpdatedAt"][:16] + "Z"}
         if not baru or baru == lama.get(p):
             print(f"{p}: tidak ada angka baru")
@@ -89,10 +91,6 @@ def main():
     if a.aksi == "catat":
         catat(hasil)
         return
-    for j in tb.gql('{ __schema { types { name fields { name } } } }')["__schema"]["types"]:  # nama isian saja, tanpa nilainya
-        cocok = [f["name"] for f in j["fields"] or [] if re.search("follow|fan|audience|subscri", f["name"], re.I)]
-        if cocok or j["name"].startswith("Facebook"):
-            print(f"{j['name']}: {', '.join(cocok or [f['name'] for f in j['fields'] or []])}")
     for p, post in hasil.items():
         isi = Counter(f"{m['type']} ({m['unit']})" for x in post for m in x["metrics"] or [] if m["value"])
         print(f"{p}: {len(post)} post tayang, {sum(bool(x['metrics']) for x in post)} punya angka")

@@ -1,6 +1,6 @@
 # Dashboard "Rapor YouTube Kantong Kiri"
 
-Halaman pribadi di claude.ai milik Raihan. Isinya papan jadwal (Draft, Produksi, Siap, Terjadwal, Published) untuk YouTube, TikTok, dan Instagram, plus tab angka views.
+Halaman pribadi di claude.ai milik Raihan. Isinya papan jadwal (Draft, Produksi, Siap, Terjadwal, Published) untuk YouTube, TikTok, Instagram, dan Facebook, plus tab angka views.
 Alamat halamannya sengaja tidak ditulis di sini karena repo ini publik. Di sesi Claude yang masuk ke akun Raihan, cari artifact berjudul **Rapor YouTube Kantong Kiri**.
 Di akun Claude lain halaman itu tidak bisa dibuka. Buat yang baru dari `dashboard/index.html` di repo privat `kantong-kiri-privat` dan data di folder ini.
 
@@ -14,8 +14,8 @@ Di akun Claude lain halaman itu tidak bisa dibuka. Buat yang baru dari `dashboar
 | `publik.json` | Id video YouTube yang sudah dipastikan publik, diisi otomatis |
 | `segarkan.py` | Cara lama lewat workflow, untuk pemeriksaan silang |
 | `angka.py` | Dipakai `papan.yml`: mencatat views dan like 15 video terbaru dari feed resmi YouTube (RSS, tanpa kunci) |
-| `angka-buffer.py` | Dipakai `angka-buffer.yml` tiap hari: mencatat views, like, dan komentar TikTok dan Instagram dari Buffer. Hanya membaca |
-| `bacaan-buffer.jsonl` | Bacaan itu, satu baris per platform. Kuncinya nomor video TikTok atau kode Reel |
+| `angka-buffer.py` | Dipakai `angka-buffer.yml` tiap hari: mencatat views, like, dan komentar TikTok, Instagram, dan Facebook dari Buffer. Hanya membaca |
+| `bacaan-buffer.jsonl` | Bacaan itu, satu baris per platform. Kuncinya nomor video TikTok atau kode Reel. Di baris Facebook, `views` berarti berapa kali muncul di layar |
 | `tonton.py` | Menyusun `tonton.json` untuk kartu lama tonton. Hasilnya tidak ditaruh di repo |
 | `bacaan.jsonl`, `pembacaan-awal.json` | Semua bacaan angka. `feed` = otomatis, `lengkap` = semua video termasuk komentar |
 | `video-info.json` | Isian per video: gaya, durasi, dan nama yang tidak bisa dibaca otomatis |
@@ -28,10 +28,11 @@ Cukup salinan repo ini. Tidak perlu masuk GitHub, menjalankan workflow, atau fol
 2. Kalau muncul `CEK YOUTUBE`, buka alamat itu. Kalau videonya memang publik, ulangi langkah 1 dengan `--publik <id>`. Kalau tidak, biarkan.
 3. Unggah `jadwal.json` ke artifact, lalu `update` dokumen `datasets/jadwal`: `source.url` ke berkas baru, `updated.at` jam sekarang (UTC).
 
-Isi papan datang dari `youtube/status-unggahan.jsonl`, `dashboard/publik.json` (diisi `papan.yml` sesudah jam tayang), `tiktok/status-tiktok.jsonl`, `tiktok/antrean.txt`, `instagram/status-instagram.jsonl`, dan `rencana.txt`.
+Isi papan datang dari `youtube/status-unggahan.jsonl`, `dashboard/publik.json` (diisi `papan.yml` sesudah jam tayang), `tiktok/status-tiktok.jsonl`, `tiktok/antrean.txt`, `instagram/status-instagram.jsonl`, `facebook/status-facebook.jsonl`, `facebook/antrean.txt`, dan `rencana.txt`.
 Ukuran penyimpanan R2 di atas papan datang dari `r2/pemakaian.json` lewat `jadwal.py` yang sama, jadi tidak ada langkah tambahan. Merah mulai 8 GB.
 Video baru cukup ditulis di `rencana.txt`. Kolomnya mengikuti keadaan: diawali "video jadi" = Siap, berisi "video sedang" (misalnya "video sedang dibuat") = Produksi, selain itu Draft. Gambar yang sudah disetujui tetap Draft sampai videonya benar-benar mulai dibuat (Raihan, 24 Des). Nama pendek yang lebih enak dibaca bisa ditambah di `nama` pada `rencana.json`.
 Tab Instagram terisi sendiri: 25 Reels pertama dari `instagram-awal.jsonl`, sesudahnya dari `instagram/status-instagram.jsonl` (satu baris JSON per kejadian seperti catatan TikTok: `waktu`, `nama`, `status`, `dueAt`, `url`; baris terakhir per `nama` yang berlaku). Reels tanpa `nama` dikenali dari link atau jam tayangnya. Selama catatan itu belum menyebut sebuah video, kartunya mengikuti Draft atau Produksi di YouTube, atau Siap dengan alasannya. Jam dan izinnya dibaca dari `instagram/post/*.md` dan `instagram/antrean.txt`. Tidak pernah ditulis Terjadwal tanpa catatan.
+Tab Facebook terisi sendiri dari `facebook/status-facebook.jsonl` dan `facebook/antrean.txt`, mulai Halamannya tayang 29 Des 2026 21.00. Video lama hanya muncul kalau memang dipilih untuk Facebook. Yang tidak ada di catatan maupun antrean mengikuti Draft atau Produksi di YouTube, atau Siap dengan "Menunggu izinmu". Catatan tayangnya baru ditulis siang atau sore berikutnya, jadi post 21.00 wajar masih Terjadwal sampai besoknya.
 `segarkan.py` adalah cara lama yang membaca daftar lengkap lewat workflow, untuk pemeriksaan silang.
 
 Raihan meminta pembaruan tiap hari 10 menit setelah jam tayang (12.10, 17.10, 21.10 WIB; slot 18.00 pindah ke 17.00 sejak 27 Des 2026). Kabari dia hanya kalau ada video yang belum tayang padahal sudah jamnya.
@@ -47,8 +48,10 @@ Angkanya otomatis, analisanya tidak. Bagian Analisa, Perbanyak, Tahan dulu, dan 
 Komentar dan video di luar 15 terbaru hanya berubah lewat bacaan lengkap (`youtube.yml` aksi=daftar, video_id=semua), ditambahkan sebagai baris `lengkap` di `bacaan.jsonl`. Lama tonton dan retensi YouTube tidak terbaca, jangan ditebak.
 Gaya video baru diisi dari genrenya. Kalau berbeda, atau untuk mencatat durasinya, tambah id-nya di `video-info.json`.
 
-## Angka TikTok dan Instagram
+## Angka TikTok, Instagram, dan Facebook
 Dibaca dari Buffer dengan key yang sama dengan penjadwalan (izin baca statistiknya sudah ada), 09.13 dan 20.13 WIB. Hasilnya masuk ke `jadwal.json` lewat `jadwal.py`, jadi ikut pembaruan papan tanpa langkah tambahan. Buffer memperbarui angkanya sekali sehari, sampai 30 hari sesudah tayang. Post yang belum terbaca, atau yang dilaporkan nol views, dibiarkan kosong.
+
+Untuk Halaman Facebook, Buffer memberi impressions (berapa kali video muncul di layar), reach, reaksi, komentar, share, dan klik. Views dan lama tonton tidak ada, jadi kolomnya di halaman diberi nama "Tampil di Facebook" dan tidak dijumlahkan dengan views platform lain. Jumlah pengikut Halaman tidak disediakan API Buffer, dan di Facebook sendiri hanya terlihat sesudah masuk (dicek 2 Jan 2027).
 
 Lama tonton, jangkauan, dan simpan tidak terlihat umum, jadi **tidak ditulis di repo atau log ini**. Kartu "Berapa lama orang menonton" memakai `datasets/tonton`, yang diperbarui dari sesi Claude:
 

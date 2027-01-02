@@ -274,9 +274,43 @@ for h in [h for h in hasil if h["platform"] == "YouTube"]:
         continue
     sama = h["status"] in ("Draft", "Produksi")
     hasil.append({**h, "platform": "Instagram", "status": h["status"] if sama else "Siap", "catatan": h["catatan"] if sama else "Belum masuk jadwal Instagram", "url": ""})
+# Halaman Facebook. Catatannya facebook/status-facebook.jsonl, izinnya facebook/antrean.txt, jamnya dari facebook/post atau instagram/post.
+# Halamannya mulai 29 Des 2026 jam 21.00. Video yang tayang di YouTube sebelum itu hanya muncul kalau memang dipilih untuk Facebook.
+akhir_fb, dibaca_fb = {}, ""
+for b in baris("facebook/status-facebook.jsonl"):
+    akhir_fb[b["nama"]] = b
+    dibaca_fb = b["waktu"][:16].replace("T", " ")
+F_FB = os.path.join(repo, "facebook/antrean.txt")
+antre_fb = {l.split()[0] for l in open(F_FB, encoding="utf-8") if l.strip() and not l.startswith("#")} if os.path.exists(F_FB) else set()
+
+
+def jam_fb(k):
+    for d in ("facebook", "instagram"):
+        p = os.path.join(repo, d, "post", k + ".md")
+        m = re.search(r"^Jadwal: (\d{4}-\d\d-\d\d \d\d:\d\d)", open(p, encoding="utf-8").read(), re.M) if os.path.exists(p) else None
+        if m:
+            return m[1]
+    return ""
+
+
+for k in {**akhir_fb, **dict.fromkeys(sorted(antre_fb - set(akhir_fb)))}:
+    b = akhir_fb.get(k)
+    w = wib(re.sub(r"\.\d+", "", b["dueAt"])) if b else jam_fb(k)
+    st = {"sent": "Published", "scheduled": "Terjadwal", "sending": "Terjadwal"}.get(b["status"], "Siap") if b else "Siap"
+    ct = "" if b and st != "Siap" else "Perlu dicek di Buffer" if b else "Menunggu antrean Facebook"
+    if st == "Terjadwal" and w <= sekarang <= (datetime.strptime(w, "%Y-%m-%d %H:%M") + timedelta(hours=24)).strftime("%Y-%m-%d %H:%M"):
+        ct = "Jamnya sudah lewat, catatan Facebook menyusul"  # dicatat facebook.yml siang atau sore berikutnya, jadi yang 21.00 baru besoknya
+    v, g = nama(k)
+    hasil.append({"platform": "Facebook", "video": v, "genre": g, "waktu": w, "status": st, "catatan": ct, "url": (b or {}).get("url") or ""})
+sudah = {h["video"] for h in hasil if h["platform"] == "Facebook"}
+for h in [h for h in hasil if h["platform"] == "YouTube"]:
+    if h["video"] in sudah or (h["waktu"] and h["waktu"] < "2026-12-29 21:00"):
+        continue
+    sama = h["status"] in ("Draft", "Produksi")
+    hasil.append({**h, "platform": "Facebook", "status": h["status"] if sama else "Siap", "catatan": h["catatan"] if sama else "Menunggu izinmu", "url": ""})
 # Satu video untuk semua platform: kalau di satu tab sudah jadi, di tab lain tidak boleh masih Draft atau Produksi.
 jadi = {h["video"] for h in hasil if h["status"] in ("Siap", "Terjadwal", "Published")}
-TUNGGU = {"YouTube": "Menunggu dijadwalkan", "TikTok": "Menunggu antrean TikTok", "Instagram": "Belum masuk jadwal Instagram"}
+TUNGGU = {"YouTube": "Menunggu dijadwalkan", "TikTok": "Menunggu antrean TikTok", "Instagram": "Belum masuk jadwal Instagram", "Facebook": "Menunggu izinmu"}
 for h in hasil:
     if h["status"] in ("Draft", "Produksi") and h["video"] in jadi:
         h.update(status="Siap", catatan=TUNGGU[h["platform"]])
@@ -292,7 +326,7 @@ for h in hasil:
     if h["platform"] == "Instagram" and h["catatan"] == TUNGGU["Instagram"] and h["video"] in rencana_ig:
         w, izin = rencana_ig[h["video"]]
         h.update(waktu=w or h["waktu"], catatan="Menunggu antrean Instagram" if izin else "Menunggu izinmu")
-URUT = {"YouTube": 0, "TikTok": 1, "Instagram": 2}
+URUT = {"YouTube": 0, "TikTok": 1, "Instagram": 2, "Facebook": 3}
 hasil.sort(key=lambda h: (h["waktu"] or "9", URUT[h["platform"]]))
 # Pemakaian R2, ditulis workflow R2 di r2/pemakaian.json. Ditaruh di tiap baris supaya ikut pembaruan papan yang sama.
 try:
@@ -305,8 +339,9 @@ for h in hasil:
     h.update(r2)
     h["kunci"] = f'{h["platform"]} {h["waktu"]} {h["video"]}'
     h["gambar"] = SAMPUL.get(h["video"], {}).get("url", "")
-    h["dibaca"] = {"YouTube": dibaca_yt, "TikTok": dibaca_tt, "Instagram": dibaca_ig}[h["platform"]]
-# Views, like, dan komentar TikTok dan Instagram, dicatat angka-buffer.yml. Yang belum terbaca dibiarkan kosong.
+    h["dibaca"] = {"YouTube": dibaca_yt, "TikTok": dibaca_tt, "Instagram": dibaca_ig, "Facebook": dibaca_fb}[h["platform"]]
+# Views, like, dan komentar TikTok, Instagram, dan Facebook, dicatat angka-buffer.yml. Yang belum terbaca dibiarkan kosong.
+# Untuk Facebook, "views" adalah berapa kali videonya muncul di layar (impressions).
 angka = {}
 F_ANGKA = os.path.join(sini, "bacaan-buffer.jsonl")
 for l in open(F_ANGKA, encoding="utf-8") if os.path.exists(F_ANGKA) else []:
@@ -315,7 +350,7 @@ for l in open(F_ANGKA, encoding="utf-8") if os.path.exists(F_ANGKA) else []:
             angka[k] = {"views": x["views"], "likes": x["likes"], "komentar": x["komentar"], "angka_dibaca": wib(x["dibaca"])}
     except (ValueError, KeyError, TypeError, AttributeError):
         if l.strip():
-            print("LEWATI baris angka TikTok/Instagram yang rusak:", l.strip()[:60])
+            print("LEWATI baris angka TikTok, Instagram, atau Facebook yang rusak:", l.strip()[:60])
 for h in hasil:
     k = re.search(r"/(?:video|reel)/([\w-]+)", h["url"])
     h.update(angka.get(k[1] if k else "", {"views": None, "likes": None, "komentar": None, "angka_dibaca": ""}))
@@ -324,7 +359,8 @@ json.dump({"rows": hasil, "meta": [
     {"label": "Sumber YouTube", "value": ("Catatan unggahan di repo dan cek publik ke YouTube" if log == "-" else "Daftar video dari YouTube") + f", dibaca {dibaca_yt} WIB"},
     {"label": "Sumber TikTok", "value": f"Catatan Buffer di repo, dibaca {dibaca_tt} WIB"},
     {"label": "Sumber Instagram", "value": f"Catatan Buffer di repo, dibaca {dibaca_ig} WIB"},
-    {"label": "Sumber angka TikTok dan Instagram", "value": "Statistik Buffer, dicatat di dashboard/bacaan-buffer.jsonl"},
+    {"label": "Sumber Facebook", "value": f"Catatan Buffer di repo, dibaca {dibaca_fb} WIB"},
+    {"label": "Sumber angka TikTok, Instagram, dan Facebook", "value": "Statistik Buffer, dicatat di dashboard/bacaan-buffer.jsonl. Facebook: berapa kali muncul di layar, bukan views"},
     {"label": "Sumber penyimpanan R2", "value": f"r2/pemakaian.json di repo, dibaca {r2['r2_waktu'] or '-'} WIB"},
     {"label": "jadwal.py", "value": open(os.path.abspath(__file__), encoding="utf-8").read(), "type": "code", "lang": "python"}]},
     open(keluar, "w", encoding="utf-8"), ensure_ascii=False, indent=0)

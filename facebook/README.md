@@ -33,4 +33,5 @@ Kalau jam Instagram sebuah video dipindah, kode Facebook-nya ikut berubah: hitun
 - Sampul tidak bisa dipilih lewat Buffer. Gambar sampul tetap ditempel di 0,1 detik pertama video, dan Facebook memilih sendiri yang ditampilkan.
 - Yang jamnya sudah lewat dilewati, tidak disusulkan. Hapus barisnya dari `antrean.txt`, supaya R2 tidak menunggunya.
 - Batas: 10 Reels terjadwal (antrean mengisi 9). Jatah API Buffer gratis 1.000 permintaan per 30 hari per channel, dipakai bersama. `cek-akun` mencetak sisanya. Run tanpa kerja tidak memanggil Buffer.
+- Angka tiap Reel dibaca `dashboard/angka-buffer.py` dua kali sehari dan tampil di halaman Rapor. Lihat [dashboard/README.md](../dashboard/README.md#angka-tiktok-instagram-dan-facebook).
 - Horor tidak ditayangkan di sini.
