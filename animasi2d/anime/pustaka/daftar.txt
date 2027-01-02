@@ -581,3 +581,5 @@ batuSudut | pk | benda | batu pecah tajam kerikil balas | PUS.batuSudut(c,0,0,1.
 batuBulat | pk | benda | batu kali bulat licin | PUS.batuBulat(c,0,0,1.5)
 keretaDepan | pk | benda | muka kereta api depan | PUS.keretaDepan(c,t)
 mesinPecok | pk | benda | kereta mesin pemadat batu rel pecok kuning | PUS.mesinPecok(c,t,1)
+pakPotong | pk | efek | pak kantong berdiri di samping potongan tanah rel | PUS.pemandangan(c,1010);kamRel();PUS.pakPotong(c,t,848,.75,{})
+isiBalas | pk | benda | timbunan batu balas trapesium rel | c.drawImage(PUS.isiBalas(0),40,700)
