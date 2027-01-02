@@ -77,7 +77,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sab 2 Jan 2027 10.12 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sab 2 Jan 2027 10.21 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -98,8 +98,15 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Jum 8 Jan 12.00 | Helm Bekas Jatuh Masih Mulus, Kok Harus Diganti? | `mQiI-R3dYho` |
 | Jum 8 Jan 17.00 | Penghasilan Tukang Sol Sepatu: Dulu Sehari Setengah Gram Emas | `AENdHcGxpOY` |
 | Sab 9 Jan 12.00 | Odol Itu Ternyata Nama Merek, Bukan Pasta Gigi | `SGRLANAmkg4` |
+| Sab 9 Jan 17.00 | Bikin Telur Asin di Rumah, Kok Bisa Asin Sampai Dalam? | `TtFTIH30314` |
+| Min 10 Jan 12.00 | Jualan Cilok, Nabung Rp10 Ribu Sehari, Bisa Naik Haji? | `pFF0yqWfeDM` |
+| Min 10 Jan 17.00 | Kopi Kapal Api: Berani Utang Demi Mesin Seharga 80 Kali Lipat | `19pREH6Tx2I` |
+| Sen 11 Jan 12.00 | Uang Rp500 Gambar Monyet, Masih Laku Nggak Sekarang? | `CozuPTgItek` |
+| Sen 11 Jan 17.00 | Kenapa Rel Kereta Penuh Kerikil? Batunya Sengaja Dipecah | `SJr1XZqwZf8` |
+| Sel 12 Jan 12.00 | Kembalian Diganti Permen, Boleh Ditolak Nggak? | `xDtowCAjOU4` |
 | Sel 12 Jan 17.00 | Mesin ATM Pertama Belum Pakai Kartu, Terus Pakai Apa? | `BUkVznkFFzs` |
 | Jum 15 Jan 12.00 | Kenapa Karet Pintu Kulkas Ada Magnetnya? | `LDjnuOq-kY8` |
+| Min 17 Jan 17.00 | Obat Nyamuk Bakar Dulunya Lurus, Kok Jadi Melingkar? | `-N3OGY96cVU` |
 
 ### TikTok, sudah masuk Buffer (10 dari 10 tempat)
 
@@ -196,20 +203,14 @@ Sudah tayang di Instagram: 42 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Slot usulan | Video | Naskah | Suara final | Adegan | Paket unggah | Keadaan |
 |---|---|---|---|---|---|---|
-| Sab 9 Jan 17.00 | short-60-telur-asin | ada | ada | ada | ada | video jadi 31 Des, menunggu izin tayang dari Raihan |
-| Min 10 Jan 12.00 | short-61-cilok-haji | ada | ada | ada | ada | video jadi 31 Des, menunggu izin tayang dari Raihan |
-| Min 10 Jan 17.00 | short-62-kapal-api | ada | ada | ada | ada | video jadi 1 Jan, menunggu izin tayang dari Raihan |
-| Sen 11 Jan 12.00 | short-63-uang-500-orang-utan | ada | ada | ada | ada | video jadi 1 Jan, menunggu izin tayang dari Raihan |
-| Sen 11 Jan 17.00 | short-64-kerikil-rel | ada | ada | ada | ada | video jadi 2 Jan, menunggu izin tayang dari Raihan |
-| Sel 12 Jan 12.00 | short-65-kembalian-permen | ada | ada | ada | ada | video jadi 2 Jan, menunggu izin tayang dari Raihan |
 | Rab 13 Jan 12.00 | short-66-tutup-pulpen | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
 | Rab 13 Jan 17.00 | short-67-uang-pertama-1946 | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
 | Kam 14 Jan 12.00 | short-68-kopiko-luar-angkasa | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
 | Kam 14 Jan 17.00 | short-69-bikin-tauge | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
-| Jum 15 Jan 17.00 | short-71-koin-kerokan-benggol | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar menunggu dilihat Raihan |
-| Sab 16 Jan 12.00 | short-72-cap-lang-jerman | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar menunggu dilihat Raihan |
-| Sab 16 Jan 17.00 | short-73-nasgor-keliling | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar menunggu dilihat Raihan |
-| Min 17 Jan 12.00 | short-74-gerigi-koin | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar menunggu dilihat Raihan |
+| Jum 15 Jan 17.00 | short-71-koin-kerokan-benggol | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 2 Jan, video boleh dibuat |
+| Sab 16 Jan 12.00 | short-72-cap-lang-jerman | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 2 Jan, video boleh dibuat |
+| Sab 16 Jan 17.00 | short-73-nasgor-keliling | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 2 Jan, video boleh dibuat |
+| Min 17 Jan 12.00 | short-74-gerigi-koin | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 2 Jan, video boleh dibuat |
 
 **Berkas post TikTok yang belum diizinkan Raihan:** s60-telur-asin (Sab 9 Jan 17.00), s61-cilok-haji (Min 10 Jan 12.00), s62-kapal-api (Min 10 Jan 17.00), s63-uang-500-orang-utan (Sen 11 Jan 12.00), s64-kerikil-rel (Sen 11 Jan 17.00), s65-kembalian-permen (Sel 12 Jan 12.00), s202-obat-nyamuk (Min 17 Jan 17.00).
 
