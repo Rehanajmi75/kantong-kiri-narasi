@@ -43,12 +43,28 @@ Baris bertanda **[usulan]** ditulis Claude dan belum dicek Raihan satu per satu.
 
 **Genre 6.** Masalah muncul, dipasang solusinya, "Ini namanya ...", lalu masalah berikutnya. Kata **"selamat" hanya sekali, di akhir solusi**, bukan di pembuka. Bendanya bergantian, jangan gerobak terus.
 
+## Pembuka
+
+Berlaku sejak 2 Januari 2027, untuk semua naskah yang suaranya belum dibuat. Tujuannya orang bertanya-tanya dulu, baru mendapat jawaban.
+
+1. **Kalimat pertama:** hal yang janggal dari benda atau angkanya, bukan pengenalan topik. Lalu pertanyaan pendek: kenapa, gimana, buat apa, ngapain.
+2. **Kalimat berikutnya:** satu petunjuk, bukan jawabannya. Jangan "Bisa? Bisa!" atau "Kok bisa? Soalnya ...".
+3. **Inti jawaban:** slot 12.00 sekitar detik 12 sampai 24, slot 17.00 sesudah sepertiga video. Boleh dua lapis: jawaban kecil dulu, lalu pertanyaan kedua.
+4. **Detik 0:** gambarnya memperlihatkan keanehannya, teksnya pertanyaan 2 sampai 5 kata. Label atau benda yang membocorkan jawaban disembunyikan dulu.
+5. **Suara, teks layar, dan judul** saling melengkapi, tidak mengulang kalimat yang sama. Judul juga tidak membocorkan jawabannya.
+6. **Jujur:** faktanya sama persis dengan sumber, pertanyaannya benar-benar dijawab di video, dan tidak dilebihkan. Kalau sumbernya tidak tahu jawabannya, ganti pertanyaannya.
+
+| Jangan | Pakai |
+|---|---|
+| Kenapa tutup pulpen ada lubangnya? Itu bukan cacat pabrik. | Tutup pulpenmu punya lubang yang semoga nggak pernah kepakai. Buat apa? |
+| Kok pinggir koin ada geriginya? Bukan hiasan. | Dulu, pinggir koin bisa ngebongkar pencuri. Gimana caranya? |
+
 ## Berlaku untuk semua video
 
 - **Gambar dulu, baru video.** Gambar kunci tiap video baru ditunjukkan ke Raihan, sekaligus untuk satu kelompok video, dan videonya dimulai setelah dia suka.
 - **Sekitar 3 latar per video**, supaya hemat.
 - Topik bergantian. Jangan dua video berurutan dengan benda atau tema yang sama.
-- Naskah slot 17.00: 110 sampai 160 kata, sekitar 1 menit. Naskah slot 12.00: lihat percobaan di bawah. Semua angka ditulis dengan huruf. Hook selesai dalam 3 detik pertama.
+- Naskah slot 17.00: 110 sampai 160 kata, sekitar 1 menit. Naskah slot 12.00: lihat percobaan di bawah. Semua angka ditulis dengan huruf. Keanehannya sudah terdengar dalam 3 detik pertama, pertanyaannya selesai paling lambat detik 5. Cara menulisnya: bagian Pembuka.
 - **Percobaan mulai 5 Januari 2027:** khusus slot 12.00, videonya 30 sampai 40 detik dan naskahnya 77 sampai 100 kata, paling aman 80 sampai 90. Hitung sebelum suaranya dibuat. Slot 17.00 tetap sekitar 1 menit.
 - Ditutup pertanyaan tim A atau tim B, "Jawab di komen.", lalu "Follow Kantong Kiri buat ...".
 - 1080x1920, 60 fps, semua benda bergerak halus. Teks 1 sampai 4 kata, kata kunci kuning, tidak menutupi wajah. Jangan ada benda ramai di belakang teks.

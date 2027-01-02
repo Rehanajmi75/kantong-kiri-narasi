@@ -44,6 +44,7 @@ Catatan kerja dipisah per peran (produksi, penayangan, analisa) di repo privat, 
 - Dua tokoh tetap: Pak Kantong, dan Upi yang selalu bertanya "kok bisa?".
 - 13 karakter anime yang disetujui. Wajah dalam satu video harus berbeda.
 - Gambar dulu, baru video: gambar kunci dinilai Raihan sekaligus per kelompok video. Sekitar 3 latar per video.
+- Pembuka video dibuat bikin penasaran: hal yang janggal, pertanyaan, satu petunjuk, jawabannya belakangan. Aturannya di `panduan/genre-dan-gaya.md` bagian Pembuka.
 - Suara langsung ElevenLabs, sekali saja setelah naskah final. Pengecualian: cerita lele jadi ketua RT (Short 70) dicoba dengan suara gratis dulu.
 - Video di Cloudflare R2 disimpan paling lama 7 hari sesudah tayang, bahan ringannya tetap. Pemakaian R2 tidak boleh lewat 10 GB. Rinciannya di [r2/README.md](r2/README.md).
 - **Video tidak boleh terlihat publik di GitHub** (Raihan, 24 Des). Render baru selalu lewat `r2/render.py`: videonya privat di R2, dan yang lewat GitHub hanya salinan terkunci yang terhapus setelah sehari. Video tidak pernah ditaruh terbuka di cabang.

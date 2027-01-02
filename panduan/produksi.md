@@ -16,7 +16,7 @@ gh api -X POST repos/Rehanajmi75/kantong-kiri-narasi/actions/workflows/video-dra
 
 1. Pilih topik sesuai [genre-dan-gaya.md](genre-dan-gaya.md). Buka sendiri sumber setiap angkanya.
 2. Tulis `naskah/short-46-topik.txt`: satu paragraf, angka dengan huruf. Kata asing dieja sesuai bunyinya supaya dibaca benar (`cup` jadi `kap`, `Khong Guan` jadi `Kong Guan`). Tulisan di layar tetap ejaan asli.
-3. Tulis `paket-unggah/short-46-topik/hook.md`: 3 kandidat hook dengan nilai, apa yang terlihat di detik 0, dan baris `Slot usulan: Sab 2 Jan 12.00`.
+3. Tulis `paket-unggah/short-46-topik/hook.md`: 3 kandidat hook dengan nilai (aturannya di [Pembuka](genre-dan-gaya.md#pembuka)), apa yang terlihat dan teks layar di detik 0, dan baris `Slot usulan: Sab 2 Jan 12.00`.
 4. Tulis `paket-unggah/short-46-topik/upload.md`. Contoh: `paket-unggah/short-41-wc-rumah/`. Judul paling panjang 100 karakter dengan kata kunci di 40 karakter pertama. Tag 5 sampai 8, selalu ada `kantong kiri`. Tag di `youtube/tag-terlarang.txt` membuat unggahan ditolak.
 5. Tambahkan satu baris di `rencana.txt` repo ini. Selama naskahnya di repo privat, tulis "repo privat" di keadaannya, dan tambahkan nama serta genrenya di `nama` dalam `dashboard/rencana.json`.
 
