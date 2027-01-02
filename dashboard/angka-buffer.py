@@ -20,7 +20,7 @@ _spek = importlib.util.spec_from_file_location("tiktok_buffer", os.path.join(AKA
 tb = importlib.util.module_from_spec(_spek)
 _spek.loader.exec_module(tb)
 CATATAN = os.path.join(AKAR, "dashboard", "bacaan-buffer.jsonl")
-AKUN = {"tiktok": "kantongceritaid", "instagram": "kantongkiriid"}
+AKUN = {"tiktok": "kantongceritaid", "instagram": "kantongkiriid", "facebook": "kantong cerita"}
 KUERI = ("query($o: OrganizationId!, $c: [ChannelId!], $a: String) { posts(first: 50, after: $a, input: {organizationId: $o, "
          "filter: {channelIds: $c, status: [sent]}}) { edges { node { id text dueAt sentAt externalLink metricsUpdatedAt "
          "metrics { type name value unit } } } pageInfo { hasNextPage endCursor } } }")
@@ -89,6 +89,9 @@ def main():
     if a.aksi == "catat":
         catat(hasil)
         return
+    for jenis in ("Channel", "Query", "PostMetric"):  # nama isian yang disediakan Buffer, tanpa nilainya
+        d = tb.gql('query($n: String!) { __type(name: $n) { fields { name args { name } } } }', {"n": jenis})["__type"] or {}
+        print(f"{jenis}: " + ", ".join(f["name"] + (f"({' '.join(x['name'] for x in f['args'])})" if f["args"] else "") for f in d.get("fields") or []))
     for p, post in hasil.items():
         isi = Counter(f"{m['type']} ({m['unit']})" for x in post for m in x["metrics"] or [] if m["value"])
         print(f"{p}: {len(post)} post tayang, {sum(bool(x['metrics']) for x in post)} punya angka")
