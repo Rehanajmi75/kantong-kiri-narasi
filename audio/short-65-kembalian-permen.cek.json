@@ -1,0 +1,436 @@
+{
+ "audio": "audio/short-65-kembalian-permen.mp3",
+ "naskah": "naskah/short-65-kembalian-permen.txt",
+ "model": "large-v3",
+ "terdengar": "Kembalian kamu diganti permen, boleh ditolak? Boleh, kata Bank Indonesia yang nerima kembalian berhak nolak. Soalnya di Undang-Undang Mata Uang, bayar-bayaran di sini wajib pakai rupiah. Kalau enggak, ancamannya kurungan paling lama setahun dan denda paling banyak 200 juta. Tapi kalau kamu mau dikasih permen, ya enggak masalah. Jadi bilang baik-baik aja ke kasirnya. Mbak, saya minta uangnya aja ya. Kalau recehnya habis, kamu bisa genapin belanjanya atau bayar pakai kris. Kamu tim A terima permennya atau tim B minta uangnya?",
+ "masalah": [
+  {
+   "naskah": "qris",
+   "terdengar": "kris",
+   "detik": 32.74
+  }
+ ],
+ "lolos": false,
+ "kata": [
+  {
+   "kata": "Kembalian",
+   "mulai": 0.0,
+   "selesai": 0.38
+  },
+  {
+   "kata": "kamu",
+   "mulai": 0.38,
+   "selesai": 0.62
+  },
+  {
+   "kata": "diganti",
+   "mulai": 0.62,
+   "selesai": 1.24
+  },
+  {
+   "kata": "permen,",
+   "mulai": 1.24,
+   "selesai": 1.62
+  },
+  {
+   "kata": "boleh",
+   "mulai": 1.76,
+   "selesai": 2.36
+  },
+  {
+   "kata": "ditolak?",
+   "mulai": 2.36,
+   "selesai": 2.9
+  },
+  {
+   "kata": "Boleh,",
+   "mulai": 3.0,
+   "selesai": 3.7
+  },
+  {
+   "kata": "kata",
+   "mulai": 3.84,
+   "selesai": 4.5
+  },
+  {
+   "kata": "Bank",
+   "mulai": 4.5,
+   "selesai": 4.66
+  },
+  {
+   "kata": "Indonesia",
+   "mulai": 4.66,
+   "selesai": 5.02
+  },
+  {
+   "kata": "yang",
+   "mulai": 5.02,
+   "selesai": 5.8
+  },
+  {
+   "kata": "nerima",
+   "mulai": 5.8,
+   "selesai": 6.2
+  },
+  {
+   "kata": "kembalian",
+   "mulai": 6.2,
+   "selesai": 6.74
+  },
+  {
+   "kata": "berhak",
+   "mulai": 6.74,
+   "selesai": 7.26
+  },
+  {
+   "kata": "nolak.",
+   "mulai": 7.26,
+   "selesai": 7.8
+  },
+  {
+   "kata": "Soalnya",
+   "mulai": 8.02,
+   "selesai": 8.74
+  },
+  {
+   "kata": "di",
+   "mulai": 8.74,
+   "selesai": 9.06
+  },
+  {
+   "kata": "Undang",
+   "mulai": 9.06,
+   "selesai": 9.34
+  },
+  {
+   "kata": "-Undang",
+   "mulai": 9.34,
+   "selesai": 9.56
+  },
+  {
+   "kata": "Mata",
+   "mulai": 9.56,
+   "selesai": 9.76
+  },
+  {
+   "kata": "Uang,",
+   "mulai": 9.76,
+   "selesai": 10.26
+  },
+  {
+   "kata": "bayar",
+   "mulai": 10.3,
+   "selesai": 10.94
+  },
+  {
+   "kata": "-bayaran",
+   "mulai": 10.94,
+   "selesai": 11.28
+  },
+  {
+   "kata": "di",
+   "mulai": 11.28,
+   "selesai": 11.4
+  },
+  {
+   "kata": "sini",
+   "mulai": 11.4,
+   "selesai": 11.66
+  },
+  {
+   "kata": "wajib",
+   "mulai": 11.66,
+   "selesai": 12.4
+  },
+  {
+   "kata": "pakai",
+   "mulai": 12.4,
+   "selesai": 12.54
+  },
+  {
+   "kata": "rupiah.",
+   "mulai": 12.54,
+   "selesai": 13.04
+  },
+  {
+   "kata": "Kalau",
+   "mulai": 13.14,
+   "selesai": 13.66
+  },
+  {
+   "kata": "enggak,",
+   "mulai": 13.66,
+   "selesai": 14.04
+  },
+  {
+   "kata": "ancamannya",
+   "mulai": 14.16,
+   "selesai": 14.8
+  },
+  {
+   "kata": "kurungan",
+   "mulai": 14.8,
+   "selesai": 15.3
+  },
+  {
+   "kata": "paling",
+   "mulai": 15.3,
+   "selesai": 15.52
+  },
+  {
+   "kata": "lama",
+   "mulai": 15.52,
+   "selesai": 15.74
+  },
+  {
+   "kata": "setahun",
+   "mulai": 15.74,
+   "selesai": 16.42
+  },
+  {
+   "kata": "dan",
+   "mulai": 16.42,
+   "selesai": 16.88
+  },
+  {
+   "kata": "denda",
+   "mulai": 16.88,
+   "selesai": 17.36
+  },
+  {
+   "kata": "paling",
+   "mulai": 17.36,
+   "selesai": 17.66
+  },
+  {
+   "kata": "banyak",
+   "mulai": 17.66,
+   "selesai": 18.1
+  },
+  {
+   "kata": "200",
+   "mulai": 18.1,
+   "selesai": 18.56
+  },
+  {
+   "kata": "juta.",
+   "mulai": 18.56,
+   "selesai": 19.3
+  },
+  {
+   "kata": "Tapi",
+   "mulai": 20.04,
+   "selesai": 20.4
+  },
+  {
+   "kata": "kalau",
+   "mulai": 20.4,
+   "selesai": 20.74
+  },
+  {
+   "kata": "kamu",
+   "mulai": 20.74,
+   "selesai": 21.06
+  },
+  {
+   "kata": "mau",
+   "mulai": 21.06,
+   "selesai": 21.28
+  },
+  {
+   "kata": "dikasih",
+   "mulai": 21.28,
+   "selesai": 21.66
+  },
+  {
+   "kata": "permen,",
+   "mulai": 21.66,
+   "selesai": 22.04
+  },
+  {
+   "kata": "ya",
+   "mulai": 22.16,
+   "selesai": 22.42
+  },
+  {
+   "kata": "enggak",
+   "mulai": 22.42,
+   "selesai": 22.7
+  },
+  {
+   "kata": "masalah.",
+   "mulai": 22.7,
+   "selesai": 23.18
+  },
+  {
+   "kata": "Jadi",
+   "mulai": 23.58,
+   "selesai": 23.94
+  },
+  {
+   "kata": "bilang",
+   "mulai": 23.94,
+   "selesai": 24.44
+  },
+  {
+   "kata": "baik",
+   "mulai": 24.44,
+   "selesai": 24.68
+  },
+  {
+   "kata": "-baik",
+   "mulai": 24.68,
+   "selesai": 24.92
+  },
+  {
+   "kata": "aja",
+   "mulai": 24.92,
+   "selesai": 25.1
+  },
+  {
+   "kata": "ke",
+   "mulai": 25.1,
+   "selesai": 25.3
+  },
+  {
+   "kata": "kasirnya.",
+   "mulai": 25.3,
+   "selesai": 25.76
+  },
+  {
+   "kata": "Mbak,",
+   "mulai": 26.04,
+   "selesai": 26.54
+  },
+  {
+   "kata": "saya",
+   "mulai": 26.62,
+   "selesai": 27.06
+  },
+  {
+   "kata": "minta",
+   "mulai": 27.06,
+   "selesai": 27.46
+  },
+  {
+   "kata": "uangnya",
+   "mulai": 27.46,
+   "selesai": 27.82
+  },
+  {
+   "kata": "aja",
+   "mulai": 27.82,
+   "selesai": 27.98
+  },
+  {
+   "kata": "ya.",
+   "mulai": 27.98,
+   "selesai": 28.2
+  },
+  {
+   "kata": "Kalau",
+   "mulai": 28.2,
+   "selesai": 28.86
+  },
+  {
+   "kata": "recehnya",
+   "mulai": 28.86,
+   "selesai": 29.36
+  },
+  {
+   "kata": "habis,",
+   "mulai": 29.36,
+   "selesai": 29.96
+  },
+  {
+   "kata": "kamu",
+   "mulai": 29.96,
+   "selesai": 30.26
+  },
+  {
+   "kata": "bisa",
+   "mulai": 30.26,
+   "selesai": 30.5
+  },
+  {
+   "kata": "genapin",
+   "mulai": 30.5,
+   "selesai": 30.92
+  },
+  {
+   "kata": "belanjanya",
+   "mulai": 30.92,
+   "selesai": 31.42
+  },
+  {
+   "kata": "atau",
+   "mulai": 31.42,
+   "selesai": 31.98
+  },
+  {
+   "kata": "bayar",
+   "mulai": 31.98,
+   "selesai": 32.62
+  },
+  {
+   "kata": "pakai",
+   "mulai": 32.62,
+   "selesai": 32.74
+  },
+  {
+   "kata": "kris.",
+   "mulai": 32.74,
+   "selesai": 33.08
+  },
+  {
+   "kata": "Kamu",
+   "mulai": 33.6,
+   "selesai": 34.02
+  },
+  {
+   "kata": "tim",
+   "mulai": 34.02,
+   "selesai": 34.16
+  },
+  {
+   "kata": "A",
+   "mulai": 34.16,
+   "selesai": 34.42
+  },
+  {
+   "kata": "terima",
+   "mulai": 34.42,
+   "selesai": 35.0
+  },
+  {
+   "kata": "permennya",
+   "mulai": 35.0,
+   "selesai": 35.46
+  },
+  {
+   "kata": "atau",
+   "mulai": 35.46,
+   "selesai": 36.04
+  },
+  {
+   "kata": "tim",
+   "mulai": 36.04,
+   "selesai": 36.44
+  },
+  {
+   "kata": "B",
+   "mulai": 36.44,
+   "selesai": 36.68
+  },
+  {
+   "kata": "minta",
+   "mulai": 36.68,
+   "selesai": 37.24
+  },
+  {
+   "kata": "uangnya?",
+   "mulai": 37.24,
+   "selesai": 37.58
+  }
+ ]
+}
