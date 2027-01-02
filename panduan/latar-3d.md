@@ -95,6 +95,10 @@ python3 r2/render.py mulai 74 && python3 r2/render.py ambil 74
 Perintahnya sama dengan video biasa: `TIGAD` di `v<nomor>.py` yang membelokkannya ke mesin 3D. Rendernya sekitar 10 kali lebih lama, jadi `ambil` perlu diulang beberapa kali.
 Lihat satu per satu: kaki menapak, tangan di depan benda yang benar, orang tidak menembus meja, wajah tidak tertutup tiang atau lampu, kartu tidak menutupi wajah.
 
+### 6. Sampul
+
+`BERSIH=1 bash animasi2d/anime/tiga-d/frame.sh 74 /tmp/kerja/smp 20,80 100 32` membuat frame tanpa kartu dan teks (frame = detik x 60). Pasang kata-katanya sesuai [sampul.md](sampul.md).
+
 ## Yang mudah salah
 
 - Kamera di `layar3` (js), `render3d.py`, dan `poles3d.py` memakai rumus gerak yang sama. Ubah ketiganya bersama.

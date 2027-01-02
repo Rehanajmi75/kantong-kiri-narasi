@@ -1,6 +1,6 @@
 """python poles3d.py <vid> <mentah-dir> <keluar-dir> <mulai> <langkah>   uap wajan, pendar lampu, kartu, teks ucapan, serat kertas. Sama dengan olahan akhir video anime."""
 import sys,os,json,math,importlib,cv2,numpy as np
-H=os.path.dirname(os.path.abspath(__file__));sys.path[:0]=[H+'/../rakit'];cv2.setNumThreads(1);v,i_,o,m,st=sys.argv[1:6];K_=os.environ.get('KERJA','/tmp/kerja');O=f'{K_}/v{v}';J=json.load(open(O+'/video.json'));M=J['mulai'];C=importlib.import_module('v'+v);W,Ht=1080,1920;os.makedirs(o,exist_ok=True);WJ=getattr(C,'UAP',None);MALAM=getattr(C,'PENDAR',1)
+H=os.path.dirname(os.path.abspath(__file__));sys.path[:0]=[H+'/../rakit'];cv2.setNumThreads(1);v,i_,o,m,st=sys.argv[1:6];K_=os.environ.get('KERJA','/tmp/kerja');O=f'{K_}/v{v}';J=json.load(open(O+'/video.json'));M=J['mulai'];C=importlib.import_module('v'+v);W,Ht=1080,1920;os.makedirs(o,exist_ok=True);WJ=getattr(C,'UAP',None);MALAM=getattr(C,'PENDAR',1);BERSIH=os.environ.get('BERSIH')  # tanpa kartu dan teks, untuk sampul
 def derau(w,h,sk,sd,okt=3,sx=1.0):
     r=np.random.RandomState(sd);q=np.zeros((h,w),np.float32);a=1;s=0
     for i in range(okt):k=max(2,sk/2**i);g=r.rand(int(h/k)+3,int(w/(k*sx))+3).astype(np.float32);q+=a*cv2.resize(g,(w,h),interpolation=cv2.INTER_CUBIC);s+=a;a*=.5
@@ -18,8 +18,8 @@ for f in [int(x[:-4]) for x in sorted(os.listdir(i_)) if x.endswith('.png')][int
         a=cv2.resize(np.clip(a,0,.5),(W,Ht),interpolation=cv2.INTER_CUBIC)[...,None];I=I*(1-a)+np.float32([.86,.93,1.0])*a
     if MALAM:s=cv2.resize(I,(W//4,Ht//4),interpolation=cv2.INTER_AREA);hg=np.clip((s[...,2]-.80)*4,0,1)*np.clip((s[...,2]-s[...,0]-.18)*4,0,1);b=s*hg[...,None];B=cv2.resize(cv2.GaussianBlur(b,(0,0),5)*.30+cv2.GaussianBlur(b,(0,0),22)*.42,(W,Ht),interpolation=cv2.INTER_LINEAR);I=1-(1-np.clip(I,0,1))*(1-np.clip(B*np.float32([.55,.85,1.05])*MALAM,0,1))
     fl=f'{O}/ly/{f:05d}.png'
-    if os.path.exists(fl):g=cv2.imread(fl,-1).astype(np.float32)/255;g[...,:3]*=g[...,3:]*np.float32([.95,.97,.98]);I=tumpuk(I,g)
+    if os.path.exists(fl) and not BERSIH:g=cv2.imread(fl,-1).astype(np.float32)/255;g[...,:3]*=g[...,3:]*np.float32([.95,.97,.98]);I=tumpuk(I,g)
     I=I*(1+KT*.10);I=np.clip(I,0,1);I=I+(I*I*(3-2*I)-I)*.18
-    for k,q in enumerate(J['teks']):
+    for k,q in enumerate([] if BERSIH else J['teks']):
         if q['a']<=t<q['b']:u=np.clip((t-q['a'])/.13,0,1);s=.78+.22*(1+1.9*(u-1)**3+.9*(u-1)**2);g=tk[k].copy();g[...,:3]*=g[...,3:];g=cv2.warpAffine(g,np.float32([[s,0,540*(1-s)],[0,s,150*(1-s)]]),(1080,300),flags=cv2.INTER_LINEAR);R=I[20:320];R[:]=tumpuk(R,g,min(1,u*2+.2))
     cv2.imwrite(f'{o}/{f:05d}.png',(np.clip(I,0,1)*255+.5).astype(np.uint8),[cv2.IMWRITE_PNG_COMPRESSION,1])
