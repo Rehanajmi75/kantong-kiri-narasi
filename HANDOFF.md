@@ -78,13 +78,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sab 2 Jan 2027 13.06 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sab 2 Jan 2027 19.41 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
-| Sab 2 Jan 17.00 | Aqua Dulu Lebih Mahal dari Bensin, Kok Bisa Laku? | `Fg0lrpejdN8` |
 | Min 3 Jan 12.00 | Jebakan Nyamuk dari Botol Bekas, Jangan Lupa Langkah Terakhir | `LHdi4tJf2H8` |
 | Min 3 Jan 17.00 | Ojek Payung Pernah Dibayar Rp250 Ribu, Biasanya Berapa? | `vwtLiIUd1lo` |
 | Sen 4 Jan 12.00 | Sepatu Bata Bukan Merek Indonesia? Ini Asal Namanya | `-VNMkWJsRVI` |
@@ -112,7 +111,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Sab 2 Jan 17.00 | [s48-aqua](tiktok/post/s48-aqua.md) |
+| Sab 2 Jan 17.00 | [s48-aqua](tiktok/post/s48-aqua.md) (jamnya sudah lewat, jalankan aksi=status) |
 | Sab 2 Jan 21.00 | [s13-lele](tiktok/post/s13-lele.md) |
 | Min 3 Jan 12.00 | [s49-jebakan-nyamuk](tiktok/post/s49-jebakan-nyamuk.md) |
 | Min 3 Jan 17.00 | [s50-ojek-payung](tiktok/post/s50-ojek-payung.md) |
@@ -187,16 +186,15 @@ Sudah tayang di Instagram: 42 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Tayang (WIB) | Reel | Keadaan |
 |---|---|---|
-| Sab 2 Jan 17.00 | [s48-aqua](instagram/post/s48-aqua.md) | di Buffer |
 | Sab 2 Jan 21.00 | [s24-parkir](facebook/post/s24-parkir.md) | di Buffer |
 | Min 3 Jan 12.00 | [s49-jebakan-nyamuk](instagram/post/s49-jebakan-nyamuk.md) | di Buffer |
 | Min 3 Jan 17.00 | [s50-ojek-payung](instagram/post/s50-ojek-payung.md) | di Buffer |
 | Min 3 Jan 21.00 | [s07-seribu-jadi-satu](facebook/post/s07-seribu-jadi-satu.md) | di Buffer |
 | Sen 4 Jan 12.00 | [s51-sepatu-bata](instagram/post/s51-sepatu-bata.md) | di Buffer |
 | Sen 4 Jan 17.00 | [s52-uang-kebon](instagram/post/s52-uang-kebon.md) | di Buffer |
-| Sen 4 Jan 21.00 | [s23-pisang](facebook/post/s23-pisang.md) | menunggu tempat di Buffer |
-| Sel 5 Jan 12.00 | [s53-tukang-cukur](instagram/post/s53-tukang-cukur.md) | menunggu tempat di Buffer |
-| Sel 5 Jan 17.00 | [s42-rumah-panggung](instagram/post/s42-rumah-panggung.md) | menunggu tempat di Buffer |
+| Sen 4 Jan 21.00 | [s23-pisang](facebook/post/s23-pisang.md) | di Buffer |
+| Sel 5 Jan 12.00 | [s53-tukang-cukur](instagram/post/s53-tukang-cukur.md) | di Buffer |
+| Sel 5 Jan 17.00 | [s42-rumah-panggung](instagram/post/s42-rumah-panggung.md) | di Buffer |
 | Sel 5 Jan 21.00 | [s21-koin](facebook/post/s21-koin.md) | menunggu tempat di Buffer |
 | Rab 6 Jan 12.00 | [s54-harga-bensin](instagram/post/s54-harga-bensin.md) | menunggu tempat di Buffer |
 | Rab 6 Jan 17.00 | [s55-bikin-tempe](instagram/post/s55-bikin-tempe.md) | menunggu tempat di Buffer |
@@ -241,10 +239,11 @@ Sudah tayang di Instagram: 42 Reels. Link-nya di [catatan](instagram/status-inst
 
 ### Sudah tayang
 
-<details><summary>YouTube, 44 video (menurut jam jadwal di catatan)</summary>
+<details><summary>YouTube, 45 video (menurut jam jadwal di catatan)</summary>
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
+| Sab 2 Jan 17.00 | Aqua Dulu Lebih Mahal dari Bensin, Kok Bisa Laku? | `Fg0lrpejdN8` |
 | Sab 2 Jan 12.00 | Kenapa Pipa WC Sengaja Dibengkokin? Ini Rahasianya | `BeGLEfROkJ8` |
 | Jum 1 Jan 17.00 | Kenapa Celengan Bentuknya Babi? Jejaknya Ada di Majapahit | `GdjRnibwasI` |
 | Jum 1 Jan 12.00 | Gaji Pasukan Oranye: 91 Ton Sampah Tahun Baru Bersih Sebelum Subuh | `mMu__gXhIBU` |
