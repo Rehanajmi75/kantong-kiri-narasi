@@ -6,8 +6,8 @@
 2027-01-10 12:00 | short-61-cilok-haji | video jadi 31 Des, menunggu izin tayang dari Raihan
 2027-01-10 17:00 | short-62-kapal-api | video jadi 1 Jan, menunggu izin tayang dari Raihan
 2027-01-11 12:00 | short-63-uang-500-orang-utan | video jadi 1 Jan, menunggu izin tayang dari Raihan
-2027-01-11 17:00 | short-64-kerikil-rel | video sedang dibuat (gambar disetujui 29 Des)
-2027-01-12 12:00 | short-65-kembalian-permen | video sedang dibuat (gambar disetujui 29 Des)
+2027-01-11 17:00 | short-64-kerikil-rel | video jadi 2 Jan, menunggu izin tayang dari Raihan
+2027-01-12 12:00 | short-65-kembalian-permen | video jadi 2 Jan, menunggu izin tayang dari Raihan
 2027-01-13 12:00 | short-66-tutup-pulpen | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat
 2027-01-13 17:00 | short-67-uang-pertama-1946 | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat
 2027-01-14 12:00 | short-68-kopiko-luar-angkasa | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat
