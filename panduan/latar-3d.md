@@ -92,7 +92,7 @@ bash animasi2d/anime/rakit/cek.sh 74 cek.jpg 6 1 5 9 14       lembar frame, seki
 python3 r2/render.py mulai 74 && python3 r2/render.py ambil 74
 ```
 
-Perintahnya sama dengan video biasa: `TIGAD` di `v<nomor>.py` yang membelokkannya ke mesin 3D. Rendernya sekitar 10 kali lebih lama, jadi `ambil` perlu diulang beberapa kali.
+Perintahnya sama dengan video biasa: `TIGAD` di `v<nomor>.py` yang membelokkannya ke mesin 3D. Rendernya sekitar 10 kali lebih lama: Short 73 (55 detik) selesai sekitar 1 jam, 10 potongan sekaligus, gratis. Jadi `ambil` perlu diulang beberapa kali. Cek dulu lembar framenya sebelum render, karena mengulang berarti menunggu satu jam lagi.
 Lihat satu per satu: kaki menapak, tangan di depan benda yang benar, orang tidak menembus meja, wajah tidak tertutup tiang atau lampu, kartu tidak menutupi wajah.
 
 ### 6. Sampul
