@@ -23,7 +23,7 @@ CATATAN = os.path.join(AKAR, "dashboard", "bacaan-buffer.jsonl")
 AKUN = {"tiktok": "kantongceritaid", "instagram": "kantongkiriid", "facebook": "kantong cerita"}
 KUERI = ("query($o: OrganizationId!, $c: [ChannelId!], $a: String) { posts(first: 50, after: $a, input: {organizationId: $o, "
          "filter: {channelIds: $c, status: [sent]}}) { edges { node { id text dueAt sentAt externalLink metricsUpdatedAt "
-         "metrics { type name value unit } } } pageInfo { hasNextPage endCursor } } }")
+         "metrics { type name value unit description } } } pageInfo { hasNextPage endCursor } } }")
 
 
 def baca():
@@ -89,9 +89,10 @@ def main():
     if a.aksi == "catat":
         catat(hasil)
         return
-    for jenis in ("Channel", "Query", "PostMetric"):  # nama isian yang disediakan Buffer, tanpa nilainya
-        d = tb.gql('query($n: String!) { __type(name: $n) { fields { name args { name } } } }', {"n": jenis})["__type"] or {}
-        print(f"{jenis}: " + ", ".join(f["name"] + (f"({' '.join(x['name'] for x in f['args'])})" if f["args"] else "") for f in d.get("fields") or []))
+    for j in tb.gql('{ __schema { types { name fields { name } } } }')["__schema"]["types"]:  # nama isian saja, tanpa nilainya
+        cocok = [f["name"] for f in j["fields"] or [] if re.search("follow|fan|audience|subscri", f["name"], re.I)]
+        if cocok or j["name"].startswith("Facebook"):
+            print(f"{j['name']}: {', '.join(cocok or [f['name'] for f in j['fields'] or []])}")
     for p, post in hasil.items():
         isi = Counter(f"{m['type']} ({m['unit']})" for x in post for m in x["metrics"] or [] if m["value"])
         print(f"{p}: {len(post)} post tayang, {sum(bool(x['metrics']) for x in post)} punya angka")
