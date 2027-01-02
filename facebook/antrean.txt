@@ -36,3 +36,11 @@ s54-harga-bensin     557a828e  # 2027-01-06 12:00
 s55-bikin-tempe      5f330351  # 2027-01-06 17:00
 s58-sol-sepatu       a42e7c2d  # 2027-01-08 17:00
 s59-odol             6db87688  # 2027-01-09 12:00
+# Disetujui 2 Jan 2027 10.07, jam sama dengan YouTube
+s60-telur-asin         a6bc9e64  # 2027-01-09 17:00
+s61-cilok-haji         217c4421  # 2027-01-10 12:00
+s62-kapal-api          601e1557  # 2027-01-10 17:00
+s63-uang-500-orang-utan d15d9806  # 2027-01-11 12:00
+s64-kerikil-rel        5d25bc38  # 2027-01-11 17:00
+s65-kembalian-permen   e3688738  # 2027-01-12 12:00
+s202-obat-nyamuk       f0d5583f  # 2027-01-17 17:00
