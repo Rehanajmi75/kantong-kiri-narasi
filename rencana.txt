@@ -2,17 +2,11 @@
 # Tulis "video sedang dibuat" saat videonya mulai dikerjakan, "video jadi ..." saat selesai: papan jadwal memindahkan kartunya dari situ.
 # Naskah yang videonya belum mulai dibuat ada di repo privat, belum-tayang/. Tulis "repo privat" di keadaannya, dan nama serta genrenya di "nama" dalam dashboard/rencana.json.
 # Format: tanggal jam (WIB) | nama naskah | keadaan sekarang. Hapus barisnya kalau sudah ada di catatan unggahan.
-2027-01-09 17:00 | short-60-telur-asin | video jadi 31 Des, menunggu izin tayang dari Raihan
-2027-01-10 12:00 | short-61-cilok-haji | video jadi 31 Des, menunggu izin tayang dari Raihan
-2027-01-10 17:00 | short-62-kapal-api | video jadi 1 Jan, menunggu izin tayang dari Raihan
-2027-01-11 12:00 | short-63-uang-500-orang-utan | video jadi 1 Jan, menunggu izin tayang dari Raihan
-2027-01-11 17:00 | short-64-kerikil-rel | video jadi 2 Jan, menunggu izin tayang dari Raihan
-2027-01-12 12:00 | short-65-kembalian-permen | video jadi 2 Jan, menunggu izin tayang dari Raihan
 2027-01-13 12:00 | short-66-tutup-pulpen | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat
 2027-01-13 17:00 | short-67-uang-pertama-1946 | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat
 2027-01-14 12:00 | short-68-kopiko-luar-angkasa | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat
 2027-01-14 17:00 | short-69-bikin-tauge | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat
-2027-01-15 17:00 | short-71-koin-kerokan-benggol | naskah, paket, dan gambar jadi di repo privat, gambar menunggu dilihat Raihan
-2027-01-16 12:00 | short-72-cap-lang-jerman | naskah, paket, dan gambar jadi di repo privat, gambar menunggu dilihat Raihan
-2027-01-16 17:00 | short-73-nasgor-keliling | naskah, paket, dan gambar jadi di repo privat, gambar menunggu dilihat Raihan
-2027-01-17 12:00 | short-74-gerigi-koin | naskah, paket, dan gambar jadi di repo privat, gambar menunggu dilihat Raihan
+2027-01-15 17:00 | short-71-koin-kerokan-benggol | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 2 Jan, video boleh dibuat
+2027-01-16 12:00 | short-72-cap-lang-jerman | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 2 Jan, video boleh dibuat
+2027-01-16 17:00 | short-73-nasgor-keliling | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 2 Jan, video boleh dibuat
+2027-01-17 12:00 | short-74-gerigi-koin | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 2 Jan, video boleh dibuat
