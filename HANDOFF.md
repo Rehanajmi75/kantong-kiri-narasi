@@ -77,13 +77,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sab 2 Jan 2027 10.25 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sab 2 Jan 2027 13.06 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
-| Sab 2 Jan 12.00 | Kenapa Pipa WC Sengaja Dibengkokin? Ini Rahasianya | `BeGLEfROkJ8` |
 | Sab 2 Jan 17.00 | Aqua Dulu Lebih Mahal dari Bensin, Kok Bisa Laku? | `Fg0lrpejdN8` |
 | Min 3 Jan 12.00 | Jebakan Nyamuk dari Botol Bekas, Jangan Lupa Langkah Terakhir | `LHdi4tJf2H8` |
 | Min 3 Jan 17.00 | Ojek Payung Pernah Dibayar Rp250 Ribu, Biasanya Berapa? | `vwtLiIUd1lo` |
@@ -112,7 +111,6 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 | Tayang (WIB) | Post |
 |---|---|
-| Sab 2 Jan 12.00 | [s41-wc-rumah](tiktok/post/s41-wc-rumah.md) |
 | Sab 2 Jan 17.00 | [s48-aqua](tiktok/post/s48-aqua.md) |
 | Sab 2 Jan 21.00 | [s13-lele](tiktok/post/s13-lele.md) |
 | Min 3 Jan 12.00 | [s49-jebakan-nyamuk](tiktok/post/s49-jebakan-nyamuk.md) |
@@ -122,12 +120,12 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Sen 4 Jan 17.00 | [s52-uang-kebon](tiktok/post/s52-uang-kebon.md) |
 | Sen 4 Jan 21.00 | [s16-kopi](tiktok/post/s16-kopi.md) |
 | Sel 5 Jan 12.00 | [s53-tukang-cukur](tiktok/post/s53-tukang-cukur.md) |
+| Sel 5 Jan 17.00 | [s42-rumah-panggung](tiktok/post/s42-rumah-panggung.md) |
 
 ### TikTok, sudah diizinkan dan menunggu tempat di Buffer
 
 | Tayang (WIB) | Post |
 |---|---|
-| Sel 5 Jan 17.00 | [s42-rumah-panggung](tiktok/post/s42-rumah-panggung.md) |
 | Sel 5 Jan 21.00 | [s19-gorengan](tiktok/post/s19-gorengan.md) |
 | Rab 6 Jan 12.00 | [s54-harga-bensin](tiktok/post/s54-harga-bensin.md) |
 | Rab 6 Jan 17.00 | [s55-bikin-tempe](tiktok/post/s55-bikin-tempe.md) |
@@ -188,8 +186,6 @@ Sudah tayang di Instagram: 42 Reels. Link-nya di [catatan](instagram/status-inst
 
 | Tayang (WIB) | Reel | Keadaan |
 |---|---|---|
-| Jum 1 Jan 21.00 | [s02-galon](facebook/post/s02-galon.md) | di Buffer |
-| Sab 2 Jan 12.00 | [s41-wc-rumah](instagram/post/s41-wc-rumah.md) | di Buffer |
 | Sab 2 Jan 17.00 | [s48-aqua](instagram/post/s48-aqua.md) | di Buffer |
 | Sab 2 Jan 21.00 | [s24-parkir](facebook/post/s24-parkir.md) | di Buffer |
 | Min 3 Jan 12.00 | [s49-jebakan-nyamuk](instagram/post/s49-jebakan-nyamuk.md) | di Buffer |
@@ -228,7 +224,7 @@ Sudah tayang di Instagram: 42 Reels. Link-nya di [catatan](instagram/status-inst
 | Kam 14 Jan 17.00 | short-69-bikin-tauge | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 29 Des, video boleh dibuat |
 | Jum 15 Jan 17.00 | short-71-koin-kerokan-benggol | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 2 Jan, video boleh dibuat |
 | Sab 16 Jan 12.00 | short-72-cap-lang-jerman | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 2 Jan, video boleh dibuat |
-| Sab 16 Jan 17.00 | short-73-nasgor-keliling | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 2 Jan, video boleh dibuat |
+| Sab 16 Jan 17.00 | short-73-nasgor-keliling | ada | ada | ada | ada | video jadi 2 Jan, latar 3D kartun, menunggu izin tayang dari Raihan |
 | Min 17 Jan 12.00 | short-74-gerigi-koin | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 2 Jan, video boleh dibuat |
 
 ### Slot kosong, 14 hari ke depan
@@ -244,10 +240,11 @@ Sudah tayang di Instagram: 42 Reels. Link-nya di [catatan](instagram/status-inst
 
 ### Sudah tayang
 
-<details><summary>YouTube, 43 video (menurut jam jadwal di catatan)</summary>
+<details><summary>YouTube, 44 video (menurut jam jadwal di catatan)</summary>
 
 | Tayang (WIB) | Video | id |
 |---|---|---|
+| Sab 2 Jan 12.00 | Kenapa Pipa WC Sengaja Dibengkokin? Ini Rahasianya | `BeGLEfROkJ8` |
 | Jum 1 Jan 17.00 | Kenapa Celengan Bentuknya Babi? Jejaknya Ada di Majapahit | `GdjRnibwasI` |
 | Jum 1 Jan 12.00 | Gaji Pasukan Oranye: 91 Ton Sampah Tahun Baru Bersih Sebelum Subuh | `mMu__gXhIBU` |
 | Kam 31 Des 19.00 | Desember Artinya Sepuluh, Kok Jadi Bulan ke-12? | `A7fv0eZvQaM` |
@@ -294,10 +291,11 @@ Sudah tayang di Instagram: 42 Reels. Link-nya di [catatan](instagram/status-inst
 
 </details>
 
-<details><summary>TikTok, 34 video (menurut Buffer)</summary>
+<details><summary>TikTok, 35 video (menurut Buffer)</summary>
 
 | Tayang (WIB) | Post | Link |
 |---|---|---|
+| Sab 2 Jan 12.00 | s41-wc-rumah | https://tiktok.com/@kantongceritaid/video/7726071264623824136 |
 | Jum 1 Jan 21.00 | s17-laundry | https://tiktok.com/@kantongceritaid/video/7725840134905597190 |
 | Jum 1 Jan 17.00 | s47-celengan | https://tiktok.com/@kantongceritaid/video/7725777744960703751 |
 | Jum 1 Jan 12.00 | s46-gaji-oranye | https://www.tiktok.com/@kantongceritaid/video/7725700107924016404?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
