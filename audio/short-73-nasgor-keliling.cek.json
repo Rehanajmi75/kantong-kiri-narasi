@@ -1,0 +1,656 @@
+{
+ "audio": "audio/short-73-nasgor-keliling.mp3",
+ "naskah": "naskah/short-73-nasgor-keliling.txt",
+ "model": "large-v3",
+ "terdengar": "Nasi goreng keliling, sepiring 15 ribu, semalam bisa bawa pulang berapa? Ini cerita Bang Dodi, pedagang nasgor gerobak di Sunter, Jakarta. Modalnya sekitar 400 ribu semalam. Buat beras 4 liter, telur 2 kilo, minyak 1,5 liter, sama bunggu. Dulu, waktu lagi rame, dia bisa bawa pulang 1,2 juta. Itu udah bersih, berasnya aja bisa habis 8 liter. Tapi tahun 2023, ceritanya beda. Nyari 400 ribu aja susah, sisa 50 ribu pun katanya udah berat. Terus kalau nasinya nggak habis, dikasih ke tetangga buat makan bebek dan ayam. Ingat, ini cerita satu pedagang, tempat lain bisa beda. Jadi kalau denger bunyi wajan lewat depan rumah, kamu tim A langsung beli, atau tim B masak sendiri? Jawab di komen. Follow kantong kiri buat cerita. Cerita dagangan lainnya.",
+ "masalah": [
+  {
+   "naskah": "bumbu",
+   "terdengar": "bunggu",
+   "detik": 18.34
+  },
+  {
+   "naskah": "ramai",
+   "terdengar": "rame",
+   "detik": 20.48
+  }
+ ],
+ "lolos": false,
+ "kata": [
+  {
+   "kata": "Nasi",
+   "mulai": 0.0,
+   "selesai": 0.2
+  },
+  {
+   "kata": "goreng",
+   "mulai": 0.2,
+   "selesai": 0.56
+  },
+  {
+   "kata": "keliling,",
+   "mulai": 0.56,
+   "selesai": 1.0
+  },
+  {
+   "kata": "sepiring",
+   "mulai": 1.12,
+   "selesai": 1.96
+  },
+  {
+   "kata": "15",
+   "mulai": 1.96,
+   "selesai": 2.22
+  },
+  {
+   "kata": "ribu,",
+   "mulai": 2.22,
+   "selesai": 3.0
+  },
+  {
+   "kata": "semalam",
+   "mulai": 3.02,
+   "selesai": 3.92
+  },
+  {
+   "kata": "bisa",
+   "mulai": 3.92,
+   "selesai": 4.42
+  },
+  {
+   "kata": "bawa",
+   "mulai": 4.42,
+   "selesai": 4.74
+  },
+  {
+   "kata": "pulang",
+   "mulai": 4.74,
+   "selesai": 5.0
+  },
+  {
+   "kata": "berapa?",
+   "mulai": 5.0,
+   "selesai": 5.3
+  },
+  {
+   "kata": "Ini",
+   "mulai": 5.84,
+   "selesai": 6.18
+  },
+  {
+   "kata": "cerita",
+   "mulai": 6.18,
+   "selesai": 6.64
+  },
+  {
+   "kata": "Bang",
+   "mulai": 6.64,
+   "selesai": 6.82
+  },
+  {
+   "kata": "Dodi,",
+   "mulai": 6.82,
+   "selesai": 7.22
+  },
+  {
+   "kata": "pedagang",
+   "mulai": 7.34,
+   "selesai": 8.0
+  },
+  {
+   "kata": "nasgor",
+   "mulai": 8.0,
+   "selesai": 8.42
+  },
+  {
+   "kata": "gerobak",
+   "mulai": 8.42,
+   "selesai": 8.88
+  },
+  {
+   "kata": "di",
+   "mulai": 8.88,
+   "selesai": 9.06
+  },
+  {
+   "kata": "Sunter,",
+   "mulai": 9.06,
+   "selesai": 9.5
+  },
+  {
+   "kata": "Jakarta.",
+   "mulai": 9.58,
+   "selesai": 10.08
+  },
+  {
+   "kata": "Modalnya",
+   "mulai": 10.5,
+   "selesai": 11.18
+  },
+  {
+   "kata": "sekitar",
+   "mulai": 11.18,
+   "selesai": 11.8
+  },
+  {
+   "kata": "400",
+   "mulai": 11.8,
+   "selesai": 12.2
+  },
+  {
+   "kata": "ribu",
+   "mulai": 12.2,
+   "selesai": 12.86
+  },
+  {
+   "kata": "semalam.",
+   "mulai": 12.86,
+   "selesai": 13.2
+  },
+  {
+   "kata": "Buat",
+   "mulai": 13.76,
+   "selesai": 14.1
+  },
+  {
+   "kata": "beras",
+   "mulai": 14.1,
+   "selesai": 14.38
+  },
+  {
+   "kata": "4",
+   "mulai": 14.38,
+   "selesai": 14.52
+  },
+  {
+   "kata": "liter,",
+   "mulai": 14.52,
+   "selesai": 14.94
+  },
+  {
+   "kata": "telur",
+   "mulai": 15.2,
+   "selesai": 15.68
+  },
+  {
+   "kata": "2",
+   "mulai": 15.68,
+   "selesai": 15.84
+  },
+  {
+   "kata": "kilo,",
+   "mulai": 15.84,
+   "selesai": 16.16
+  },
+  {
+   "kata": "minyak",
+   "mulai": 16.56,
+   "selesai": 17.1
+  },
+  {
+   "kata": "1",
+   "mulai": 17.1,
+   "selesai": 17.26
+  },
+  {
+   "kata": ",5",
+   "mulai": 17.26,
+   "selesai": 17.64
+  },
+  {
+   "kata": "liter,",
+   "mulai": 17.64,
+   "selesai": 17.94
+  },
+  {
+   "kata": "sama",
+   "mulai": 18.08,
+   "selesai": 18.34
+  },
+  {
+   "kata": "bunggu.",
+   "mulai": 18.34,
+   "selesai": 18.8
+  },
+  {
+   "kata": "Dulu,",
+   "mulai": 19.24,
+   "selesai": 19.92
+  },
+  {
+   "kata": "waktu",
+   "mulai": 19.94,
+   "selesai": 20.28
+  },
+  {
+   "kata": "lagi",
+   "mulai": 20.28,
+   "selesai": 20.48
+  },
+  {
+   "kata": "rame,",
+   "mulai": 20.48,
+   "selesai": 20.86
+  },
+  {
+   "kata": "dia",
+   "mulai": 21.02,
+   "selesai": 21.54
+  },
+  {
+   "kata": "bisa",
+   "mulai": 21.54,
+   "selesai": 21.76
+  },
+  {
+   "kata": "bawa",
+   "mulai": 21.76,
+   "selesai": 22.04
+  },
+  {
+   "kata": "pulang",
+   "mulai": 22.04,
+   "selesai": 22.4
+  },
+  {
+   "kata": "1",
+   "mulai": 22.4,
+   "selesai": 22.66
+  },
+  {
+   "kata": ",2",
+   "mulai": 22.66,
+   "selesai": 23.32
+  },
+  {
+   "kata": "juta.",
+   "mulai": 23.32,
+   "selesai": 23.72
+  },
+  {
+   "kata": "Itu",
+   "mulai": 23.8,
+   "selesai": 24.4
+  },
+  {
+   "kata": "udah",
+   "mulai": 24.4,
+   "selesai": 24.56
+  },
+  {
+   "kata": "bersih,",
+   "mulai": 24.56,
+   "selesai": 25.1
+  },
+  {
+   "kata": "berasnya",
+   "mulai": 25.16,
+   "selesai": 25.92
+  },
+  {
+   "kata": "aja",
+   "mulai": 25.92,
+   "selesai": 26.16
+  },
+  {
+   "kata": "bisa",
+   "mulai": 26.16,
+   "selesai": 26.42
+  },
+  {
+   "kata": "habis",
+   "mulai": 26.42,
+   "selesai": 26.84
+  },
+  {
+   "kata": "8",
+   "mulai": 26.84,
+   "selesai": 27.0
+  },
+  {
+   "kata": "liter.",
+   "mulai": 27.0,
+   "selesai": 27.52
+  },
+  {
+   "kata": "Tapi",
+   "mulai": 27.52,
+   "selesai": 28.48
+  },
+  {
+   "kata": "tahun",
+   "mulai": 28.48,
+   "selesai": 29.02
+  },
+  {
+   "kata": "2023,",
+   "mulai": 29.02,
+   "selesai": 29.74
+  },
+  {
+   "kata": "ceritanya",
+   "mulai": 30.26,
+   "selesai": 31.02
+  },
+  {
+   "kata": "beda.",
+   "mulai": 31.02,
+   "selesai": 31.62
+  },
+  {
+   "kata": "Nyari",
+   "mulai": 31.76,
+   "selesai": 32.4
+  },
+  {
+   "kata": "400",
+   "mulai": 32.4,
+   "selesai": 32.72
+  },
+  {
+   "kata": "ribu",
+   "mulai": 32.72,
+   "selesai": 33.3
+  },
+  {
+   "kata": "aja",
+   "mulai": 33.3,
+   "selesai": 33.5
+  },
+  {
+   "kata": "susah,",
+   "mulai": 33.5,
+   "selesai": 34.3
+  },
+  {
+   "kata": "sisa",
+   "mulai": 34.34,
+   "selesai": 35.0
+  },
+  {
+   "kata": "50",
+   "mulai": 35.0,
+   "selesai": 35.3
+  },
+  {
+   "kata": "ribu",
+   "mulai": 35.3,
+   "selesai": 35.78
+  },
+  {
+   "kata": "pun",
+   "mulai": 35.78,
+   "selesai": 36.0
+  },
+  {
+   "kata": "katanya",
+   "mulai": 36.0,
+   "selesai": 36.56
+  },
+  {
+   "kata": "udah",
+   "mulai": 36.56,
+   "selesai": 36.86
+  },
+  {
+   "kata": "berat.",
+   "mulai": 36.86,
+   "selesai": 37.32
+  },
+  {
+   "kata": "Terus",
+   "mulai": 37.7,
+   "selesai": 38.34
+  },
+  {
+   "kata": "kalau",
+   "mulai": 38.34,
+   "selesai": 38.58
+  },
+  {
+   "kata": "nasinya",
+   "mulai": 38.58,
+   "selesai": 39.0
+  },
+  {
+   "kata": "nggak",
+   "mulai": 39.0,
+   "selesai": 39.18
+  },
+  {
+   "kata": "habis,",
+   "mulai": 39.18,
+   "selesai": 39.6
+  },
+  {
+   "kata": "dikasih",
+   "mulai": 39.64,
+   "selesai": 40.52
+  },
+  {
+   "kata": "ke",
+   "mulai": 40.52,
+   "selesai": 40.6
+  },
+  {
+   "kata": "tetangga",
+   "mulai": 40.6,
+   "selesai": 41.14
+  },
+  {
+   "kata": "buat",
+   "mulai": 41.14,
+   "selesai": 41.46
+  },
+  {
+   "kata": "makan",
+   "mulai": 41.46,
+   "selesai": 41.7
+  },
+  {
+   "kata": "bebek",
+   "mulai": 41.7,
+   "selesai": 42.18
+  },
+  {
+   "kata": "dan",
+   "mulai": 42.18,
+   "selesai": 42.3
+  },
+  {
+   "kata": "ayam.",
+   "mulai": 42.3,
+   "selesai": 42.76
+  },
+  {
+   "kata": "Ingat,",
+   "mulai": 43.12,
+   "selesai": 43.76
+  },
+  {
+   "kata": "ini",
+   "mulai": 43.82,
+   "selesai": 44.32
+  },
+  {
+   "kata": "cerita",
+   "mulai": 44.32,
+   "selesai": 44.92
+  },
+  {
+   "kata": "satu",
+   "mulai": 44.92,
+   "selesai": 45.26
+  },
+  {
+   "kata": "pedagang,",
+   "mulai": 45.26,
+   "selesai": 45.96
+  },
+  {
+   "kata": "tempat",
+   "mulai": 46.04,
+   "selesai": 46.54
+  },
+  {
+   "kata": "lain",
+   "mulai": 46.54,
+   "selesai": 46.78
+  },
+  {
+   "kata": "bisa",
+   "mulai": 46.78,
+   "selesai": 47.06
+  },
+  {
+   "kata": "beda.",
+   "mulai": 47.06,
+   "selesai": 47.52
+  },
+  {
+   "kata": "Jadi",
+   "mulai": 47.66,
+   "selesai": 48.3
+  },
+  {
+   "kata": "kalau",
+   "mulai": 48.3,
+   "selesai": 48.6
+  },
+  {
+   "kata": "denger",
+   "mulai": 48.6,
+   "selesai": 49.06
+  },
+  {
+   "kata": "bunyi",
+   "mulai": 49.06,
+   "selesai": 49.32
+  },
+  {
+   "kata": "wajan",
+   "mulai": 49.32,
+   "selesai": 49.72
+  },
+  {
+   "kata": "lewat",
+   "mulai": 49.72,
+   "selesai": 49.98
+  },
+  {
+   "kata": "depan",
+   "mulai": 49.98,
+   "selesai": 50.24
+  },
+  {
+   "kata": "rumah,",
+   "mulai": 50.24,
+   "selesai": 50.42
+  },
+  {
+   "kata": "kamu",
+   "mulai": 50.7,
+   "selesai": 51.18
+  },
+  {
+   "kata": "tim",
+   "mulai": 51.18,
+   "selesai": 51.38
+  },
+  {
+   "kata": "A",
+   "mulai": 51.38,
+   "selesai": 51.64
+  },
+  {
+   "kata": "langsung",
+   "mulai": 51.64,
+   "selesai": 52.2
+  },
+  {
+   "kata": "beli,",
+   "mulai": 52.2,
+   "selesai": 52.52
+  },
+  {
+   "kata": "atau",
+   "mulai": 52.52,
+   "selesai": 52.9
+  },
+  {
+   "kata": "tim",
+   "mulai": 52.9,
+   "selesai": 53.4
+  },
+  {
+   "kata": "B",
+   "mulai": 53.4,
+   "selesai": 53.62
+  },
+  {
+   "kata": "masak",
+   "mulai": 53.62,
+   "selesai": 54.18
+  },
+  {
+   "kata": "sendiri?",
+   "mulai": 54.18,
+   "selesai": 54.36
+  },
+  {
+   "kata": "Jawab",
+   "mulai": 54.64,
+   "selesai": 55.28
+  },
+  {
+   "kata": "di",
+   "mulai": 55.28,
+   "selesai": 55.4
+  },
+  {
+   "kata": "komen.",
+   "mulai": 55.4,
+   "selesai": 55.58
+  },
+  {
+   "kata": "Follow",
+   "mulai": 55.82,
+   "selesai": 56.44
+  },
+  {
+   "kata": "kantong",
+   "mulai": 56.44,
+   "selesai": 56.84
+  },
+  {
+   "kata": "kiri",
+   "mulai": 56.84,
+   "selesai": 57.12
+  },
+  {
+   "kata": "buat",
+   "mulai": 57.12,
+   "selesai": 57.38
+  },
+  {
+   "kata": "cerita.",
+   "mulai": 57.38,
+   "selesai": 57.5
+  },
+  {
+   "kata": "Cerita",
+   "mulai": 57.52,
+   "selesai": 57.84
+  },
+  {
+   "kata": "dagangan",
+   "mulai": 57.84,
+   "selesai": 58.2
+  },
+  {
+   "kata": "lainnya.",
+   "mulai": 58.2,
+   "selesai": 58.62
+  }
+ ]
+}
