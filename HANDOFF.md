@@ -77,7 +77,7 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 
 <!-- OTOMATIS: jangan diubah tangan -->
 
-*Disusun otomatis Sab 2 Jan 2027 10.23 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
+*Disusun otomatis Sab 2 Jan 2027 10.25 WIB oleh `scripts/handoff.py`. Sumbernya catatan di repo, bukan YouTube atau TikTok langsung.*
 
 ### Terjadwal di YouTube
 
@@ -139,11 +139,18 @@ Sumbernya [catatan YouTube](youtube/status-unggahan.jsonl), [catatan TikTok](tik
 | Jum 8 Jan 17.00 | [s58-sol-sepatu](tiktok/post/s58-sol-sepatu.md) |
 | Jum 8 Jan 21.00 | [s21-koin](tiktok/post/s21-koin.md) |
 | Sab 9 Jan 12.00 | [s59-odol](tiktok/post/s59-odol.md) |
+| Sab 9 Jan 17.00 | [s60-telur-asin](tiktok/post/s60-telur-asin.md) |
 | Sab 9 Jan 21.00 | [s31-gerobak-gorengan](tiktok/post/s31-gerobak-gorengan.md) |
+| Min 10 Jan 12.00 | [s61-cilok-haji](tiktok/post/s61-cilok-haji.md) |
+| Min 10 Jan 17.00 | [s62-kapal-api](tiktok/post/s62-kapal-api.md) |
 | Min 10 Jan 21.00 | [s22-kurir](tiktok/post/s22-kurir.md) |
+| Sen 11 Jan 12.00 | [s63-uang-500-orang-utan](tiktok/post/s63-uang-500-orang-utan.md) |
+| Sen 11 Jan 17.00 | [s64-kerikil-rel](tiktok/post/s64-kerikil-rel.md) |
+| Sel 12 Jan 12.00 | [s65-kembalian-permen](tiktok/post/s65-kembalian-permen.md) |
 | Sel 12 Jan 17.00 | [s44-mesin-atm](tiktok/post/s44-mesin-atm.md) |
 | Kam 14 Jan 21.00 | [h03](tiktok/post/h03.md) |
 | Jum 15 Jan 12.00 | [s45-kulkas](tiktok/post/s45-kulkas.md) |
+| Min 17 Jan 17.00 | [s202-obat-nyamuk](tiktok/post/s202-obat-nyamuk.md) |
 | Kam 21 Jan 21.00 | [h04](tiktok/post/h04.md) |
 
 ### Instagram, sudah diizinkan
@@ -218,8 +225,6 @@ Sudah tayang di Instagram: 42 Reels. Link-nya di [catatan](instagram/status-inst
 | Sab 16 Jan 12.00 | short-72-cap-lang-jerman | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 2 Jan, video boleh dibuat |
 | Sab 16 Jan 17.00 | short-73-nasgor-keliling | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 2 Jan, video boleh dibuat |
 | Min 17 Jan 12.00 | short-74-gerigi-koin | repo privat | belum | belum | repo privat | naskah, paket, dan gambar jadi di repo privat, gambar disetujui 2 Jan, video boleh dibuat |
-
-**Berkas post TikTok yang belum diizinkan Raihan:** s60-telur-asin (Sab 9 Jan 17.00), s61-cilok-haji (Min 10 Jan 12.00), s62-kapal-api (Min 10 Jan 17.00), s63-uang-500-orang-utan (Sen 11 Jan 12.00), s64-kerikil-rel (Sen 11 Jan 17.00), s65-kembalian-permen (Sel 12 Jan 12.00), s202-obat-nyamuk (Min 17 Jan 17.00).
 
 ### Slot kosong, 14 hari ke depan
 
