@@ -80,3 +80,10 @@ Diisi otomatis oleh alat di folder youtube/. Waktu dalam WIB.
 | 2026-12-30 16:26 | unggah-jadwal | Penghasilan Tukang Sol Sepatu: Dulu Sehari Setengah Gram Emas #shorts | AENdHcGxpOY | https://youtube.com/shorts/AENdHcGxpOY | private | 2027-01-08 17:00 | processed |
 | 2026-12-30 16:26 | unggah-jadwal | Odol Itu Ternyata Nama Merek, Bukan Pasta Gigi #shorts | SGRLANAmkg4 | https://youtube.com/shorts/SGRLANAmkg4 | private | 2027-01-09 12:00 | processed |
 | 2026-12-31 16:07 | unggah-jadwal | Desember Artinya Sepuluh, Kok Jadi Bulan ke-12? #shorts | A7fv0eZvQaM | https://youtube.com/shorts/A7fv0eZvQaM | private | 2026-12-31 19:00 | processed |
+| 2027-01-02 10:13 | unggah-jadwal | Bikin Telur Asin di Rumah, Kok Bisa Asin Sampai Dalam? #shorts | TtFTIH30314 | https://youtube.com/shorts/TtFTIH30314 | private | 2027-01-09 17:00 | processed |
+| 2027-01-02 10:15 | unggah-jadwal | Jualan Cilok, Nabung Rp10 Ribu Sehari, Bisa Naik Haji? #shorts | pFF0yqWfeDM | https://youtube.com/shorts/pFF0yqWfeDM | private | 2027-01-10 12:00 | processed |
+| 2027-01-02 10:16 | unggah-jadwal | Kopi Kapal Api: Berani Utang Demi Mesin Seharga 80 Kali Lipat #shorts | 19pREH6Tx2I | https://youtube.com/shorts/19pREH6Tx2I | private | 2027-01-10 17:00 | processed |
+| 2027-01-02 10:17 | unggah-jadwal | Uang Rp500 Gambar Monyet, Masih Laku Nggak Sekarang? #shorts | CozuPTgItek | https://youtube.com/shorts/CozuPTgItek | private | 2027-01-11 12:00 | processed |
+| 2027-01-02 10:18 | unggah-jadwal | Kenapa Rel Kereta Penuh Kerikil? Batunya Sengaja Dipecah #shorts | SJr1XZqwZf8 | https://youtube.com/shorts/SJr1XZqwZf8 | private | 2027-01-11 17:00 | processed |
+| 2027-01-02 10:19 | unggah-jadwal | Kembalian Diganti Permen, Boleh Ditolak Nggak? #shorts | xDtowCAjOU4 | https://youtube.com/shorts/xDtowCAjOU4 | private | 2027-01-12 12:00 | processed |
+| 2027-01-02 10:20 | unggah-jadwal | Obat Nyamuk Bakar Dulunya Lurus, Kok Jadi Melingkar? #shorts | -N3OGY96cVU | https://youtube.com/shorts/-N3OGY96cVU | private | 2027-01-17 17:00 | processed |
